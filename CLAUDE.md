@@ -6,4 +6,4 @@ This repository is the master of Harry McGuire's family tree. Read `HOW TO UPDAT
 - Work on `main`, straight from the newest copy, and push when `python3 build.py` says OK. There are no pull requests.
 - Change only the people you were asked to change.
 - After a push, wait for the Action and look at the person on the website before saying it is done.
-- How the lives are written, and the state of each one, is on the "Family research desk" doc: https://claude.ai/artifact/VxavLkXQdAtfw6EU4hi8n8
+- How the lives are written, and the state of each one, is in the private repository harryjamesmcguire-crypto/mcguire-family-desk. Read its `CLAUDE.md` and `STATE.md` first, and never copy anything from it into this one.
