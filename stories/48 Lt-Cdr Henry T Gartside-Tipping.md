@@ -376,7 +376,7 @@ Caption: The Sanda, the steam yacht that Henry commanded in the Dover Patrol. Th
 Credit: Daily Graphic, 14 January 1916, page 8. Newspapers.com. Out of copyright by age
 Source: https://www.newspapers.com/image/1318142212/
 
-On shore he gave a great part of his spare time to the Missions to Seamen, who had a hall on the Commercial Quay, and he liked nothing better than to speak there, as a sailor to sailors. We have not found what he said in his last address, which he gave a day or two before he died, but the people at the mission thought that those who had heard it would remember it for a long time.
+On shore he gave a great part of his spare time to the Missions to Seamen, who had a hall on the Commercial Quay, and he liked nothing better than to speak there, as a sailor to sailors. A few days before he was killed he spoke at the seamen’s institute, in what seems to have been his last address, and told them about being under fire as a midshipman in the China seas, when an enemy shell killed another officer at his side. “I did not fear death then,” he said, “but what should come after. How different now, when I fear neither death nor what shall come after, since I know Whom I have believed.” The people at the mission thought that those who heard it would remember it for a long time.
 
 On Thursday 23 September King George V came to see the Patrol. The crews of the drifters were drawn up on shore for him, and he went on board one of the boats and down into the cabin with the skipper. Bacon presented Henry to him as the oldest officer serving afloat, though the same was afterwards claimed for a Captain Forbes. The King, who had been taken out in the Dapper himself as a boy, stopped and talked to Henry for a long while, and congratulated him.
 
