@@ -1,6 +1,10 @@
 # 21 John (Jack) Julius
 
+Full life: yes
 Portrait: 21a
+Summary: A typist’s son from Brisbane who went to the war as a driver of horses, was made an officer and came home ill, and afterwards ran a cattle station, built roads and had charge of a town’s swimming pool.
+
+## Who Jack was
 
 In September 1917 a newspaper reporter on the railway platform at Toowoomba asked Jack Julius whether he had been made a lieutenant for gallant service in the field. Jack laughed, and would say no more about it. He was 31. He had gone to the war as a driver of horses and was coming home an officer, and he was coming home ill. Within a year he was running a cattle station. In 1929 he won a contract to build a road that was worth nearly ninety years of a labourer’s wages, and three years after that he was bidding for jobs worth £134.
 
@@ -17,6 +21,8 @@ Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/894.html
 
 He was the youngest of six children, and his father had walked out on all of them when he was three. He married Belle Stewart, who had been a typist like his mother, and they had a daughter, Beth, and a son, John. He was born in 1886 and died in 1964. He left no diary that anybody has found, so his life has been put together from army papers, newspapers, Government lists and other people’s letters. Where this page says “probably”, the evidence points that way but nothing proves it.
+
+## The typist’s son, 1886 to 1905
 
 Jack was born on 27 July 1886 at Allora, a small town in the farming country west of Brisbane, where his father, Arthur Julius, was the Church of England clergyman. Arthur was only just getting over an accident that had nearly killed him in May. Alice, his mother, was 39, and there were five children in the house already. Margaret was ten and Madeline, whom they called Madge, was nine. Then came Nell, and Archibald, who was always Arch, and Constance, who was three.
 
@@ -72,6 +78,8 @@ A grammar school could take a boy as far as a university, though he had to leave
 
 We have found nothing about him for the next four years. When the voters of Windermere Road were listed in 1903, Alice was there with Madge and a nephew, but Jack was seventeen, and too young to be put down. Madge was a typist, and so by then, very probably, was Constance, and Arch, who had studied at evening classes how to test ores for metal, was on his way to managing a mine. Jack went on the land. By the time he was nineteen he had a farm of his own in the bush, or the beginnings of one.
 
+## Kiaora, 1905 to 1909
+
 In October 1905, three months after he turned nineteen, Jack took up a piece of Government land near Bororen, on the railway that runs up the coast from Brisbane, a little way south of Gladstone. The Government of Queensland was taking back parts of the great cattle stations and cutting them up for families to farm, and a person could begin with very little money. A farm that was got in this way was called a selection. Jack’s was 646 acres, or about a square mile, and from New Year’s Day 1906 he had it at fourpence-halfpenny an acre, which came to about £12 a year. It was very probably this land that he and his mother called Kiaora.
 
 If he held it on the usual terms for a farm, as the rent suggests, he had twenty years to buy it, and the rent went towards the price, which would have been about £485. In the meantime Jack had to live there, or put somebody there to live on it for him, and he had five years, or seven if he was allowed them, to run a good fence round the whole of it or do other work that was worth as much. A square mile takes four miles of fence. He could also ringbark the trees, which means cutting away a band of the bark so that a tree dies where it stands, and that was counted as an improvement too. When he had done enough he could ask for a certificate from the Land Commissioner, who sat once a month at Gladstone. One day in the winter of 1907 he had twenty-three such cases in front of him, and he granted seven and put off the rest.
@@ -114,6 +122,8 @@ Caption: Jack’s cattle brands in the Queensland Government Gazette. Above, in 
 Credit: Queensland Government Gazette, 11 December 1908, page 1137, and 23 February 1909. Parts of two pages. Out of copyright
 Source: https://www.ancestry.com.au/imageviewer/collections/62934/images/i3196067-00574
 
+## Kingsthorpe, 1910 to 1914
+
 In April 1910, when Jack was twenty-three, his cattle brand was moved to Kingsthorpe, a small township on the railway thirteen miles beyond Toowoomba. This was the Darling Downs, the high farming plains to the west of Brisbane, where he had been born. The farm was very probably a piece of Government land that has a file of its own, begun in 1907, in the names of John Henry Jones and Alice Julius. We do not know who Jones was, how big the farm was, or what was paid for it. Alice was still at Stanford, in Brisbane, for Nell’s wedding in January 1911, but by the middle of 1912, when she was sixty-five, she and Madge were both giving Kingsthorpe as their address.
 
 Bororen had been a place for cows and cattle, on land that people were still clearing. Kingsthorpe grew crops, and by August 1912, when good rain had come after two poor seasons, there were green paddocks of lucerne, wheat, oats and barley as far as anybody could see. Jack had the machinery for cutting chaff, the chopped hay that working horses were fed on. In July 1913 he advertised a complete plant for sale, with an oil engine to drive it, and offered a trial of it to anybody who wanted one. It was made to be moved about, so he may have been cutting for his neighbours as well as for himself.
@@ -155,6 +165,8 @@ The next toast was to the mining industry, which Jack and his family had gone in
 The only letter that has come down to us from the farm is one of Madge’s, very probably written between March and May of 1914. It is to Arch’s small daughter, Alice, who was learning to write, and Madge was afraid that her own writing would be too funny for her to read. “Uncle Jack has five cats”, she told her, and their names were Tiger, Pale Face, Smith’s Favourite, Lion and Pink Nose. They were “such good little cats”, who washed each other’s faces and never fought or scratched, though sometimes Lion would stalk a hen and take a piece of bread from it. She expected that Alice got very hungry walking such a long way to school, and that this was what made her “so round and fat”. A baby called Mary had just turned one, and Madge had made her a doll out of two clothes pegs and a cotton reel, in blue trousers and a white coat, with a long black pigtail. “She pulled off the pigtail very quickly.” There were kisses for Alice’s brothers and for her mother and father, “and most of all for my little Tuppence”.
 
 On Saturday 1 August 1914 some ladies came out from Toowoomba to see the school at Kingsthorpe open its tennis court, and one of the little girls gave a basket of flowers to the wife of the member of Parliament. Jack had had his birthday on the Monday, and he was still farming there.
+
+## The horses, August 1914 to March 1916
 
 Britain declared war on 4 August 1914, and on the last day of the month Jack went into Toowoomba and offered himself to the army as a driver. The Darling Downs had been asked for a certain number of men and had very nearly found them. Next morning the paper gave the names of the ten who had been taken that day and on the Saturday, and Jack was one of four who had come forward to drive wagons. He was 28, a little over six feet tall and thin for it, at under twelve stone, with grey eyes and sandy hair. The family kept a newspaper cutting that calls him “a splendid horseman”.
 
@@ -239,6 +251,8 @@ Credit: Australian War Memorial P00211.007, public domain. Trimmed
 Source: https://www.awm.gov.au/collection/C213861
 
 “It is a matter of standing by till we are wanted,” a sergeant of the column wrote on 8 July. Eleven days later about 120 of its gunners were landed at Gallipoli, but Jack was not sent, and he was near Alexandria for the rest of the year. A man in another column there thought that the army had forgotten “there is such a thing as an Ammunition Column”, and many of the men went absent without leave. There is no punishment on Jack’s record. He was made a corporal that November, and by March 1916, when he was made a sergeant, the Australians had been taken off Gallipoli and the division was getting ready to leave for France.
+
+## The mortars, April to October 1916
 
 Jack reached France on 2 April 1916, when the ship put him ashore at Marseilles. The division went by land from there to the other end of the country, where the low fields run on over the border into Belgium, and on 17 April, four weeks after they had made him a sergeant, he became a second lieutenant. A driver would not often have become an officer in peacetime, but the Australian army had just been doubled in size, and most of the new officers that it needed had to be found among the men it already had. He was 29, and he had been in the army for nineteen months. All that time had been spent in the ammunition column, seeing to the horses and bringing up shells for other men to fire.
 
@@ -358,6 +372,8 @@ By then something was wrong with the bombs. A bomb that did not go as far as it 
 
 The next day the officers of the batteries met the captain who was over them to find out what the matter was, and the faulty bombs all seemed to have come from the same maker. Jack had now been with the mortars for five and a half months. Apart from a week in July, some weeks after Pozières and ten days in September, the battery had been in the line or on its way there for nearly the whole of that time. The work was hard on a man even when nobody was firing back. An Australian who served with heavier mortars wrote in his diary the next year that the blast of them had given him “gun shock”, which he said was much the same as shell shock, and meant that his nerves had been badly shaken. It rained on 2 October, a Monday, and the mortars did not fire. The battery spent the day carrying materials forward through the wet and building new places to fire from.
 
+## Neurasthenia, October 1916 to October 1917
+
 That was the day Jack was taken to hospital. Nothing he wrote about the year that followed has come down to us. What we have is his army file, with a line or two for each place he passed through, and the diaries and letters of people who were in the same places in the same months. The file does not say what happened to him on 2 October 1916. It says that he was brought in to a field ambulance, which was a small army hospital a few kilometres behind the line, and that he had neurasthenia.
 
 Of the days before it we do know something. On the last night of September a raiding party had gone out in the dark in front of his battery, and the battery had been ordered to fire while the men were out there, although its bombs had been falling short since the day before. One of the raiders was killed and three were wounded, though there is no sign that the bombs were to blame. Two days later Jack was in hospital. It was not quite ten weeks since he and Darling had come out of Pozières with the battery. Wallis, the third officer, had gone to hospital gassed in the middle of that fight, and since then most of the work had fallen on the two of them. The doctor who wrote the medical history of the war for Australia says that what broke officers was most often anxiety, and an officer of mortars had the men on his own side to be anxious about every time he gave the order to fire.
@@ -462,6 +478,8 @@ Nothing was the matter with Jack that a crowd could see. The report in the next 
 
 So he came home to his mother, who was 70 now and had not seen him for three years. She and Madge were living in Kennedy Terrace, in Brisbane, and he gave that address for his pension. Within three weeks another medical board had looked at him. He was to have a pension of £1 a fortnight, about a quarter of what he would have had if the doctors had thought him unable to work at all, and on 23 October he was discharged as medically unfit.
 
+## Dovedale, 1917 to 1926
+
 Three days before he left the army, and a month after the train at Toowoomba, the papers announced that Jack was engaged to Belle Stewart. She was 32, which made her a year and a half older than he was, and she had earned her living in Brisbane as a typist for at least nine years, very probably with a firm of shipping agents. Her father, who inspected ships’ engines for the Government, had died when she was 15. She lived beside the river at New Farm with her mother and her elder sister Emmie. In 1915 the girls of New Farm had put on a comedy to raise money for wounded soldiers, and Belle was in it, and one of the papers called her “a girl with a host of friends”. She and Jack may have known each other before he went away, or it may have been settled within a few weeks of his coming home. How much he told her about the hospitals is not known.
 
 They were married on 7 August 1918 at her church, St Paul’s Presbyterian in Brisbane, when she was 33 and he was 32. Her friends had decorated the church in red and blue, which were the colours of the artillery, as a compliment to him. An old friend of the family walked in with her in her father’s place. She carried snowdrops and wore a diamond brooch, and both were presents from Jack. His mother was there in black, with a bunch of violets, and the report in The Week called him the son of Mrs Julius and said nothing about a father. His father, Arthur, had left them when Jack was about three, and people had been told that he was dead. He was still living in Sydney under another name. On 11 November the war ended, and on the day after it he died. Jack’s sister Madge had kept in touch with him and probably heard of it, but whether Jack did is not recorded.
@@ -563,6 +581,8 @@ Source: https://trove.nla.gov.au/newspaper/article/291980740
 By June 1925 rain was badly needed, “particularly at Dovedale”, the Chronicle said, and though more than two inches fell there in one night, the drought that followed over much of Queensland was the worst for more than twenty years. In August some of the station’s bullocks were sold in Brisbane for about half of what its cattle had brought five years before. Belle’s mother and Emmie came up that December, and it was the last Christmas that the family had there.
 
 They left in 1926. By July Belle and the children were at New Farm, and the paper called it a visit, though it may have been the move itself. They had been at Dovedale for about eight years, which was longer than Jack had stayed anywhere since he was nineteen, and it was the only home that either of the children had known. Nothing that we have found gives the reason. The station had not been sold, because the same firm was still sending cattle from it in 1928. The bad seasons may have had something to do with it. So may the children, because Beth turned seven that June, and in Brisbane she went to school for the first time.
+
+## The road, 1926 to 1936
 
 At nineteen Jack had set out to have land and cattle of his own, on the square mile of bush called Kiaora. In July 1926 he was 40, with a wife and two children, and if he had put anything by out of eight years’ wages it was a poor time to spend it on a cattle property. By 1928 they were living at Sunnybank, on the edge of Brisbane, and he was a carrier, which meant that he carted other people’s goods for hire. That August he started to build roads.
 
@@ -666,6 +686,8 @@ As far as the Commission’s lists show, the road to Townson was his last. Added
 
 They had gone to Laidley for six months, and they had been there for seven years. At the end of 1935 Beth passed the examination called the Junior, which most employers asked for, and she went to Brisbane to train as a secretary and lodged with friends of the family. It was the kind of work that Belle had done before she married. In June 1936 Belle’s mother died, at the house in New Farm where Belle had stayed with her nearly every year from Dovedale.
 
+## Other people’s property, 1936 to 1948
+
 Jack and Belle left Laidley in August 1936. The church guild gave her a handbag, the Country Women’s Association said that she had been an active member for more than seven years, and at a dance in the School of Arts the two of them were given a wallet of notes. Jack said in his speech that the friendships they had made there were perhaps the best they had ever had. He had just turned 50. By the next year they were in Brisbane, in the house at New Farm that had been Belle’s mother’s, and we have not found what he was doing for a living.
 
 In March 1938 he went back to Laidley. From 1928 to 1935 Main Roads had paid him by the contract, and he had named his price for each job and stood to gain or lose by it. Now it had taken him on as a foreman, at a wage, for the road from Forest Hill, which was the one that he had sold the stone for in 1932.
@@ -726,7 +748,9 @@ Jack had told the council more than once that the townspeople did not use the po
 
 There was talk again, as there had been in his first summer, that the water was dirty. He was always hearing “the most fantastic tales” about it, he told the council in the same report, mostly at second hand, from people who often admitted that they had never been inside the gate. It must do some harm, he said, to the pool, which was “the property of the ratepayers of Dalby”. If they would get in touch with him he would explain how the water was cleaned, show them the reports from the Government laboratory, and try to prove to them that it was “purer than the water they daily drink at their meals”.
 
-The council met on Monday 26 July 1948, the day before he turned 62, and he had written to them about money. Wages had gone up since the charges at the pool were fixed, he said, the hours of work had come down, and materials cost more and did not wear as they used to. Unless they charged more there was no chance, even in a good season, of the pool showing any margin, and that was before they paid anything on the loan. “Are we to run the pool for the benefit of the public,” he asked them, or raise the charges and at least try to break even? They raised the charges. A season ticket for an adult went up from 21 shillings to 30, and the minding of valuables from a penny to threepence.
+## Back to the land, 1948 to 1964
+
+The council met on Monday 26 July 1948, the day before Jack turned 62, and he had written to them about money. Wages had gone up since the charges at the pool were fixed, he said, the hours of work had come down, and materials cost more and did not wear as they used to. Unless they charged more there was no chance, even in a good season, of the pool showing any margin, and that was before they paid anything on the loan. “Are we to run the pool for the benefit of the public,” he asked them, or raise the charges and at least try to break even? They raised the charges. A season ticket for an adult went up from 21 shillings to 30, and the minding of valuables from a penny to threepence.
 
 At the same meeting they had his resignation, which was to take effect in about the middle of August. He was “gratifying a long desire to go back to the land”, he had explained, and had acquired property near Brisbane. They accepted it “with very much regret”, and promoted a Mr Leavesley to his place with Mrs Leavesley to assist him. The pool was to open again in September, and Jack told them how he was leaving it. The wading pool had been cleaned, ready for painting, the cracks that were repaired the season before were still holding, and the grass had been mown twice, though the clover was very dense that year. Belle’s friends in the town gave her two farewell afternoons in the third week of August, and at each of them she was given a present.
 
