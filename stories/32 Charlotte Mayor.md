@@ -118,7 +118,7 @@ The ship sailed from Gravesend, on the Thames, at four in the afternoon on Monda
 
 It took a letter two months or more to reach England. By the time that Charlotte could have read that they had arrived, Florence had had her baby, a boy, on 2 September. Charlotte was 50, and a grandmother, and had three little girls left at home. Fanny was 13, Blanche was not quite 11 and Lucy was 5.
 
-Letters from home did not always find the boys. Thorvald Weitemeyer, a Danish carpenter who went out two years after them, wrote that Queensland was “full of missing friends”, and he meant the ones who had done badly there and had stopped writing home. In May 1870 a letter from England was lying unclaimed for Arthur at the Brisbane post office. By the next April he had come back, and was at the rectory when the census was taken.
+Letters from home did not always find the boys. Thorvald Weitemeyer, a Danish carpenter who went out two years after them, wrote that Queensland was “full of missing friends”, and he meant the ones who had done badly there and had stopped writing home. By April 1871 Arthur had come back, and was at the rectory when the census was taken.
 
 That October Florence was in Southery again, and had a daughter there on the 20th. The next day Charlotte’s own mother died in Leicestershire, at 84.
 
