@@ -1,0 +1,3 @@
+# 2708 Simon Berford
+
+Simon Berford was from Meath, at Kilrue, if he was one of the same Berfords as Anne, who had married into the Usshers fifty years before. A Simon Berford of Kilrue was a trustee for the Usshers in the 1520s, and it is quite likely to be this one. His daughter Margaret was married to Henry Geydon, the alderman, who died in 1530.

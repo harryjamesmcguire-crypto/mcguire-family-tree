@@ -1,0 +1,17 @@
+# 502 Major William Cowper
+
+“I know no man in whom those qualities are more conspicuous,” the poet William Cowper wrote of his cousin the Major. He meant generosity and true greatness of mind, and he had good reason. In 1763 he had nearly brought the Major’s name into disgrace.
+
+William Cowper of Hertingfordbury was born about 1721, the eldest son of the Clerk of the Parliaments, who ran the office of the House of Lords. He was sent to Westminster School and then, at 17, to Worcester College, Oxford, and he was abroad for a time and came home “much improved”. He was 18 when his father died in 1740, and he inherited the profits of the office and the right to fill the jobs under it. In 1743 he proposed to his first cousin, Maria Madan, and her mother objected. He kept at it for six years, and on 5 August 1749 they were married. Their settlement needed a private Act of Parliament to make it good, and the whole family had to join in the petition. They had four sons and three daughters. At the end of 1751 he bought a second estate, Newland Park near Snaith in Yorkshire, and they were often there. In March 1759 they buried a boy of seven, Spencer, and the next January a baby girl was laid beside him, under his grandmother’s yew tree.
+
+The poet was first cousin to them both, a shy young lawyer with no money. When three clerkships fell vacant the Major called at his rooms in the Temple, took him for a walk in the gardens and offered him the two best. The poet could not face them, and changed to the smaller one. Then a party in the Lords set out to dispute the Major’s right to appoint, and his man was told to expect to be examined at the bar of the House. As the day came near he went out of his mind and tried to take his own life. A kinsman, very probably the Major himself, came straight over and took the papers away with him, and that was the end of it. “My dear Mr. Cowper, you terrify me,” he said.
+
+He bore no grudge. When the poet was well enough to write, in 1765, he told a cousin that “my friend the Major’s behaviour to me, after all he suffered by my abandoning his interest and my own in so miserable a manner, is a noble instance of generosity”. He wrote to the Major too, and made him laugh. “If my neglecting to write to you were a proof that I had never thought of you,” he said, five shillings would have been too little to pay for a look at “such a monster”. In 1767 he was asking for flower seeds from the Major’s garden.
+
+He was a major in the Hertfordshire militia. An uncle left him a horse, with its bridle and saddle. In 1768 he was elected for Hertford without a contest. He voted twice with the Government against John Wilkes, and is not known to have spoken. He died at Hertingfordbury on 27 or 28 August 1769, aged 47, without a will. The poet called it “the most afflicting intelligence that has reached me these many years”.
+
+[picture 502m]
+Kind: H
+Caption: “The Park” at Hertingfordbury, just outside Hertford, with “Will. Cowper Esq.” beside the house. This is the Major’s home on a map printed in 1766, three years before he died.
+Credit: John Andrews and Andrew Dury, A Topographical Map of Hartford-Shire, 1766, sheet 5. Bibliothèque nationale de France, on Wikimedia Commons. Public domain.
+Source: https://commons.wikimedia.org/wiki/File:A_Topographical_Map_of_Hartford-Shire,_From_an_Actual_Survey_-_in_which_is_express%27d_all_the_roads,_lanes,_churches,_noblemen_and_gentlemen%27s_seats,_and_everything_remarkable_in_the_county_;_together_with..._-_btv1b53057215k_(5_of_9).jpg

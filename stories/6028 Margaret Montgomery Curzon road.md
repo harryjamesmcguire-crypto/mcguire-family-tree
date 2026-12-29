@@ -1,0 +1,3 @@
+# 6028 Margaret Montgomery (Curzon road)
+
+Margaret’s father was Sir Nicholas Montgomery, of Cubley, in Derbyshire, and she was married to a John Curzon, of Kedleston. There were two of them, father and son. This tree has had her down as the father’s wife, and that cannot be right. He died in 1405, and his widow was called Joan. The History of Parliament says that Margaret married the son, who was twelve in 1405, and that they were married by August 1411. But the son is also given a wife called Joan Bagot. Either he had two wives, or there was one more John between them, and it is not settled which.

@@ -1,0 +1,5 @@
+site/
+site.new/
+.cache/
+McGuire family tree.html
+__pycache__/

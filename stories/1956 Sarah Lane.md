@@ -1,0 +1,7 @@
+# 1956 Sarah Lane
+
+Sarah kept a silver cup that she had once given to her daughter Sarah, and which “came to me again upon her death”. In her will she sent it round the family. First it was to go to her granddaughter Margaret Hollings. Then she changed her mind, and it was to be used by “my son the Lord Chief Justice Willes” and his wife, and after them by their boy Edward. She left a mourning ring as well, with “my poor daughter” Sarah’s hair in it.
+
+She was born in about 1664, the daughter of Richard Lane of Bristol, who boiled sugar and sold it. The sugar came from the West Indies, where slaves grew it. When she was about 23 her father was Mayor of Bristol, until King James’s government turned him out. In June 1693 she married Charles Broster, a widowed merchant from Salford. Margaret was born in January 1696. Eight years after the wedding Charles was dead.
+
+Her father’s will, proved in 1705, gave her “one guinea in gold”. It was not a slight. He had already given each of the married daughters her share. In the end she went to Worcester, where her brother Richard lived, and had a house in the churchyard. She made her will there in 1739, about six weeks after her daughter’s death, with £200 each to two grandsons and £100 each to three granddaughters, and was still tinkering with it at 79. She died on 17 May 1744, aged 80. Her stone in St Michael’s Church mentioned the Lord Chief Justice.

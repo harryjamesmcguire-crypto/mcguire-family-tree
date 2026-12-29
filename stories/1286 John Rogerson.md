@@ -1,0 +1,19 @@
+# 1286 John Rogerson
+
+John was made Lord Chief Justice of the King’s Bench in 1727, and he had not sat there even once when he asked for a different job. The Chief Justice of the Common Pleas had died, and that place was “one of the most easy stations among the Judges”. So wrote the Primate, Archbishop Boulter, and he was cross. He liked to choose the judges himself, and to choose Englishmen, and he had been against John from the start. The last man to be moved across, he told London, had really worn out his health in the King’s service. This was “an application from one in good health”. If it was allowed every Chief Justice would expect it. John stayed where he was for the rest of his life.
+
+Boulter had found it hard to get “a person of any worth” to come over from England for the King’s Bench, and John was what Dublin had. He was no small man. His father, Sir John Rogerson, was the merchant who built the long quay on the Liffey that still has his name, and he lived so grandly at Glasnevin that people said he behaved like a nobleman. John went to Trinity College, was called to the Irish bar in 1701 and sat in Parliament for Granard and then for the city of Dublin. He was Recorder of Dublin and Solicitor General from 1714, and Attorney General from 1720. While he was Solicitor General the city of Cork, where his father had land, kept him as its lawyer “in all causes”.
+
+[picture 1977a-tholsel]
+Kind: P
+Caption: The Tholsel, Dublin’s city hall, printed in 1728. The city assembly met here, and John was its chief lawyer, the Recorder, from 1714.
+Credit: From Charles Brooking’s map of Dublin, 1728, by way of Wikimedia Commons, public domain. Cropped
+Source: https://commons.wikimedia.org/wiki/File:The_Tholsel_(1728).jpg
+
+As Attorney General he had to prosecute a man named Knightley Chetwode, who was a friend of Dean Swift’s. Swift went round the town doing what he could, and in his notes to Chetwode in 1723 and 1724 John is the one who will not budge. “These proceedings make my head turn round,” the Dean wrote. Surely the Attorney “could but reconcile this”.
+
+In June 1707 John had married Elizabeth Ludlow, whose people were fierce Tories, though he was a King George man through and through. It had its uses. When the Tories were in, at Christmas 1710, her father wrote to the Duke of Ormonde to find a place for one of John’s brothers, who had been some years in the Army, and reminded the Duke whose brother in law he was. They had at least four daughters, and a son, who by most accounts died young. The eldest, Elizabeth, had £5,000 when she married Abraham Creighton of Crom in July 1729.
+
+The Primate came round to him, or got used to him. In January 1728, when he wanted the law on something, he asked John, who “happened to be at the castle”. But in March 1734 there was a bill in London to make the estates of a failed Dublin bank pay its debts, and one of those estates had been settled on Elizabeth’s husband. John wrote to people in England against it. Boulter told the minister not to be surprised, as “the Chief Justice’s letter is not from an indifferent hand”. The bill went through.
+
+On 7 July 1741 he made his will, and then set out for Ulster to try the prisoners. The country was in the second year of a famine, and a fever was going through it as well. He caught it, very probably on the road, and was dead in August at his house in Henry Street in Dublin. Another of the judges died of it too. The girls had their portions, but not all of the land. In 1785 a John Rogerson of County Carlow, who never married, still had the ground at Glasnevin and the property in Cork, and left them to be sold for the Dublin hospitals and the Charter Schools. An Irish peerage printed four years later says that he was the judge’s son, and that he gave away large sums to the poor all his life. It is more likely that he was the nephew who had made a claim to the land in the 1740s.

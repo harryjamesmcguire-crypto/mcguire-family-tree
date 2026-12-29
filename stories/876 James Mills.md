@@ -1,0 +1,3 @@
+# 876 James Mills
+
+Only his name is certain. When Emily Robertson died in Brisbane in October 1891, the entry of her death gave her father as James Mills and left her mother’s name out. The census of 1851 says that she was born at Blackfriars, on the Surrey side of the Thames, about 1815, so the family was probably living there then. A family tree made by another descendant says that he was born in 1789 and died in 1867, and that he married Emily Chapman at Stepney in 1813. No record that proves it has been seen. If Emily’s marriage certificate of 1843 is ever bought, it should give his trade.

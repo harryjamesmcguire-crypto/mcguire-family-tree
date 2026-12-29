@@ -1,0 +1,3 @@
+# 809 James Matraves
+
+A village man of Seavington St Michael in Somerset, very probably a carpenter’s son. He was a twin, born on 28 June 1770. Two elder brothers had been called James before him, and both had died as babies. He married Mary Godden on 10 October 1792. In May 1815 the manor court chose him, as far as can be told, as tithingman, the village constable for the year. Nine years later the same court was told that “James Matraves has planted Trees on part of the Waste near his House”. He was buried on 22 August 1833. His daughter Elizabeth went to Queensland with her husband Joseph Denman.

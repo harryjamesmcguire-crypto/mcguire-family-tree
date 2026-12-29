@@ -1,0 +1,3 @@
+# 2281 William Dowdall
+
+All that is certain about William is his house and his daughter. He was a Dowdall, one of the old English families of the country north of Dublin, and he lived at Mounttown in County Meath. His daughter Margaret, though one book calls her Anne, married Samuel Molyneux in 1646, in the middle of the war. Samuel was trained as a lawyer and liked cannon, and he had already fought at New Ross. In 1689, when she was old and the army of King James was coming, she would not leave Dublin, and nor would he. Their sons were William Molyneux, the philosopher, and Thomas, a famous doctor.

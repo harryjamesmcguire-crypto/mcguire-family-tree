@@ -1,0 +1,9 @@
+# 916 Phoebe Challoner
+
+When Phoebe’s father was dying he told her that if Dr Ussher would have her she was to think of no other man. She was his only child. He was Luke Challoner, who had done more than anyone to get Trinity College, Dublin, built, and he died on 27 April 1613. Her mother, Rose Ball, had died of the plague in 1604. Luke left Phoebe ten houses on Merchants’ Quay, the lease of a house in Castle Street, his own house with everything in it, and some farms. Her stepmother was to have a room and twenty English books, and Phoebe was to help choose them.
+
+Dr Ussher would have her. They were married within the year. He was 33, and lived for his books, and he did his sums on the backs of old letters. Some of them have lasted. One is a list of what the house cost in a year, so much for wheat and oat malt, and servants, and £3 for a horse, and “Phebe’s Apparell” is £40. About 23 September 1615 he gave her the money for a hat, and 20 shillings for a petticoat and 10 shillings for shoes.
+
+Their daughter was born in London, and christened at St Dunstan in the East in September 1620, as “Elizabeth, dau. of Doctor Ussher & Phebe”. They never had another. Dr Arthur, who was the Archbishop’s own doctor, went to her in April 1626 and again in 1632 and 1633, and wrote down his visits.
+
+She was an archbishop’s wife for nearly thirty years, and for the last thirteen of them they had nothing in Ireland to go back to. In July 1654 her husband was with her in London, and wrote to their daughter that her mother “remembereth herself very kindly” to them, “and all the little ones”. She died that autumn, by the family’s reckoning, a year and a half before he did. They had been married for forty years. There was a portrait of her at Shotover, and it was shown in London in 1866. Where it is now is not known.

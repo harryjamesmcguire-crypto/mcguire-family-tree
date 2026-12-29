@@ -1,0 +1,21 @@
+# 1229 Robert Howard, Bishop of Elphin
+
+When Robert died in 1740 a valuer went through the bishop’s house at Elphin, in County Roscommon, and priced everything in it. The curtains on the stairs were “much damaged and torn”, and he had to mark them down. The study was another matter. It had 383 books.
+
+Robert was born on 24 September 1683, the second son of Dr Ralph Howard, a Dublin physician. He went to Trinity College, was made a Fellow in 1703 and stayed for nearly twenty years. His elder brother Hugh became a painter in London and a great collector, and the two wrote to each other all their lives about poetry, buildings, politics, money and the family. Many of the letters are still in Dublin.
+
+He was a clergyman at St Patrick’s Cathedral with Jonathan Swift, who gave him letters of introduction when he set off to see Europe in 1715. Two years later he wanted the parish of St Bride’s. He wrote “gravely”, Swift told a friend, to say that Archbishop King had declared for him and that he hoped Swift would agree. “Nothing could put me more against him than the Archbishop’s declaring, and I am now resolved to oppose it as long as I can.” In the next breath Swift was working out who could have the living that Robert would be giving up. But on 16 July 1717 it was the Dean himself who put Robert’s name to the chapter, and all fifteen of them voted for him. It was the parish where he had grown up. He had gone to school there under a famous master, Dr Jones, and preached at the opening of the old man’s new schoolroom. He was the Archbishop’s man after that.
+
+In 1724, as Dean of Ardagh, he married Patience Boleyn, an heiress from Meath. The government had come to think him reliable. In June 1726 he was one of three names sent up for Bishop of Cloyne, and Archbishop Boulter, the Primate, reported him “well affected to his Majesty” but junior to the Dean of Cloyne, who got it. Before that was even settled two other clergymen had written in to ask for his jobs. The Primate had “a very good opinion of Dean Howard” all the same. He was made Bishop of Killala in 1727, and three years later he was moved up to Elphin, in a shuffle of bishops that Boulter hoped would “keep things quiet in this country”.
+
+[picture 1229a-killala]
+Kind: P
+Caption: Killala cathedral, County Mayo, where Robert was bishop from 1727 to 1730.
+Credit: Photograph by John Armagh, Wikimedia Commons, CC BY-SA 3.0. Cropped
+Source: https://commons.wikimedia.org/wiki/File:KillalaCathedral.jpg
+
+He sat in the House of Lords while it debated the laws against Catholics, and wrote to Hugh about the bills. In 1730 he told him about a fight between the Trinity College students and the town mob, when the students armed themselves. The next year he was complaining that the Catholic religious orders were spreading, and in 1732 he had to report that Parliament had gone home without passing a law against them. About then he was one of only three bishops who would not vote for a bill to cut up the big parishes, and for once Swift had a good word for him, in a rude poem about the other twenty. In 1736 somebody sent him an unsigned letter to complain that a Catholic was running a school at Ardcarna, with Latin in it. What he did about it is not known, but two years later he was in Dublin preaching for the Charter Schools, which took in the children of the Catholic poor to bring them up as Protestants.
+
+Hugh died in 1737 and left him the family house at Shelton in Wicklow, with his books, prints and medals. Robert had it for only three years. He added to his will on 5 April 1740, and on the 8th he was carried from his house in Suffolk Street to St Bride’s and buried in the north aisle. The printed books say that he died on the 3rd, which cannot be right if the codicil is correctly dated. His son Ralph became the first Viscount Wicklow.
+
+He had been painted by Michael Dahl in his robes and wig, sitting in an armchair with a large book on his knee. John Brooks of Dublin sold a print of it. Later Brooks wanted a print of Archbishop Boulter, the man who had helped him up. He took the same copper plate, scraped out Robert’s face and his name, and put the Primate’s head on his shoulders. In the later copies it is still Robert’s arm on the chair and Robert’s book.

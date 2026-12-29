@@ -1,0 +1,29 @@
+# 30 Jane Smith Edwards
+
+Portrait: 30inn
+
+Jane was in two carriage crashes in five years and lived to be 89. In April 1757 an axle broke at Strood in Kent and tipped her out. She was five months gone with twins. The papers said that every glass was broken, that the coachman was badly bruised, and that she had “not the least Hurt”. The twins were born in August, and all were “extremely well”. Then on the last Monday of 1761 a runaway wagon met their post-chaise between the two Pack Horse inns at Turnham Green and smashed it, and that time she and a child of four were cut “in a most terrible Manner”. Two surgeons looked after them in London.
+
+[picture 30inn]
+Kind: P
+Caption: The Old Pack Horse at Turnham Green, one of the two inns between which a runaway wagon smashed Jane’s carriage at the end of 1761. It was drawn more than a hundred years later.
+Credit: “Old and New London”, 1870s, through the British Library and Wikimedia Commons. Out of copyright
+Source: https://commons.wikimedia.org/wiki/File:Image_taken_from_page_1154_of_%27Old_and_New_London,_etc%27_(11192297125).jpg
+
+[picture 30wok]
+Kind: P
+Caption: All Saints’ church, Wokingham, today. Jane’s twins were christened in Wokingham in August 1757, three days after they were born at Holt House, and two more of her sons followed in 1759 and 1761.
+Credit: Michael Ford, CC BY-SA 2.0, from Geograph through Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:All_Saints,_Wokingham_-_geograph.org.uk_-_1525591.jpg
+
+She was born on 15 February 1734, probably on Antigua, and was baptised at St Peter’s, Basseterre, on St Kitts, when she was about six weeks old. Her father was a surgeon, Robert Edwards. In about 1753 she married William Julius, whose sugar estate, the Mansion, was worked by enslaved people. Two children were born there in two years. After that they lived mostly in England, near Wokingham, in Wimpole Street and for a time at Imley Park in Northamptonshire, with at least one long return to the island.
+
+The family history gives her thirteen children in 22 years, though one may have been counted twice. Robert, one of the twins, was buried in January 1759 at 16 months, and the next boy was given his name. Anne Mary died in Wimpole Street in April 1768, at 11, of a putrid fever. She is probably also the “Nancy” of the family’s list. In September 1771 a boy at Harrow was dead after 29 hours of the same kind of fever, with a sore throat. Two more sons were christened, in 1761 and 1765, and are never heard of again. George, the last, was born on St Kitts in June 1775 when she was 41. He lived to be 91.
+
+By then the family was at odds. Her eldest, William John, who was meant for a lawyer, was teaching at a school in Hampstead, and in 1777 he and his father were not on writing terms. When William’s will was read it left the young man out altogether.
+
+William died in February 1780, when she was 46. She had the furniture, the coach and horses, and the use of three or four hundred ounces of silver. A letter written on St Kitts that year has her own summing up of the will: he had disinherited his eldest son, she said, but had done well for the others. She could have lived in the house on the estate for as long as she stayed a widow, but she did not go back. Her brother-in-law bought the Mansion, and had to pay her £300 a year out of it. She drew that money for 43 years, so to the end of her life it was slavery that kept her. The second Robert, who had gone to sea and become a captain, died of a decline in 1785, at about 26.
+
+She ended in Pritchard Street in Bristol with her unmarried daughter Jane. Her will of 1822 asks for a burial in the churchyard of whatever parish she died in, “with as little expense as may be”. The house was for Jane, whose income had shrunk “in consequence of a change in public affairs”. Her son George was the King’s apothecary by then and “well provided for”, so he was to have a ring worth five guineas, “as a token of affection”.
+
+She died on 27 June 1823. The papers gave her age as 100, eleven years too many. The grave was cheap, as she had asked, at three guineas, but it was not in a parish churchyard. It was in Bunhill Fields in Redcross Street, the ground of George Whitefield’s Tabernacle. So it seems that somebody in that house, Jane or her daughter, had joined the Dissenters. Nine years later the daughter asked to be buried “with my dear Mother”, and the same grave was opened for her.

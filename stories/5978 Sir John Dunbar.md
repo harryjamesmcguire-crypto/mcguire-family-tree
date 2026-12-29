@@ -1,0 +1,3 @@
+# 5978 Sir John Dunbar
+
+Sir John was one of the Scots who were given land in Fermanagh in King James’s time. He lived at Derrygonnelly, and in 1641, when the great rebellion came, he was still there. His wife was Mary Harman, from Dublin. Afterwards she married Arthur Weldon of Park, in Carlow, and is in this tree through that marriage as well. He built a little chapel facing his house, and left money to keep it going. His eldest son James left one boy, Richard, and Richard left one girl, who was born after he died. So the heiress in the end was Sir John’s great-granddaughter Katherine, and it all went with her to a Montgomery.

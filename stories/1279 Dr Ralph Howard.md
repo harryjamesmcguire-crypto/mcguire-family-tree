@@ -1,0 +1,21 @@
+# 1279 Dr Ralph Howard
+
+Early in 1693 two of the best-known doctors in Dublin drew their swords on each other in York Street. One was Patrick Dun, the President of the College of Physicians. The other was Ralph Howard, one of its censors, who was about 55 and a grandfather. Both of them, it seems, wanted to be doctor to the household of the King’s governor in Ireland. Dun was slightly hurt, and Ralph helped to see that he was looked after. On 1 March the College read them both its censure, and they took it, and were “returned to their former friendship” in front of everyone.
+
+Dublin was delighted. Verses went about, later put down to Jonathan Swift, perhaps wrongly, which asked how two “high Commissioners of Death” could quarrel when it was their business to work together. They finished: “There must be Madness certainly, When Old Men fight like Bullies.”
+
+Ralph was born in 1638, the only child of a John Howard who died in England five years later. His mother brought him over to Ireland in 1655 and married her cousin Robert Hassells of Shelton, near Arklow. Ralph went to Trinity College and became a doctor in October 1667. In the same year the King’s charter named him as one of the fourteen founding Fellows of the Dublin College of Physicians. In 1674 he was its President, for the first of four times, and the University’s Professor of Physic, and he kept the professor’s chair for thirty-six years. By 1669 he was living in Great Ship Street, under the walls of the Castle. When the widow of the College’s founder died in 1700 she left him five pounds, a token “of the mind I have of their kind care of me”.
+
+The bad year was 1688. His daughter Frances had married Sir Robert Kennedy of Mount Kennedy, and Sir Robert was dead. Their son Richard, a baronet at about two years old, was in Ralph’s care. On 17 November somebody stole him. A man rode for ten days on the business, and his receipt says that the child was “stolen away from the said Ralph Howard” and is “now restored and recovered again”. Who took the boy, and why, the library’s list does not say.
+
+War was coming, and Ralph took the whole family to England. King James’s Parliament in Dublin outlawed him in 1689, and a Mr Hacket was put into the house at Shelton to collect his rents. In July 1690, running from the Boyne to find a ship, King James himself stopped there to rest. Ralph came home when it was over and got everything back.
+
+He and Dun were soon working side by side again. In January of the year that Ralph was President again, 1695 by their reckoning, a wife named Clare Hussey was asking the Archbishop’s court to end her marriage to Hugh Geoghegan, on the ground that he had never been able to be a husband to her. The Archbishop wrote to Ralph and the Fellows, and told any five of them to examine the man and report. They did, and wrote back in careful Latin that Mr Geoghegan had flatly refused to give them proper proof, so they could not say. “Rad. Howard, President” is the first name under it, and Dun’s is the second. The last is Thomas Molyneux, who had not long been married to Ralph’s daughter Catherine.
+
+He went on adding to what he had. In 1702 the Duke of Ormonde leased him the land near Arklow where Shelton Abbey stands, and in December 1706, at 68, he paid £300 for two houses and their gardens in Ship Street, running back 132 feet to the Castle garden. He was a kind father, as well as a rich one. His eldest boy, Hugh, wanted to be a painter, and a government man wrote in 1697 that the father, “though a wealthy man, will not oppose his inclinations, but rather seconds them”. Hugh painted him in his gown in 1710. Ralph died that year, on 8 August, and was buried at St Bride’s, where two of his little boys had gone before him. He left ten pounds to the poor of the parish. His second son became Bishop of Elphin.
+
+[picture 1279a-portrait]
+Kind: L
+Caption: Dr Ralph Howard in 1710, the year he died, painted by his eldest son, Hugh.
+Credit: Painting by Hugh Howard, 1710, at Trinity College, Dublin, out of copyright. Reproduced in Nicola Figgis, “Hugh Howard, eclectic artist and connoisseur”, Irish Georgian Society. Cropped
+Source: https://search.igsjournal.ie/pdfs/FATi37bZPKkEs3DqH7dFsvYyQCYjyCb1F3zQGvLm.pdf

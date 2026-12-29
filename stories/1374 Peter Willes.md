@@ -1,0 +1,5 @@
+# 1374 Peter Willes
+
+Peter had a big family at Newbold Comyn, a farming estate beside a village that nobody had heard of yet. The village was Leamington, and it was another hundred and fifty years before people came to take the waters. The Willeses had bought the land in 1539, when the King was selling off what the monks had owned.
+
+He took over from his father, another Peter, in 1637. The Civil War went back and forth across Warwickshire, and in January 1647 he had his fourth son, John, christened at Leamington. He called himself a gentleman, though when John went to Oxford the clerk put him down as a commoner’s son. In December 1656 he made his will. It has William, the eldest, and Edward, and then “my foure sonnes, John Henrie Peter and George”, and three girls, Sara, Anne and Elizabeth. He was dead by February. His mother was buried in the same month that he made it. John became a clergyman and a doctor of divinity, and one of John’s boys was Lord Chief Justice and the other a bishop.

@@ -1,0 +1,9 @@
+# 1261 Sir Lewis John
+
+Somebody put it about that Lewis John had been born a serf. He was a Welshman who had made a fortune, and it had annoyed people. He wrote home for proof, and the mayor of Carmarthen sent him a certificate to say that he was “a gentleman of our country”, born free, and from the best family in that part of Wales.
+
+He was in London by 1402, selling wine. It was against the law just then for a Welshman to hold a post or buy land in England, and he did both. His great friend was Thomas Chaucer, the poet’s son, who was the King’s butler, and the two of them supplied the royal cellars. They were owed £868 for it at one time. Henry V, when he was the Prince, is supposed to have come to dine at Lewis’s house in the Vintry with his three brothers, and to have had poetry read to them. When Henry was King he put Lewis in charge of the Mint.
+
+In about the end of 1413 he married Alice de Vere, an earl’s daughter. He got a park at West Horndon, in Essex, and leave to build a house there with battlements. He set off for France in 1415 with two men at arms and six archers, and was sent home ill from Harfleur before anything had happened, but some of his men were at Agincourt. One of the great Frenchmen who were caught there had to find £5,000 to get out, and it was Lewis who stood surety for the first part of it.
+
+Alice died in about 1431, and he married another earl’s daughter, Anne Montagu, a young widow. Elizabeth, whom we come from, was one of their seven children. He was in seven Parliaments, for four different places, and for two of them at once the first time. He was sent to Scotland, and to Brittany, and was knighted in 1439. In 1441 he was taking a chest of money across to the Duke of York. There were two locks on it, and he had one of the keys. He was dead the year after. He was one of the richest men in Essex, and he had a share in the ferry at Greenhithe.

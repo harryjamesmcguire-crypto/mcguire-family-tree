@@ -1,0 +1,5 @@
+# 1195 John Cowper
+
+John Cowper was a notary, in Cornhill in London, one of the men who wrote out bonds and contracts for merchants, and put a seal on them. He asked to be buried in the cloister at St Michael’s, right beside the Exchange, near “my Grandfather on my mother’s side”, Thomas Spencer. And he was, and there used to be a stone. It said, in Latin, that he had married Elizabeth Ironside, that she died before him, and that he died on 3 June 1609.
+
+It was only the day after he made his will. In it are Elizabeth, Katherine and Judith, his girls, and Nicholas, and a son in law called Richard Bourne, and “my sonne William Cowper”. William was 27. He became a baronet, with an estate in Kent, and never said much about where he had started. But fifty-four years later, when he was over eighty, he wrote in his own will that he would like to be put in the “Church or Cloyster of St Michaell in Cornehill”. That is how the two of them were joined up. The whole place was burnt three years after that, in the Great Fire.

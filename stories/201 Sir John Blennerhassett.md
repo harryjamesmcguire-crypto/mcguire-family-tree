@@ -1,0 +1,3 @@
+# 201 Sir John Blennerhassett
+
+A Norfolk lawyer who made his name in Dublin. He began at Furnival’s Inn in 1583 and moved to Lincoln’s Inn, where he was called to the Bar in 1591. In 1609 he was sent to Ireland as an extra judge of the Exchequer, “on account of the infirmity of some of the barons”, and the King knighted him at Hampton Court. He sat for Belfast in the Parliament of 1613, worked on the plantation of Wexford, and rode the north-eastern circuit as a judge. In 1617 he helped to arrange a marriage between a boy of eighteen and the Earl of Cork’s daughter, who was nine. He became Chief Baron of the Exchequer in 1621. He died in 1624, and was buried in St Patrick’s Cathedral with heralds in attendance. One of his sons had been drowned in the Amazon.
