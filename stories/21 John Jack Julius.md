@@ -156,15 +156,13 @@ The only letter that has come down to us from the farm is one of Madge’s, very
 
 On Saturday 1 August 1914 some ladies came out from Toowoomba to see the school at Kingsthorpe open its tennis court, and one of the little girls gave a basket of flowers to the wife of the member of Parliament. Jack had had his birthday on the Monday, and he was still farming there.
 
-Britain declared war on 4 August 1914, and Jack enlisted at Toowoomba on the 31st. He was 28, a little over six feet tall and thin for it, at under twelve stone, with grey eyes and sandy hair. A newspaper cutting that his family kept calls him “a splendid horseman”.
+Britain declared war on 4 August 1914, and on the last day of the month Jack went into Toowoomba and offered himself to the army as a driver. The Darling Downs had been asked for a certain number of men and had very nearly found them. Next morning the paper gave the names of the ten who had been taken that day and on the Saturday, and Jack was one of four who had come forward to drive wagons. He was 28, a little over six feet tall and thin for it, at under twelve stone, with grey eyes and sandy hair. The family kept a newspaper cutting that calls him “a splendid horseman”.
 
-The army put him in the 1st Australian Division. A division was about 18,000 men, with their own guns, doctors, cooks and horses, who went to war together. Jack was a driver in its ammunition column, and in 1914 a driver drove horses. The column took shells up to the guns in wagons. The horses were harnessed in pairs, and a driver rode one and controlled the one beside it. When the road was shelled he could not take cover and leave them standing.
+He was put into the ammunition column of the 1st Australian Division. The division was about 18,000 men, who had their own guns with them, and the column brought up the shells for the guns in wagons. Its horses were harnessed in pairs. A driver rode one of the pair and controlled the other beside it, and if the road was shelled he could not take cover and leave them standing.
 
-That November, with Jack gone, his mother sold some of the horses at Toowoomba. Of all the Australian horses that went to that war, only one is known to have come home.
+Most of the Toowoomba men were to join the camp at Enoggera, outside Brisbane, on the Thursday, so Jack may have had three days to leave the farm in. His mother, Alice, who was 67, and his sister Madge, who was 37, had Kingsthorpe as their address too. We do not know what the three of them settled about the place, or who did the work on it when he had gone.
 
-From here we can follow him almost week by week. His army file says where he was sent and when he was ill, and the diaries that his units kept say what the men around him were doing. The parts of the diaries that have been read never mention him, so they tell us where he belonged and not what he did himself.
-
-He sailed from Brisbane on 25 September 1914 in a ship called the Rangatira, and joined the great convoy that left Western Australia on 1 November with nearly 30,000 men. A German raider, the Emden, had been sinking merchant ships all over the Indian Ocean, and the ships that carried the men could not have fought her. On the morning of the 9th one of their escorts, the cruiser Sydney, suddenly put on speed and left them. The family’s cutting says that Jack watched her go. She met the Emden and destroyed her. It was the Australian navy’s first battle of ship against ship, and when the news was read out on Jack’s ship, the colonel wrote, “we all gave lusty cheers”.
+The horses were put on board the Rangatira at Brisbane on 24 September, and she sailed the next day with part of the column and a battery of guns. The colonel in command of the guns was Charles Rosenthal, an architect from Sydney, who kept a diary. They were held up at Melbourne for nearly three weeks, and Jack’s part of the column was sent to a camp outside the city, where twelve of the battery’s saddles were found among its captain’s things. Rosenthal wanted the matter put right at once. On 19 October they went on to Western Australia, where nearly 30,000 men were being gathered into one great convoy, and it left on 1 November.
 
 [picture 21ship]
 Kind: P
@@ -172,7 +170,21 @@ Caption: The Rangatira at Pinkenba wharf on 24 September 1914, the day before Ja
 Credit: Australian War Memorial P01235.006, public domain. Cropped
 Source: https://www.awm.gov.au/collection/C204192
 
-They landed in Egypt that December and went into camp beside the Pyramids to train. One night in February the guns went out into the desert for an exercise, and Jack’s column failed to bring the ammunition. The gunners and the generals were all in their places, and nothing could be done until midnight. The colonel’s diary does not say what had gone wrong, but it shows how much depended on the wagons.
+The horses stood in stalls, some of them on the open deck and some below, and when the weather allowed they were brought out every day and walked round on matting. The last feed was at nine at night. For some time before it they stamped and neighed all through the ship, which the second officer called shouting, and they had to be kept fed and clean like this for seven weeks from Melbourne.
+
+On 4 November, when Jack was three days out from Western Australia, Alice sold some horses at the yards in Toowoomba. She had £23 10s for a three-year-old, a fairly heavy animal of the kind that worked on farms, and £9 10s for an old one that went in light harness, and there were at least three more. It was a good week to be selling, with a strong demand for horses that were fit for the army. About 136,000 went from Australia to that war, some of them for the British and Indian armies, and the only one that is known to have come home had belonged to a general.
+
+A German raider, the Emden, had been sinking merchant ships all over the Indian Ocean, and the ships that carried the men and the horses could not have fought her. On the night of 8 November they went without lights, and it was so hot that the horse decks of the Rangatira were hosed down every half hour until the morning. At about seven o’clock the cruiser Sydney, which had been guarding one side of the convoy, suddenly put on speed and made for the Cocos Islands. The cutting that the family kept says that Jack watched her go. She found the Emden there and destroyed her, in the Australian navy’s first battle of ship against ship, and the next day Rosenthal read out the news to the men on parade, “and we all gave lusty cheers”.
+
+They were in the Red Sea by the end of the month. The horse deck reached a hundred degrees on the day of the ship’s sports, when Jack’s column won the tug of war, but the Rangatira had lost only four horses since Melbourne, and some of the other ships had lost a dozen or more. At Alexandria the column was put on a train on 11 December, eleven weeks after it had left Brisbane, and taken to the camp at Mena, beside the Pyramids.
+
+[picture 21star]
+Kind: P
+Caption: The transport Star of Victoria, probably at Alexandria about 1915. By the War Memorial’s caption, men and wagons of Jack’s column had just come off her. He came to Egypt himself in the Rangatira.
+Credit: Australian War Memorial P00211.020, public domain. Trimmed
+Source: https://www.awm.gov.au/collection/C213891
+
+The horses were given two weeks’ rest there, and in the third week they were got used to their harness. Many had never been ridden. Herbert Lucas, who was a driver in the artillery too, remembered the first time that the men of his column were told to mount. They had led the horses out into the sand, a safe distance from the tents. A few of the men got up and stayed there, others were thrown straight off, and most of them got no farther than one foot in the stirrup. When they went to water they rode bareback, each man leading his second horse, and all the units arrived at the same time and emptied the troughs before everybody had drunk.
 
 [picture 21mena]
 Kind: P
@@ -180,23 +192,17 @@ Caption: Jack’s own unit, the 1st Divisional Ammunition Column, in camp under 
 Credit: Australian War Memorial P00211.022, public domain. Trimmed
 Source: https://www.awm.gov.au/collection/C213895
 
+On the night of 16 February Rosenthal took his guns out into the desert to practise firing in the dark, with a lamp on the top of the Great Pyramid to aim by. Jack’s column was to bring the ammunition and did not bring it, so that the firing was held up until midnight. The column’s gunners were given instruction in camp the next day, and we do not know what had gone wrong.
+
 [picture 21team]
 Kind: O
 Caption: Drivers in Egypt in 1915, probably of Jack’s column. Each man rides one horse and controls the one beside it. The men are not named.
 Credit: Australian War Memorial P00211.018, public domain. Trimmed
 Source: https://www.awm.gov.au/collection/C213887
 
-A friend mentions him at about that time. Jack Allan, a surveyor from Brisbane who had also gone as a driver, wrote home while they were packing up to leave Egypt, and the Brisbane Courier printed parts of his letters. “The Jack Julius you mentioned is one of our fellows,” he wrote, and he called him “my best pal”. On 7 April 1915 Jack had his first promotion, to bombardier, with charge of a few men.
+A surveyor from Brisbane called Jack Allan had come away as a driver too, and had since been made a gunner, which he liked better. When they were packing up to leave Egypt he wrote home that none of them would be sorry to see the last of the pyramids, or of the sand and the flies. Somebody had mentioned Jack to him in a letter. “The Jack Julius you mentioned is one of our fellows,” he wrote back, “and is my best pal.”
 
-They were packing up for Gallipoli. Britain and France wanted to force a way through to Constantinople, the Turkish capital, and open a sea route to Russia. The Australians and New Zealanders were landed on a narrow piece of the Turkish coast at dawn on 25 April. They got ashore, but they never got far beyond the steep hills above the beach. After eight months the army gave up and took them off again.
-
-Jack’s column came with its horses in an Atlantic liner, the Minneapolis, and he was there five days after the landing. But wagons and teams of horses were no use on those hills, and the men were kept on board. For about three weeks the ship went up and down the coast, very crowded, while a number of the horses died. Then she took them back to Egypt. Jack had been looking after those horses since Brisbane, and some of the ones that died may have been his.
-
-[picture 21star]
-Kind: P
-Caption: The transport Star of Victoria, probably at Alexandria about 1915. By the War Memorial’s caption, the men and wagons of Jack’s column had just come off her. The column went to Gallipoli and back in the Minneapolis, so this was probably another occasion.
-Credit: Australian War Memorial P00211.020, public domain. Trimmed
-Source: https://www.awm.gov.au/collection/C213891
+On 7 April 1915 Jack was made a bombardier, which gave him charge of a few men. They were going to Gallipoli, where Britain and France meant to put an army ashore and open the way to Constantinople, the Turkish capital. The first plan was to leave the ammunition column behind at Alexandria, with some ships kept for it in case it should be needed. When it did go it was in the Minneapolis, a big Atlantic liner. The horses waited on the wharf in their rugs and were led up a ramp into her side, one behind the other, until there were about 800 of them on board. The army landed on 25 April, and Jack’s record counts him with it from the 30th.
 
 [picture 21wharf]
 Kind: P
@@ -210,17 +216,11 @@ Caption: Horses being led up the ramp into the Minneapolis at Alexandria in 1915
 Credit: National Library of Australia, PIC/15784/147, from Guy Herwald Parker’s album. Out of copyright. Trimmed
 Source: https://nla.gov.au/nla.obj-140996201/view
 
-So he served at Gallipoli, as the newspapers later said, but he very probably never set foot on it. We have this almost from Jack himself. After the war Brisbane Grammar School made a handwritten page, with a border of painted poppies, for each of the 1,020 old boys who had served. It is called the Golden Book, and the facts on Jack’s page probably came from him. It says that he was “off Gallipoli at landing”, and that they went back because “it was impossible to land horses”. A list of the division’s gunners on shore at the end of April has nobody from his column. What he saw of it was the coast, from the deck of a ship.
+Jack very probably never went ashore. The column had come to take shells inland by road, and the army had got no farther than the steep hills behind the beach, where there was no room for its horses and not enough water, and where mules did better. So the horses stayed in the ship, and the men stayed to look after them, while she went up and down the coast and out to the islands for about three weeks. Nothing of his about it has come down to us, but other men of the column wrote home. C. Curtayne, who shod the horses, reckoned that they were within two miles of the fighting all that time. “I could see our lads landing and getting chopped up,” he said, “while we were just looking on.”
 
-His friend Allan did get ashore. He was one of ten gunners lent to an Indian battery, and he was soon carrying messages under fire for its commander. He was hit in the shoulder and made light of it, and before he had finished his letters the commander had been killed. Allan lived through the war and won the Military Medal. Jack spent the rest of 1915 in a camp by the sea near Alexandria, feeding, watering and exercising horses that had no work to do.
+For four days they lay off Cape Helles, at the tip of the peninsula, where the British had landed, with a battleship on each side of them. One was the Queen Elizabeth. She was about two hundred yards away, and when she fired her fifteen-inch guns the Minneapolis shook from end to end, with the 800 horses in her. The Turkish guns could not reach the battleship, but some of the shells that they fired at her came down a few yards from the Minneapolis, and did no harm. Bert Markwell, a sergeant from New South Wales, remembered the guns going on for three days and nights without a stop. Within a few days a German aeroplane came over and dropped five bombs, trying for a balloon that was tied to one of the other ships.
 
-[picture 21swim]
-Kind: P
-Caption: Men swimming their horses in the sea, probably at Alexandria in 1915 and probably of Jack’s column.
-Credit: Australian War Memorial P00211.007, public domain. Trimmed
-Source: https://www.awm.gov.au/collection/C213861
-
-It was not a happy camp. The men had enlisted to fight. More and more of them went absent without leave, and a man in another ammunition column wrote that the army seemed to have forgotten “there is such a thing as an Ammunition Column”. How Jack took it we do not know. But there is no punishment on his record, and he was made a corporal that November and a sergeant the next March, which suggests that he kept steady.
+In all this the horses had to be fed and watered and cleaned out, as they had been on the way from Brisbane. It was very hot in the middle of the day. On 5 May the general in command of the Australians and New Zealanders asked to have the horses in the ships sent back to Egypt, but it was more than a fortnight before the column was there. They had “a bad time of it”, Markwell wrote, and about 22 of the 800 died. Some of those may have been horses that Jack had looked after since Brisbane. The men put off the ammunition that they had brought, and by 21 May they were in Alexandria again. When his old school, Brisbane Grammar, made a page after the war for each of its old boys who had served, Jack’s said that he was “off Gallipoli at landing”, and that they went back because “it was impossible to land horses”.
 
 [picture 21tun]
 Kind: O
@@ -228,9 +228,21 @@ Caption: The lines that name the ship, from a staff officer’s pencil diary for
 Credit: Australian War Memorial, AWM4 1/43/6 Part 1, May 1915. Part of a page
 Source: https://www.awm.gov.au/collection/C1354722
 
+Allan did get ashore. An Indian battery had asked for ten gunners and he was one of them, and before long he was carrying messages for the major who commanded it. A spent bullet went through the flesh of his shoulder, but he told them at home that it was quite healed. By the last of his letters the major had been killed. “He was like a father to us,” Allan wrote, “and we feel his loss keenly.” Allan lived through the war, and won the Military Medal.
+
+The rest of the column went into camp beside the sea, at a place called Cleopatra, about three miles out of Alexandria. There was nothing for the horses to pull, but they had to be fed and watered and exercised every day all the same, and it was probably here that the men swam them in the sea. In early June they had their first letters for a long time, written at the beginning of April. There was a pool where Cleopatra was supposed to have bathed, and the men went to it every day, though it could be so rough that by September one of them, Arthur Mattingley, had saved eight people from drowning in it.
+
+[picture 21swim]
+Kind: P
+Caption: Men swimming their horses in the sea, probably at Alexandria in 1915 and probably of Jack’s column.
+Credit: Australian War Memorial P00211.007, public domain. Trimmed
+Source: https://www.awm.gov.au/collection/C213861
+
+“It is a matter of standing by till we are wanted,” a sergeant of the column wrote on 8 July. Eleven days later about 120 of its gunners were landed at Gallipoli, but Jack was not sent, and he was near Alexandria for the rest of the year. A man in another column there thought that the army had forgotten “there is such a thing as an Ammunition Column”, and many of the men went absent without leave. There is no punishment on Jack’s record. He was made a corporal that November, and by March 1916, when he was made a sergeant, the Australians had been taken off Gallipoli and the division was getting ready to leave for France.
+
 From Egypt the division was sent to France. Jack landed at Marseilles on 2 April 1916, and travelled north across the whole length of the country to the flat land along the Belgian border. On 17 April, four weeks after he had been made a sergeant, he became an officer. In nineteen months he had gone from driver to second lieutenant. That would hardly have happened in peacetime, but the Australian army had just been doubled in size, and it was taking a great many of its new officers from the ranks. He was one of seven officers who were given a weapon that day which the division had not had before, the medium trench mortar. With 73 men from the field guns and the ammunition column they made up three batteries, called X, Y and Z, and Jack was put into Z.
 
-Z battery had four mortars and something like two dozen men, and there were two officers in it besides Jack. Albert Wallis, who was in charge of it by the summer, was a married man from Victoria in his late thirties, and Frederick Darling was a grain broker from Melbourne, still in his early twenties. Both had been on Gallipoli. Several of the men came from Jack’s own ammunition column. One was Stanley Mollison, a Scot who had been a physical instructor, and who had joined it in the same few weeks of 1914 as Jack and was now a sergeant. Jack was 29. He had spent the war so far in looking after horses and carting shells for other men to fire, and as far as the records show he had never yet been under fire himself.
+Z battery had four mortars and something like two dozen men, and there were two officers in it besides Jack. Albert Wallis, who was in charge of it by the summer, was a married man from Victoria in his late thirties, and Frederick Darling was a grain broker from Melbourne, still in his early twenties. Both had been on Gallipoli. Several of the men came from Jack’s own ammunition column. One was Stanley Mollison, a Scot who had been a physical instructor, and who had joined it in the same few weeks of 1914 as Jack and was now a sergeant. Jack was 29. He had spent the war so far in looking after horses and carting shells for other men to fire, and apart from the shells that came down near the Minneapolis he had never yet, as far as the records show, been under fire himself.
 
 From that day until October nothing that we have found says what he did on any one day. What there is to go on is the diary of the three batteries, which was kept by the captain in charge of them, and the papers that were written when some of the men were put up for medals. So this has to be the story of the battery, and where it tells what a mortar officer did, that was the work that Jack was there to do.
 
