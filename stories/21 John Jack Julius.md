@@ -10,12 +10,6 @@ Caption: Jack Julius, studio portrait.
 Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/894.html
 
-[picture 21b]
-Kind: L
-Caption: Jack as a boy.
-Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
-Source: https://www.thekingscandlesticks.com/webs/pedigrees/894.html
-
 [picture 21c]
 Kind: L
 Caption: Jack in uniform and slouch hat, in the First World War.
@@ -24,23 +18,59 @@ Source: https://www.thekingscandlesticks.com/webs/pedigrees/894.html
 
 He was the youngest of six children, and his father had walked out on all of them when he was three. He married Belle Stewart, who had been a typist like his mother, and they had a daughter, Beth, and a son, John. He was born in 1886 and died in 1964. He left no diary that anybody has found, so his life has been put together from army papers, newspapers, Government lists and other people’s letters. Where this page says “probably”, the evidence points that way but nothing proves it.
 
-Jack was born on 27 July 1886 at Allora, on the Darling Downs in Queensland, where his father, Arthur Julius, was the vicar. His mother, Alice, was 39. Margaret was ten and Madeline, who was called Madge, was nine. Then came Nell, then Archibald, who was called Arch, and then Constance, who was three.
+Jack was born on 27 July 1886 at Allora, a small town in the farming country west of Brisbane, where his father, Arthur Julius, was the Church of England clergyman. Arthur was only just getting over an accident that had nearly killed him in May. Alice, his mother, was 39, and there were five children in the house already. Margaret was ten and Madeline, whom they called Madge, was nine. Then came Nell, and Archibald, who was always Arch, and Constance, who was three.
 
 [picture 33d]
 Kind: L
-Caption: Alice in the middle with her children. In front, Constance and Madge on either side of her. Behind, Jack, Nell, Margaret and Archibald.
+Caption: The same family many years later. Alice is in the middle, with Constance and Madge on either side of her. Behind them are Jack, Nell, Margaret and Archibald.
 Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/878.html
 
-About 1889 his father left for good. He went to Sydney with a younger woman, Marianne Davison, and lived there under the name of John Davidson, which was one letter away from hers. They had a daughter in 1890, so Jack had a half-sister growing up in another city. She was called Constance too, like the sister he already had. The family’s story was that Arthur had gone off with his nurse. Nobody has found out whether Marianne was that nurse.
+They were not there long. When Jack was sixteen months old everything in the house was put up for auction, with the horses and the buggy, and in the next year his father took the services in two more country parishes, one after the other, and then stopped. By 1889 Alice was in Brisbane. The directories that were printed every year or so, with the name of the householder at each door, have her in Upper Roma Street, on the north side of the river, as Mrs Arthur Julius, among neighbours who included a journalist, a bootmaker and the Commissioner for Railways. Arthur may still have been coming and going when that was written down, but by about September 1889 he was in Sydney with a younger woman, Marianne Davison. He called himself John Davidson there for the rest of his life, and in 1890 they had a daughter, who was called Constance too.
 
-People were told that Arthur was dead. A clergyman who had deserted his wife was a disgrace that fell on the wife and the children as well, and to say that he had died was probably the easiest way to be left in peace. In 1912, when Jack, Madge and their mother were starting a company together, the papers put their mother down as a widow. Inside the family it was not a secret. Madge kept in touch with him, and long afterwards Jack’s daughter Beth knew the story of the nurse. Somebody had told her, and it may have been Jack. Nothing that Jack himself said about his father has been found.
+[picture 21b]
+Kind: L
+Caption: Jack as a small boy, dressed up for the photographer in a sailor suit, with a straw hat and a toy dog at his feet.
+Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
+Source: https://www.thekingscandlesticks.com/webs/pedigrees/894.html
 
-So it was his mother who brought him up. Alice was in her early forties, twelve thousand miles from her own family, with six children to feed. By the family’s account she went round the Government offices in Brisbane asking for work, and in 1891 she got it. She is believed to have been the first typist in the Queensland public service, and she stayed at her machine for about sixteen years. She will keep coming back into this story, because she lived until Jack was 65.
+Jack had just turned three. In time people were told that his father was dead, and his mother was put down as a widow, though we do not know when that began or who first said it. Arthur was living in Sydney under his other name all through Jack’s boyhood, and Jack was 32 when he did die. Inside the family it was not a secret. Madge kept in touch with her father, and long afterwards Jack’s daughter Beth had been told by somebody that he went off with his nurse, but nothing that Jack himself said about him has come down to us.
 
-At first the children were scattered. Arch and then Constance were sent to an uncle who was a headmaster at Maryborough, up the coast. Jack was very probably kept with his mother, and at six he started school at West End in Brisbane. In 1900, when he was 13, she sent him to Brisbane Grammar School. It was the oldest secondary school for boys in the city and it charged fees, at an age when many children had already gone to work. He may have had a scholarship, or she may have found the money out of a typist’s pay.
+By 1891 Alice had moved across the river to Princhester Street, in West End, where the people round her were a shoemaker, a baker, an insurance collector and a woman who took in washing, and she was down in the directory as a boarding-house keeper. Arch had been sent away at nine to an uncle’s school at Maryborough, up the coast, and Constance went there later, but Jack was very probably with her all through those years. She had taught herself to use a typewriter, and on 1 April 1891 the Colonial Secretary took her on in his office, which looked after the police and the hospitals and a good deal else. She is believed to have been the first typist in the Queensland public service, and she stayed for about sixteen years. What she was paid at the beginning is not recorded, but it did not put an end to the boarders. The directories of 1892 and 1895 still have her keeping them, and if they are right she typed for the Government all day and had lodgers to see to before and after it.
 
-It was the kind of school that led to a university or to a desk in an office. Jack was probably there for only about a year, and what he did for the four years after that is not known. The next time we find him he is 19 and has a block of land in the bush.
+Princhester Street is short, and lies along the top of a rise. At the end of it was Vulture Street, with the infants’ school about three hundred yards along, and a John Julius who started there on 26 September 1892 was very probably Jack, who was six. Beyond the school the ground went down to the flats beside the river, where there were streets of wooden cottages, each standing clear of the ground on a set of posts that were called stumps, and a gasworks, and a brewery with a tower, and market gardens that were worked by Chinese growers.
+
+He had been at school for four months when the river came up. The first weekend of February 1893 was one of drenching rain, and all through the Saturday night the water rose by feet in an hour. There had been a flood three years earlier that people thought of as a great one, and they went by that. “The flood of 90 only came to the height of the table,” they said at Kangaroo Point, lower down the river, and they put their furniture up on the tables and stayed with it, until they had to be fetched away in boats in the dark, some of them from their roofs.
+
+On the Sunday the houses below the school began to go. They lifted off their stumps and floated until they struck something, or broke up against each other. What the neighbours called “a floating island” drifted against Mr Attwood’s house in Victoria Street and lay there for ten hours, and when it came apart it took the two houses next to his. In Grey Road the water took a boy named Alexander Freese, who was fifteen. It was said that his parents saw it happen, and could do nothing to help him, and his body was found when the river went down. By then two out of every three houses on the flats were gone, and nearer the bridge they were lying in the streets on top of one another, with the furniture sticking out of eight inches of mud. The people who lived on the high ground had opened their houses to anybody who wanted shelter, and others were put into halls and churches, and into the schools that the water had not reached. Alice’s boarding house was on the high ground, but we do not know whether any of them came to her, or what Jack saw.
+
+[picture 21we]
+Kind: P
+Caption: West End from across the river in the flood of February 1893. The tower is the brewery’s.
+Credit: State Library of Queensland, negative 156734, from Wikimedia Commons. Public domain. Cropped
+Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_156734_West_End_during_the_1893_Brisbane_flood.jpg
+
+On the Monday the northern half of Victoria Bridge was carried away. It was the bridge to the city, and Alice’s office was on the other side, where the telegrams from the drowned towns were coming in to the Colonial Secretary. Until a temporary bridge was ready, later in the year, she had to get to her work by boat.
+
+A fortnight after the first flood there was another. On Sunday 19 February the river stopped only ten inches short of where it had been before, and covered much the same ground. In one direction it was all round the lower of the school buildings, and in the other it had come up the hill to within about two hundred yards of the end of Princhester Street, though the street itself stood higher and was very probably dry. The day was hot and bright, and there were boys in the water all through it, stripped to the waist, swimming, and diving off the verandas of houses that had gone under.
+
+[picture 21stump]
+Kind: P
+Caption: A road in West End after the floods of 1893. The rows of short posts are the stumps that houses had stood on.
+Credit: State Library of Queensland, negative 254738, from Wikimedia Commons. Public domain. Cropped
+Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_254738_West_End_after_the_floods_of_1893.jpg
+
+Alice kept her place through what came next. On 15 May there was a notice on the door of the Queensland National Bank to say that it had stopped payment, and a building society that kept its money there had to stop the same day. In July the Treasurer announced that he would take a tenth off the larger salaries in the Government’s service for that year, though nobody was to be brought below £150, so that if Alice had no more than that she lost nothing. In her own street there were already houses without a tenant, two of them next to hers, and early in 1895 three building lots there were put up for sale “absolutely without reserve”. An engineer and a joiner were living at the far end by that time, and next to them, side by side, three men from the islands of the Pacific. Tens of thousands of islanders had been brought to Queensland, not all of them willingly, to work on the sugar plantations, and these three had since come to the city and taken houses there.
+
+On 1 October 1894, when Jack was eight, he was moved to the Brisbane Central Boys’ School, on the corner of Adelaide and Edward Streets in the middle of the city, and after that he had to cross the river twice a day, as his mother did. In February 1896 it rose again. This was a much smaller flood, but it brought down so much timber that the posts of the temporary bridge began to break, and on the morning of Thursday the 13th it was shut. Nobody had been warned, and the people coming in to work from the south side got over in what boats they could find. Later in the day three small steamers were hired to carry them. At five minutes past five one of these, the Pearl, was going back to the south side with more than eighty people on board when the current swept her against the anchor chains of a Government yacht, and she turned over. Somewhere between 29 and 57 of them were drowned. Alice was 48 then and Jack was nine, and if they were still in Princhester Street, as the directory for that year has them, they both had that crossing to make.
+
+By 1898 they had left West End and were back on the north side, at Hamilton, in a house in Windermere Road with a name, Stanford. Madge had been earning since she was sixteen, in a Government office like her mother. That August Alice, who was 51, lost her spectacles in the road, and advertised for them three times, which cost a shilling: “Pair of Gold-rimmed Spectacles, in case; reward.”
+
+The Government’s own schools were free, but a boy who wanted to go on past them needed a grammar school, and those charged fees. If his people could not pay there was an examination every December, and the Central Boys’ School trained its boys so hard for it that a newspaper in Toowoomba complained. In December 1899 twenty-seven boys passed in the whole of Queensland, and fifteen of them came from there. Jack, who was thirteen, went to Brisbane Grammar School, on the hill above the city, in 1900. He may have been one of the fifteen, or Alice may have found the money.
+
+A grammar school could take a boy as far as a university, though he had to leave Queensland to find one, and this one had begun to give lessons for the Civil Service examination too, which led to a desk in a Government office. Jack seems to have been there for about a year. In 1901 Alice went to England to see her mother, whom she had not seen for some twenty years, and took Nell with her, and Madge sat at her desk and did the typing until she came back. Jack turned fifteen that July.
+
+We have found nothing about him for the next four years. When the voters of Windermere Road were listed in 1903, Alice was there with Madge and a nephew, but Jack was seventeen, and too young to be put down. Madge was a typist, and so by then, very probably, was Constance, and Arch, who had studied at evening classes how to test ores for metal, was on his way to managing a mine. Jack went on the land. By the time he was nineteen he had a farm of his own in the bush, or the beginnings of one.
 
 In the 1890s the Government of Queensland had taken back parts of the great cattle stations and cut them into farms, because it wanted families on the land in place of a few big owners. A farm like that was called a selection. You could take one up with very little money, and that was the attraction for a typist’s son with no father to set him up. In return you had to live on it, fence it and improve it before it was your own. If the soil was poor, you could lose years of work.
 
