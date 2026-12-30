@@ -1,6 +1,8 @@
 # 48 Lt-Cdr Henry T. Gartside-Tipping
 
+Full life: yes
 Portrait: m-tipping-a
+Summary: A captain’s boy under fire in Japan at 15, turned down by the Navy at 23 because of his heart, who spent thirteen years sending other men out in lifeboats and went back to sea in the war at 66.
 
 ## Dover, September 1915
 
