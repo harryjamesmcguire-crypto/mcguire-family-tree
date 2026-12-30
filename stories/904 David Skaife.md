@@ -342,7 +342,7 @@ What he earned he spent on his collections. In his younger days he had been a se
 
 Those who knew the house whispered that John took opium regularly. Abram thought that it would account for a drowsy look he had sometimes, even at his work.
 
-Mary Jane died before him. Her husband lost his seat in Parliament in the summer of 1865, and at the end of November five hundred people sat down to a dinner in his honour at Blackburn Town Hall. James was not there. She had been taken ill, suddenly, at Swinithwaite, the house that they had in Yorkshire, and she died there the next morning, 1 December, at 59. Her daughter Mary Elizabeth had had her first child a few days before.
+Mary Jane died before him. Her husband lost his seat in Parliament in the summer of 1865, and at the end of November five hundred people sat down to a dinner in his honour at Blackburn Town Hall. James was not there. She had been taken ill, suddenly, at Swinithwaite, the house that they had in Yorkshire, and she died there the next morning, 1 December, at 59. She was buried at Blackburn a week after the dinner, in the Pilkingtons’ vault at the chapel in Chapel Street. Her daughter Mary Elizabeth had had her first child a few days before.
 
 Five years before that, on 27 December 1860, two labourers were married at the Presbyterian church at New Broughton, in the parish of Manchester in Jamaica. The banns had been called beforehand, and the minister was Andrew Hogg. The bride was Helen Francis Brown. The bridegroom could not write, and put his mark. His name was Joseph, and the clerk spelled the rest of it Skaif, just as another clerk had spelled it at Kingston when L. Hooke’s son was baptised.
 
