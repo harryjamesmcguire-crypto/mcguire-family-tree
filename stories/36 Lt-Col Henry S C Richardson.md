@@ -874,7 +874,7 @@ The guardians took the appointment later in the meeting, and the report does not
 
 The guardians met again on 26 September, and Henry does not seem to have been there. Barnhill had written to say that he had wanted to join the Army in 1942 but had been unable to, and had joined the Specials instead. McKeown said that there were twenty-two Unionists on the board, and that not one of them had joined the Army in this war or the last. In the uproar that followed Wilson said that the Specials had nothing to be ashamed of. “They kept you safe,” he told McKeown, who answered that the right way for them to prove themselves was at the front. Twenty-one voted for Barnhill, all of them Unionists, and six for Cassidy, all of them Nationalists.
 
-At the second meeting nobody is reported to have mentioned what Henry had said at the first, and he is not reported to have said any more about it. In the same year, whether before the vote or after it, he was made president of the county’s Unionist Association.
+At the second meeting nobody is reported to have mentioned what Henry had said at the first, and he is not reported to have said any more about it. That June, two months before Cassidy’s case came up, he had been made president of the county’s Unionist Association.
 
 In November there was an exhibition of old masters in the Orange Hall at Enniskillen, lent by families in the county and, by one account, chosen by Phyllis. One of the paintings was of a girl of seven, Maria Carleton, an ancestress of Henry’s, and he sat on the platform in front of her.
 
