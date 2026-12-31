@@ -355,7 +355,7 @@ Arthur was still at home. He was 22, and he is not known to have had any work si
 That winter two more of the boys were at home on a visit. Percy was 21. Alfred was 24, and had been teaching in a school at Rockhampton, and in April he gave a lecture in the schoolroom, with his father in the chair. Weapons from Queensland were hung on either side of the platform. He told the village about the Aboriginal people of Australia, in a way that the Lynn paper called “most entertaining”, and Percy sang a comic song.
 
 [picture 22alf]
-Kind: P
+Kind: L
 Caption: Alfred, the second of the four brothers, as a young clergyman, some years after he came home from Rockhampton and lectured to the village.
 Credit: The King’s Candlesticks, the Julius family history site. Cropped
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/847.html
@@ -419,7 +419,7 @@ At 70 Archibald still went out to take services for his neighbours. One Sunday e
 Horn told the magistrates that Watson “was in a funny state”. Another man said that Watson “was no more drunk than I am”, and they let him off.
 
 [picture 23a]
-Kind: P
+Kind: L
 Caption: Archibald as an old man.
 Credit: The King’s Candlesticks, the Julius family history site
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/847.html
@@ -461,7 +461,7 @@ Fanny, whose husband was a rich man, was left no money, but she was to have a ca
 He read banns for the last time on Sunday 30 September, and he took his last wedding on Tuesday 16 October. On Saturday 27 October he wrote to Percy, who was nearly 40. Percy was the stationmaster at Stanwell, on the railway west of Rockhampton, and he had a wife and six small children.
 
 [picture 22per]
-Kind: P
+Kind: L
 Caption: Percy, the youngest of the four brothers, as an old man in Queensland.
 Credit: The King’s Candlesticks, the Julius family history site
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/898.html
