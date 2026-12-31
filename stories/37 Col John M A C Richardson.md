@@ -1,6 +1,8 @@
 # 37 Col. John M. A. C. Richardson
 
+Full life: yes
 Portrait: 37isl
+Summary: The heir to a house on Lough Erne, who signed for his father’s debts, waited until he was 46 for the land, declared an enemy of the landlords elected to Parliament, and in the end sold most of it to his tenants.
 
 ## “I must follow my men”, August 1858
 
