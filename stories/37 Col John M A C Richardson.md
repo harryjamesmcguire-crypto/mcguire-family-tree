@@ -2,7 +2,7 @@
 
 Full life: yes
 Portrait: 37isl
-Summary: The heir to a house on Lough Erne, who signed for his father’s debts, waited until he was 46 for the land, declared an enemy of the landlords elected to Parliament, and in the end sold most of it to his tenants.
+Summary: The heir to a house on Lough Erne, who waited until he was 46 for the land and signed for his father’s debts while he waited. As High Sheriff he had to announce that William O’Brien, one of the landlords’ chief enemies, had been elected to Parliament. In the end he sold most of the land to his tenants.
 
 ## “I must follow my men”, August 1858
 
