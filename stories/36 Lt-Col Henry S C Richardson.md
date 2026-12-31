@@ -32,7 +32,7 @@ Henry had taken command of the Specials in the north of the county a month befor
 
 [picture 36a]
 Kind: L
-Caption: Henry in 1922, at 39, when he was an area commandant of the Ulster Special Constabulary in Fermanagh. Enlarged from a group photograph, in which the printed key gives his name. The few others that have been found are all from newspapers.
+Caption: Henry in 1922, at 39, when he was an area commandant of the Ulster Special Constabulary in Fermanagh. Enlarged from a group photograph.
 Credit: “The Rifle Brigade Chronicle for 1922”, published 1923, facing page 185. Out of copyright, from the Internet Archive. Cropped
 Source: https://archive.org/details/1921riflebrigadechronicle/1922riflebrigadechronicle/page/185/mode/1up
 
@@ -56,7 +56,7 @@ By the time that Guy was born the family had moved to Rossfad. The house had two
 
 [picture rb1780]
 Kind: H
-Caption: Rossfad on Lough Erne in or before 1920, the house that Colonel Henry Richardson and Jane Carleton built. It was going up in April 1780. Cropped to bring the house closer.
+Caption: Rossfad on Lough Erne, in or before 1920. Colonel Henry Richardson and Jane Carleton were building the house in 1780.
 Credit: “Richardson of Rossfad and Rich Hill”, the family history typed by Guy Carleton Richardson in 1920. Photographed from the family’s copy in December 2026
 Source:
 
@@ -90,7 +90,7 @@ In November 1905 the battalion sailed for Malta, the Navy’s base in the Medite
 
 [picture 36cr]
 Kind: O
-Caption: The cricket teams of the 1st and 4th Battalions of the Rifle Brigade, Malta, 1906. Henry batted for the 4th that season and may be one of them, but the picture gives no names.
+Caption: The cricket teams of the 1st and 4th Battalions of the Rifle Brigade at Malta in 1906. Henry batted for the 4th that season and may be among them.
 Credit: “The Rifle Brigade Chronicle for 1906”, facing page 154. Out of copyright, from the Internet Archive
 Source: https://archive.org/details/1904riflebrigadechronicle
 
@@ -98,7 +98,7 @@ The battalion moved to Alexandria in January 1909. The British had been in Egypt
 
 [picture 36eg]
 Kind: L
-Caption: The 4th Battalion on manoeuvres in Egypt, February or March 1909, camped on a sandbank beside the Nile. Henry was with the battalion that year. Nobody in the picture is named.
+Caption: The 4th Battalion’s camp on a sandbank by the Nile, during the manoeuvres of February or March 1909. Henry was with the battalion that year. The dark band between the tents and the water is the men, drawn up a long way from the camera.
 Credit: “The Rifle Brigade Chronicle for 1909”. Out of copyright, from the Internet Archive
 Source: https://archive.org/details/1909riflebrigadechronicle/1909riflebrigadechronicle/page/n207/mode/1up
 
@@ -142,7 +142,7 @@ Few officers in the Army were further from the war than Henry. On 11 August he t
 
 [picture n-rich14]
 Kind: N
-Caption: Captain Richardson leaves Tasmania to rejoin his regiment, 11 August 1914, a week after Britain went to war. The end of the report, about another officer, is left off.
+Caption: Captain Richardson leaves Tasmania to rejoin his regiment, 11 August 1914, a week after Britain went to war.
 Credit: Daily Telegraph, Launceston, 12 August 1914, page 6. National Library of Australia, Trove. Enlarged from the newspaper scan
 Source: https://trove.nla.gov.au/newspaper/article/152725457
 
@@ -162,7 +162,7 @@ Source: https://archive.org/details/bondofsacrificeb01clut
 
 [picture 36front]
 Kind: P
-Caption: Where Henry was in the war, numbered in the order that he went to them. The dotted line is the front in the first winter, which hardly moved until 1918. All the lines are approximate.
+Caption: Where Henry was in the war, numbered in order. The dotted line is the front in the first winter, which hardly moved until 1918. All the lines are approximate.
 Credit: Drawn for this page in December 2026. Coasts, borders and rivers from Natural Earth, public domain
 
 The battalion was the 3rd, with which Henry had never served. It had been in France since September, and D was one of its four companies. On Sunday 18 October it had walked through the fields beside the railway to Lille into a battle without realising it, and the riflemen were caught in the open below a ridge on which the Germans were dug in. Norman was shot near a level crossing. He was 27. Thirteen of the men were killed on the same day, and 51 were wounded. For three days after that D Company was ordered to hold on at all costs, with nobody on its left. It was shelled without a break and heavily attacked, and it held. An officer named Swan had looked after the company since, and now went back to his own to make way for Henry.
@@ -179,7 +179,7 @@ Source: https://livesofthefirstworldwar.iwm.org.uk/lifestory/4120482
 
 [picture 36jsd]
 Kind: L
-Caption: Jake’s dug-out, drawn by himself for his niece. He says that the roof has broken brick on it to keep out shrapnel, that the fire bucket is outside because it smokes, that the things on the shelf are tins, and that the slippers are a fact.
+Caption: Jake’s dug-out, drawn by himself for his niece. His notes tell her that the roof has broken brick on it to keep out shrapnel, that the fire bucket is outside because it smokes, that the things on the shelf are tins, and that the slippers are “a fact”.
 Credit: Drawn by J. H. Smith, who died in 1916. Given by his family to Lives of the First World War, Imperial War Museums, and used here under the IWM Non-Commercial Licence
 Source: https://livesofthefirstworldwar.iwm.org.uk/lifestory/4120482
 
@@ -199,7 +199,7 @@ As far as the records show Henry was there for all thirty-one days, and he had h
 
 [picture 36flood]
 Kind: L
-Caption: A trench in the same part of the Army as Henry’s in January 1915, a few miles south of his. The man in the water is Colonel Philip Robertson, coming back from a visit to his men.
+Caption: A flooded trench a few miles south of Henry’s, in January 1915. The man in the water is Colonel Philip Robertson, coming back from a visit to his men.
 Credit: Imperial War Museum, Q 51569. Out of copyright, from Wikimedia Commons. Cropped
 Source: https://commons.wikimedia.org/wiki/File:The_British_Expeditionary_Force_on_the_Western_Front,_1914-1915_Q51569.jpg
 
@@ -211,7 +211,7 @@ In the morning men from both sides stood about on top of trenches where the day 
 
 [picture 36truce]
 Kind: L
-Caption: British and German soldiers between the lines at Christmas 1914, on a part of the front a few miles south of Henry’s. No photograph of the truce in front of his own battalion has been found.
+Caption: British and German soldiers between the lines at Christmas 1914, a few miles south of Henry’s trenches.
 Credit: Imperial War Museum, Q 50719. Out of copyright, from Wikimedia Commons. Cropped
 Source: https://commons.wikimedia.org/wiki/File:Christmas_Truce_1914_IWM_Q_50719.jpg
 
@@ -273,7 +273,7 @@ The Somersets’ colonel had been killed in April, in fighting that left two off
 
 [picture 36army]
 Kind: O
-Caption: How the Army was put together, from the fifty men that a new second lieutenant looked after to the division that a general commanded. The two that Henry had charge of are in red. For a month in the winter of 1917 he also commanded a brigade.
+Caption: How the Army was put together, from a platoon to a division. Henry commanded a company and then a battalion, which are in red, and for a month in the winter of 1917 a brigade.
 Credit: Drawn for this page in December 2026
 
 He now had four companies, each under its own captain, together with the signallers, stretcher-bearers, cooks, clerks and drivers who kept them going. He had to see that they were fed, clothed, trained, rested and disciplined, and to know at any moment where they were and what state they were in. What he could not decide was whether, when or where they would fight. His was one of the four battalions of a brigade, which was commanded by a brigadier, and three brigades made up the division. Plans were drawn up far above him, and reached him as written orders that laid down the ground his battalion was to capture and the minute at which it was to start. His part was to work out how it could be done with the men he had: which company would lead, which would be kept back, and where the machine guns should go. Once the attack had begun there was very little more that he could do.
@@ -284,7 +284,7 @@ The battalion’s D Company was commanded by Harold Baker, a doctor’s son from
 
 [picture 36jh]
 Kind: L
-Caption: John Hardyman, a major at 22, who was Henry’s second in command in the Somersets for some of the time. From the front of the book of his poems, published in 1919.
+Caption: John Hardyman, a major at 22, who was Henry’s second in command in the Somersets for part of the summer of 1917. From the front of the book of his poems, published in 1919.
 Credit: Maitland Hardyman, “A Challenge”, George Allen and Unwin, 1919. Out of copyright, from the Internet Archive. Cropped
 Source: https://archive.org/details/challenge00hard/page/n9/mode/1up
 
@@ -292,7 +292,7 @@ The British had been penned inside the Salient for almost three years, overlooke
 
 [picture 36ypres]
 Kind: P
-Caption: Where Henry was with the Somersets from July 1917 to March 1918. The two battles are in red. The Somersets’ part of the line that winter was near Hollebeke. The places of the two battles and the lines of the front are only approximate.
+Caption: Where Henry was with the Somersets from July 1917 to March 1918. Their two battles are in red, and their part of the line that winter was near Hollebeke. The places of the battles and the lines of the front are approximate.
 Credit: Drawn for this page in December 2026 from OpenStreetMap, © OpenStreetMap contributors, after the account in Everard Wyrall’s history of the Somerset Light Infantry, 1927
 Source: https://www.openstreetmap.org/copyright
 
@@ -488,7 +488,7 @@ The Aisne flowed past Henry’s right, five hundred yards of open meadow from hi
 
 [picture 36ai]
 Kind: P
-Caption: Henry’s position on the Aisne on 27 May 1918, with the river on two sides of it. The Germans came across it from the right at four in the morning. What was left of the battalion got back over it at Gernicourt. The trenches are approximate.
+Caption: Henry’s position on the Aisne on 27 May 1918, with the river on two sides of him. The Germans crossed from the right at four in the morning, and what was left of the battalion got back over the river at Gernicourt. The trenches are approximate.
 Credit: Drawn for this page in December 2026 from OpenStreetMap, © OpenStreetMap contributors, after the sketch map and account in W. W. Seymour’s history of the Rifle Brigade (1936)
 Source: https://www.openstreetmap.org/copyright
 
@@ -510,7 +510,7 @@ What Henry did in those hours is not recorded. Some of his men went on holding o
 
 [picture 36musc]
 Kind: P
-Caption: French and British wounded coming back together on 27 May 1918, the day that Henry was wounded. This was at Muscourt, about six miles from Berry-au-Bac. None of the men is named, and nobody in the picture is known to have been in his battalion.
+Caption: French and British wounded coming back together at Muscourt, about six miles from Berry-au-Bac, on 27 May 1918, the day that Henry was wounded.
 Credit: John Warwick Brooke, Imperial War Museum, Q 6661. Public domain, from Wikimedia Commons
 Source: https://commons.wikimedia.org/wiki/File:The_German_Spring_Offensive,_March-july_1918_Q6661.jpg
 
@@ -556,7 +556,7 @@ On the afternoon of Wednesday 21 September 1921 a motor race was held up Garvary
 
 [picture 36vx]
 Kind: P
-Caption: A Vauxhall of 1920, a 30-98, photographed at Hampton Court in 2020. Henry’s Vauxhall was the fastest car in the hill climb at Garvary in September 1921. The paper does not say which model his was.
+Caption: A Vauxhall 30-98 of 1920. Henry’s Vauxhall, which may have been a different model, was the fastest car in the hill climb at Garvary in September 1921.
 Credit: MrWalkr, CC BY-SA 4.0, from Wikimedia Commons. Cropped
 Source: https://commons.wikimedia.org/wiki/File:1920_Vauxhall_30-98.jpg
 
@@ -572,7 +572,7 @@ The first three months of 1922 brought the violence closer to Rossfad than it ha
 
 [picture 36g]
 Kind: L
-Caption: Old soldiers of the Rifle Brigade and the King’s Royal Rifle Corps serving with the Ulster Special Constabulary in Fermanagh, 1922. Henry is in the middle of the front row, with both hands on his stick. The others in front, from the left, are G. H. Floater, R. Hanley, Captain C. Chillman and A. E. Harvey. Henry had been to the old soldiers’ society in London and to the depot at Winchester to find instructors like them.
+Caption: Old soldiers of the Rifle Brigade and the King’s Royal Rifle Corps serving with the Ulster Special Constabulary in Fermanagh, 1922. Henry is in the middle of the front row, with both hands on his stick. The others in front, from the left, are G. H. Floater, R. Hanley, Captain C. Chillman and A. E. Harvey.
 Credit: “The Rifle Brigade Chronicle for 1922”, published 1923, facing page 185. Out of copyright, from the Internet Archive
 Source: https://archive.org/details/1921riflebrigadechronicle/1922riflebrigadechronicle/page/185/mode/1up
 
@@ -652,7 +652,7 @@ By the following spring he was one of the public men of the county. He had been 
 
 [picture 36kesh]
 Kind: L
-Caption: The B Specials of the Kesh district, Henry’s own men, on parade at St Angelo, next to Rossfad, on 9 April 1923. Sir Basil Brooke is in uniform in the foreground, beside Lord Derby in the top hat. The paper does not name anybody else, so Henry may be one of the officers, but it is not known which.
+Caption: The B Specials of the Kesh district, Henry’s own men, on parade at St Angelo, next to Rossfad, on 9 April 1923. Sir Basil Brooke is in uniform in the foreground, beside Lord Derby in the top hat. Henry may be one of the other officers.
 Credit: Belfast News-Letter, 10 April 1923, page 8. Irish Newspaper Archives, through the State Library of Queensland. Enlarged
 Source: 
 
@@ -690,7 +690,7 @@ The command of the Kesh district asked much less of him after that. For a week e
 
 [picture 36boat]
 Kind: L
-Caption: “Colonel Richardson receiving the Duke and Duchess on board the motor launch”, September 1926. The Duke of Abercorn was the Governor of Northern Ireland. The paper does not say who is who. The man standing in the boat with his hand held out is probably Henry, who was 43.
+Caption: “Colonel Richardson receiving the Duke and Duchess on board the motor launch”, September 1926. The Duke of Abercorn was the Governor of Northern Ireland. The man standing in the boat with his hand held out is probably Henry, who was 43.
 Credit: Belfast News-Letter, 9 September 1926, page 8. Irish Newspaper Archives, through the State Library of Queensland. Enlarged
 Source: 
 
@@ -700,7 +700,7 @@ A maid depended on her good name, and on the few lines of recommendation that he
 
 [picture 47sl]
 Kind: N
-Caption: The top of the report on Annie Thompson’s case in the Unionist paper of Enniskillen.
+Caption: The top of the Impartial Reporter’s report on Annie Thompson’s case, November 1926.
 Credit: Impartial Reporter, 11 November 1926, page 6. Newspapers.com
 Source: https://www.newspapers.com/image/1392858291/
 
@@ -766,7 +766,7 @@ In June 1930 they took a new boat, the Filibuster, which had never raced before,
 
 [picture 36ki]
 Kind: P
-Caption: The Imperial Yacht Club at Kiel on a postcard of about 1910, with its harbour. This was the clubhouse of the Kaiser’s time. It was sold in 1919, and the one where Henry stayed in June 1930 was its successor on the same shore.
+Caption: The Imperial Yacht Club at Kiel, on a postcard of about 1910. The clubhouse was sold in 1919, and in June 1930 Henry stayed at the one that succeeded it on the same shore.
 Credit: Hermann Edlefsen, Kiel city archive, 73.873. Public domain, from Wikimedia Commons
 Source: https://commons.wikimedia.org/wiki/File:Klubhaus_des_Kieler_Yacht-Clubs_am_Strandweg_(Kiel_73.873).jpg
 
@@ -794,7 +794,7 @@ The house in Norfolk, the boats, the liners and the hotels were probably paid fo
 
 [picture 47cl]
 Kind: P
-Caption: Phyllis crossing the finishing line in the Sayonara, number 366, in the Prince of Wales’s Cup on the Clyde, 25 July 1936. The book’s caption is “Mrs. Richardson finishing fourth in a rain squall”. It does not say who her crew was.
+Caption: Phyllis crossing the finishing line in the Sayonara, number 366, to come fourth in the Prince of Wales’s Cup on the Clyde, 25 July 1936.
 Credit: Uffa Fox, Sail and Power, page 297. Internet Archive. Enlarged from the page scan
 Source: https://archive.org/details/bwb_T5-CRR-198/page/297/mode/1up
 
@@ -812,7 +812,7 @@ Uffa Fox designed Henry and Phyllis a slim yacht nearly forty-two feet long, the
 
 [picture 47ss]
 Kind: P
-Caption: The Sea Swallow in the summer of 1938. The book’s caption is “Sea Swallow with Mrs. Richardson at the helm”.
+Caption: Phyllis at the helm of the Sea Swallow in the summer of 1938.
 Credit: Uffa Fox, Thoughts on Yachts and Yachting, 1938, page 217. Internet Archive. Trimmed
 Source: https://archive.org/details/bwb_KU-598-078/page/217/mode/1up
 
@@ -888,7 +888,7 @@ In December the Home Guard was stood down. The last winter of the war was a cold
 
 [picture 47pw]
 Kind: N
-Caption: A reporter for the Impartial Reporter meets Phyllis in the last winter of the war. She was 52.
+Caption: The Impartial Reporter meets Phyllis in March 1945, in the last months of the war. She was 52.
 Credit: Impartial Reporter, 1 March 1945, page 5. Newspapers.com
 Source: https://www.newspapers.com/image/1253246653/
 
@@ -912,7 +912,7 @@ What had sometimes disheartened him was that the force had not had the recogniti
 
 [picture 36sp]
 Kind: N
-Caption: Henry on the Specials, at the dinner that they gave for him in March 1946.
+Caption: What Henry said about the Specials at the dinner that they gave for him in March 1946.
 Credit: Impartial Reporter, 4 April 1946, page 5. Newspapers.com
 Source: https://www.newspapers.com/image/1252944152/
 
@@ -1126,7 +1126,7 @@ He was away for part of that spring and came home in May. In the summer the youn
 
 [picture 36o]
 Kind: L
-Caption: Henry as an older man. The Belfast News-Letter printed this with his obituary, two days after he died. The photograph was already some years old, because the same paper had used it on 17 February 1950, when he was 67 and standing for Parliament.
+Caption: Henry as an older man. The Belfast News-Letter printed this photograph in February 1950, when he was 67 and standing for Parliament, and again with his obituary.
 Credit: Belfast News-Letter, 4 January 1958, page 4. Irish Newspaper Archives, through the State Library of Queensland. Enlarged
 Source: 
 
@@ -1134,13 +1134,13 @@ The Belfast News-Letter printed his obituary on the Saturday, and headed it “E
 
 [picture 36ob1]
 Kind: N
-Caption: The first part of Henry’s obituary, under the heading “Election to Ulster Senate was invalidated”. It explains that he had acted in good faith and had never been paid. His photograph came next in the column.
+Caption: The first part of Henry’s obituary, under the heading “Election to Ulster Senate was invalidated”. It explains that he had acted in good faith and had never been paid.
 Credit: Belfast News-Letter, 4 January 1958, page 4. Irish Newspaper Archives, through the State Library of Queensland. Enlarged
 Source: 
 
 [picture 36ob2]
 Kind: N
-Caption: The rest of Henry’s obituary. It says that he was elected to the Senate in November 1948, but the election was on 15 November 1949. The daughter “married and living abroad” is Daphne, and Lord Alanbrooke is Alan Brooke, whose first wife was Henry’s sister Jane.
+Caption: The rest of the obituary. It puts his election to the Senate a year too early: he was elected in November 1949. The daughter “married and living abroad” is Daphne, and Lord Alanbrooke is Alan Brooke, whose first wife was Henry’s sister Jane.
 Credit: Belfast News-Letter, 4 January 1958, page 4. Irish Newspaper Archives, through the State Library of Queensland. Enlarged
 Source: 
 
