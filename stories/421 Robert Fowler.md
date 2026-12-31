@@ -1,6 +1,8 @@
 # 421 Robert Fowler
 
+Full life: yes
 Portrait: 421r
+Summary: A bishop’s son who went to live among his tenants in County Meath, and told them that a resident landlord was their best friend. He had a threat to his life printed for them all to read, helped to get food into the county in the famine, and was hooted in the courthouse at Trim when he was asked about leases for Catholics.
 
 ## Your best friend
 
