@@ -144,7 +144,7 @@ John was 22. He had not been to a university, as far as can be found, and he had
 
 ## Captain Richardson, 1858 to 1860
 
-By the end of April 1858 John was in Great Yarmouth, and had been to a ball. He had missed the regiment’s first weeks there. It had come in March, in a special train from the camp at Aldershot, with 44 of the men’s wives and 54 of their children, and had been put into an old armoury across the river from the town. The place had been built in Napoleon’s time to hold weapons for ten thousand men. After that war it was let for storing corn, and it had only lately been turned into a barracks. There were shipyards on either side.
+By the end of April 1858 John was in Great Yarmouth, and had been to a ball. He had missed the regiment’s first weeks there. It had come in March, in a special train from the camp at Aldershot, with 44 of the men’s wives and 54 of their children, and had been put into an old armoury across the river from the town. It was very probably the naval arsenal at Southtown, which was built in 1806, in the war with Napoleon, to hold weapons for ten thousand men. After that war it was let for storing corn, and it had only lately been turned into a barracks. There were shipyards on either side.
 
 The colonel was the Earl of Enniskillen, who was 51, and was known to men of science all over Europe for his collection of fossil fish. Edward Archdall, John’s cousin, was the major, and saw to most of what went on from day to day. John was given a company. Nobody expected him to know anything about it. He would have to learn the work from his sergeants and from the Queen’s Regulations.
 

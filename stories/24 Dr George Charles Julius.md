@@ -382,7 +382,13 @@ Under that sentence the paper set the last four lines of Alexander Pope’s epit
 
 George did not answer The Lancet, and nothing from him appeared in the paper in the eight months after it printed its account. John Steight, who had been named beside him, died at Richmond on Saturday 5 January 1828, five months after the paper came out. The notice of Steight’s death called him “a Surgeon of very considerable practice” and said that “he was universally beloved”.
 
-George kept his place at Kew, and in August 1828 he was made one of the trustees of the land and houses that belonged to the parish church of Richmond. He became a trustee also of one of the town’s almshouses, the one for ten poor men.
+George kept his place at Kew, and in August 1828 he was made one of the trustees of the land and houses that belonged to the parish church of Richmond. He became a trustee also of Michel’s Almshouses in the Vineyard, where ten poor men of the town had a small brick house each. The houses had been rebuilt in 1811, at about the time that he came to Richmond.
+
+[picture 24mich]
+Kind: P
+Caption: Michel’s Almshouses in the Vineyard, Richmond, in 2019. There were ten houses when George was a trustee, and six more were added in 1858.
+Credit: AndyScott, Wikimedia Commons, CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Richmond,_Michel%27s_Almshouses.jpg
 
 In July 1828, the month before the parish made George a trustee, a girl of seventeen named Mary Holland took a pain in her left breast to “Mr. Julius of Richmond”, who may have been George or one of his sons. He “ordered some leeches, which, however, did her no good”, in the words of the doctors who saw her next. In August she was taken into St George’s Hospital in London, which treated the poor without charge. She was given more leeches there, and she went home a month later with one breast better and the other worse.
 
