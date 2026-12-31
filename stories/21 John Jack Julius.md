@@ -24,7 +24,7 @@ Jack had papers about the water that he would show to anybody who asked. The Arm
 
 ## The youngest, 1886 to 1905
 
-Somebody once took Jack to a photographer in a sailor suit with white braid on it and a large bow at the neck. His fair hair had been left long and came down in curls to his collar. He had been given a thin stick to hold, and has it tightly in both hands, and on the floor beside him are a straw hat and a small dog that looks like a toy. He is not smiling. The picture has no date, but he looks about three or four, and he was three when his father left. From then on he grew up as the only boy in a house of women who went out to work. Of the six children he was the one who went on the land.
+Somebody once took Jack to a photographer in a sailor suit with white braid on it and a large bow at the neck. His fair hair had been left long and came down in curls to his collar. He had been given a thin stick to hold, and has it tightly in both hands, and on the floor beside him are a straw hat and a small dog that looks like a toy. He is not smiling. He looks about three or four, and he was three when his father left. From then on he grew up as the only boy in a house of women who went out to work. Of the six children he was the one who went on the land.
 
 [picture 21b]
 Kind: L
@@ -32,9 +32,9 @@ Caption: Jack as a small boy, dressed up for the photographer in a sailor suit, 
 Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/894.html
 
-He was christened John and always called Jack. He was born on 27 July 1886 at Allora, a small farming town on the Darling Downs, about a hundred miles south-west of Brisbane, where his father, Arthur Julius, was the Church of England clergyman. His mother, Alice, was thirty-nine, and he was the last of her six. He had four sisters and one brother. Margaret, the eldest, was ten, and Madeline, whom they called Madge, was nine. Nell and Constance came after them, and the brother was Archibald, who was always Arch. The older ones had been moved from parish to parish in England, Tasmania and Queensland for as long as they could remember. Jack was sixteen months old when the furniture of the parsonage at Allora was sold. The next place was Roma, far out in the west, where his mother opened a school of her own, and by 1889 she was in Brisbane. In the course of that year Arthur went to Sydney with a younger woman, and he lived there under another name for the rest of his life.
+He was christened John and always called Jack. He was born on 27 July 1886 at Allora, a small farming town on the Darling Downs, about a hundred miles south-west of Brisbane, where his father, Arthur Julius, was the Church of England clergyman. His mother, Alice, was thirty-nine, and he was the last of her six. He had four sisters and one brother. Margaret, the eldest, was ten, and Madeline, whom they called Madge, was nine. Nell and Constance came after them, and the brother was Archibald, who was always Arch. The older ones had been moved from parish to parish in England, Tasmania and Queensland for as long as they could remember. Jack was sixteen months old when the furniture of the parsonage at Allora was sold. The next place was Roma, far out in the west, where his mother opened a school of her own, and by 1889 she was in Brisbane. In the course of that year Arthur left them. He went to Sydney with a younger woman, and lived there under another name.
 
-Margaret was about fourteen when he went, and even Constance was seven, so that the others were old enough to remember it, and Jack was not. In time people outside the family were told that Arthur was dead, although he lived until Jack was thirty-two. Some of the family knew better, for Madge is said to have kept in touch with him. If Jack ever spoke about his father, nothing that he said survives.
+Margaret was about fourteen when he went, and even Constance was seven. They were old enough to remember him, and Jack was not. In time people outside the family were told that Arthur was dead. Some of the family knew better, for Madge is said to have kept in touch with him. If Jack ever spoke about his father, nothing that he said survives.
 
 By the time Jack was five the family was in Princhester Street, in West End, on the south side of the river, which was at least his fourth address. In April 1891 the Government gave his mother a post as a typist in the city, and for some years, if the directories are right, she took in boarders as well, so that he shared the house with strangers. Arch, the only other boy, had been sent away in January 1890 to an uncle at Maryborough, up the coast, and went to school there, which left Jack at home with his mother and his sisters.
 
@@ -68,17 +68,11 @@ Arch had won the senior entrance scholarship of the grammar school at Maryboroug
 
 He went to Brisbane Grammar School all the same, on the hill above the city, in 1900 by one list of its boys and in 1901 by another. If he went at the start of 1900, he went in the same week that the names were printed. The head master sat at the school on the Friday and Saturday mornings to see parents and enrol new boys, and the first quarter began on the Monday. Unless the school gave him a place of its own, the fees were found at home.
 
-A grammar school could take a boy as far as a university, though he would have to leave Queensland to find one. This one had also begun to give lessons for the Civil Service examination, which led to a desk in a Government office. His mother and Madge already had desks of that kind, and Constance had very probably just been taken on as a typist, at seventeen. Jack seems to have stayed at the school for only about a year. In 1901, the year that he turned fifteen, his mother went to England to see her own mother, and was away until the following January. She took Nell with her, and Madge, who was twenty-four, did her work at the office.
+The school had begun to give lessons for the Civil Service examination, which led to a desk in a Government office. His mother and Madge already had desks of that kind, and Constance had very probably just been taken on as a typist, at seventeen. Jack seems to have stayed for only about a year. In 1901, the year that he turned fifteen, his mother went to England to see her own mother, and was away until the following January. She took Nell with her, and Madge, who was twenty-four, did her work at the office.
 
-Why he left so soon, and what he did for the next four years, are not known. When the voters in the house were listed in 1903 he was seventeen, and too young to be put down. Margaret and Nell were nurses by that time, and Madge was at her office. Arch, who by the family’s account had gone on from Maryborough to the agricultural college at Gatton, had learned at evening classes how to test ores for metal, and was on his way to managing a mine.
+Why he left so soon, and what he did for the next four years, are not known. In 1903, when the voters in the house were listed, he was seventeen, and too young to be put down. Margaret and Nell were nurses by that time, and Madge was at her office. Arch, who by the family’s account had gone on from Maryborough to the agricultural college at Gatton, had learned at evening classes how to test ores for metal.
 
-[picture 33d]
-Kind: L
-Caption: The same family many years later. Alice is in the middle, with Constance and Madge on either side of her. Behind them are Jack, Nell, Margaret and Archibald.
-Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
-Source: https://www.thekingscandlesticks.com/webs/pedigrees/878.html
-
-His mother had grown up on large farms in Norfolk, and her father had had about a thousand acres there and sixty-eight people to work them, but Jack had never seen any of it. He was nineteen when he next appears in the records, and he had put his name down for a farm.
+His mother had grown up on large farms in Norfolk, where her father had had about a thousand acres and sixty-eight people to work them. Jack had never seen any of it. At nineteen he put his name down for a farm of his own.
 
 ## Land of his own, 1905 to 1914
 
@@ -88,15 +82,15 @@ If Jack held the land on the usual terms for a farm, as the rent suggests, the r
 
 [picture 21hut]
 Kind: P
-Caption: A bark hut near Nambour, north of Brisbane, in 1905, with a fence of split rails. This is not Kiaora, of which no picture has been found.
+Caption: A bark hut near Nambour, north of Brisbane, in 1905, the year that Jack took up Kiaora, with a fence of split rails. A man is lying in the grass, and a child is sitting with a dog.
 Credit: State Library of Queensland, negative 172947, from Wikimedia Commons. Public domain
 Source: https://commons.wikimedia.org/wiki/File:StateLibQld_2_172947_Original_bark_hut,_home_of_Mr_and_Mrs_Tucker_outside_Nambour,_1905.jpg
 
-At Kiaora he registered a brand, which is the mark that is burnt into cattle to show whose they are, so he had cattle or meant to have them. In May 1908 he and the neighbour who shared his road wrote to the shire council to ask for it to be seen to, and were told that the road party would be along in the near future. And early in 1907 his mother came to live with him. She was nearly sixty. She had kept the family by her work as a typist in a Government office since Jack was four, and now she gave up the post, offered the house in Brisbane to let, and moved to a selection in the bush with the youngest of her six children.
+At Kiaora he registered a brand, which is the mark that is burnt into cattle to show whose they are, so he had cattle or meant to have them. Early in 1907 his mother came to live with him. She was nearly sixty. She had kept the family by her work as a typist in a Government office since Jack was four, and now she gave up the post, offered the house in Brisbane to let, and moved to a selection in the bush with the youngest of her six children.
 
-On a Sunday in May 1907 she wrote from Kiaora to Arch, Jack’s only brother, who worked at the mines in New South Wales and had just been married. She was an old woman now, she told him, and very fond of home. Jack’s sister Margaret, the nurse, had been staying with them for more than a week and had left the day before. That Saturday had been “a great day” in Bororen. Alice and Margaret had gone in by cart, and had looked on until it was time for Margaret’s train at twenty past three, and then Alice had been driven home. “Jack rode in.” It is the one glimpse of him on his own land, and he is on a horse.
+On a Sunday in May 1907 she wrote from Kiaora to Arch, Jack’s only brother, who worked at the mines in New South Wales and had just been married. She was an old woman now, she told him, and very fond of home. Jack’s sister Margaret, the nurse, had been staying with them for more than a week and had left the day before. That Saturday had been “a great day” in Bororen. Alice and Margaret had gone in by cart, and had looked on until it was time for Margaret’s train at twenty past three, and then Alice had been driven home. “Jack rode in.”
 
-By November 1908 the selection had gone to another man, and the brand with it, and Jack had paid rent for less than three of the twenty years. At some time in the same year he had gone away to study.
+In May 1908 Jack and the neighbour who shared his road wrote to the shire council to ask for it to be seen to, and were told that the road party would be along in the near future. By November the selection had gone to another man, and the brand with it, and Jack had paid rent for less than three of the twenty years. At some time in the same year he had gone away to study.
 
 [picture 21brand]
 Kind: O
@@ -106,7 +100,7 @@ Source: https://www.ancestry.com.au/imageviewer/collections/62934/images/i319606
 
 His mother told Arch how the study had ended when she wrote to him in January 1909, from the house in Brisbane, where she was living again. Jack had been with a Mr Mackay, who liked him very much, and he had been very sorry to leave. But “his eyes and head got so bad” that he could not go on. A Dr Stawell had written to him that it must be his eyes that were causing the headaches, and that he had better see an eye specialist. Jack did not go. He wrote to his mother that he could not be “messing about with more doctors”, and that he would give up the study. His words about the doctors are the earliest of his own that have survived. He was about twenty-two.
 
-His mother did not say who Mr Mackay was, or what Jack had been studying. The only Dr Stawell in the Australian newspapers of that year was Richard Stawell of Collins Street, Melbourne, a physician who had studied in London at the hospital for diseases of the nervous system. If it was he who wrote to Jack, then Jack’s headaches had been taken to one of the best-known physicians in the country.
+His mother did not say who Mr Mackay was, or what Jack had been studying. The Dr Stawell who wrote to him may well have been Richard Stawell of Collins Street, Melbourne, one of the best-known physicians in the country, who had studied in London at the hospital for diseases of the nervous system.
 
 She was writing to congratulate Arch, who had just passed the examination that would let him manage a mine, after what she called “the great disappointment of two years ago”. Of her younger son she wrote, “I hope in time he will be able to start something satisfactory on the land.” Of the selection she wrote, “We don’t regret selling Kiaora, the land wasn’t good enough.”
 
@@ -120,13 +114,13 @@ Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_196083_Cattle_Dip_
 
 In February 1909, while he was living in another man’s house on another man’s wages, he registered a new cattle brand in his own name. Fourteen months later, in April 1910, the brand was moved to Kingsthorpe.
 
-Kingsthorpe was a township on the railway thirteen miles beyond Toowoomba, on the Darling Downs, about forty miles from the parsonage where he was born. He was twenty-three. This time the land was not in his name. A file in the State Archives has a selection in the Toowoomba district, first taken up by another man in 1907, in the name of his mother, and that was very probably the farm. It was 160 acres, a quarter of the size of Kiaora. But his mother and Madge were still at the house in Brisbane at the beginning of 1911, and the family’s name for the place was “Jack’s Establishment”.
+Kingsthorpe was a township on the railway thirteen miles beyond Toowoomba, on the Darling Downs, about forty miles from the parsonage where he was born. He was twenty-three. This time the land was not in his name. The farm was very probably a selection of 160 acres, a quarter of the size of Kiaora, which another man had taken up in 1907 and which had passed to Jack’s mother. But she and Madge were still at the house in Brisbane at the beginning of 1911, and the family’s name for the place was “Jack’s Establishment”.
 
-A photograph of him from about this time has what seems to be the stamp of a photographer in Toowoomba. He wore a dark suit with a waistcoat, and a high white collar. He had a moustache by now, and his hair, which was still fair and still curled, had begun to go back at the temples.
+At about this time he had his portrait taken, probably in Toowoomba. He wore a dark suit with a waistcoat, and a high white collar. He had a moustache by now, and his hair, which was still fair and still curled, had begun to go back at the temples.
 
 [picture 21a]
 Kind: L
-Caption: Jack Julius, studio portrait. The photographer’s stamp in the corner of the mount is hard to read, but seems to say Toowoomba, which was the nearest large town to Kingsthorpe.
+Caption: Jack at about the time that he went to Kingsthorpe. The stamp in the corner of the mount seems to say Toowoomba, which was the nearest large town.
 Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/894.html
 
@@ -134,37 +128,35 @@ He put in a crop in his first winter, and before it was off he had applied to mi
 
 [picture 21hay]
 Kind: P
-Caption: Loading hay in the Kingsthorpe district about 1902. Jack was farming there by 1910. The man is not named.
+Caption: Loading hay in the Kingsthorpe district about 1902. Jack was farming there by 1910.
 Credit: State Library of Queensland, negative 255177, public domain, from Wikimedia Commons. Trimmed
 Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_255177_Loading_hay_onto_the_wagon,_Kingsthorpe_District,_ca._1902.jpg
 
-People had called Kingsthorpe a sleepy hollow, but in December 1910 a branch railway was opened from it to Goombungee, three more coal mines were started, and within two years the place had a brickworks, its first bakery and a good many new houses. By 1913 the mines were paying out about £2,000 in wages every fortnight. In January 1911 Jack’s sister Nell was married to the doctor at Goombungee. Arch had not been able to come to the wedding, and Madge wrote to him afterwards that if he did come up to see Nell he was to “stop on the way at Jack’s Establishment” and give his advice about the coal.
+People had called Kingsthorpe a sleepy hollow, but in December 1910 a branch railway was opened from it to Goombungee, and three more coal mines were started. In January 1911 Jack’s sister Nell was married to the doctor at Goombungee. Arch had not been able to come to the wedding, and Madge wrote to him afterwards that if he did come up to see Nell he was to “stop on the way at Jack’s Establishment” and give his advice about the coal.
 
-In June 1912 a company called the Enterprise was formed to look for the coal, and was allowed to raise £10,000 in shares of a pound each. Jack, his mother and Madge all signed for it, and so did Nell’s husband, a mine manager at Kingsthorpe, a solicitor in Toowoomba and a law clerk. Some of the shares were counted as paid for from the beginning, and part of those went to the three Juliuses, so they may not have had to find much money, or any. By then his mother and Madge had come to live at the farm. By August “Messrs. Julius Bros.” were sinking a shaft. Jack had only the one brother, so this should mean that Arch had a hand in it.
+By 1912 Kingsthorpe had a brickworks, its first bakery and a good many new houses, and Jack’s mother and Madge had come to live at the farm. In June a company called the Enterprise was formed to look for the coal, and was allowed to raise £10,000 in shares of a pound each. Jack, his mother and Madge all signed for it, and so did Nell’s husband, a mine manager at Kingsthorpe, a solicitor in Toowoomba and a law clerk. Some of the shares were counted as paid for from the beginning, and part of those went to the three Juliuses, so they may not have had to find much money, or any. By August “Messrs. Julius Bros.” were sinking a shaft. Jack had only the one brother, so this should mean that Arch had a hand in it.
 
 The idea was to go down past the seams that the other mines were working and look for coal underneath them. Somebody at Kingsthorpe who wrote for the Toowoomba paper thought that the brothers had “every prospect of success”, and that a good seam down there would keep the place in mining for a great many years. When the Government’s inspector of mines made his report for 1912 the shaft was 156 feet deep, and a diamond drill had started down from the bottom of it, to bring up a core of the rock below. If it proved coal that could be worked, he wrote, it would be “a very valuable work”. In his list of the mines of Queensland for that year the Kingsthorpe Enterprise has J. Julius beside it.
 
 [picture 21mine]
 Kind: O
-Caption: The Government’s list of coal mines for 1912. The Kingsthorpe Enterprise is the last line, with J. Julius beside it. The yellow mark was made by the search and is not in the book.
-Credit: Annual Report of the Department of Mines, Queensland, for 1912, page 161, from Google Books
+Caption: The Government’s list of coal mines for 1912. The Kingsthorpe Enterprise is the last line, with J. Julius beside it.
+Credit: Annual Report of the Department of Mines, Queensland, for 1912, page 161, from Google Books, whose search made the yellow mark
 Source: https://books.google.com.au/books?id=g8g2AQAAMAAJ&q=Julius
 
-They drilled the one hole and gave up. The inspector was still calling there in the spring of 1913, and by the middle of 1915 nobody was looking for coal round Kingsthorpe at all.
+The inspector was still calling there in the spring of 1913, but they drilled only the one hole, and then they gave up.
 
 Jack was farming all through the search for coal. The paddocks round Kingsthorpe were in lucerne, wheat, oats and barley, and in August 1912, when good rain had come after two poor seasons, they were green as far as anybody could see. He had horses, and he had the machinery for cutting chaff, the chopped hay that working horses were fed on. It was made to be moved about, with an oil engine to drive it, so he may have been cutting for his neighbours as well as for himself. In July 1913 he advertised the whole plant for sale, and offered a trial of it to anybody who wanted one.
 
 [picture 21chaff]
 Kind: P
-Caption: Cutting chaff in Queensland about 1901. The steam engine drives the cutter by a belt, and the full bags are on the right. Jack’s plant had an oil engine. The place is not recorded.
+Caption: Cutting chaff in Queensland about 1901. The steam engine drives the cutter by a belt, and the full bags are on the right. Jack’s plant had an oil engine.
 Credit: State Library of Queensland, negative 186451, from Wikimedia Commons. Public domain
 Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_186451_W._H._Mogridge_chaff_cutting,_Queensland,_ca._1901.jpg
 
 He had also joined the Queensland Farmers’ Union, whose Kingsthorpe branch met once a month in the hall. Early in 1913, on a cool night with a bright moon, the branch gave a concert and a ball there, and the hall was overcrowded. The programme had twenty items, and one of them was “gramophone selections, Mr. Julius”, which very probably means Jack. By the end of August he was the branch’s secretary.
 
-In dry spells a good many people at Kingsthorpe had been buying their water from neighbours who had a bore or a well. The townspeople had raised money for a bore for everybody, and on Saturday 30 August 1913 it was opened, once on each side of the railway, because the line was the boundary between two shires. Afterwards about fifty men sat down to lunch in the hall. There were nine toasts. When a councillor proposed the farmers’ union and wished it every success, the paper says, “Mr. John Julius (secretary), responding, hoped the good feeling existing between his association and the Progress Association would long continue.” He was twenty-seven, and it is the only speech of his that has been found from before the war. The next toast was to the mining industry, and the two men who answered it said that the Government ought to help with testing for coal at a great depth. Jack’s company had been trying exactly that for a year.
-
-In four years at Kingsthorpe his name was printed for a coal lease, a company, a shaft, a chaff cutter, a gramophone and a speech.
+In dry spells a good many people at Kingsthorpe had been buying their water from neighbours who had a bore or a well. The townspeople had raised money for a bore for everybody, and on Saturday 30 August 1913 it was opened, once on each side of the railway, because the line was the boundary between two shires. Afterwards about fifty men sat down to lunch in the hall. There were nine toasts. When a councillor proposed the farmers’ union and wished it every success, the paper says, “Mr. John Julius (secretary), responding, hoped the good feeling existing between his association and the Progress Association would long continue.” He was twenty-seven. The next toast was to the mining industry. The mines were paying out about £2,000 in wages every fortnight by then, and the two men who answered said that the Government ought to help with testing for coal at a great depth. Jack’s company had been trying exactly that for a year.
 
 In about the autumn of 1914 Madge wrote from the farm to Arch’s small daughter, who was learning to write. “Uncle Jack has five cats”, she told her, and they were called Tiger, Pale Face, Smith’s Favourite, Lion and Pink Nose. They were “such good little cats”, who washed each other’s faces and never fought or scratched, though sometimes Lion would stalk a hen and take a piece of bread from it.
 
@@ -175,6 +167,12 @@ Most of the ten were to be in camp outside Brisbane on the Thursday. Four years 
 ## The horses, 1914 to 1916
 
 The Army took Jack as a driver, in the ammunition column of the 1st Australian Division. A division was about 18,000 men, with guns of its own, and the guns could fire only as long as somebody kept bringing them shells. The column carried the shells forward in wagons. The horses that pulled the wagons were harnessed in pairs, and a driver rode one horse of each pair and controlled the other beside it. The form that was filled in when he joined has him a little over six feet tall and thin for it, at under twelve stone, with grey eyes and sandy hair. The doctor’s certificate, which was printed on the form, said that he was not subject to fits. A newspaper cutting that the family kept calls him “a splendid horseman”.
+
+[picture 21c]
+Kind: L
+Caption: Jack in uniform, with a plume of feathers in his slouch hat and a bandolier across his chest. It was very probably taken when he was a driver, before he became an officer.
+Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
+Source: https://www.thekingscandlesticks.com/webs/pedigrees/894.html
 
 The horses were put on board the Rangatira at Brisbane on 24 September 1914, and she sailed the next day with part of the column and a battery of guns. She was held at Melbourne for nearly three weeks. Jack’s part of the column went into camp outside the city. On 19 October they went on to Western Australia, where a convoy was gathering to take nearly 30,000 men across the Indian Ocean, and it left on 1 November.
 
@@ -192,21 +190,21 @@ By the end of the month they were in the Red Sea. On 28 November it was a hundre
 
 [picture 21star]
 Kind: P
-Caption: The transport Star of Victoria, probably at Alexandria about 1915. By the War Memorial’s caption, men and wagons of Jack’s column had just come off her. He came to Egypt himself in the Rangatira.
+Caption: Wagons on the quay beside the transport Star of Victoria, probably at Alexandria about 1915. Men and wagons of Jack’s column had just come off her. Jack himself came to Egypt in the Rangatira.
 Credit: Australian War Memorial P00211.020, public domain. Trimmed
 Source: https://www.awm.gov.au/collection/C213891
 
 [picture 21mena]
 Kind: P
-Caption: Jack’s own unit, the 1st Divisional Ammunition Column, in camp under the Pyramids in 1915.
+Caption: Wagons of Jack’s own unit, the 1st Divisional Ammunition Column, in camp under the Pyramids in 1915.
 Credit: Australian War Memorial P00211.022, public domain. Trimmed
 Source: https://www.awm.gov.au/collection/C213895
 
-After so long on their feet the horses were given two weeks to recover, and in the third week they were got used to harness again. The column trained in the desert through the winter. Among the men who had come away as drivers was a surveyor from Brisbane named Jack Allan. When they were packing up to leave Egypt he answered a letter from home in which somebody had asked about Jack. “The Jack Julius you mentioned is one of our fellows,” he wrote, “and is my best pal.” It is the only sentence known about Jack from a man who served beside him.
+After so long on their feet the horses were given two weeks to recover, and in the third week they were got used to harness again. The column trained in the desert through the winter. Among the men who had come away as drivers was a surveyor from Brisbane named Jack Allan. When they were packing up to leave Egypt he answered a letter from home in which somebody had asked about Jack. “The Jack Julius you mentioned is one of our fellows,” he wrote, “and is my best pal.”
 
 [picture 21team]
 Kind: O
-Caption: Drivers in Egypt in 1915, probably of Jack’s column. Each man rides one horse and controls the one beside it. The men are not named.
+Caption: Drivers in Egypt in 1915, probably of Jack’s column. Each man rides one horse and controls the one beside it, as Jack did.
 Credit: Australian War Memorial P00211.018, public domain. Trimmed
 Source: https://www.awm.gov.au/collection/C213887
 
@@ -220,7 +218,7 @@ Source: https://nla.gov.au/nla.obj-140996608/view
 
 [picture 21minn]
 Kind: P
-Caption: Horses being led up the ramp into the Minneapolis at Alexandria in 1915, from the same album. She was the ship that carried Jack’s column. The men are not named.
+Caption: Horses being led up the ramp into the Minneapolis at Alexandria in 1915, from the same album. She was the ship that carried Jack’s column.
 Credit: National Library of Australia, PIC/15784/147, from Guy Herwald Parker’s album. Out of copyright. Trimmed
 Source: https://nla.gov.au/nla.obj-140996201/view
 
@@ -228,7 +226,7 @@ The army landed on 25 April. Jack’s record counts him with it from the 30th, b
 
 The man who shod the column’s horses reckoned, in a letter home, that they were within two miles of the fighting the whole time. “I could see our lads landing and getting chopped up,” he wrote, “while we were just looking on.” If it had been half the distance, he thought, several of them would have swum ashore. For four days they lay off Cape Helles, at the tip of the peninsula, where the British had landed, with a battleship on each side of them. One was the Queen Elizabeth, about two hundred yards away, and when she fired her fifteen-inch guns the Minneapolis, which was a ship of 15,000 tons, shook from end to end. The Turkish guns could not reach the battleship, but some of the shells that they aimed at her came down a few yards from the Minneapolis and did no harm. As far as the records show, it was the first time that Jack had been under fire, and there was nothing for him to do about it. “All were disappointed at not being allowed to land,” one of the sergeants wrote home, “but I suppose the heads know best.”
 
-Meanwhile the horses had to be fed, watered and cleaned out, just as they had been in the Indian Ocean, and by the middle of the day it was very hot. They had “a bad time of it”, the same sergeant wrote, and about 22 of the 800 died. On 5 May the general in command of the Australians and New Zealanders asked for the horses to be sent back to Egypt. By 21 May the column had put off the ammunition that it had brought, and was in Alexandria again. When Brisbane Grammar School made a page after the war for each of its old boys who had served, in what it called its Golden Book, Jack’s said that he was “off Gallipoli at landing”, and that they went back because “it was impossible to land horses”.
+Meanwhile the horses had to be fed, watered and cleaned out, just as they had been in the Indian Ocean, and by the middle of the day it was very hot. They had “a bad time of it”, the same sergeant wrote, and about 22 of the 800 died. On 5 May the general in command of the Australians and New Zealanders asked for the horses to be sent back to Egypt. By 21 May the column had put off the ammunition that it had brought, and was in Alexandria again, with the horses that it had never been able to land.
 
 [picture 21tun]
 Kind: O
@@ -246,11 +244,11 @@ Caption: Men swimming their horses in the sea, probably at Alexandria in 1915 an
 Credit: Australian War Memorial P00211.007, public domain. Trimmed
 Source: https://www.awm.gov.au/collection/C213861
 
-Many of the men, who had nothing to do but look after horses, went absent without leave, and a man in another of the columns there thought that the Army had forgotten “there is such a thing as an Ammunition Column”. Jack’s record has no punishment on it. In November he was made a corporal, and on 19 March 1916 a sergeant, so that by then he had to see that other men looked after their horses.
+Many of the men, who had nothing to do but look after horses, went absent without leave, and a man in another of the columns there thought that the Army had forgotten “there is such a thing as an Ammunition Column”. Jack’s record has no punishment on it. In November he was made a corporal, and on 19 March 1916 a sergeant, who had to see that other men looked after their horses.
 
-By then the Australians had been taken off Gallipoli, after eight months in which more than 8,000 of them had died, and the Army was getting ready to send them to France. New battalions had been made by dividing the old ones and filling both halves up with recruits, so that the force was now twice the size, and there were not nearly enough officers for it. New officers had to be found among the men who were already there. Jack sailed from Alexandria on 26 March and landed at Marseilles on 2 April, and on the 17th, after four weeks as a sergeant, he was made a second lieutenant.
+The Australians had been taken off Gallipoli by that time, after eight months in which more than 8,000 of them had died, and the Army was getting ready to send them to France. New battalions had been made by dividing the old ones and filling both halves up with recruits, so that the force was now twice the size, and there were not nearly enough officers for it. New officers had to be found among the men who were already there. Jack sailed from Alexandria on 26 March and landed at Marseilles on 2 April, and on the 17th, after four weeks as a sergeant, he was made a second lieutenant.
 
-In peacetime a driver would not often have become an officer. The family’s cutting says that Jack had been recommended for it after Gallipoli. He had gone up from driver one step at a time. For nineteen months he had looked after horses, and then the men who looked after them, much of it in a camp that the Army seemed to have forgotten, and there was not a mark against him. In the first week of May the Brisbane and Toowoomba papers told the friends of Mrs Julius that her son John, who was “well known in the Kingsthorpe district”, was now a lieutenant.
+The family’s cutting says that he had been recommended for a commission after Gallipoli. He had gone up from driver one step at a time. For nineteen months he had looked after horses, and then the men who looked after them, much of it in a camp that the Army seemed to have forgotten, and there was not a mark against him. In the first week of May the Brisbane and Toowoomba papers told the friends of Mrs Julius that her son John, who was “well known in the Kingsthorpe district”, was now a lieutenant.
 
 ## Falling short, April to October 1916
 
@@ -266,7 +264,7 @@ Source: https://commons.wikimedia.org/wiki/File:2_inch_mortar_bombs_Somme_1916_I
 
 [picture 21f]
 Kind: O
-Caption: The kind of mortar that Jack’s battery fired. The gunners crouch in the next bay with a cord, in case the bomb goes off too soon. These two men are not named.
+Caption: The kind of mortar that Jack’s battery fired, with its bomb sitting on top of the tube. The gunners crouch in the next bay with a cord, in case the bomb goes off too soon.
 Credit: British official photograph, First World War, public domain. Cropped
 Source: https://commons.wikimedia.org/wiki/File:TroopsOperating2inchMortarInTrenchWWI.jpg
 
@@ -292,7 +290,7 @@ A day’s shooting began with an officer going forward to settle with the infant
 
 [picture 21wall]
 Kind: P
-Caption: Australians of the 2nd Division in the front line a few miles from Jack’s, in June 1916. The trench is built up of sandbags because the ground was too wet to dig. The man on the step is looking over the wall through a periscope. By Bean’s diary the photographer arranged the scene.
+Caption: Australians of the 2nd Division in the front line a few miles from Jack’s, in June 1916. The trench is built up of sandbags because the ground was too wet to dig. The man on the step is looking over the wall through a periscope. The photographer arranged the scene.
 Credit: Ernest Brooks, Australian War Memorial EZ0007, public domain. Trimmed
 Source: https://www.awm.gov.au/collection/EZ0007
 
@@ -322,7 +320,7 @@ That week the general who commanded the division’s artillery sent up the names
 
 [picture 21raid]
 Kind: O
-Caption: Part of the paper that asks for medals for the mortar men, for the night of 1 July 1916. Z/1/A is the army’s name for Jack’s battery, Z. The paper is dated June, but must have been written on 4 July. Jack is not named in it.
+Caption: Part of the paper that asks for medals for the mortar men, for the night of 1 July 1916. It names Wallis, who had the command. Z/1/A is the army’s name for Jack’s battery, Z.
 Credit: Australian War Memorial, AWM28 2/168. Two views of the page joined
 Source: https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1068370/document/5501639.PDF
 
@@ -358,7 +356,7 @@ No paper has been found that recommends Jack for anything. A recommendation desc
 
 [picture 21gold]
 Kind: O
-Caption: Jack’s page in the Golden Book of Brisbane Grammar School, written by hand after the war. It says that when he became an officer in April 1916 he was appointed to command a trench mortar battery, and that in 1917 he was in charge of the supply of ammunition at the railhead. The army’s papers do not bear out the first, and they give the second post to another officer, whom Jack probably worked under.
+Caption: Jack’s page in the Golden Book of Brisbane Grammar School, written by hand after the war. It has him “off Gallipoli at landing”, and says that they went back to Egypt because “it was impossible to land horses”. It has him appointed to command a trench mortar battery in April 1916, which the army’s papers do not bear out, and as a railhead officer in 1917, a post that they give to another man, whom Jack probably worked under.
 Credit: Brisbane Grammar School Golden Book, volume 2, E to K, page 237 of the scan. Put online by the school
 Source: https://www.brisbanegrammar.com/discover/history
 
@@ -416,9 +414,9 @@ Caption: The first page of the letter that Miss M. Julius, very probably Jack’
 Credit: National Archives of Australia, B2455, Julius John, item 7369982, page 28. Part of a page
 Source: https://recordsearch.naa.gov.au/SearchNRetrieve/NAAMedia/ShowImage.aspx?B=7369982&T=P&S=28
 
-By one estimate only about a quarter of the men who were treated in the Maudsley ever went back to France, and Jack was to be one of them. He came out on 18 November and spent the first part of the winter in one camp after another on Salisbury Plain, at first where men just out of hospital were drilled and marched until they were hard again, and at last at Larkhill, near Stonehenge, where the Australian gunners trained. He had been away so long that his place had been filled, and his name was put on a list of spare officers. In January 1917 he crossed the Channel, and on the 26th he reported to the mortars.
+Jack came out of the hospital on 18 November and spent the first part of the winter in one camp after another on Salisbury Plain, at first where men just out of hospital were drilled and marched until they were hard again, and at last at Larkhill, near Stonehenge, where the Australian gunners trained. He had been away so long that his place had been filled, and his name was put on a list of spare officers. By one estimate only about a quarter of the men who were treated in the Maudsley ever went back to France. Jack crossed the Channel in January 1917, and on the 26th he reported to the mortars.
 
-The mortar men were on the Somme, building themselves huts in a village called Méaulte. Darling, who had run Z battery with Jack in the summer, was now signing the mortars’ diary, as the acting head of all the mortar batteries in the division. Z battery had another officer, and five days after Jack came back it was that officer who took it away to the mortar school. Jack’s name had been put back on the strength of the mortars on the day that he arrived. Early in February he was posted out of them, and he never served with them again.
+The mortar men were on the Somme, building themselves huts in a village called Méaulte. Darling, who had run Z battery with Jack in the summer, was now signing the mortars’ diary, as the acting head of all the mortar batteries in the division. Z battery had another officer, and five days after Jack came back it was that officer who took it away to the mortar school. Jack’s name had been put back on the strength of the mortars on the day that he arrived. Early in February he was posted out of them.
 
 The posting took him out of the front trench, where a mortar officer did his work, and put him on the roads behind the guns. Nobody wrote down whose decision it was, or whether he had asked for it.
 
@@ -434,7 +432,7 @@ In many places a wagon could not get through to the guns at all, and then the sh
 
 [picture 21horse]
 Kind: O
-Caption: Australian artillerymen with pack horses carrying shells for the field guns along the road from Mametz to Montauban in December 1916. Jack’s column was camped a few kilometres away that February, and did the same work. The men are not named.
+Caption: Australian artillerymen with pack horses carrying shells for the field guns along the road from Mametz to Montauban in December 1916. Jack’s column was camped a few kilometres away that February, and did the same work.
 Credit: Australian War Memorial E00090, public domain. Trimmed
 Source: https://www.awm.gov.au/collection/C450222
 
@@ -468,7 +466,7 @@ Caption: The ammunition column’s diary for 1 to 3 May 1917. The last entry, fo
 Credit: Australian War Memorial, AWM4 13/74/14, May 1917. Part of a page
 Source: https://www.awm.gov.au/collection/C1356258
 
-The Golden Book of Jack’s old school calls him a railhead officer, which was the title of the man in charge. The man in charge went on leave in May and came back on the 29th, and Jack’s own leave began two days afterwards, so it is likely that for some of those weeks Jack stood in his place. Whether he did or not, less than four months after a hospital for nervous cases had let him go, and a month after he had left the mortars, the Army set him to work at the one point through which every shell for an army corps had to pass, and as far as his file shows it kept him there through the battle.
+The officer in charge went on leave in May and came back on the 29th, and Jack’s own leave began two days afterwards, so it is likely that for some of those weeks Jack stood in his place. The Army had set him to this work less than four months after a hospital for nervous cases had let him go, and a month after he had left the mortars. Every shell for an army corps had to pass through that one point, and as far as his file shows he was kept there through the battle.
 
 At the beginning of June he had about ten days’ leave in England. He came back on the 13th to the ammunition column, which was resting in a village behind Amiens with its horses out at grass, and that day was the second of two days of sports for the whole division. A week later the column went up again, to Beugny, a village on the main road beyond Bapaume.
 
@@ -488,12 +486,6 @@ Men whom the doctors did not expect to be fit for duty within six months were no
 
 This time the letter from Melbourne went to the right address. It was dated 16 July, and it informed Jack’s mother, with no word of any doubt, that her son had been admitted to hospital suffering from epilepsy, mild. “In the absence of further reports”, said the printed part at the foot, “it is to be assumed that satisfactory progress is being maintained”.
 
-[picture 21c]
-Kind: L
-Caption: Jack in uniform and slouch hat, in the First World War.
-Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
-Source: https://www.thekingscandlesticks.com/webs/pedigrees/894.html
-
 He sailed in the Euripides on 21 July with other sick and wounded men, and had his thirty-first birthday six days out. It was seven weeks to Melbourne, and from there the Queenslanders went on by train. On Thursday 20 September 1917, five days short of three years since he had left Brisbane, he came to Toowoomba, where he had enlisted.
 
 The train was due at a quarter past eleven and came in at twenty-five to two. A crowd had been waiting for it, and among them were clerks and shop girls who had given up their lunch hour to be there. They cheered, and then they saw the empty sleeves, and the men who had lost their legs. The Mayor had seen to it that every soldier was given a bag of fruit. A reporter from the Darling Downs Gazette went along the platform looking for men who belonged to the district, and found eight. One of them was a tall, thin lieutenant whom some of the crowd may have remembered as a farmer from Kingsthorpe, and nothing was the matter with him that anybody could see.
@@ -504,7 +496,7 @@ The next morning the paper said that he had offered himself at the end of August
 
 Everybody who read the paper knew the names of Gallipoli and Pozières. Jack had been close to Gallipoli, in a ship, and his battery had fought at Pozières. But no wound is entered anywhere in his file, where it would have been written down with its date, nor in the Golden Book, which says only that he was invalided to England and afterwards to Australia. He had come out of Pozières unhurt, and had been sent home nearly a year later for something else.
 
-The paper does not say who told the reporter, and he had eight men’s stories in one notebook. The true account would have had two words in it, neurasthenia and epilepsy, and the Army had allowed Jack no stripe on his sleeve for either. For a man whose nerves had gone, Mott had noticed, such a stripe relieved “the feeling that he is regarded as a shirker”. A wound could be spoken of on a railway platform. A breakdown and fits were things that a good many people in 1917 would have kept to themselves. All that is recorded of Jack that afternoon is that he was asked about himself, and laughed.
+The paper does not say who told the reporter, and he had eight men’s stories in one notebook. The true account would have had two words in it, neurasthenia and epilepsy, and the Army had allowed Jack no stripe on his sleeve for either. For a man whose nerves had gone, Mott had noticed, such a stripe relieved “the feeling that he is regarded as a shirker”. All that is recorded of Jack that afternoon is that he was asked about himself, and laughed.
 
 The train went on down the range. The Red Cross gave the men tea, sandwiches and cake at Helidon, there was another crowd at Ipswich, and between six and seven that evening they reached the military hospital at Kangaroo Point, in Brisbane, where a general, the Mayor and the State’s Home Secretary were waiting to receive them. The Home Secretary told them that the State’s War Council had just had 78 men like themselves to consider, and that some of those “wished to go on the land”.
 
@@ -514,7 +506,7 @@ A war pension was paid for an incapacity that had come upon a man during his ser
 
 [picture 21med]
 Kind: O
-Caption: The stamps on the jacket of Jack’s army file that show his three medals were issued: the 1914-15 Star, the British War Medal and the Victory Medal. The number on the last two, 1346, is the same.
+Caption: The stamps on the jacket of Jack’s army file for his three medals: the 1914-15 Star, the British War Medal and the Victory Medal.
 Credit: National Archives of Australia, B2455, Julius John, item 7369982, page 34. Cropped
 Source: https://recordsearch.naa.gov.au/SearchNRetrieve/NAAMedia/ShowImage.aspx?B=7369982&T=P&S=34
 
@@ -522,19 +514,19 @@ On 20 October, nine days after the board had sat and a month after the train cam
 
 ## Of Dovedale station, 1917 to 1926
 
-On 7 August 1918 the friends of Belle Stewart decorated St Paul’s Presbyterian Church in Brisbane in red and blue. They were the colours of the artillery, and were meant as a compliment to the man she was marrying. The Week, which described it all, called him Lieutenant John Julius, late of the A.I.F., and also “of Dovedale station”. It was less than ten months since the Army had discharged him as medically unfit, and before long, if not already, he had the charge of Dovedale.
+Jack was married on 7 August 1918, at St Paul’s Presbyterian Church in Brisbane. Belle Stewart’s friends had decorated it in red and blue, the colours of the artillery, as a compliment to him. The Week, which described it all, called him Lieutenant John Julius, late of the A.I.F., and also “of Dovedale station”. It was less than ten months since the Army had discharged him as medically unfit, and before long, if not already, he had the charge of Dovedale.
 
-Belle was 33 and he was 32. She had earned her living as a typist for at least nine years, as his mother had, and she lived beside the river at New Farm with her widowed mother and her elder sister Emmie. She and Jack had been engaged since the October before. The wedding, one of the Brisbane papers said, was “a very quiet one”. Emmie was the bridesmaid and another lieutenant was the best man, and Belle wore a diamond brooch that Jack had given her. His mother was there. The Week called him the son of Mrs Julius and named no father. Arthur Julius was alive in Sydney, and died there three months later, on the day after the war ended.
-
-[picture 34b]
-Kind: L
-Caption: Jack and Belle. The family website says only that this was a later occasion than their wedding. She is in white, in a hat, and is carrying flowers, which is close to how The Week described her at the wedding in 1918, so it may have been taken that day.
-Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
-Source: https://www.thekingscandlesticks.com/webs/pedigrees/895.html
+Belle was 33 and he was 32. She had earned her living as a typist for at least nine years, as his mother had, and she lived beside the river at New Farm with her widowed mother and her elder sister Emmie. She and Jack had been engaged since the October before. The wedding, one of the Brisbane papers said, was “a very quiet one”. Emmie was the bridesmaid and another lieutenant was the best man, and Belle wore a diamond brooch that Jack had given her. His mother was there. The Week called him the son of Mrs Julius and named no father. Arthur Julius was living in Sydney under his other name, and he died there three months later, on the day after the war ended.
 
 [picture 21w]
 Kind: L
-Caption: The family website gives this as Jack and Belle’s wedding in 1918, but it may be a different couple. The report of the wedding in The Week says that Belle wore a hat, and this bride has a veil and a train.
+Caption: Jack and Belle as bride and groom, on the steps of a house decorated with palm leaves, in August 1918.
+Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
+Source: https://www.thekingscandlesticks.com/webs/pedigrees/895.html
+
+[picture 34b]
+Kind: L
+Caption: Jack and Belle on a later day. She is in white, in a hat, and is carrying flowers.
 Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/895.html
 
@@ -542,19 +534,19 @@ Dovedale was in the hills inland from Maryborough, about 130 miles north of Bris
 
 [picture 21dmap]
 Kind: P
-Caption: Where Dovedale was, with some of the places in this chapter. The railways are drawn roughly, and the road from Boompa to the station is only sketched in.
-Credit: Drawn for this page in December 2026. Coastline from Natural Earth, public domain
+Caption: Where Dovedale was, with some of the places in this chapter.
+Credit: Drawn for this page in December 2026, with the railways roughly and the road from Boompa only sketched in. Coastline from Natural Earth, public domain
 Source: https://www.naturalearthdata.com/
 
 [picture 21west]
 Kind: P
-Caption: The station house at Westwood, near Boompa, about 1910. It belonged to neighbours. No picture of the house at Dovedale has been found.
+Caption: The station house at Westwood, near Boompa, about 1910. It belonged to neighbours of Dovedale.
 Credit: State Library of Queensland, negative 150083, public domain, from Wikimedia Commons. Trimmed
 Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_150083_Westwood_station,_near_Boompa_in_about_1910.jpg
 
 The station belonged to Elworthy and Mellor, a firm in Gympie. They bought young bullocks in the dry country inland, where cattle could be bred cheaply but were hard to fatten, and kept them on the grass at Dovedale until they were fit for the butcher. Then the cattle were walked down to the railway and sent to the meatworks at Brisbane, and a great deal of the beef went to England. In June 1919 the firm sold 300 bullocks off the place at £14 15s each. That was £4,425, and on the wages of the time a stockman would have needed twenty-five years to earn it.
 
-Everything that happened to the cattle between the day they came and the day they went was the manager’s affair. He had to know how many head were in each paddock, and to move them before the grass was eaten too hard to recover. He had the fences, the water, the horses and the men to see to. While Jack was there a bore was put down, and when the firm had fifteen Hereford bulls to sell, buyers were told to apply to its office or to the manager at Dovedale. On the stations of that country the cattle were also mustered every few weeks through the summer and put through the dip, to kill the ticks on them.
+The cattle were Jack’s affair from the day they came until the day they went. He had to know how many head were in each paddock, and to move them before the grass was eaten too hard to recover. He had the fences, the water, the horses and the men to see to. While he was there a bore was put down, and when the firm had fifteen Hereford bulls to sell, buyers were told to apply to its office or to the manager at Dovedale. On the stations of that country the cattle were also mustered every few weeks through the summer and put through the dip, to kill the ticks on them.
 
 [picture 21dip]
 Kind: P
@@ -572,11 +564,11 @@ The man before him had very probably managed Dovedale for twenty-five years, and
 
 In those years Queensland was settling returned soldiers on blocks of their own, with loans to start them, and the lists of the men who were given a block or a loan have been kept. Jack’s name is in none of them. Mott, the physician of the London hospital, had written that he liked to see soldiers who had fits discharged if they could be used for “work on the land”, which he thought the occupation that suited them best. It was the work that Jack knew.
 
-He had stockmen to help him, who under the award of 1919 were paid about £3 7s a week. Aboriginal men might be hired for less. All that country had belonged to the Kabi people, and every station had once had its Aboriginal families. By 1906 a clergyman who had lived among them as a young man could find only five or six alive of all those he had known, and there were no camps left on the stations. The Government had gathered up the people who remained, with others from far away, on a reserve called Barambah, about 35 miles to the south. A manager could get stockmen from there by signing an agreement with the superintendent. The rate for them was £2 a week, and at least half of that was paid to the officials, who held it for them and decided when they might have any. Nothing that has been found shows whether anybody from Barambah worked for Jack.
+He had stockmen to help him, who under the award of 1919 were paid about £3 7s a week. Aboriginal men might be hired for less. All that country had belonged to the Kabi people, and every station had once had its Aboriginal families. By 1906 a clergyman who had lived among them as a young man could find only five or six alive of all those he had known, and there were no camps left on the stations. The Government had gathered up the people who remained, with others from far away, on a reserve called Barambah, about 35 miles to the south. A manager could get stockmen from there by signing an agreement with the superintendent. The rate for them was £2 a week, and at least half of that was paid to the officials, who held it for them and decided when they might have any. Whether anybody from Barambah worked for Jack is not recorded.
 
 Emmie came up to stay with Belle for her first summer there, and was back in Brisbane in the middle of February 1919. In the winter Belle went down herself, in the middle of the Spanish influenza, and Beth was born on 3 June in a small private hospital in the street where her grandmother lived. In July the baby was baptised, and Belle took her home to the station.
 
-In September somebody at Army headquarters decided that Ithaca, the part of Brisbane where Jack’s mother lived, was in Tasmania, and a letter for him went to Hobart, where the post office stamped it “Post town not in Tasmania” and sent it back. In October a form did reach him. He wrote from Dovedale to say that it had been “mutilated in the post”, and would they be good enough to send him another, and he signed himself “Late Lieut. A.I.F.” It is the only letter of his from the station that has been found.
+In September somebody at Army headquarters decided that Ithaca, the part of Brisbane where Jack’s mother lived, was in Tasmania, and a letter for him went to Hobart, where the post office stamped it “Post town not in Tasmania” and sent it back. In October a form did reach him. He wrote from Dovedale to say that it had been “mutilated in the post”, and would they be good enough to send him another, and he signed himself “Late Lieut. A.I.F.”
 
 [picture 21env]
 Kind: O
@@ -590,7 +582,7 @@ Caption: Jack’s own handwriting: his letter to the army from Dovedale, 7 Octob
 Credit: National Archives of Australia, B2455, Julius John, item 7369982, page 16. Trimmed
 Source: https://recordsearch.naa.gov.au/SearchNRetrieve/NAAMedia/ShowImage.aspx?B=7369982&T=P&S=16
 
-On Friday 7 November 1919 more than four hundred people filled the hall at Kingsthorpe to honour the soldiers of the district, under a Union Jack stretched across the back of the stage. There were songs and recitations and a minute’s silence, and then the federal member gave each of the returned men “a beautiful set of sleeve links”, with a few words to each. The Toowoomba paper printed their names in order of rank. The first is a colonel, and the second is “Lieut. J. Julius, 1st Artillery Division”. The paper does not say whether Jack was in the hall. Those who could not come had their links taken for them by friends or relations, and Dovedale was a long way off, by Brisbane, with a baby of five months in the house.
+Kingsthorpe counted him among its soldiers. On Friday 7 November 1919 more than four hundred people filled the hall there, under a Union Jack stretched across the back of the stage, to honour the men of the district who had served. There were songs and recitations and a minute’s silence, and then the federal member gave each of the returned men “a beautiful set of sleeve links”, with a few words to each. The Toowoomba paper printed their names in order of rank. The first is a colonel, and the second is “Lieut. J. Julius, 1st Artillery Division”. Whether he was in the hall is not recorded. Dovedale was a long way off, by Brisbane, with a baby of five months in the house, and those who could not come had their links taken for them by friends or relations.
 
 John was born at Maryborough on 29 November 1921, when Belle was 36, and Emmie came up again that summer. In May Belle took the two children to her mother’s, and the Courier noted on the 12th that “Mr. Julius will arrive in Brisbane to-day to join his family”.
 
@@ -602,15 +594,15 @@ The people of the shire had decided in 1919 to put up a memorial to their soldie
 
 Teebar was the settlement down the creek from the station, and the memorial was put up there, on a slope near the church. It was unveiled at noon on Saturday 6 January 1923. Glasgow came. He was a Queenslander, and in the last months of the war he had commanded the division in which Jack had served. The Maryborough paper says that it was the returned soldiers who had asked for him, and that “a number of returned soldiers in uniform” stood near the stone to see it done. It names none of them and says nothing of a guard. When the speeches were over the general talked with the men and with the families of the dead, and there was a picnic at the Teebar hall.
 
-That hall had a tennis club, and dances that went on until daylight, to which people came twenty and thirty miles. Neither Jack nor Belle is in any report of them, and he is on no committee that the papers name. At Kingsthorpe, before the war, he had been in most things that were going on. Here the Maryborough papers print his name three times in eight years: for the guard, for the timber on the road, and once more in 1924.
+That hall had a tennis club, and dances that went on until daylight, to which people came twenty and thirty miles. At Kingsthorpe, before the war, Jack had been in most things that were going on. Here he was on no committee that the papers name, and neither he nor Belle is in any report of the dances or the tennis.
 
 [picture 34broo]
 Kind: P
-Caption: A horse pulling a car through the flooded Sandy Crossing at Brooweena, about 1925. Brooweena is the next township to Boompa. The people are not named.
+Caption: A horse pulling a car through the flooded Sandy Crossing at Brooweena, about 1925. Brooweena is the next township to Boompa.
 Credit: State Library of Queensland, negative 144683, public domain, from Wikimedia Commons. Trimmed
 Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_144683_Motor_car_being_pulled_through_a_flooded_Sandy_Crossing_at_Brooweena,_Queensland,_ca.1925.jpg
 
-Good grass and cheap cattle were a chance for a firm that could still find the money. In March 1924, in the middle of the slump, the owners sent Jack 805 more. They were thin young bullocks from two stations inland from Rockhampton, and in the second week of the month the first two trainloads were let out of the trucks at Boompa. They had stood in those trucks for some hundreds of miles, and they had fifteen miles still to walk, up a valley that they did not know. Even at what cattle were fetching that year they were worth some thousands of pounds, and it was for Jack to say which paddocks could carry them. All through the slump the firm kept him on, and in the middle of it sent him more to look after, which is the best evidence there is of how he did his work.
+Good grass and cheap cattle were a chance for a firm that could still find the money. In March 1924, in the middle of the slump, the owners sent Jack 805 more. They were thin young bullocks from two stations inland from Rockhampton, and in the second week of the month the first two trainloads were let out of the trucks at Boompa. They had stood in those trucks for some hundreds of miles, and they had fifteen miles still to walk, up a valley that they did not know. Even at what cattle were fetching that year they were worth some thousands of pounds, and it was for Jack to say which paddocks could carry them. The firm had kept him on when the prices broke, and now it was sending him more to look after.
 
 In April, the month after the bullocks came, the shire’s inspector went up Teebar Creek to see him about burr, a weed that cattle carry from one place to the next in their hair. He found that the station had cleared its lower boundary and that the neighbour below it had not.
 
@@ -630,15 +622,15 @@ Source: https://trove.nla.gov.au/newspaper/article/291980740
 
 By June 1925 rain was badly needed, “particularly at Dovedale”, the Chronicle said, and the drought that followed was the worst over much of Queensland for more than twenty years. That August some of the station’s bullocks were sold in Brisbane for about £7 4s each, half of what its cattle had brought when Jack was new there. Belle’s mother and Emmie were to leave Brisbane on 18 December, the Telegraph said, to spend Christmas at the station with “Mrs. John Julius”.
 
-It was the family’s last Christmas there. By July 1926 Belle and the children were at New Farm. Why Jack gave up the station is not known. It had not been sold, because the same firm was still sending cattle from it two years later. Beth had turned seven in June, and in Brisbane she went to school for the first time. Her father was forty on the 27th of July.
+It was the family’s last Christmas there. By July 1926 Belle and the children were at New Farm. The firm had not sold the station, and why Jack gave it up is not known. Beth had turned seven in June, and in Brisbane she went to school for the first time. Her father was forty on the 27th of July.
 
 ## A solid foundation, 1926 to 1930
 
-On Monday 16 July 1928 the councillors of Normanby Shire met at Harrisville, a small town about forty miles south-west of Brisbane, and opened four letters. Each came from a man who wanted to build two miles of the main road from Brisbane to Warwick, across a flat outside the town, and each named his price. One man asked £14,800 and another £9,667. A third would do it for a little over £7,900. The fourth letter was from John Julius of Sunnybank, on the south side of Brisbane, who asked £7,998. In the two years since he left Dovedale he had been a carrier there, carting other people’s goods for hire. In eleven days he would be 42, and nothing shows that he had ever made a road. For the next two years he lived by prices that he had named himself, and by what the weather, an overseer and the men he hired made of them.
+When Jack left Dovedale he became a carrier at Sunnybank, on the south side of Brisbane, carting other people’s goods for hire. Two years later, shortly before he turned 42, he put in a price to build a road. Nothing shows that he had ever made one. It was to be two miles of the main road from Brisbane to Warwick, across a flat outside Harrisville, a small town about forty miles south-west of Brisbane, and he asked £7,998. The councillors of Normanby Shire met there on Monday 16 July 1928 and opened his letter with three others. One man asked £14,800 and another £9,667, and a third would do it for a little over £7,900.
 
 The money was to come through the State’s Main Roads Commission, and the Commission’s own engineers had worked out what the road ought to cost. Their figure was £10,421. Either they had been very cautious, or two of the four men had left themselves little room for anything to go wrong. The bidders had sent in samples of the stone that they meant to use, and one lot from the cheapest man was thought to be inferior. The council told the Commission that it would be content with either of the two cheapest men, so long as the poor stone was kept out, and the road was given to Jack.
 
-He knew how to handle horses and how to run a gang of men, and in France he had helped to keep guns supplied along roads that were being broken up by the traffic they carried. None of that would tell him what to charge for two miles of bitumen. The organiser of the road workers’ union called on his jobs six times in the next two years, to see that the men had their union tickets, and each time he wrote of “Julius and Nott’s”. So Jack may have had a partner named Nott, though the tenders and the letters that the councils recorded were in Jack’s name alone.
+He knew how to handle horses and how to run a gang of men, and in France he had helped to keep guns supplied along roads that were being broken up by the traffic they carried. None of that would tell him what to charge for two miles of bitumen. He may have had a partner, for the organiser of the road workers’ union, who came to see that the men had their union tickets, always wrote of the job as “Julius and Nott’s”. The price and the letters to the councils were in Jack’s name alone.
 
 Unless the Commission ordered some extra piece of work, the price was the whole of the bargain. Out of his £7,998 he had to hire men, horses, lorries and a roller, and get the stone, and whatever was left when the road was finished would be his. If it rained for a month, or if he had added up wrongly, the loss would be his as well. He had to put down £400 before he began, which was nearly two years’ wages for a labourer, and after that the council held back a part of every payment until it was satisfied with the work. A contractor in that position could be doing well on paper and still have nothing in his pocket on the day that the men were to be paid.
 
@@ -648,13 +640,13 @@ He made a start in August at Warrill Creek, and was held up at once, because he 
 
 [picture 21roller]
 Kind: P
-Caption: A road roller in Queensland, about 1930. In August 1928 Jack could not get one, and his first road had to wait. The driver and the place are not named.
+Caption: A road roller in Queensland, about 1930. In August 1928 Jack could not get one, and his first road had to wait.
 Credit: Queensland State Archives, item 1820218, public domain, from Wikimedia Commons. Cropped
 Source: https://commons.wikimedia.org/wiki/File:Man_driving_a_steam_roller,_1920-1939.jpg
 
 The foreman at the quarry was David Stuart. He was twenty-six, and came from an island in the Clarence River in New South Wales, and he had a wife, a child of two and a baby of two months. At about half past seven on the morning of Wednesday 12 December he charged three holes in the rock, ordered the other men out of the quarry, and stayed behind to light the fuses. The men heard the three shots. When they went back they found him lying on his back about fourteen feet from the holes, with small stones on top of him. The town’s doctor and the police sergeant were sent for, and he was dead when they came. His skull was broken.
 
-He was buried at Harrisville the next day. Thirty of the men from the main road marched in front of the hearse from the Presbyterian church to the cemetery, and three more walked on either side of it. His father and his brother had driven up from the Clarence, and reached the church a few minutes before the procession left. On the Sunday there was a service in his memory, with the pulpit draped in black, and in the course of it the baby was baptised. The minister told the congregation that the dead man “was spoken of by his employer as a trustworthy competent man”. The newspapers had named the employer, and it was Jack. “A trustworthy competent man” is all that has come down of what he said about any man who worked for him on the roads, and it is at second hand.
+He was buried at Harrisville the next day. Thirty of the men from the main road marched in front of the hearse from the Presbyterian church to the cemetery, and three more walked on either side of it. His father and his brother had driven up from the Clarence, and reached the church a few minutes before the procession left. On the Sunday there was a service in his memory, with the pulpit draped in black, and in the course of it the baby was baptised. The minister told the congregation that the dead man “was spoken of by his employer as a trustworthy competent man”. The newspapers had named the employer, and it was Jack.
 
 If the thirty-six who walked with the hearse were all his men, he had something like £150 in wages to find every week, whatever the overseer thought of the road.
 
@@ -672,15 +664,15 @@ At the beginning of July he asked the council to close the road while he worked.
 
 [picture 21gatton]
 Kind: P
-Caption: The main road at Gatton while it was being made, printed in December 1929. The pale stone at the sides is sandstone and the dark stone is basalt, and the top layer was not yet finished. The timber bin held the crushed stone. It may be Jack’s length, though the journal does not say so.
+Caption: The main road at Gatton while it was being made, printed in December 1929. It may be Jack’s length. The pale stone at the sides is sandstone and the dark stone is basalt, and the top layer was not yet finished. The timber bin held the crushed stone.
 Credit: Queensland Agricultural Journal, December 1929, page 597, from the report of the Main Roads Commission. Out of copyright
 Source: https://era.dpi.qld.gov.au/id/eprint/15616/
 
-The way to carry a road over ground like that was to put so much stone under the wheels that they never felt the mud. The soil was ploughed and dragged into shape, drains were cut along the sides, and broken stone was spread along the top in layers, each of them rolled until it was solid. A good part of the stone had to be brought from fourteen miles away. In September Jack, who had been a carrier himself the year before, advertised for carriers to haul what looks in the worn print like 3,500 cubic yards of it, at not less than 120 yards a day. The union’s organiser came in August and found every man on the job a member, except five who had been taken on the week before. That winter his men gave £2 14s 7d to the town’s ambulance, which entered it in its list as from the “employees, Mr. J. Julius”.
+The way to carry a road over ground like that was to put so much stone under the wheels that they never felt the mud. The soil was ploughed and dragged into shape, drains were cut along the sides, and broken stone was spread along the top in layers, each of them rolled until it was solid. The union’s organiser came in August and found every man on the job a member, except five who had been taken on the week before, and that winter the men gave £2 14s 7d to the town’s ambulance, which entered it in its list as from the “employees, Mr. J. Julius”. A good part of the stone had to be brought from fourteen miles away. In September Jack, who had been a carrier himself the year before, advertised for carriers to haul what seems to have been 3,500 cubic yards of it, at not less than 120 yards a day.
 
 [picture 21tar]
 Kind: P
-Caption: Men loading barrels of tar into a melting machine for road work in Queensland, about 1930, when Jack was a contractor at Laidley. The place and the men are not named.
+Caption: Men loading barrels of tar into a melting machine for road work in Queensland, about 1930, when Jack was a contractor at Laidley.
 Credit: Queensland State Archives, item 1820224, public domain, from Wikimedia Commons. Cropped
 Source: https://commons.wikimedia.org/wiki/File:Men_loading_barrels_of_tar_into_tar_melting_machine,_Queensland,_circa_1930.jpg
 
@@ -700,8 +692,8 @@ The farmers were planting onions by then, and one of them, or somebody who lived
 
 [picture 21road]
 Kind: O
-Caption: Two pieces of the Government’s table of road contracts, for the year to June 1929. J. Julius has £21,642 for the road from Frenchton to Gatton, and John Julius has £7,999 and £1,475 on the Warwick road. The yellow marks were made by the search.
-Credit: Annual Report of the Commissioner of Main Roads, Queensland, pages 42 and 43, from Google Books
+Caption: Two pieces of the Government’s table of road contracts, for the year to June 1929. J. Julius has £21,642 for the road from Frenchton to Gatton, and John Julius has £7,999 and £1,475 on the Warwick road.
+Credit: Annual Report of the Commissioner of Main Roads, Queensland, pages 42 and 43, from Google Books, whose search made the yellow marks
 Source: https://books.google.com.au/books?id=E144AQAAMAAJ&q=Julius
 
 On Monday 7 July 1930 the council at Laidley held its monthly meeting, and heard that Mr Gurski had written to the Commission to complain about the side drains of Jack’s road, which he said were inefficient, and about the flooding of his land. A road that is built up across a flat can hold the water back like a bank. The Commission wanted a report, and the council heard that its engineer was “going into the matter with the contractor”. One councillor thought that the cost of good roads was appalling. In two years, he said, £30,000 had been spent in the shire on little more than five miles of them. More than half of that must have gone into Jack’s three.
@@ -718,29 +710,25 @@ The chairman thanked him, and he and the other councillor were left to ask the C
 
 ## Laidley, 1930 to 1936
 
-In October 1930 the organiser of the road workers’ union called at Jack’s job at Plainland, a few miles north of Laidley, and found that most of the men were finishing up on the day of his visit. They were the gangs that Jack had kept since the winter of 1928, in a quarry, at a crusher and on the road, with wages to find for them every week.
+By October 1930 the gangs that Jack had kept since the winter of 1928 were breaking up. For more than two years he had had men in a quarry, men at a crusher and men on the road, and their wages to find every week. When the organiser of the road workers’ union called that month at his job at Plainland, a few miles north of Laidley, most of them were finishing up on the day of the visit.
 
-Work of that size did not come to him again for nearly five years. In 1930 the State had brought in a tax to pay for work for the unemployed, and there were soon far more of them than the money would keep, so the work was shared out. Some men were engaged for a few weeks at a time. Many more had a few days in each week, according to the size of their families: a single man had one day, and 11 shillings for it, and a man with seven or eight children had four. It was usually left to the local council to find them something to do, and very often what it found was a road. Two years after Jack had told the council what a solid foundation for Patrick Street would cost, the council did the street in that way. It borrowed £500 and put on ten men who had no other work, taken on in turn, under its own overseer. A road that was made like that had no need of a contractor.
+There were still roads to be made, but not by contractors. The State had brought in a tax that year to pay for work for the unemployed, and there were soon so many of them that the work had to be shared out, a few weeks at a time to some and a few days in the week to the rest. A single man was given one day, and 11 shillings for it, and a man with seven or eight children was given four. It was usually left to the local council to find them something to do, and very often what it found was a road, which they made under the council’s own overseer.
 
-He still had the means of carting. In his first summer without the gangs the tennis club of St Saviour’s, the Church of England church, was building new courts behind the rectory, and at its meeting in February 1931 it thanked, among others, “Mr. J. Julius, who carted the gravel and supervised the construction free of charge”.
+Jack was 44, with two children at school, and what he had left to work with was the means of carting. Some of the carting he did for nothing. St Saviour’s, the Church of England church, had a tennis club that was building new courts behind the rectory, and at its meeting in February 1931 it thanked, among others, “Mr. J. Julius, who carted the gravel and supervised the construction free of charge”. The year after, he offered to cart soil for the garden at the State school, where he was secretary of the committee of parents.
 
-By that April he was one of the church’s two wardens, who had charge of its money and its buildings. One warden was elected by the congregation and the other was picked by the rector, and Jack was the rector’s. At the yearly meeting they could report that all the old debts had been paid and that the overdraft was well down. The women of the church guild had handed them £120 towards it, and Belle joined the guild that winter. A year later, “despite the dry conditions and the prevailing depression”, there was a small balance in hand. The rector named Jack again in each of the next three years.
+The church had been in debt. Its money and its buildings were in the charge of two wardens, one elected by the congregation and the other picked by the rector, and by April 1931 the rector had picked Jack. At the yearly meeting the wardens could report that all the old debts had been paid and that the overdraft was well down. The women of the church guild had handed them £120 towards it, and Belle joined the guild that winter. A year later, “despite the dry conditions and the prevailing depression”, there was a small balance in hand, and the rector kept Jack on, that year and the two years after it.
 
-On Anzac Day in 1931, when Australians remember the landing at Gallipoli, he was one of the two marshals of the procession, who got the returned men of the district into their places and moved them off. By October he was an officer of the Freemasons’ lodge, a private society of men, with ceremonies of its own, which met for company and gave help to its members and to charity. The lodge moved its officers up a step at a time, and he was to go up year by year.
+By October 1931 he was an officer of the Freemasons’ lodge as well, a private society of men, with ceremonies of its own, which met for company and gave help to its members and to charity. In the middle of that December he had an operation in the Lockyer General Hospital. “He is now progressing favourably,” the Queensland Times reported the week after. The paper did not say what the operation was for.
 
-In the middle of December he had an operation in the Lockyer General Hospital. “He is now progressing favourably,” the Queensland Times reported the week after. The paper did not say what the operation was for.
+In April 1932 the Main Roads Commission accepted a price of his for stone and loam, the clayey soil that binds the stones of a gravel road together. The road was between Forest Hill and Glenore Grove, a few miles from the town, and other men would lay what he brought. At the end of May the Laidley council had three short pieces of road to let. Jack and a partner put in for all three, against two other pairs of men, and each time they offered to do the work in the shortest time. They were given two, about 800 feet of the Toowoomba road and less than a quarter of a mile of the road from Laidley to Plainland. For the two together they were to have £134, and they had seven weeks to do them in. Three years before, Jack had taken three miles of the Toowoomba road for £19,334.
 
-In April 1932 the Main Roads Commission took his price for stone and loam, the clayey soil that binds the stones of a gravel road together, for a road between Forest Hill and Glenore Grove, a few miles from the town. He was only to supply the stone and the loam, and other men would lay them. In the same month he was secretary of the committee of parents that looked after the State school, and in June that committee accepted with thanks his offer to cart some soil for the school garden. And in the week of Anzac Day the president and the secretary of the Returned Soldiers’ League for the district came to Laidley “with the object of resuscitating the local branch”, which had lapsed. There was a good attendance of returned men. They resolved to form the branch again, and they made Jack its secretary, as the farmers’ union at Kingsthorpe had done before the war.
+That winter the council at last did Patrick Street, two years after Jack had told it what a solid foundation would cost. It borrowed £500 and put on ten men who had no other work, taken on in turn, under its own overseer. What the council had to say to Jack that winter was about a farm lane. He had been ploughing for loam beside it, and had made it, the council told him, unfit for traffic. He did not agree. The lane had never been a made road at all, he answered, and at no point had he ploughed into the only track that anybody used. The overseer reported that it was in a very bad condition, the council gave Mr Julius a fortnight to put it in order, and by the next meeting he had.
 
-At the end of May he and a partner put in for three short pieces of road that the council had to let. Two other pairs of men put in for each piece, and each time Jack and his partner offered to do the work in the shortest time. They were given two of the three, about 800 feet of the Toowoomba road and less than a quarter of a mile of the road from Laidley to Plainland. The two pieces together were worth £134, and the work was to be done in seven weeks. Three years before, he had taken three miles of the Toowoomba road by himself.
+The returned soldiers of the district had let their branch of the Returned Soldiers’ League lapse. On Anzac Day in 1931, when Australians remember the landing at Gallipoli, Jack had been one of the two marshals who got the men into their places for the procession and moved them off. In the same week of the next year the president and the secretary of the League for the district came to Laidley “with the object of resuscitating the local branch”. There was a good attendance of returned men. They resolved to form it again, and they made Jack the secretary, as the farmers’ union at Kingsthorpe had done before the war.
 
-That winter the council told him that in ploughing for loam beside a lane that led to a farm he had made the lane unfit for traffic. He did not agree. The lane had never been a made road at all, he answered, and at no point had he ploughed into the only track that anybody used. The overseer reported that it was in a very bad condition, the council gave Mr Julius a fortnight to put it in order, and by the next meeting he had.
+It was fifteen years since the war, and the League had men on its list who could find no work. When one of them asked the branch for help, his appeal was dealt with at the monthly meeting, in front of everybody who had come. In March 1933 the outgoing president, who left a substantial balance in hand, urged the members “to keep the branch going”, and they made Jack secretary for another year. In May they decided that from then on a man was to put his appeal in writing and send it to the secretary, and it would go before a committee of five, of whom the secretary was one. So a man in need would write to Jack first, and five men would consider his case in place of the whole meeting. Jack had been the subject of papers of that kind himself, when the Army sent him home ill and gave him £1 a fortnight.
 
-At the annual meeting of the returned men’s branch in March 1933 the outgoing president spoke of a substantial balance in hand and urged the members “to keep the branch going”, and Jack was made secretary again. It was fifteen years since the war, and the League had men on its list who could find no work. When one of them asked the branch for help, his appeal was dealt with at the monthly meeting, in front of everybody who had come. In May the branch decided that from then on a man was to put his appeal in writing and send it to the secretary, and it would go before a committee of five, of whom the secretary was one. So a man in need would write to Jack first, and five men would consider his case in place of the whole meeting. Jack had been the subject of papers of that kind himself, when the Army sent him home ill and gave him £1 a fortnight.
-
-In April 1934 the branch had to be formed once more, together with the men of Forest Hill, the next town, and in the course of 1935 it broke up.
-
-Jack was a marshal for Anzac Day again in April 1934, with a major, and when the committee met afterwards it was he who thanked it, and the ladies who had given the dinner, “on behalf of the returned men”. In December the Duke of Gloucester, a son of the King, came through Laidley in the royal train, and Jack was the marshal of the returned men who were to meet it.
+In April 1934 the branch had to be formed once more, together with the men of Forest Hill, the next town. On Anzac Day that month Jack was a marshal again, with a major, and when the committee met afterwards it was he who thanked it, and the ladies who had given the dinner, “on behalf of the returned men”. In December the Duke of Gloucester, a son of the King, came through Laidley in the royal train, and Jack was the marshal of the returned men who were to meet it.
 
 [picture 21duke]
 Kind: P
@@ -748,30 +736,26 @@ Caption: The Duke of Gloucester with returned men and women at Warwick in Decemb
 Credit: The Queenslander, 6 December 1934. State Library of Queensland, image 207641, public domain, from Wikimedia Commons. Cropped
 Source: https://commons.wikimedia.org/wiki/File:StateLibQld_2_207641_Prince_Henry,_Duke_of_Gloucester,_with_returned_service_men_and_women,_Warwick,_1934.jpg
 
-He was a marshal again on Anzac Day in 1935. At the dinner the member of Parliament said that it was every citizen’s duty to see that returned men were not neglected, however difficult their circumstances. Then, in the words of the report, “Mr. J. Julius gave a silent toast to fallen comrades.”
+At the Anzac Day dinner of 1935, when he had marshalled the men once more, the member of Parliament said that it was every citizen’s duty to see that returned men were not neglected, however difficult their circumstances. Then, in the words of the report, “Mr. J. Julius gave a silent toast to fallen comrades.” In the course of that year the branch broke up.
 
-In Queensland a child could leave school at 14, and a great many had to. Laidley had no high school, but Beth went on for two years to the one at Gatton, by the rail motor, a kind of bus that ran on the railway line, and at the beginning of 1934 John started at the technical college there. Belle worked for the church guild and the Country Women’s Association, and in 1935 she was one of the two vice-presidents of the School of Arts, which kept the town’s library and its hall. Jack’s mother, who was well over eighty, came to stay.
+In Queensland a child could leave school at 14, and a great many had to. Laidley had no high school, but Jack and Belle sent Beth on for two years to the one at Gatton, by the rail motor, a kind of bus that ran on the railway line, and at the beginning of 1934 John started at the technical college there. Belle worked for the church guild and the Country Women’s Association, and in 1935 she was one of the two vice-presidents of the School of Arts, which kept the town’s library and its hall. Jack’s mother, who was well over eighty, came to stay.
 
-South of Laidley the valley runs up between two ranges of hills for about twenty miles, growing narrower as it goes, to a settlement called Townson, and the farmers up there had only a bad road by which to bring what they grew down to the railway. In 1935 the road was to be made properly, and Jack put in a price for the work with George Welk, a local man who dealt in gravel. When the council opened the prices in May theirs was £5,161, and two of the other three were lower. The council wanted to take the cheapest. Two councillors went to see the head of the Main Roads Commission, and came back to report that he had called the samples of stone from the two cheaper men useless. The Commissioner’s own letter said that the offer of Julius and Welk was “the best received”, and one of the councillors had him saying that their stone “would be worth much more in a road”. The council agreed. Five years earlier Jack had told the council that the cheap way with Patrick Street would not last. This time the man who decided had said it for him.
+In May 1935, after nearly five years without one, Jack had the chance of a big road. South of Laidley the valley runs up between two ranges of hills for about twenty miles, growing narrower as it goes, to a settlement called Townson. The farmers up there had only a bad road by which to bring what they grew down to the railway, and now it was to be made properly. Jack went in with George Welk, a local man who dealt in gravel, and they asked £5,161. Two of the other three prices were lower, and the council wanted to take the cheapest. Two councillors went to see the head of the Main Roads Commission. He had called the samples of stone from the two cheaper men useless, they reported, and one of them had him saying that the stone of Julius and Welk “would be worth much more in a road”. His own letter called their offer “the best received”. The council agreed, and the road was theirs.
 
-The top layer was to have been gravel from the creek. In November, before the road was finished, a farmer at Thornton, up the valley, was afraid that the trucks would spread nut grass, a weed, with the gravel, and spoke up for “Contractor Julius’s suggestion for laying a better class of metal”. Jack was the one who would be paid to lay the better stone, and the shire would have to find the difference, which was put at £37 and then, a month later, at £75. The council decided to press for it, and the Commission, when it had seen a sample from Jack, agreed.
-
-In October, while the road was being made, the lodge installed him as its Master, four years after he is first found among its officers.
-
-At the council’s meeting in December the overseer said that Jack had claimed for ten yards of gravel on the Thornton road, £3 5s worth, and that nowhere near that amount of work had been done. The council took no action, and the report gives no answer from him.
+In October, while it was being made, the lodge installed Jack as its Master. In November the council was talking about his stone again. The top layer of the road was to have been gravel from the creek. A farmer at Thornton, up the valley, was afraid that the trucks would spread nut grass, a weed, with the gravel, and he spoke up for “Contractor Julius’s suggestion for laying a better class of metal”. The shire would have to find the difference, which was put at £37 and then, a month later, at £75, and Jack was the one who would be paid to lay the better stone. The council decided to press for it, and the Commission, when it had seen a sample from Jack, agreed. In December the overseer told the council that Jack had claimed for ten yards of gravel on the Thornton road, £3 5s worth, and that nowhere near that amount of work had been done. The council took no action, and the report gives no answer from him.
 
 [picture 21rmap]
 Kind: P
-Caption: The roads that Jack made between 1928 and 1935, in red. The other roads are drawn roughly, and his own lengths are placed as nearly as the newspapers allow. How much of the road to Townson he and George Welk made is not known.
-Credit: Drawn for this page in December 2026, from the council reports in the Queensland Times
+Caption: The roads that Jack made between 1928 and 1935, in red. The broken line is the road up the valley to Townson, on which he worked with George Welk.
+Credit: Drawn for this page in December 2026, from the council reports in the Queensland Times. The other roads are drawn roughly, and Jack’s are placed as nearly as the newspapers allow
 Source: https://www.newspapers.com/image/1011687529/
 
-That month the Commission told the council to give Julius and Welk their deposit back, since the money kept back from their payments now came to more. As far as the Commission’s lists show, he had no contract after that one. The lists put nearly £40,000 against his name in eight years, some of it shared with Welk. How much of the money was his when the men and the stone had been paid for is not in any paper. At Laidley the three miles at Crowley Vale were still “Julius’s job” to the council more than a year after he had finished them, and at Harrisville, where he had been kept waiting for his £1,000, the first of his roads was “Julius’s bitumen section” in 1934, five years after he had gone.
+That month the Commission told the council to give Julius and Welk their deposit back, since the money kept back from their payments now came to more. As far as the Commission’s lists show, he had no contract after that one. In eight years they had put nearly £40,000 against his name, some of it shared with Welk, and how much of the money was his when the men and the stone had been paid for is not recorded. The councils went on calling the roads after him. At Laidley the three miles at Crowley Vale were still “Julius’s job” more than a year after he had finished them, and at Harrisville, where he had been kept waiting for his £1,000, the first of his roads was “Julius’s bitumen section” in 1934, five years after he had gone.
 
 [picture 21r35]
 Kind: O
-Caption: Two more pieces of the Government’s road accounts. The upper one is for the year to June 1930. Its last entry shows £20,739 spent that year on the contract work between Frenchton and Gatton, which was Jack’s big job. The lower one is for the year to June 1935, and its first line is Julius and Welk, with £6,890 for the road from Mulgowie to Townson. The yellow marks were made by the search.
-Credit: Queensland Parliamentary Papers, 1930 volume 2 and 1935 volume 2, page 57, reports of the Main Roads Commission. Parts of two pages, seen at Google Books
+Caption: Two more pieces of the Government’s road accounts. The upper one is for the year to June 1930. Its last entry shows £20,739 spent that year on the contract work between Frenchton and Gatton, which was Jack’s big job. The lower one is for the year to June 1935, and its first line is Julius and Welk, with £6,890 for the road from Mulgowie to Townson.
+Credit: Queensland Parliamentary Papers, 1930 volume 2 and 1935 volume 2, page 57, reports of the Main Roads Commission. Parts of two pages, seen at Google Books, whose search made the yellow marks
 Source: https://books.google.com.au/books?id=D3tKAQAAIAAJ&q=%22Julius+and+Welk%22
 
 At the end of 1935 Beth passed the Junior, the examination that most employers asked for, and she went to Brisbane to train as a secretary. In June 1936 Belle’s mother died there. In July Belle gave up her place at the School of Arts because she was not well. The road up the valley was finished, and nothing had followed it.
@@ -784,7 +768,7 @@ Jack, who had just turned 50, got up to return thanks. When he first came to the
 
 Jack was 50 when he left Laidley. For eight years he had lived by naming a price for a length of road and standing to gain or lose by it. Now he went to work for a wage.
 
-He and Belle went first to the house at New Farm, in Brisbane, that had been her mother’s. On the electoral roll of 1937 he is an inspector, and his family remembered him as an inspector for the Main Roads Commission, though they put it some years earlier. By March 1938 he was certainly working for the Commission, and at Laidley again, as the foreman on the road from Forest Hill, for which he had sold broken stone in 1932. By the next year he and Belle had built a house of their own in Hethorn Street, Coorparoo, on the south side of the city. Her sister Emmie lived with them, and so did John, who was working in a bank. They called the house Southery, after the village in Norfolk where both of Jack’s parents had lived and had been married.
+He and Belle went first to the house at New Farm, in Brisbane, that had been her mother’s. He found work with the Main Roads Commission, very probably as an inspector to begin with, and by March 1938 he was at Laidley again, as its foreman on the road from Forest Hill, for which he had sold broken stone in 1932. By the next year he and Belle had built a house of their own in Hethorn Street, Coorparoo, on the south side of the city. Her sister Emmie lived with them, and so did John, who was working in a bank. They called the house Southery, after the village in Norfolk where both of Jack’s parents had lived and had been married.
 
 In the winter of 1941 the foreman of works at Dalby was called up for the air force, and the council wanted somebody to do his work until he came home. On Monday 18 August it agreed that “Mr. Julius, of Mr. Reinhold’s staff” should fill what it called the temporary vacancy. William Reinhold was a consulting engineer in Brisbane who worked for a number of country councils, and he had been the engineer for Dalby’s swimming pool. Jack was 55.
 
@@ -812,7 +796,7 @@ In September he had the pool pumped out and scrubbed, and went over the empty sh
 
 At the end of December the creek rose a second time, in daylight. Jack stopped the plant at once and put twenty-one pounds of bluestone into the pool. “Flood level came within half an inch of entering the pool,” he reported. His own house was some distance down the creek, and there the water did come in. It “looked so menacing at one stage”, the Herald’s account of the flood says, “that Mr. Julius carried the women folk of the house to the safe precincts of the Bowling Club Pavilion”.
 
-His reports are written in the same way for seven years, and are full of figures. For the first season that he ran from beginning to end there were 205 days, 42,111 visits, 788 people on the best day and one on the worst, and 123 million gallons passed through the filters. He says what went wrong as plainly as what went right: “At 2 a.m. on February 2nd the motor cut out.” When something annoys him he sets out what it costs. In 1943 the council had one truck, and “loaders, now, are practically idle, while the one truck is travelling from the pit to the job and back”. That October he wrote that he would “like to draw attention to the ready and cheerful assistance at all times given” by the council’s plumber and its power house, and the committee sent each of them a letter of appreciation. The laboratory’s report on his water that month was called the best that had been issued since the pool was built.
+In April 1943 he closed the first season that he had run from beginning to end, and gave the council the figures: 205 days, 42,111 visits, 788 people on the best day and one on the worst, and 123 million gallons passed through the filters. He told it what went wrong as plainly as what went right. “At 2 a.m. on February 2nd the motor cut out,” he had reported that summer. The council had only one truck, and in July he set out what that was costing: “loaders, now, are practically idle, while the one truck is travelling from the pit to the job and back”. In October he wrote that he would “like to draw attention to the ready and cheerful assistance at all times given” by the council’s plumber and its power house, and the committee sent each of them a letter of appreciation. The laboratory’s report on his water that month was called the best that had been issued since the pool was built.
 
 It was usually Walsh who moved that his reports be adopted, and in December 1943 Walsh told the council that the pool had been open on the last Christmas Day, and that “Mr. Julius had kindly offered his services for next Christmas afternoon and night”. The Mayor said that it was thanks to Mr Julius that the town could have its pool that day.
 
@@ -838,7 +822,7 @@ The chlorine came back at the end of February, and within a few days, he wrote, 
 
 On the evening of Saturday 10 March the squadron and the town’s swimming club held a carnival in the pool. The people who came to watch paid £45 at the gate, which went to the squadron’s welfare fund. There were races for the children of the town, and others in which the townspeople swam against the airmen. One sergeant of the squadron won the open 100 metres and the men’s championship over 50, another came second in the diving, and Dalby won the relay. Then the airmen showed the town how men were rescued at sea, with rubber dinghies and distress rockets, which most of those watching had never seen. One race, over half the length of the pool, was only for airmen who had learnt to swim in the last four days.
 
-The papers that reported the evening do not name the man who had the pool ready for it. Jack entered it in his account of the season as one of two carnivals, “one for Patriotic purposes, and one by the R.A.A.F.” The pool closed in April. There had been 44,454 visits, as many as if everybody in the town had gone ten times, and it had taken £920 and spent £488. “In the last three months of the season,” he told the council, “the R.A.A.F. have greatly assisted in making the swimming season a success and I should here like to pay a tribute to the excellent behaviour of these men at the pool.” Six aldermen complimented him in their turn on the year’s work, and the Mayor said that at this rate the pool would meet the interest and the repayments on the loan that had built it. In July the Comforts Fund, which had run the café at the pool at week-ends to raise money for men in the services, thanked “Mr. and Mrs. J. Julius” for their “help and courtesy throughout the season”.
+Jack entered the evening in his account of the season as one of two carnivals, “one for Patriotic purposes, and one by the R.A.A.F.” The pool closed in April. There had been 44,454 visits, as many as if everybody in the town had gone ten times, and it had taken £920 and spent £488. “In the last three months of the season,” he told the council, “the R.A.A.F. have greatly assisted in making the swimming season a success and I should here like to pay a tribute to the excellent behaviour of these men at the pool.” Six aldermen complimented him in their turn on the year’s work, and the Mayor said that at this rate the pool would meet the interest and the repayments on the loan that had built it. In July the Comforts Fund, which had run the café at the pool at week-ends to raise money for men in the services, thanked “Mr. and Mrs. J. Julius” for their “help and courtesy throughout the season”.
 
 By the end of April the squadron had moved to Darwin. Before daylight on 20 May one of its Liberators crashed as it was taking off from an airfield in the north of Western Australia, and all eleven men in it were killed. Two of them were very probably the two sergeants of the carnival.
 
@@ -846,11 +830,11 @@ In February 1945 Jack had reported twice, as works foreman and as pool manager. 
 
 With the pool now the whole of his work, he did more of it with his own hands, and before the season opened he tarred the lines across the floor himself. When the chlorine failed again for a fortnight that November he dosed by hand, and gave as much time as he could to scrubbing and to cleaning by suction, and reported all the same that “the appearance of the pool went off considerably”. More airmen came that spring. When they had gone he told the council that their going was felt, above all in the hiring of costumes and towels, and that they had “never, at any time, caused us any annoyance”. Twice in that season the swimming club put on record its thanks for the state in which he had the pool ready for it.
 
-At Laidley he had been churchwarden, secretary, marshal and Master of the lodge. At Dalby, in seven years, the paper names him in no office of the kind. He is there in smaller ways: as one of the judges at the State school’s swimming carnival, in charge of the rubber at a salvage drive, at a polling booth at two elections, and in August 1945 at the cemetery, where at the funeral of a townsman “a masonic service was read by Mr. J. Julius”. The committees were Belle’s: the Red Cross, the church guild and the Country Women’s Association. For six or seven months of each year the pool was open every day of the week, and on summer nights as well.
+At Laidley he had been churchwarden, secretary, marshal and Master of the lodge. At Dalby he held no office of the kind that the paper names. He was one of the judges at the State school’s swimming carnival, he had charge of the rubber at a salvage drive, and he was at a polling booth at two elections. In August 1945, at the funeral of a townsman, “a masonic service was read by Mr. J. Julius” at the cemetery. The committees were Belle’s: the Red Cross, the church guild and the Country Women’s Association. For six or seven months of each year the pool was open every day of the week, and on summer nights as well.
 
 For Jack and Belle the war ended in November 1945, when John landed at Sydney and went back to the bank, at Dalby. He had been married in England in July to Daphne Richardson, from Northern Ireland, whom they had never met. She came out the next May in an aircraft carrier full of brides, and until about September 1946, when the bank moved John to another town, the two of them lived near his parents.
 
-In March 1946 Walsh left the council after sixteen years, and thanked its officers by name, Jack among them. The pool closed for the winter on the last day of that month, and the plant was taken apart and cleaned in the week that followed. Some time in the weeks after that Jack was a patient in the Dalby hospital, and in May the hospital’s board received a letter “from Mr. John Julius, Dalby, conveying to the matron and staff, appreciation of care and attention whilst an inmate of the hospital”. The paper does not say what he was treated for. It records no other illness of his in seven years at Dalby, and there is no month of any season in which it says that he was away from the pool.
+In March 1946 Walsh left the council after sixteen years, and thanked its officers by name, Jack among them. The pool closed for the winter on the last day of that month, and the plant was taken apart and cleaned in the week that followed. Some time in the weeks after that Jack was a patient in the Dalby hospital, and in May the hospital’s board received a letter “from Mr. John Julius, Dalby, conveying to the matron and staff, appreciation of care and attention whilst an inmate of the hospital”. The paper does not say what he was treated for. In nearly five years it had not once reported him ill, or away from the pool in any month of a season.
 
 He was at work again by the end of June. The council’s engineers had gone over the pool, which was in its tenth year, and had set down the jobs that could be left to “Mr. J. Julius with occasional assistance from a lad”. In July, the month in which he turned 60, he reported that he had oiled the weatherboards and given the grandstand and the cottage a coat of paint, and that both needed another. It was an exceptionally dry and frosty winter. “I have kept the spray going every day,” he wrote of the lawns and the shrubs, “and they show at least a tinge of green.” The frosts had opened the joints of the pool a little, so that it leaked into the drainage sump, and every two or three days he pumped the sump out and put the water back, “in order to keep the sides covered with water as far as possible”. By August most of his time was going on painting the buildings and their roofs, and he had found that they needed a third coat.
 
@@ -868,9 +852,17 @@ Caption: The man standing at the back is very probably Jack, at 60. This is part
 Credit: The King's Candlesticks, the Julius family history run by Edward Fenn. The names are from the list there, made in 2014. Cropped
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/878.html
 
+[picture 33d]
+Kind: L
+Caption: Alice in her old age, in the hat, with all six of her children and her pet kangaroo. Jack is standing on the left, with Nell, Margaret and Archibald beside him. Constance and Madge are sitting on either side of their mother.
+Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
+Source: https://www.thekingscandlesticks.com/webs/pedigrees/878.html
+
 That winter he had the filters open. Sand had been getting out of them into the pool, and “both Mr. Cardno and myself have been uneasy regarding the possibility of a break down in the filtration system”, he wrote in May. By June he had emptied four of the tanks, doing, as he put it, “such work as could be carried out single handed”, and had cleaned one of them right out. “I am very relieved to find,” he reported, “that there has, so far, been found no break down in the filters themselves.” The beds had only shifted. All the sand and gravel was taken out, washed, graded and packed again, and at the end of the next season he put the good state of the water down in no small degree to that. In wet weather he went through the bathing costumes and the locker keys and mended the broken rings and number tags. When the men’s shed had been painted inside he wrote that he trusted “that a certain section of the public will refrain from writing on and disfiguring the walls”.
 
-The next summer was cool and windy too, and the numbers did not come back to what they had been in the war. He went on saying that the town did not use its pool as it should. In February 1948 he laid before the council the figures of ten other pools, in three States and at Canberra, which showed that Dalby’s paid its way where the pools of a number of bigger towns did not. In March he answered in his report the tales that were going about concerning the water, which he said must do harm to “the pool, the property of the ratepayers of Dalby”. He gave the cost of running it over the last six years, with the interest and the repayments on its loan, as £6 10s a day.
+In November the creek came up again. Jack took the wire off the fence round the cottage, lifted one of the motors, and moved the chemicals and the stores out of reach of the water, and this time it did not rise high enough to do any damage.
+
+The summer was cool and windy too, and the numbers did not come back to what they had been in the war. He went on saying that the town did not use its pool as it should. Early in the morning, he told the council, it was rare to see anybody in the water “apart from the six or seven ticket holders who come regularly every morning”. In February 1948 he laid before the council the figures of ten other pools, in three States and at Canberra, which showed that Dalby’s paid its way where the pools of a number of bigger towns did not. In March he answered in his report the tales that were going about concerning the water, which he said must do harm to “the pool, the property of the ratepayers of Dalby”. He gave the cost of running it over the last six years, with the interest and the repayments on its loan, as £6 10s a day.
 
 In July 1948 he wrote to the council about that cost. “Today, there is an increase in everything,” he said. “Wages have gone up, and hours of work are less. Materials cost more and their quality, and wearing ability, are not what they were.” He thought that costs had almost doubled since the charges were fixed. “I have given this matter much thought,” he went on, “and feel that unless some increase is made, to offset present day costs, we have no chance, even in a good season, of showing any margin apart altogether from interest and redemption. The question then arises, are we to run the pool for the benefit of the public, at the cost to the ratepayers, or, by increasing charges to the public endeavour to, at least, break even with receipts and working expenses.”
 
@@ -888,7 +880,7 @@ A cyclone early in 1949 spoilt a great many crops and sent prices up, the grower
 
 [picture 21cabb]
 Kind: P
-Caption: Selling cabbages at the Roma Street markets in Brisbane, about 1937. Jack was growing vegetables for the market about eleven years later. The people are not named.
+Caption: Selling cabbages at the Roma Street markets in Brisbane, about 1937. Jack was growing vegetables for the market about eleven years later.
 Credit: State Library of Queensland, negative 126887. Public domain, from Wikimedia Commons
 Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_126887_Selling_cabbages_at_the_Brisbane_Roma_Street_Markets,_ca._1937.jpg
 
@@ -912,7 +904,7 @@ The Army put the letter in its file on Jack. Madge’s letter is there, asking f
 
 No diary of Jack’s is known, and no letter of his to his family has been found. Almost everything that he is heard to say in this life was written to somebody who had a right to an answer: the Army, a shire council, the aldermen of Dalby. His mother’s letters to his brother give the sentence of 1909 and the day at Bororen.
 
-For the war the chief records are his own file as a soldier, which is in the National Archives of Australia and can be read online, and the diaries that his units kept from day to day, which are at the Australian War Memorial: the ammunition column’s, and above all the diary of the trench mortar batteries for 1916, which was read straight through. What his illnesses of 1916 and 1917 were taken to be at the time is from the Army doctors’ own books, F. W. Mott’s *War Neuroses and Shell Shock* of 1919 and the medical volumes of the official history of the Australians in the war.
+For the war the chief records are his own file as a soldier, which is in the National Archives of Australia and can be read online, and the diaries that his units kept from day to day, which are at the Australian War Memorial: the ammunition column’s, and above all the diary of the trench mortar batteries for 1916, which was read straight through. What his illnesses of 1916 and 1917 were taken to be at the time is from the Army doctors’ own books, F. W. Mott’s War Neuroses and Shell Shock of 1919 and the medical volumes of the official history of the Australians in the war.
 
 For the rest of his life the source is the newspapers, read on Trove, the National Library’s collection: the papers of Toowoomba, Maryborough, Ipswich and Laidley, the union’s paper for the men on his roads, and the Dalby Herald, which printed his reports to the council month by month for seven years. The contracts are from the printed reports of the Main Roads Commission, and the selection of 1905 from the Government Gazette. The family’s own history, kept by Edward Fenn at The King’s Candlesticks, gave the portraits and a good deal about his brothers and sisters.
 

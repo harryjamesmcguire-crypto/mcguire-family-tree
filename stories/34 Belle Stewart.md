@@ -46,9 +46,9 @@ Her engagement to Lieutenant Jack Julius was in the papers on 20 October 1917. H
 
 There was some fun before the wedding. Mrs Cramond gave a tea for her in the Coo-ee Café in Brisbane, decorated in red and blue, the colours of the artillery. Some of the guests had been in the concert with her three years before. Belle’s girl friends did up St Paul’s Presbyterian Church in the same colours when she was married there on 7 August 1918. Her father had been dead for nearly eighteen years, and it was David Cramond who walked in with her. The Week described it all. She wore ivory crepe de chine and georgette, worked by hand in pale blue and pink beads, and a hat of ivory tulle and gold lace with a rosette of old rose ribbon. She carried snowdrops veiled in pale pink tulle. The bouquet and her diamond brooch were presents from Jack. Emmie was the bridesmaid, in champagne net and a black straw hat, and the breakfast was at her mother’s house, for relations only. Belle left on the wedding journey in a navy coat and skirt.
 
-[picture 34b]
+[picture 34a]
 Kind: L
-Caption: Jack and Belle. The family website says only that this was a later occasion than their wedding. She is in white, in a hat, and is carrying flowers, which is close to how The Week described her at the wedding in 1918, so it may have been taken that day.
+Caption: Jack and Belle as bride and groom, on the steps of a house decorated with palm leaves, in August 1918.
 Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/895.html
 
@@ -58,9 +58,9 @@ Caption: St Paul’s Presbyterian Church, Spring Hill, about 1912. Belle and Jac
 Credit: State Library of Queensland, negative 130939, public domain, from Wikimedia Commons
 Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_130939_St._Paul%27s_Presbyterian_Church_in_Spring_Hill,_Brisbane,_ca._1912.jpg
 
-[picture 34a]
+[picture 34b]
 Kind: L
-Caption: The family website gives this as Jack and Belle’s wedding in 1918, but it may be a different couple. The report of the wedding in The Week says that Belle wore a hat, and this bride has a veil and a train.
+Caption: Jack and Belle on a later day. She is in white, in a hat, and is carrying flowers.
 Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/895.html
 
