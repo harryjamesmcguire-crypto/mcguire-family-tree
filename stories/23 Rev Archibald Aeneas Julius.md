@@ -1,6 +1,8 @@
 # 23 Rev. Archibald Aeneas Julius
 
+Full life: yes
 Portrait: 23a
+Summary: An oarsman who became rector of a village in the Norfolk fens for forty years. He built two churches, wrote down in the burial book what his people died of, and for one year stopped writing in it. Nobody knows why.
 
 ## Rowing in black, June 1837
 
