@@ -28,4 +28,4 @@ Source: https://en.wikipedia.org/wiki/Mervyn_Archdall_%28senior%29
 
 He was one of the Volunteers, the armed citizens who pressed London for a freer Irish Parliament, and he signed their resolutions at Dungannon in 1782. The freedom he wanted was for Protestants. He was against giving Catholics equal rights. When the government set about buying votes in 1800 to unite Ireland with Great Britain, he was offered a peerage, and turned it down. He sat at Westminster for a year or so after the Union and then gave the seat to his eldest son, who had lost an arm fighting in Egypt. A member of the family sat for Fermanagh without a break for 154 years.
 
-He had buried three of his daughters by then. He died at Castle Archdale on 18 June 1813, aged 88, and was buried at Ardess. His daughter Angel had married Major Richardson, down the lake at Rossfad.
+He had buried three of his daughters by then. He died at Castle Archdale on 18 June 1813, aged 88, and was buried at Ardess. His daughter Angel had married Major Richardson, up the lake at Rossfad.

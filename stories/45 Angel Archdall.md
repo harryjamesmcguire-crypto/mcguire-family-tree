@@ -2,9 +2,9 @@
 
 Portrait: 45ar
 
-Angel stopped one day in 1817 to help an old woman lift a bundle to her shoulder. The old woman had a fever, and Angel caught it and died. That is how the family told it, and it was a year when it could easily be true. The harvest of 1816 had failed, there were beggars on all the roads, and typhus went with them. It killed about 65,000 people in Ireland in three years, and the worst of it was that summer.
+Angel stopped one day in 1817 to help an old woman lift a bundle to her shoulder. She caught a fever from it, and died. That is how the family told it, and it was a year when it could easily be true. The harvest of 1816 had failed, there were beggars on all the roads, and typhus went with them. It killed about 65,000 people in Ireland in three years, and the worst of it was that summer.
 
-She was the second daughter of Colonel Mervyn Archdall, a member of Parliament, and she grew up at Castle Archdale, the big new house that he built above Lower Lough Erne when she was a small girl. She was named after his mother, Angel Archdale, whose land it had been. She was 42 when she married Major John Richardson of Rossfad, a few miles down the lake, on 5 September 1807, and 43 when her only child, Henry Mervyn, was born.
+She was the second daughter of Colonel Mervyn Archdall, a member of Parliament, and she grew up at Castle Archdale, the big new house that he built above Lower Lough Erne when she was a small girl. She was named after his mother, Angel Archdale, whose land it had been. She was ten days short of 42 when she married Major John Richardson of Rossfad, a few miles up the lake, on 5 September 1807, and 43 when her only child, Henry Mervyn, was born.
 
 [picture 45ar]
 Kind: H
