@@ -8,7 +8,9 @@ Acting was in the family. Her mother, Elizabeth Montgomery, had been a much admi
 
 She had two sons, Robert and Luke, who was named after her father. In June 1798 her father was killed at the head of the Dublin militia at the battle of New Ross. She was about 23. Her brother Charles got the estates and was made Earl of Blessington. They were mortgaged heavily, and after he died much of the family’s Dublin was sold to pay the debts. His second wife was the famous Lady Blessington, the writer.
 
-Louisa had chosen a quieter life. In 1813 her husband became Bishop of Ossory, and she lived in the palace at Kilkenny, beside the cathedral, for 28 years. He called her “my dearly beloved wife Louisa” in his will. Before the end he lost his reason, and he died on the last day of 1841. He had chosen to lie with her family and not his own, in her father’s vault at St Thomas’s Church in Dublin. She and her sons put up a marble tablet to him in his cathedral. She died in 1848.
+Louisa had chosen a quieter life. In 1813 her husband became Bishop of Ossory, and she lived in the palace at Kilkenny, beside the cathedral, for 28 years. He called her “my dearly beloved wife Louisa” in his will. Before the end he lost his reason, and he died on the last day of 1841. He had chosen to lie with her family and not his own, in her father’s vault at St Thomas’s Church in Dublin. She and her sons put up a marble tablet to him in his cathedral.
+
+Louisa spent her last years in Merrion Square in Dublin, and she died there in the first week of November 1848, when she was 73. A newspaper gave the day as the 1st, and her family gave it as the 4th. She was buried beside the Bishop in the Gardiners’ vault. Her son Robert put up a stained glass window to her in the church at Rathmolyon in County Meath, near his own house. It shows the Resurrection, with the arms of Fowler and Gardiner.
 
 [picture 881pal]
 Kind: H
