@@ -20,7 +20,7 @@ Kilkenny told another story about him, and it was written down by a local histor
 
 In 1835, when the Church in Ireland was cut back, two more dioceses, Ferns and Leighlin, were added to his. His elder son, Robert, was the landlord at Rathmolyon in Meath, and the younger, Luke, he made a canon of his own cathedral.
 
-At the end his mind failed. A commission sat in Dublin on 10 December 1841 to inquire into it, and was told that he still walked and rode out, but had become like a child and could not manage his affairs. Three weeks later, on 31 December, he died in the palace. He was 73. He had asked in his will to be buried with his wife’s people, and he was taken to Dublin, to Lord Mountjoy’s family vault in St Thomas’s Church. In his cathedral there is a black and white marble tablet, put up by his widow and his sons as a “tribute of affection and respect”.
+At the end his mind failed. A commission sat in Dublin on 14 December 1841 to inquire into it, and was told that he still walked and rode out, but had become like a child and could not manage his affairs. Seventeen days later, on 31 December, he died in the palace. He was 73. He had asked in his will to be buried with his wife’s people, and he was taken to Dublin, to Lord Mountjoy’s family vault in St Thomas’s Church. In his cathedral there is a black and white marble tablet, put up by his widow and his sons as a “tribute of affection and respect”.
 
 [picture 881pal]
 Kind: H
