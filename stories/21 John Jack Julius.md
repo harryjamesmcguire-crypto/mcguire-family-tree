@@ -24,7 +24,10 @@ Jack had papers about the water that he would show to anybody who asked. The Arm
 
 ## The youngest, 1886 to 1905
 
-Somebody once took Jack to a photographer in a sailor suit with white braid on it and a large bow at the neck. His fair hair had been left long and came down in curls to his collar. He had been given a thin stick to hold, and has it tightly in both hands, and on the floor beside him are a straw hat and a small dog that looks like a toy. He is not smiling. He looks about three or four, and he was three when his father left. From then on he grew up as the only boy in a house of women who went out to work. Of the six children he was the one who went on the land.
+Somebody once took Jack to a photographer in a sailor suit with white braid on it and a large bow at the neck. His fair hair had been left long and came down in curls to his collar. He had been given a thin stick to hold, and has it tightly in both hands, and on the floor beside him are a straw hat and a small dog that looks like a toy. He is not smiling. He looks about three or four, and he was two or three when his father left. From then on he grew up as the only boy in a house of women who went out to work. Of the six children he was the one who went on the land.
+
+[note]
+The photograph: *King’s Candlesticks*, [page 894](https://www.thekingscandlesticks.com/webs/pedigrees/894.html). The day on which Arthur left is not known. It was before about September 1889, by what is told on his own page, and Jack turned three that July.
 
 [picture 21b]
 Kind: L
@@ -37,7 +40,7 @@ He was christened John and always called Jack. He was born on 27 July 1886 at Al
 [note]
 *The King’s Candlesticks*, the Julius family’s history website, pages [877](https://www.thekingscandlesticks.com/webs/pedigrees/877.html) and [894](https://www.thekingscandlesticks.com/webs/pedigrees/894.html). The years at Allora, Roma and Brisbane, and Arthur’s going, are told with their sources on the page of Alice Garvie Brown.
 
-Margaret was about fourteen when he went, and even Constance was seven. They were old enough to remember him, and Jack was not. In time people outside the family were told that Arthur was dead. Some of the family knew better, for Madge is said to have kept in touch with him. No letter or paper has been found in which Jack speaks of his father.
+Margaret was about fourteen when he went, and even Constance was six or seven. They were old enough to remember him, and Jack was not. In time people outside the family were told that Arthur was dead. Some of the family knew better, for Madge is said to have kept in touch with him. No letter or paper has been found in which Jack speaks of his father.
 
 [note]
 Alice was put down as a widow in the [*Queensland Times*, 17 June 1912, p. 4](https://trove.nla.gov.au/newspaper/article/113078434), and the [*Australian Women’s Weekly*, 24 June 1950](https://trove.nla.gov.au/newspaper/article/55188014), said that she had been left one. That Madge alone kept in touch with him: *King’s Candlesticks*, [page 880](https://www.thekingscandlesticks.com/webs/pedigrees/880.html), which gives no source.
@@ -684,10 +687,10 @@ Caption: The station house at Westwood, near Boompa, about 1910. It belonged to 
 Credit: State Library of Queensland, negative 150083, public domain, from Wikimedia Commons. Trimmed
 Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_150083_Westwood_station,_near_Boompa_in_about_1910.jpg
 
-They had been married for three months when Jack’s father died in Sydney, on 12 November 1918, the day after the war ended. Arthur Julius was sixty-six, and he had been living there for nearly thirty years under another name. Madge is said to have kept in touch with him, so the news may have come to the family through her, but whether it ever reached Jack at Dovedale is not known. Beth, his daughter, was to hear that her grandfather had suffered badly from asthma and had gone off with his nurse, and who told her that is not recorded. Jack had been three when his father left. No paper that we have shows that they ever met again, or that either of them tried to.
+They had been married for three months when Jack’s father died in Sydney, on 12 November 1918, the day after the war ended. Arthur Julius was sixty-six, and he had been living there for nearly thirty years under another name. Madge is said to have kept in touch with him, so the news may have come to the family through her, but whether it ever reached Jack at Dovedale is not known. Beth, his daughter, was to hear that her grandfather had suffered badly from asthma and had gone off with his nurse. Who told her that is not recorded, and nothing shows that the woman was ever a nurse. Jack had been two or three when his father left. No paper that we have shows that they ever met again, or that either of them tried to.
 
 [note]
-*King’s Candlesticks*, [page 877](https://www.thekingscandlesticks.com/webs/pedigrees/877.html), for his death, for Madge, and for what Beth said when she was old. Nothing shows that the woman was ever a nurse. Arthur’s life is told with its sources on his own page.
+*King’s Candlesticks*, [page 877](https://www.thekingscandlesticks.com/webs/pedigrees/877.html), for his death, for Madge, and for what Beth said when she was old. Arthur’s life is told with its sources on his own page.
 
 The firm bought young bullocks in the dry country inland, where cattle could be bred cheaply but were hard to fatten, and kept them on the grass at Dovedale until they were fit for the butcher. Then they were walked down to the railway and sent to the meatworks at Brisbane, and a great deal of the beef went to England. In June 1919 one of the Elworthys sold three hundred off the place at £14 15s each, which was £4,425. A stockman would have needed twenty-five years to earn it.
 
@@ -901,10 +904,10 @@ In April 1932 the Commission accepted a price of his for stone and loam for a ro
 [note]
 *Toowoomba Chronicle*, [12 April 1932](https://trove.nla.gov.au/newspaper/article/254257337), where the sum cannot be read. The stone, for the road between Lowood and Forest Hill, is in the Commission’s table for the year to June 1932, and was very probably for the same contract. The lane: *Queensland Times*, [5 July](https://trove.nla.gov.au/newspaper/article/113975966) and [2 August 1932](https://trove.nla.gov.au/newspaper/article/113979660). That the loam ploughed there was for this contract is likely, and no report says so.
 
-At the end of May the council had three short pieces of road to let. Jack put in for all three, with a man named Bourke, against two other pairs, and each time they offered to do it in the shortest time. They were given two. One was about 800 feet of the Toowoomba road. The other was less than a quarter of a mile of the road from Laidley to Plainland, and for that one they were to have £134 and seven weeks. Three years before, Jack had taken three miles of the Toowoomba road by himself, at £19,334.
+At the end of May the council had three short pieces of road to let. Jack put in for all three, with a man named Bourke, against two other pairs, and each time they offered to do it in the shortest time. They were given two. One was a piece of the Toowoomba road, less than 1,000 feet long. The other was 1,200 feet of the road from Laidley to Plainland, and for that one they were to have £134 and seven weeks. Three years before, Jack had taken three miles of the Toowoomba road by himself, at £19,334.
 
 [note]
-The three prices: [*Queensland Times*, 31 May 1932](https://trove.nla.gov.au/newspaper/article/113976880). The two that were approved: 5 July 1932, as before. What they asked for the 800 feet cannot be read.
+The three prices: [*Queensland Times*, 31 May 1932](https://trove.nla.gov.au/newspaper/article/113976880). The two that were approved: 5 July 1932, as before. What they asked for the piece of the Toowoomba road cannot be read, and our notes of its length differ, with 800 feet in one and 900 in another.
 
 In November he very probably took a wage. The Commission was making a road with its own men between Brassall and Haigslea, near Ipswich, fifteen miles or more from Laidley, and it gave notice that J. Julius had been appointed foreman of the job. The man who had been in charge for the time being was to be leading ganger under him. How long he kept the post is not recorded.
 
@@ -984,7 +987,7 @@ At the end of 1935 Beth passed the Junior, the examination that most employers a
 [note]
 Beth: her [eulogy](https://www.thekingscandlesticks.com/webs/pedigrees/896.html), 2010. Alice’s visit: [*Queensland Times*, 31 March 1936, p. 9](https://www.newspapers.com/image/1011720905/).
 
-Belle’s own mother was failing. Emily Stewart had been a widow since Belle was 15. Beth had been born in the same street as Loreena, her house at New Farm. Belle had taken the children there nearly every year from Dovedale, and when Jack left the station it was to New Farm that they had come. Emily had been to stay with them in the bush, and at Laidley too. She died on 29 June 1936, when she was about 84, and was cremated the next morning. In July Belle gave up her place at the School of Arts because she was ill herself. The committee had it put on its records that they were losing her with “much regret”, and what “fine service” she had given.
+Belle’s own mother was failing. Emily Stewart had been a widow since Belle was 15. She lived at Loreena, in New Farm, where the wedding breakfast had been. Belle had taken the children there nearly every year from Dovedale, and when Jack left the station it was to New Farm that they had come. Emily had been to stay with them in the bush, and at Laidley too. She died on 29 June 1936, when she was about 84, and was cremated the next morning. In July Belle gave up her place at the School of Arts because she was ill herself. The committee had it put on its records that they were losing her with “much regret”, and what “fine service” she had given.
 
 [note]
 Emily Stewart’s death and her years at Loreena are told with their sources on the page of Emily Elizabeth Robertson. Belle: [*Queensland Times*, 27 July 1936, p. 2](https://www.newspapers.com/image/1011730703/), which does not say what her illness was.
@@ -1075,10 +1078,10 @@ In the summer of 1944 Jack had the streets and the pool, and hardly anybody to h
 [note]
 *Dalby Herald*, [21 November](https://trove.nla.gov.au/newspaper/article/216392700) and [19 December 1944](https://trove.nla.gov.au/newspaper/article/216393732).
 
-Beth was married on Saturday 16 December 1944 at St Andrew’s, in South Brisbane, to Gordon Dicks. She was 25. She had grown up at Dovedale, learning by post, and at Laidley, and since then she had worked in an insurance office in the city. There was a modest reception at the Red Cross café. Her aunt Madge, who had been Mrs Frank Ford since 1928, gave a party for her in the week before. The two of them had meant to go to Sydney afterwards, but petrol was rationed, and they went to Caloundra, on the coast, by train. No report of the wedding itself has been found, so we cannot say who gave her away, or whether her father had been able to leave Dalby.
+Beth was married on Saturday 16 December 1944 at St Andrew’s, in South Brisbane, to Gordon Dicks. She was 25. She had grown up at Dovedale, learning by post, and at Laidley, and since then she had worked in an insurance office in the city. There was a modest reception at a Red Cross café, very probably the one in the city where her aunt Madge, who had been Mrs Frank Ford since 1928, had given a party for her that week. Beth and Gordon had meant to go to Sydney afterwards, but petrol was rationed, and they went to Caloundra, on the coast, by train. No report of the wedding itself has been found, so we cannot say who gave her away, or whether her father had been able to leave Dalby.
 
 [note]
-The wedding: *King’s Candlesticks*, [page 896](https://www.thekingscandlesticks.com/webs/pedigrees/896.html). Madge’s party: [*Sunday Mail*, Brisbane, 17 December 1944](https://trove.nla.gov.au/newspaper/article/97940076). The journey to Caloundra is told on the page of Belle Stewart.
+The wedding, and the reception: *King’s Candlesticks*, [page 896](https://www.thekingscandlesticks.com/webs/pedigrees/896.html), which does not say where the café was. Madge’s party: [*Sunday Mail*, Brisbane, 17 December 1944](https://trove.nla.gov.au/newspaper/article/97940076). The journey to Caloundra is told on the page of Belle Stewart.
 
 By the middle of January there had been no chlorine at the pool for three weeks, and Jack was dosing the water by hand with a substitute called chlorosene, with bluestone, and with more alum, the salt that makes the dirt in the water clot so that the sand can catch it. “The result has, under the circumstances, been very pleasing,” he reported, “as, although the water has lost some of its usual sparkle, it is in excellent condition.” There had been 9,465 visits in December, and there were nearly as many in January.
 
@@ -1103,7 +1106,7 @@ The chlorine came back at the end of February, and within a few days, he wrote, 
 [note]
 *Dalby Herald*, [20 March](https://trove.nla.gov.au/newspaper/article/217562893), [17 April](https://trove.nla.gov.au/newspaper/article/217564558) and [20 April 1945](https://trove.nla.gov.au/newspaper/article/217567549).
 
-By the spring another man was foreman of works, and the Herald called Jack the swimming pool manager and nothing else. For six or seven months of each year the pool was open every day of the week, and on summer nights as well. At Laidley he had been churchwarden, secretary, marshal and Master of the lodge. At Dalby the paper names him in no office of the kind, though in August 1945, at the funeral of a townsman, “a masonic service was read by Mr. J. Julius” at the cemetery. The committees were Belle’s. She helped to run the Red Cross café, which raised over £6,000 in the town for sick and wounded men, and she was in the church guild and the Country Women’s Association.
+By the spring another man was foreman of works, and the Herald called Jack the swimming pool manager and nothing else. For six or seven months of each year the pool was open every day of the week, and on summer nights as well. At Laidley he had been churchwarden, secretary, marshal and Master of the lodge. At Dalby the paper names him in no office of the kind, though in August 1945, at the funeral of a townsman, “a masonic service was read by Mr. J. Julius” at the cemetery. The committees were Belle’s. She helped to run the town’s own Red Cross café, which raised over £6,000 for sick and wounded men, and she was in the church guild and the Country Women’s Association.
 
 [note]
 *Dalby Herald*, [18 September](https://trove.nla.gov.au/newspaper/article/217566770) and [3 August 1945](https://trove.nla.gov.au/newspaper/article/217565495). Belle’s work at Dalby is told on her own page.
@@ -1213,10 +1216,15 @@ Jack was 67. The next January he was having something added to the house at Kall
 [note]
 The addition: a newspaper of [30 January 1954](https://trove.nla.gov.au/newspaper/article/163727077). Kallangur: the electoral rolls of 1954 and 1958, on Ancestry.
 
-Arch, his only brother, died in that same year, 1954. He was the one who had gone north with a swag to earn a farm, and when he had got it he had gone on working in the mines until about 1940. Most of what we have from his mother, Madge and their uncle about Jack was written to him. Emmie, who had come up to Dovedale most summers and had lived with Jack and Belle at Coorparoo, died in July 1960.
+Arch, his only brother, died in that same year, 1954. He was the one who had gone north with a swag to earn a farm, and when he had got it he had gone on working in the mines until about 1940. Most of what we have from his mother, Madge and their uncle about Jack was written to him.
 
 [note]
-Arch: the family’s prayer book, *King’s Candlesticks*, [page 23843](https://www.thekingscandlesticks.com/webs/pedigrees/23843.html), and the memoir by his son, [page 884](https://www.thekingscandlesticks.com/webs/pedigrees/884.html). Emmie’s death, on 16 July 1960, is on the page of her mother, Emily Elizabeth Robertson.
+The family’s prayer book, *King’s Candlesticks*, [page 23843](https://www.thekingscandlesticks.com/webs/pedigrees/23843.html), and the memoir by Arch’s son, [page 884](https://www.thekingscandlesticks.com/webs/pedigrees/884.html).
+
+Belle’s sister Emmie died in July 1960. She had come up to Dovedale most summers, and had lived with Jack and Belle at Coorparoo.
+
+[note]
+Her death, on 16 July 1960, is on the page of her mother, Emily Elizabeth Robertson. Dovedale and Coorparoo are in the chapters before this.
 
 By 1963 Jack was very probably living at 43 Orchard Street, Toowong, in Brisbane.
 
@@ -1230,7 +1238,7 @@ The date, and the plaque in Bed 3, Area 14: [Find a Grave](https://www.findagrav
 
 Again and again people had put into his hands things that he had never handled before, a battery of mortars, a cattle station, a main road and a town’s water. Where his handling of them can be followed he was exact, and he said plainly what was wrong and what it would cost to put right. He was not always reliable. The overseer held up his first road until its hollows were filled, and his big one took more than ten months where he had promised six. A farmer whose land was flooded complained of the drains of a road that was very probably Jack’s, the council at Laidley made him mend a lane, though he argued the point, and its overseer said that he had charged for gravel that was not there. The report gives no answer from him to that.
 
-Yet people seem to have liked him. The Mr Mackay with whom he studied had liked him very much, by his mother’s account. In Egypt in 1915 Jack Allan called him “my best pal”, and the farmers at Kingsthorpe gave him a purse of sovereigns when he left them for the war. And they trusted him. The rector at Laidley kept him as warden year after year, the returned men made him their secretary two years running, and the council at Dalby let him go “with very much regret”. He thanked people, the airmen for how they behaved at his pool, and the matron and staff of a hospital. What he was like at home nobody has told us. The family has written down a good deal about his children, and we have found not a word in it on that. About himself he left almost nothing that has been found: a sentence that his mother passed on in 1909, a laugh on a railway platform, and the words “a long desire”.
+Yet people seem to have liked him. The Mr Mackay with whom he studied had liked him very much, by his mother’s account. In Egypt in 1915 Jack Allan called him “my best pal”, and the farmers at Kingsthorpe gave him a purse of sovereigns when he left them for the war. People trusted him too. The rector at Laidley kept him as warden year after year, the returned men made him their secretary two years running, and the council at Dalby let him go “with very much regret”. He thanked people, the airmen for how they behaved at his pool, and the matron and staff of a hospital. What he was like at home nobody has told us. The family has written down a good deal about his children, and we have found not a word in it on that. About himself he left almost nothing that has been found: a sentence that his mother passed on in 1909, a laugh on a railway platform, and the words “a long desire”.
 
 [note]
 This paragraph and the one before it are the writer’s judgement, made from what the earlier chapters tell, and their notes give the sources.
