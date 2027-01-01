@@ -178,6 +178,20 @@ if ONE:
     open('McGuire family tree.html','w',encoding='utf8').write(out); shutil.copy2('McGuire family tree.html',SITE+'/McGuire-family-tree.html')
 json.dump(dict(built=built,people=len(people),pictures=npic,stories=nst,notes=nnote,words=words),open('last-build.json','w'))
 for w in warn: print('note:',w)
+# ---- new or changed paragraphs with no note to say where they come from. Said and not stopped: a few need none
+def unsourced():
+    import subprocess
+    git=lambda *a:subprocess.run(['git','-c','core.quotepath=off',*a],capture_output=True,text=True,encoding='utf8').stdout
+    for f in sorted({l for l in (git('diff','--name-only','HEAD','--','stories')+git('ls-files','-o','--exclude-standard','stories')).split('\n') if l.endswith('.md') and os.path.exists(l)}):
+        cut=lambda t:[b.strip() for b in re.split(r'\n\s*\n',t.replace('\r','')) if b.strip()]
+        old=set(cut(git('show','HEAD:'+f))); new=cut(rd(f))
+        new.append('')
+        no=[b for b,after in zip(new,new[1:]) if b not in old and not re.match(r'[\[#]|(Full life|Portrait|Summary):',b) and not after.startswith('[note]')]
+        if no:
+            print(f'SOURCES: {f}: {len(no)} new or changed paragraph{"s have" if len(no)>1 else " has"} no note. Give each its source (HOW TO UPDATE.md, “Notes and sources”), or tell Harry why it has none:')
+            for b in no[:12]: print('   -',b[:80])
+try: unsourced()
+except Exception as e: print('note: could not look for paragraphs without a note:',e)
 fl=[ROW[r][1] for r,s in S.items() if s['f']]
 print(f'OK. {len(people):,} people, {nst:,} stories, {npic:,} pictures, {nnote:,} notes, {words:,} words. Full lives: {", ".join(fl)}.')
 print(f'site: {sum(os.path.getsize(os.path.join(a,f)) for a,_,c in os.walk(SITE) for f in c)/1e6:.1f} MB; to open the tree: {os.path.getsize(SITE+"/d/tree.js")/1e3:.0f} KB'+(f'; single file: {os.path.getsize("McGuire family tree.html")/1e6:.1f} MB' if ONE else ''))

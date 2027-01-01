@@ -48,7 +48,17 @@ The old Claude artifact "McGuire family tree master" is retired. Nothing saved t
 - `Portrait` is the picture used on their card. Leave it out and the first suitable picture is used.
 - Kind is L made in their lifetime, T tomb or monument, S seal or coin, M not from life, H their house, P a place, O an object or document, N from a newspaper.
 
-### Notes and sources in a full life
+### Notes and sources
+
+**Everything that is added to the website says where it comes from.** Harry, 1 January 2027: “I just want that to be a feature for everything added to the website.”
+
+- **Any new or changed paragraph, on any person's page, long or short, gets its note in the same push.** When a paragraph is corrected, its note is corrected too, and the list at the end if there is one.
+- **A life written whole, full or short,** also ends with its list of sources. A page that only has a few notes does not need the list.
+- A picture carries its own source, in its Credit and Source lines.
+- `build.py` names every new or changed paragraph that has no note, under SOURCES. It does not stop, because a few need none: general history, a link between two scenes, or a paragraph that the note before it covers (say so in that note).
+- Pages written before 1 January 2027 are not gone back over, except the full lives.
+
+How a note is written:
 
     A paragraph of the story.
 
