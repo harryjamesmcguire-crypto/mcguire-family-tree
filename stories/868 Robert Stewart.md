@@ -2,7 +2,35 @@
 
 Portrait: 868c
 
-When the mail steamer Catterthun went down off Seal Rocks in August 1895, a Brisbane newspaper turned to Robert. He had been her chief engineer once. He had also known her captain, Shannon, for twenty years. They had come out to Australia together in 1875 in the steamer Bowen, Shannon as third officer and Robert as second engineer, and in four years in her they had risen to be chief officer and chief engineer. Now Shannon was drowned.
+At sixteen Robert Stewart shared one room with five other people. It was at 25 Queen Street in Renfrew, on the Clyde, and it was the spring of 1861. His mother Grace had been married for three months, to a boilermaker named Adam Knox, who was only twelve years older than Robert and had brought two small children with him. An uncle paid for his board in the same room. Robert had a job as an assistant storekeeper.
+
+[note]
+Census of Scotland, 1861, Renfrew, 25 Queen Street, and the marriage of Grace Shearer and [Adam Knox, 31 December 1860](https://www.familysearch.org/ark:/61903/1:1:6TLV-C66D).
+
+His mother had not been married to his father, William Swan Stewart, and all that Robert had of him, as far as we know, was the name. He grew up among her people. Ten years earlier, when he was six, they had been in Manse Street with her brother Archibald, a gardener, ten of them together, and Robert went to school while Grace went out to work in a dye works.
+
+[note]
+Census of Scotland, 1851, Renfrew, 45 Manse Street. Robert gave his father’s name in full when he married in 1874. That William gave nothing but the name is only that nothing else has been found.
+
+His stepfather made boilers and Renfrew built ships, and by August 1874, when he was about thirty, Robert was a marine engineer. Where he trained is not known. That month he married Mary Ann Finlayson, a servant, who was in her late twenties. The next year a steamer called the Bowen was going out to Australia to carry the mails, and Robert went in her as second engineer. On 15 January 1876, while he was on the other side of the world, Mary Ann died. They had been married for seventeen months. By the time her stone was cut he was the Bowen’s chief engineer, and that is on it, under “the beloved wife of Robert Stewart”.
+
+[note]
+The marriage, 20 August 1874, and the death: registers of Renfrew. The Bowen: [*The Telegraph*, Brisbane, 9 August 1895](https://trove.nla.gov.au/newspaper/article/172672977). The stone is in Renfrew churchyard.
+
+The Bowen belonged to a line that ran every four weeks between Melbourne and Hong Kong, by way of Sydney, Brisbane, the Torres Strait, Batavia and Singapore. She carried the mails to a timetable, and it was Robert’s business to keep her to it, working below the waterline in the heat of the tropics. In January 1877 she came down from Hong Kong so fast that the newspaper at Cooktown called it almost unprecedented, and gave the credit to her captain and “his Chief-Engineer, Mr. Stewart”. A young officer named Shannon, who had come out with him in 1875 as her third officer, had gone up in the same years to be her chief officer.
+
+[note]
+[*Cooktown Herald*, January 1877](https://trove.nla.gov.au/newspaper/article/288046282). Shannon: *The Telegraph*, 9 August 1895.
+
+On 19 September 1878, at Balmain in Sydney, he married another engineer’s daughter. Emily Robertson was 26. Her father John had run the engines of a steamer at Hobart when she was a child, and now had charge of a dredge on the Clarence River. She had been brought up with ships, and knew what they could cost: when she was ten a brother of hers had very probably been drowned in the Derwent. Robert was 34, and had moved to another of the company’s mail steamers, the Brisbane, so for the first years of the marriage she saw him when his ship was in. Their elder daughter was very probably born in that time. They called her Emily Grace, the second name very probably for his mother.
+
+[note]
+[Marriage notice, 1878](https://trove.nla.gov.au/newspaper/article/13417816). The entry is no. 1475 of 1878, Balmain. What is said of her family is told, with its sources, on the pages of Emily (873) and John Robertson (874). That Grace was named for his mother is an inference.
+
+His last ship was the Catterthun. She was new in 1881, and he was her chief engineer until March 1882, when the Marine Board of Queensland offered him a post on shore as its engineer surveyor. He inspected the steamers and tugs on that coast and said whether their boilers were safe, and he examined the men who wanted to be engineers. He kept the post for the rest of his life.
+
+[note]
+[*The Telegraph*, Brisbane, March 1882](https://trove.nla.gov.au/newspaper/article/172989203), which calls the post engineer surveyor and examiner in steam.
 
 [picture 868c]
 Kind: O
@@ -10,19 +38,15 @@ Caption: The mail steamer Catterthun, built in 1881. Robert was her chief engine
 Credit: State Library of Queensland, negative 125631, from Wikimedia Commons. Public domain. Cropped
 Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_125631_Catterthun_(ship).jpg
 
-[picture 868a]
-Kind: O
-Caption: The Catterthun, the mail steamer whose engines he ran as chief engineer until March 1882. She is pictured in 1895, sinking on the Seal Rocks long after he had left her.
-Credit: Artist not named, from WikiTree
-Source: https://www.wikitree.com/wiki/Space:The_Wreck_Of_The_Catterthun_1895
+It meant that he could live at home. He and Emily settled in Moray Street, New Farm, in a house near the river called Aranthro, and a second girl, Belle, was born in the street in January 1885. Emily’s father died three years later. Her mother came to live with them, and died in the house in October 1891.
 
-Robert grew up in Renfrew, on the Clyde, in a house full of his mother’s people. At six he was at school and living under the roof of his uncle Archibald Shearer, a gardener, with his mother Grace, who worked in a dye works. She had never married his father, William Swan Stewart, but the boy took the name. At 16 he was an assistant storekeeper, and shared one room with his mother, her new husband, who was a boilermaker, two small Knox children and an uncle who boarded with them.
+[note]
+Belle’s birth, 19 January 1885: Queensland register. The household is told, with its sources, on Emily’s page (873).
 
-He became a marine engineer. In August 1874 he married Mary Ann Finlayson, a domestic servant. The next year he sailed for the other side of the world, and she died in January 1876. Her stone in Renfrew churchyard calls him chief engineer of the Bowen. In January 1877 a Cooktown newspaper praised her captain and “his Chief-Engineer, Mr. Stewart” for an almost unprecedented run down from Hong Kong.
+It was often bad news that brought him work. In December 1889 a fireman was scalded to death in the stokehole of the Lucinda, the Queensland Government’s own steam yacht, and Robert was sent for to find out why. He had the boiler doors taken off, and told the inquiry that four inches of the packing had blown out.
 
-On 19 September 1878, at Balmain in Sydney, he married Emily Robertson, whose father was an engineer too. He was chief engineer of the Catterthun when, in March 1882, the Marine Board of Queensland made him its engineer surveyor and examiner in steam. He settled in Moray Street, New Farm, in a house called Aranthro, and spent the rest of his life looking after the safety of ships’ boilers and travelling up the coast to look at steamers and tugs.
-
-It was often bad news that brought him work. In December 1889 a fireman was scalded to death in the stokehole of the Lucinda, the Queensland Government’s yacht. Robert was sent for, had the boiler doors taken off, and told the inquiry that four inches of packing had blown out. In November 1891 a schooner, the Lismore, was run down and lost off the coast, and one of the survivors, Mrs White, whom he had known in Sydney, was taken in at Moray Street with her son. That was ten days after his mother-in-law had died in the house. In February 1896 the ferry Pearl, with about 70 people on board, was swept across the anchor cables of the Lucinda in the flooded Brisbane River and rolled over. It was reported that 26 were drowned. Robert was one of the witnesses at the inquiry, which took away the master’s certificate.
+[note]
+His evidence, [*The Telegraph*, Brisbane, 18 December 1889](https://trove.nla.gov.au/newspaper/article/176699381).
 
 [picture 868l]
 Kind: O
@@ -30,10 +54,50 @@ Caption: The Queensland Government’s steam yacht Lucinda on the Brisbane River
 Credit: State Library of Queensland, negative 123182, from Wikimedia Commons. Public domain. Cropped
 Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_123182_Lucinda_(ship).jpg
 
+At the beginning of November 1891, nine days after Emily’s mother died, a steamer on her way up to Brisbane ran down a schooner, the Lismore, which sank in about four minutes with her captain, Robert White. His wife was got out alive, hurt about the legs and body, and so was their son, who was eleven. Robert had known Mrs White in Sydney. When the steamer brought the two of them in to Brisbane, he and Emily took them home to Moray Street.
+
+[note]
+[*Brisbane Courier*, 4 November 1891](https://trove.nla.gov.au/newspaper/article/3532898). The rest is told on Emily’s page (873).
+
+In August 1895 the Catterthun struck the Seal Rocks, on the coast of New South Wales, in the night, and went down. Robert had run her engines when she was new, and he had known her captain for twenty years. It was Shannon, who had come out with him in the Bowen, and he was drowned.
+
+[note]
+[*The Telegraph*, Brisbane, 9 August 1895](https://trove.nla.gov.au/newspaper/article/172672977).
+
+[picture 868a]
+Kind: O
+Caption: The Catterthun sinking off the Seal Rocks in August 1895, drawn at the time. Robert had been her chief engineer thirteen years before.
+Credit: Artist not named, from WikiTree
+Source: https://www.wikitree.com/wiki/Space:The_Wreck_Of_The_Catterthun_1895
+
+On 13 February 1896 the ferry Pearl was carried across the anchor cables of the Lucinda in the flooded Brisbane River, with about seventy people on board, and rolled over. Twenty-six were reported drowned. Robert was called to the inquiry as a witness, and the master of the ferry lost his certificate.
+
+[note]
+[*The Week*, Brisbane, 17 April 1896](https://trove.nla.gov.au/newspaper/article/183092114).
+
 [picture 868p]
 Kind: O
 Caption: The ferry Pearl going over between the Lucinda and the Normanby in the flooded Brisbane River, 13 February 1896. Robert gave evidence at the inquiry. A picture made after the event.
 Credit: Queensland State Archives. Public domain, from Wikimedia Commons
 Source: https://commons.wikimedia.org/wiki/File:Inquest_into_the_Pearl_Ferry_Disaster_in_1896.jpg
 
-In November 1900, after a year or more of poor health, he and Emily took a steamer to Melbourne on a round trip. He grew worse there and died on 30 November, aged 56. The Week said that he was “well known and very popular in shipping and engineering circles”. He was brought home and buried at Toowong.
+By the end of 1899 he was ill. In November 1900 he and Emily took a round trip by steamer to Melbourne, in the hope that the sea would do him good. In Melbourne he got worse, and he died there on 30 November, aged 56. She brought him home to Brisbane and buried him at Toowong. The Week said that he had been “well known and very popular in shipping and engineering circles”.
+
+[note]
+[*The Week*, Brisbane, 7 December 1900](https://trove.nla.gov.au/newspaper/article/182863647), and the [death notice](https://trove.nla.gov.au/newspaper/article/19047293).
+
+He had left Emily everything, £585 and land worth £1,180, and had made her the only executor. She let Aranthro within a few months and moved with the girls to smaller houses near by. She was a widow for thirty-five years, and lived to see Belle married to a grazier and two grandchildren. She died at New Farm in June 1936.
+
+[note]
+The will: [notice of 1901](https://trove.nla.gov.au/newspaper/article/174985459). The letting of the house, March 1901: [*The Brisbane Courier*](https://trove.nla.gov.au/newspaper/article/19098913), seen only as an extract. Her later life is told, with its sources, on her own page (873).
+
+[sources Archives and registers]
+Census of Scotland, 1851 and 1861, Renfrew.
+Registers of births, marriages and deaths of Scotland, New South Wales and Queensland.
+Gravestone of Mary Ann Finlayson and Grace Shearer, Renfrew churchyard, photographed on Find a Grave.
+
+[sources Newspapers]
+*Brisbane Courier*, 1891 and 1901.
+*Cooktown Herald*, January 1877.
+*The Telegraph*, Brisbane, 1882, 1889 and 1895.
+*The Week*, Brisbane, 1896 and 1900.
