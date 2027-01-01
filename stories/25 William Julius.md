@@ -8,7 +8,13 @@ Summary: A sugar planter of St Kitts who lived for nineteen years in England on 
 
 On Sunday 19 November 1752 the coroner of St Kitts, in the West Indies, called together a jury of local men to look at a body and say how the man had died. It was in the house of a Mr Colhoun. A doctor opened it, and found that a ball had gone in on the right side, towards the back, between the two lowest ribs. He could not find the ball itself, and by then it was so late, he said afterwards, that the jury were satisfied with his report and did not think it necessary to look any further. One of them was a sugar planter named William Julius, who had turned 26 the week before.
 
+[note]
+*State Trials*, [vol. 18](https://archive.org/details/acompletecollec27howegoog), columns 1279 to 1280 for the doctor, whose name was Hamilton, and column 1288 for William on the jury. His birth, 12 November 1726: *The King’s Candlesticks*, [page 685](https://www.thekingscandlesticks.com/webs/pedigrees/685.html).
+
 The dead man was Matthew Mills, whose family had held land in the same parish as William’s father. He was rich, and lived in England, and had come out to see to his plantations. Very early that morning he had been shot near Frigate Bay, and the only person known to have been with him was a boy called Coomy, whose work was to run beside his horse. Coomy had galloped to the nearest house to fetch the overseer, crying that his master was fighting “with a gentleman that is come from Nevis”, the next island. When they found him again he was holding the body between his knees, with the head against his chest. He said that Mr Barbot had done it, and had gone off in a canoe. But Coomy was a slave. A free black man could be sworn as a witness on St Kitts like anybody else, and a slave could not, so what Coomy knew would have to be repeated in court by somebody who had not been there.
+
+[note]
+*State Trials*, vol. 18, the note at column 1229 for who Mills was, and column 1271 for what Coomy did and said, which the overseer told the court. That a slave could not be sworn: Barbot’s own words in the same column. A free black man was sworn at the same trial. The Mills land: an Act of 1733, in the *Laws of the Island of St. Christopher* (1791), pp. 75 to 78.
 
 [picture w25a]
 Kind: P
@@ -18,11 +24,23 @@ Source: https://commons.wikimedia.org/wiki/File:Repulse_of_the_French_in_Frigate
 
 The jury needed a witness who could be sworn, and there was a man named Johnson who had been crossing from Montserrat in a boat that morning when a canoe passed him, making for Nevis, with somebody in a white coat in it. It was William who asked him, in front of the others, whether this had been John Barbot. Johnson said that he thought so, and that he could not swear to it.
 
+[note]
+*State Trials*, vol. 18, column 1288 for William’s question, and columns 1273 to 1274 for what Johnson had seen.
+
 Barbot was a young lawyer in Basseterre, the chief town. A friend of his on Nevis had got so far into debt that his estate was sold up, and Barbot had gone to the auction and bought it in for him. Mills, who was owed a good part of the money, did not believe that Barbot could pay. When Barbot was tried for his life at Basseterre on 5 January 1753 there was a great deal against him. A man on Nevis had seen him jump out of a canoe on the morning of the killing, and the chief judge of that island, who opened his trunk and found the clothes in it wet, had put his tongue to a waistcoat and tasted salt. Mills had had pistols with him, and they had not been fired. By now, too, Johnson was sure. He had seen Barbot in gaol since November, and he swore that this was the man in the white coat, and that the canoe had been only forty or fifty yards away.
+
+[note]
+The whole of the trial is in *State Trials*, vol. 18, columns 1229 to 1318, read in the machine text, with Johnson at column 1273. The date of the trial is also in *The Diary of John Baker*, ed. Philip C. Yorke (1931), pp. 68 to 71.
 
 Barbot was conducting his own defence, and he asked for one of the jurymen to be sworn. “Mr. Julius, you were one of the coroner’s inquest; pray, what did Johnson swear before the inquest?”
 
+[note]
+*State Trials*, vol. 18, column 1288, read on the page.
+
 “When he came before the inquest,” William answered, “I asked him if it was Mr. Barbot that he saw in the canoe? He said, he believed it was, but he could not swear positively to him, for he was a musket-shot off.”
+
+[note]
+As above, column 1288. This and the answer about Barbot’s name are the whole of his evidence.
 
 [picture w25t]
 Kind: O
@@ -32,17 +50,35 @@ Source: https://archive.org/details/acompletecollec27howegoog
 
 A musket-shot might be reckoned at as much as three hundred yards. He was not asked anything more. William was a planter, as Mills had been, and his answer had helped the man who was accused of killing Mills.
 
+[note]
+The reach of a musket: [*Journal of the American Revolution*](https://allthingsliberty.com/2013/08/how-far-is-musket-shot-farther-than-you-think/), 2013. That his answer helped Barbot is the writer’s reading of it.
+
 Barbot was found guilty all the same. After he had been sentenced he admitted that he had shot Mills, though he said that it had been a fair duel, and on 20 January he was hanged in the town. Mills had left his plantations and his slaves to his son, a boy of about nine, and Coomy was very probably among them. Nothing more is heard of him.
 
+[note]
+*State Trials*, vol. 18, and Baker’s *Diary*, pp. 68 to 71. Mills’s will of 1746, which left his plantations and slaves to his son: [Christ’s College, Cambridge](https://www.christs.cam.ac.uk/legaciesofenslavement-at-christs/peter-matthew-mills.html). The will has not been read for this life, and that Coomy went with the rest to the son is an inference.
+
 Apart from his will, William’s answer to Barbot is the only thing he is known to have said that anybody wrote down, and no letter or diary of his has been found. But a hundred years after his death his descendants were still telling stories about him, and there is not much of the juryman in them. Florence Stevens, who was born a Julius and collected what the family remembered, left an account that comes with a warning that much of it is incorrect. It says that he had an income of £7,000 a year and lived up to the whole of it, that he never went out without a coach and four and mounted servants to ride with it, and that he was “one of the proudest and most extravagant men in England”.
+
+[note]
+Florence Stevens’s account, and the warning about it, are on *The King’s Candlesticks*, [page 685](https://www.thekingscandlesticks.com/webs/pedigrees/685.html). That nothing else of William’s own words survives is as far as has been found.
 
 ## Born to it, 1726 to 1752
 
 William Julius was born on St Kitts on 12 November 1726. His mother, who was called Mary, or Ann Mary, bore ten children in about sixteen years, and eight of them were girls. His only brother, John, was not born until William was seven. So he grew up among sisters, as the heir to a sugar estate that his father was still putting together.
 
+[note]
+*The King’s Candlesticks*, pages [685](https://www.thekingscandlesticks.com/webs/pedigrees/685.html) and [688](https://www.thekingscandlesticks.com/webs/pedigrees/688.html), for the births, and [page 696](https://www.thekingscandlesticks.com/webs/pedigrees/696.html) for John. The mother’s name is given in both ways. William’s own baptism has not been seen.
+
 His father, William Julius like himself, had very probably begun with £200. That was what a captain in the Navy, another William Julius, had left in 1698 to “my natural son William Julius”, a child born outside marriage, who was then about three years old and living on St Kitts, where the captain’s family had settled. The captain was 33 and had never married. He made his will on 2 October, lying sick in lodgings in England, and he died the next day and was buried in Westminster Abbey. Most of what he had was to go to his sister. Besides the £200, the boy was to be kept until he was 18.
 
+[note]
+The captain’s will, 2 October 1698, and his burial in the Abbey: *The King’s Candlesticks*, [page 689](https://www.thekingscandlesticks.com/webs/pedigrees/689.html). That the boy of the will was William’s father is very probable and not proved. His age in 1698 is reckoned from the family’s date for his birth, about 1695.
+
 Two hundred pounds was a start and no more. It would buy about seven Africans off a ship, and a sugar estate of any size needed a hundred. But the boy came of age at a lucky time. Until 1713 the two ends of St Kitts had belonged to France. In that year the whole island became British, the old French lands were sold off, and new estates were planted across them so fast that the number of slaves on St Kitts more than doubled in seventeen years. A man with a little money, a trade or a small office could get hold of a piece of land, by purchase or by marriage, and build on it.
+
+[note]
+The price of a slave, £28: Robert Robertson, [*A Short Account of the Hurricane*](https://archive.org/details/bim_eighteenth-century_a-short-account-of-the-h_robertson-robert_1733) (1733). What an estate needed, and how a man with a trade or an office could get land: his [*Detection of the State and Situation of the Present Sugar Planters*](https://archive.org/details/detectionofstate00robe) (1732), pp. 41 to 56. The slaves, 7,973 in 1717 and 17,335 in 1734: the Governor’s report of September 1734, [*Calendar of State Papers, Colonial*, vol. 41](https://www.british-history.ac.uk/node/63302). That the sale of the French lands was the cause is the writer’s reading, and the change of 1713 is given from general knowledge.
 
 The elder William was one of the men who did so. How he came by his first land is not known, but by 1733, when he was in his late thirties, he held land at Nicola Town, on the Atlantic side of St Kitts, beside a William Woodley and two of the Mills family, and this was very probably the estate that his son would have after him, about 180 acres with two sugar works and something like 150 slaves. He had made it in bad years. While William was a small child the price of sugar fell so far that a cask which had once cleared £10 for the planter cleared less than £4.
 
@@ -51,13 +87,28 @@ The land at Nicola Town: an Act of 1733, in the *Laws of the Island of St. Chris
 
 William very probably spent his childhood on that land. The wind on St Kitts blows nearly always from the east, so the kitchen, the boiling house and the huts of the slaves were put to the west of the planter’s house, where their smoke and their smells would be carried away from the family. Beyond the huts the cane grew higher than a man’s head, and above the cane was the mountain, with forest on it and cloud on the forest. A bell called the people to the field before it was light. At dusk, when the work stopped, a soft noise rose all over the island at once, made by more small creatures than anybody could count. An English clergyman who lived on Nevis, two miles away across the water, thought that no music could be finer, and noticed that people who had heard it all their lives thought nothing of it. In crop time the boiling went on into the night, and the flames from the chimney tops could be seen a long way off.
 
+[note]
+William Smith, [*A Natural History of Nevis*](https://archive.org/details/naturalhistoryof00smit) (1745), letter 9 for the houses and the wind, and letter 4, p. 85, for the noise at dusk. The bell: James Ramsay, [*An Essay on the Treatment and Conversion of African Slaves*](https://archive.org/details/essayontreatment1784rams) (1784), p. 69. All this is said of these islands in general, and nothing describes this estate. That William spent his childhood there is an inference from his father’s land.
+
 Nearly everybody whom William saw was a slave. When the people of St Kitts were counted in 1734 there were 17,335 slaves and fewer than four thousand free people, and William, at seven, was one of 1,648 free children. The ships that had doubled the island’s numbers were still coming, and many of the men and women on his father’s land must have been born in Africa. The law of these islands set almost no limit to a master. On Nevis a slave who struck a white man lost the hand that he had done it with, and one who drew blood was put to death. A white man who killed a slave was not tried for his life. He paid the owner £30. A planter there once murdered a slave of his own, and his whole punishment was that no gentleman outside his own family would speak to him or visit him afterwards.
+
+[note]
+The count of 1734: the Governor’s report, as above. The law on Nevis and the planter who was shunned: Smith, letter 9, pp. 225 to 234. That many of the father’s people had been born in Africa is the writer’s reading of the numbers.
 
 On 30 June 1733, when William was six, a hurricane struck the islands, three weeks earlier in the summer than anybody living had known one come. The family was very probably at Nicola Town, and for the first four or five hours the wind blew from the north-east, straight onto that coast. Nobody was ready. On Nevis, at nine in the morning, people were still nailing boards across their doors and windows, with the slaves hammering in the wind and rain and their masters as wet as they were. The houses were of timber. Every so often the roar would sink all at once into a dead calm, with only the sea to be heard, for half a minute or as much as two, and then come on harder than before. When it was over, a great many windmills and houses on St Kitts were damaged, and ten or twelve ships lay wrecked on the shore at Basseterre. The old canes were flat. The young canes, which were the crops of the next two years, had been stripped, twisted or torn out of the ground.
 
+[note]
+Robertson, *Short Account*, pp. 3 to 19, which is a letter from a clergyman on Nevis, with p. 6 for the ships at Basseterre, p. 10 for St Kitts and p. 12 for the canes. Where the family was that day is not recorded.
+
 The next spring William had a brother. John was christened at Nicola Town on 18 April 1734. Their mother died three years later, and on 14 April 1737 she was buried at St Thomas, Middle Island, on the far side of St Kitts. The register calls her “Mary wife of Wm. Julius”, and apart from the births of her children hardly anything else was ever written down about her. William was ten and John was three.
 
+[note]
+John’s baptism: *The King’s Candlesticks*, [page 696](https://www.thekingscandlesticks.com/webs/pedigrees/696.html). Their mother’s burial: [page 688](https://www.thekingscandlesticks.com/webs/pedigrees/688.html), from the register of St Thomas, Middle Island.
+
 For two years the children had no mother. Then, in July 1739, their father married Anne Percival in Nicola Town church, and with her he had five more children. The clerk who entered the marriage called him “William Julius senr”, so at twelve his son was already William Julius junior to the parish. The next year William’s sister Mary was married in the same church to Nicholas Taylor junior, whose family had an estate a mile or so from their own, and in 1743 another sister, Sarah, was married there too.
+
+[note]
+The marriage of 15 July 1739: *The King’s Candlesticks*, [page 687](https://www.thekingscandlesticks.com/webs/pedigrees/687.html). The two daughters’ marriages, in November 1740 and August 1743, are from the same website. Where the Taylors’ works stood: Samuel Baker’s [map of St Kitts](https://commons.wikimedia.org/wiki/File:A_new_and_exact_map_of_the_island_of_St._Christopher_in_America,_according_to_an_actual_and_accurate_survey_made_in_the_year_1753._Describing_the_several_parishes,_with_their_respective_limits,_LOC_74691676.jpg), surveyed in 1753.
 
 Nothing was taught on the islands “above Reading and Writing”, and planters who could afford it sent their sons to school in England. If William was sent, no trace of it has been found.
 
@@ -66,9 +117,18 @@ Schools: Robert Robertson, [*A Detection of the State and Situation of the Prese
 
 By 1744 his father had moved to Basseterre, where a son of the second marriage was christened that June and another was buried in September. William was 17, and somebody had to run the estate at Nicola Town. The family’s story is that he managed it for his father before it was his own, and this is very likely when he began.
 
+[note]
+The registers of St George, Basseterre, in Vere Langford Oliver, [*Caribbeana*, vol. 1](https://archive.org/details/caribbeanabeingm01oliv), pp. 356 and 360: a son baptised on 29 June 1744, and another buried on 24 September. That William managed the estate first is Florence Stevens’s account (*The King’s Candlesticks*, [page 685](https://www.thekingscandlesticks.com/webs/pedigrees/685.html)), and when he began is an inference.
+
 The manager of a sugar estate had to be a farmer before everything, but also an accountant, something of an architect and a mechanic, a distiller of rum, a doctor to the slaves, a magistrate and an officer of militia. A handbook for planters added that he must be master of his own temper, since a man who could not govern himself could hardly govern some hundreds of other people. William learned as much of this as he ever knew on his father’s land, and a good part of it from the slaves who did the work, since nobody else on an estate understood the boiling of sugar as they did.
 
+[note]
+Samuel Martin, [*An Essay upon Plantership*](https://archive.org/details/bim_eighteenth-century_an-essay-upon-plantershi_martin-samuel-of-antig_1750) (1750), pp. v to viii of the dedication, and pp. 37 to 39 on the boiling. What William learned, and from whom, is the writer’s reading.
+
 His father died in the spring of 1752, at about 57. He was buried at St Thomas, Middle Island, where William’s mother had been buried fifteen years before, and the register calls him “Wm. Julius from Basseterre”.
+
+[note]
+The register of St Thomas, Middle Island, 25 April 1752, as copied on *The King’s Candlesticks*, [page 687](https://www.thekingscandlesticks.com/webs/pedigrees/687.html). His age is reckoned from the family’s date for his birth, about 1695.
 
 ## The young master, 1752 to 1756
 
@@ -79,7 +139,13 @@ That he managed the estate for his father is the family’s account, collected b
 
 St Kitts is a small island, about twenty miles from end to end, and most of it is mountain. A steep ridge runs down the middle, covered in forest and hidden in cloud for much of the year, and from the ridge the land falls away on every side to the sea. In William’s time the cane fields climbed about a third of the way up from the shore, right round the island, and above them the trees began. Every acre that could be worked was in sugar. A visitor who drove through the plantations called the whole island a garden, and complained that there was nowhere in it to get out of the sun. The soil was thought the richest in the West Indies, and perhaps in the world. A man on a good horse could ride round the island in a day. On its southern side, in the shelter of the mountains, lay Basseterre and the bay where the ships anchored. Nicola Town was on the other coast and faced the open Atlantic. The trade wind blew on shore there for most of the year, and a heavy sea broke on ledges of rock.
 
+[note]
+Janet Schaw, [*Journal of a Lady of Quality*](https://archive.org/details/journalofladyofq00schauoft) (1921), pp. 121 to 132, for the cane, the forest, the garden without shade and the rich land. She was there in January 1775. The ride round the island, in twelve to fourteen hours: Robertson, *Short Account*, p. 24. The sea on the Nicola Town side: the Governor’s report of 1734, [*Calendar of State Papers, Colonial*, vol. 41](https://www.british-history.ac.uk/node/63302).
+
 William’s land was on the slope above that coast. The high road that went round the island passed it eight miles out of Basseterre, at a ravine called Scotch Island Gut. A gut, on St Kitts, is a channel that the rain has cut on its way down from the mountain, a trickle among stones for most of the year and a torrent for some hours after a storm. Beside this one stood the lower of William’s two sugar works, a mill and three buildings among the cane. The upper works were half a mile further up the mountain, with a mill and two buildings. The ground there is steep, and what seem to be the terraces that were dug to give the buildings somewhere to stand can still be made out. Just behind the upper works the cane stopped and the forest began, and below them the whole estate ran down towards the sea. When the estate was measured, long after William’s time, it came to 179 acres. The two works, with the fields between and around them, were very probably the estate that the family afterwards called the Mansion.
+
+[note]
+Samuel Baker’s [map of St Kitts](https://commons.wikimedia.org/wiki/File:A_new_and_exact_map_of_the_island_of_St._Christopher_in_America,_according_to_an_actual_and_accurate_survey_made_in_the_year_1753._Describing_the_several_parishes,_with_their_respective_limits,_LOC_74691676.jpg), surveyed in 1753, has “Wm Julius Esq.” in two places, each with buildings and a mill turned by animals. The terraces: Roger and Pamela Leech (eds), *The Colonial Landscape of the British Caribbean* (2021), pp. 140 to 141, on a site that may not be the one the family called the Mansion. The 179 acres, in 1828: [Legacies of British Slavery](https://lbs.ucl.ac.uk/lbs/estate/view/3508). Schaw, as above, for what a gut is. That the two works were the Mansion fits the book on the hurricane of 1772, by which William lost two works there.
 
 [picture w25m]
 Kind: O
@@ -89,9 +155,18 @@ Source: https://commons.wikimedia.org/wiki/File:A_new_and_exact_map_of_the_islan
 
 William’s house would have been like other planters’ houses on St Kitts, built of wood, low and airy, with a verandah. Near the house, on every estate, stood the huts of the people who worked the land, so many of them that a plantation looked like a small town. Each man built his own hut, from timber that he cut in the mountain and carried down with his wife on Sundays. Not far off was the pen, a fenced yard where thirty to fifty mules and cattle stood on a deep bed of cane leaves and their own dung, all of which would be carried out to the fields.
 
+[note]
+Ramsay, *Essay*, pp. 53 to 82, for the huts and the pen. What William’s own house was like is not recorded, and this is what was usual.
+
 About 150 people lived at the Mansion, if it was manned as estates of its size generally were. Nobody listed them until 1817, long after William’s death, when there were 187. He had bought none of them. By the law of the islands a plantation was not divided when its owner died without a will, and no will of his father’s is known. It went whole to the eldest son, and an Act of 1705 named what went with the land: “All Negroes and other Slaves, Coppers, Stills”, and the cattle, horses and asses that were worked there, were “affixed to the Freehold”, so that the heir himself could not take them off it. By that law William’s brother John, who was 18, his sisters, and the five young children of his father’s second marriage had no share in the estate. The men, women and children at Nicola Town came to William alone, with the cane fields, the mills and the boiling houses, as a single property.
 
+[note]
+The 150 is what Robertson gives for an estate of 200 acres (*Detection*, pp. 41 to 50). The 187: the return of slaves for the Mansion, 8 January 1822, which gives the number at the return before it (National Archives, T 71, on [Ancestry](https://www.ancestry.com/imageviewer/collections/62711/images/62711_32021000952_2116-00087), by subscription). The law: an Act of the Leeward Islands of June 1705, No. 31, in [*Acts of Assembly, passed in the Charibbee Leeward Islands*](https://archive.org/details/bim_eighteenth-century_acts-of-assembly-passed_leeward-islands_1740/page/n24/mode/1up) (1740), pp. 18 to 19. No will or deed has been found that says how the estate came to William, so that it came to him whole by this law is an inference. If his father’s widow was living, she had a third of the income for her life.
+
 He had been born on the island, and if he grew up on this estate, many of its people had known him since he was a child. The oldest person on the list of 1817 was a woman called Grace. The clerk put her down as black, born on St Kitts, too old to work, and a hundred years of age, which is a round figure, like most of the ages on that list. If Grace had belonged to the Mansion all her life, she was a grown woman when it came to William, and some years older than he was.
+
+[note]
+Grace is in the return of 8 January 1822, as above, among those who had died since 1817: “100”, “superannuated”. That she was at the Mansion in William’s time is not proved.
 
 [picture w25b]
 Kind: O
@@ -106,7 +181,13 @@ James Ramsay, *An Essay on the Treatment and Conversion of African Slaves in the
 
 He came into all this at the busiest time of the year. Sugar cane takes more than a year to ripen, and on St Kitts it was cut between January and June, in the season that the planters called the crop. Cut cane spoils unless it is crushed and boiled at once, so the cutting, the carting, the crushing and the boiling had to follow one another without a pause, and for five or six months an estate was worked as hard as it could be driven. Samuel Martin, an old planter on the neighbouring island of Antigua, had published a short handbook of the business two years before. He told the young planter for whom he wrote it to think of his estate as “a well constructed machine, compounded of various wheels, turning different ways, and yet all contributing to the great end proposed”, in which one wheel running too fast or too slow threw out all the rest.
 
+[note]
+Martin, *Essay upon Plantership*, p. 30, for the season of the crop and for the quotation. His father’s burial, in the last week of April, is in the note to the chapter before.
+
 William’s machine had two sets of wheels, half a mile apart on a steep hill. At each of his works a team of mules or cattle walked round and round, turning three upright rollers cased in iron, and people stood at the rollers and fed the canes in by hand. Several of his neighbours had windmills, which did the same work faster and needed no fodder. A windmill cost nearly £1,000, and William had none. On many estates the mills ran far into the night in crop time. Now and then somebody who was too tired to be careful was caught by the rollers, and a hatchet was kept beside the mill to strike off the hand or the arm before the rest of the body followed it.
+
+[note]
+The map of 1753 marks William’s mills as turned by animals, and others in the parish as windmills. The cost of a windmill: Robertson, *Detection*. The cattle mill and the hatchet: James Grainger, [*The Sugar-Cane*](https://digital-grainger.github.io/grainger/texts/full-text.html) (1764), book 3, lines 225 to 257 and the note to line 168. Grainger was a doctor on St Kitts.
 
 [picture w25u]
 Kind: P
@@ -116,6 +197,9 @@ Source: https://commons.wikimedia.org/wiki/File:A_representation_of_the_sugar-ca
 
 From the mill the juice ran down a gutter to the boiling house, and it was there that a planter depended most on the people he owned. Four or five great copper pans stood in a row over the fires, each smaller than the last, with a man at each of them skimming the juice and ladling it on as it thickened. The sugar had to be taken off the last fire at exactly the right moment. If the head boiler was too soon it never set, and if he was too late it set as hard as flint, so the price of the year’s crop hung on one man’s eye. Planters put their best men at the coppers. Martin admitted that this part of the business was “generally least understood either by overseers, or their masters”, and was left wholly to the boilers, who judged by the look of the syrup as it ran off the ladle. He had tried hard to learn the knack himself and had never been sure of it. His advice to a young planter was to draw out a thread of the hot syrup between finger and thumb instead, and to expect blisters. The men at the coppers lived in the steam, as a doctor on the island wrote, “for days, for nights, for weeks, for months”, until it gave them dropsy and ruined their lungs, and a planter expected to lose many of his best men that way.
 
+[note]
+Martin, *Essay upon Plantership*, pp. 33 to 39, for the boiling, the quotation and the thumb. The steam, and the harm that it did: Grainger, *The Sugar-Cane*, book 3, lines 334 to 341.
+
 [picture w25d]
 Kind: P
 Caption: Inside a boiling house on Antigua in 1823. The coppers are in a row on the left, under the steam, with the boilers standing at them, and the sugar is cooling in the wooden trays on the right. The Mansion had two boiling houses, one at each of its works.
@@ -124,7 +208,13 @@ Source: https://commons.wikimedia.org/wiki/File:The_boiling_house_-_Ten_Views_in
 
 An owner cut no cane and skimmed no copper. William’s work in the crop was to keep the whole of it moving. He had to see that enough cane was cut each day to feed both mills and no more than they could crush, that the fires had fuel and the coopers had casks ready, and that the overseer, a hired white man who stood over the work, was doing what he was paid for.
 
+[note]
+What an owner’s work was is drawn from Martin’s and Ramsay’s books. No record shows William at it.
+
 The sugar that came off his fires in May and June of 1752 was the first that he sold as his own, and before it left the island he had to swear to it. French sugar was cheaper than British, and too much of it had been reaching England under British names. That May the island’s Assembly ordered every planter to go before a justice of the peace, declare on oath that his casks held the produce of his own estate, and give the marks that they carried. The great casks, called hogsheads, held about two thirds of a ton each, and there was no harbour on the Nicola Town coast to load them from. A planter there waited for a fair day and sent his sugar out from one of two small bays to a sloop, which carried it round to the ships at Basseterre and never risked a night off that shore. Several had been lost there all the same. From Basseterre the sugar went to a merchant in London, who sold it, paid the planter’s bills and lent him money against the next crop.
+
+[note]
+The oath: Act No. 155, May 1752, in the [*Laws of the Island of St. Christopher*](https://archive.org/details/bim_eighteenth-century_laws-of-the-island-of-st_saint-kitts_1791) (1791), about pp. 134 to 139, read in the machine text. The coast and the sloops: the Governor’s report of 1734, as above, which names the two bays as Half Moon Bay and Red Flag Bay. That William took the oath, and shipped his sugar in this way, follows from the law and the coast, and no paper of his shows it.
 
 What such a crop was worth had been reckoned some years earlier, for an estate of 200 acres, a little larger than William’s. It needed 150 slaves, of whom not many more than half would be fit to work at any one time. In a good year they made 150 hogsheads, and the owner was left with £867, out of which he had to keep his family and buy people in place of those who had died. After a drought, a fire or a storm he might have half of that, or less. So a windmill would have cost William more than he could hope to clear in his best year. By the standards of St Kitts the Mansion was a middling estate. The £7,000 a year of the family’s story could never have come off these fields alone.
 
@@ -133,7 +223,13 @@ Robert Robertson, [*A Detection of the State and Situation of the Present Sugar 
 
 The last sugar was made in June, and the estate turned at once to the crop after next. Because cane was so slow to ripen, what was planted in the autumn of 1752 would not be cut until 1754. Each June the planter went round his fields and settled which of them should be dug up and planted again, and which could be left to sprout once more from the old roots. In the loose soil of St Kitts the roots seldom gave more than one crop after the first. The decision turned on how much dung there was in the pen and how many of his people were strong enough to dig, and a mistake made in June did not show for a year and a half.
 
+[note]
+Martin, *Essay upon Plantership*, pp. 29 to 32. That the roots seldom gave a second crop on St Kitts: Robertson, *Detection*, p. 35.
+
 The digging began in July, and it was the heaviest work of the year. A bell rang at four in the morning, and everybody who could lift a hoe was in the field before sunrise. They stood in a line and cut square holes for the cane, row after row. On Nevis, the next island, it was the custom for two or three with deep voices to sing a line and for the rest to come in together. Behind them walked a driver, who was usually a slave himself, with a whip. A woman who had had a baby was given three weeks, or on some estates four, and then went back into the line with the child laid near her in a furrow, on a goatskin or a few rags. When the holes were dug the dung was carried out to them in baskets.
+
+[note]
+The bell, the line of hoes and the driver: Ramsay, *Essay*, pp. 69 to 77. The mothers and their children: the same, pp. 88 to 89. The holes and the baskets of dung: Martin, pp. 29 to 32. The singing on Nevis: Smith, *Natural History of Nevis*, letter 9.
 
 [picture w25c]
 Kind: P
@@ -143,7 +239,13 @@ Source: https://commons.wikimedia.org/wiki/File:Digging_the_Cane-holes_-_Ten_Vie
 
 The mules and cattle that made the dung, turned William’s mills and drew his carts had to be fed, and on St Kitts so much of the land was in cane that almost none was kept for pasture. So twice a day, in the break at noon and again at dusk, everybody who worked in the field had to go out and pick grass by hand, along the edges of the cane, on waste ground and up in the mountain. In the evening they stood with their bundles in the dark until the overseer had called every name on his list, and anybody whose bundle was too small was whipped. Then they went to their huts to cook, and it could be near midnight before they slept. Ramsay thought the grass a greater hardship than the digging and the commonest reason for running away, and he said that a few acres of pasture on each estate would have put an end to it. It was hardest on the dry estates near the shore, whose people sometimes walked two miles for a bundle. The Mansion ran up to the edge of the forest, and its people probably had less far to go than most.
 
+[note]
+Ramsay, *Essay*, pp. 69 to 77, for the grass, the roll call, the whipping and the pasture that would have put an end to it. That the people of the Mansion had less far to go than most is an inference from where the estate lay.
+
 Every estate had corners of broken ground that would not grow cane, and these were shared out among the slaves to grow food for themselves on Sundays, the one day that was theirs. Near the shore such plots were burnt up for half the year. On the few estates that lay under the mountain, where the clouds brought rain at night, people could grow enough to feed and clothe themselves tolerably and to sell at the Sunday market, and the upper land of the Mansion was of that kind. Monkeys lived in the forest above it, and came down in troops at night to strip the nearest fields.
+
+[note]
+Ramsay, *Essay*, pp. 69 to 81, for the plots and the difference that the mountain made. The monkeys: Grainger, *The Sugar-Cane*, book 2, lines 34 to 40, and Schaw, pp. 131 to 132. That the upper land of the Mansion was of the better kind is an inference from where it lay.
 
 What the people had beyond what they grew came out of the estate’s storeroom. The usual allowance was a few pounds of grain a week, most of it shipped from North America, with some salt herrings. The older custom of the island had been to plant a field of the best land with yams every year for the people’s use, and it was dying out as the planters put every acre into cane. Martin was already complaining in 1750 that the growing of food was “so generally neglected in our Colonies”, and he warned his young planter that “scanty meals of New-England corn may sustain life” but would not keep people fit to work. In William’s years both ways were to be found on the island, and each master chose between them.
 
@@ -151,6 +253,9 @@ What the people had beyond what they grew came out of the estate’s storeroom. 
 Ramsay, *Essay*, for the weekly allowance, and pp. 78 to 79 for the old custom of planting yams. Samuel Martin, [*An Essay upon Plantership*](https://archive.org/details/bim_eighteenth-century_an-essay-upon-plantershi_martin-samuel-of-antig_1750) (1750), for both of the quotations.
 
 The estate also gave William a place among the planters of St Kitts, and within a year he had taken it. In November 1752 he sat on the coroner’s jury over Matthew Mills, and in January he gave his evidence at Barbot’s trial. That same year a lieutenant in the Navy finished a survey of the whole island and published it as a map between four and five feet across, with the works of every plantation drawn in and the owner’s name written beside them. It was sold to people who had ordered it in advance, and “William Julius Esq.” is in the list printed down its sides. So is “Mr John Julius”, his brother, who was 19. Round William’s two works the map names the men among whom he lived. A neighbour named Woodley had his works between William’s two. A mile or so to the west were the Taylors, into whose family his sister Mary had married, and beside the parish church was John Mills, who had a windmill. In spite of its name the parish had no town in it. It was about seven square miles of cane, shared among some fifteen owners, and nearly everybody else who lived there was a slave.
+
+[note]
+The jury and the trial are in the notes to the first chapter. The [map of 1753](https://commons.wikimedia.org/wiki/File:A_new_and_exact_map_of_the_island_of_St._Christopher_in_America,_according_to_an_actual_and_accurate_survey_made_in_the_year_1753._Describing_the_several_parishes,_with_their_respective_limits,_LOC_74691676.jpg) has the owners’ names, and in the list of subscribers “William Julius Esq.” and “Mr John Julius”. The list also names a Governor who landed in July 1753, after the elder William’s death, so the William on it is the son. The fifteen owners and the seven square miles are round figures.
 
 The fifteen owners and their families dined at one another’s houses, served together in the militia and on juries, and met on Sundays in the church, which had a new organ. In Basseterre there were plays, and enough gambling that in December 1752 the Assembly passed an Act against high play at cards, dice, cock fights and horse races.
 
@@ -164,7 +269,13 @@ Jane’s birth, on 15 February 1734 and on Antigua by the family’s website, wh
 
 Births were not enough to keep up the numbers of an estate. On most of them more people died than were born, and an owner who bought nobody saw his numbers fall, so one decision came round every year, whatever kind of master a man was. Ships from Africa came in to St Kitts several times a year. On the night of 2 June 1753, as William’s second crop was ending, one of them anchored with 167 people to sell. About forty others had died on the passage. Her captain was John Newton, who in later life became a clergyman, wrote “Amazing Grace” and turned against the trade. Six days after he arrived he wrote to his wife that most of the cargo was sold, “and at a good price”. A man or woman newly landed cost about £30, and the buyer knew that his money was at risk, because two in every five Africans died within a year or so of landing, from the work, the food and the fevers. The planters called that first year the seasoning.
 
+[note]
+Newton’s ship, the *African*: [voyage 90418](https://legacy.slavevoyages.org/voyage/90418/variables/) in the Slave Voyages database, and his [letter to his wife of 8 June 1753](https://gracegems.org/Newton/140.htm). Nothing shows that William bought anybody from her. The two in every five: Robertson, *Detection*, pp. 41 to 50. That an estate that bought nobody saw its numbers fall: Ramsay’s *Essay*. John Baker wrote of “some Ibbo negroes sold at £32 sterling” on 28 January 1754 (*Diary*, p. 74).
+
 How to treat the people one already had was therefore a question of money as well as of conscience, and the planters did not agree about it. Martin put the slaves first in his book, before the cattle and the soil. “Rational Beings they are,” he wrote, “and ought to be treated accordingly.” They were to be well housed and well fed, and nursed by the planter in person when they were sick. His reason was the planter’s purse as much as his duty. “Every act of cruelty”, he told his young reader, “is not less repugnant to the master’s real profit, than it is contrary to the laws of humanity.” Another planter on Martin’s own island told Newton in 1751 that the sum had been done with some care and had come out the other way. It was cheaper, he said, to get as much work as possible out of slaves on little food, and to buy others when they were worn out, than to treat them moderately so that they lived to be old. Both kinds of planter were to be found on St Kitts. Ramsay knew two estates that lay side by side and were about the same size. On one of them the people had enough to eat, and their children lived. On the other the manager was proud of how little he spent, and eight or ten new slaves had to be bought nearly every year.
+
+[note]
+Martin, *Essay upon Plantership*, read in the machine text. The planter of Antigua: John Newton, [*Thoughts upon the African Slave Trade*](https://www.gutenberg.org/cache/epub/68056/pg68056-images.html) (1788), pp. 38 to 39. The two estates side by side: Ramsay, *Essay*, about p. 92.
 
 The planters differed as widely over the whip. There were managers on the island who said that they had not given twelve lashes in a year among 120 people, and others who boasted of giving what they called a cool hundred for the smallest fault. John Baker, a lawyer in Basseterre who kept a diary through these years, wrote in it one day in August 1755 that he had given a man of his called Othello “a severe whipping” for staying out at night, and another, Tycho, “a good smart one for concealing it”. One morning in September 1753 the overseer on a Mr Wharton’s estate was found strangled in a tub, and within two days a slave of Wharton’s named Devonshire had been tried and hanged. A William Wharton was William’s friend in later years, and this was very probably the same family. In the following January some slaves seized a schooner and got away to sea. A warship brought them back, and two of them were put to death. One was a man called Mingo, who belonged to a John Mills, very probably William’s neighbour by the church.
 
@@ -173,9 +284,18 @@ The managers who used the whip little, and those who boasted of it: Ramsay, *Ess
 
 The estate was worth nothing to William without its people, and he had lived among slaves all his life. But a planter who went to live in England needed his estate to keep two households, his own there and a manager’s on the island, and on 179 acres the difference could come only from more sugar, or from less spent on the people who made it. We do not know how William chose. No letter or account book of his survives from these years, and nobody who came to the Mansion wrote down what was given out of the storeroom, who was bought, or how the whip was used. Each of those things was his to decide, and in these years he decided them himself, on the spot.
 
+[note]
+This paragraph is the writer’s reading of William’s position. The 179 acres are the measurement of 1828. No letter, account or list from the Mansion is known for these years.
+
 Jane’s first child was born on 3 January 1754, as the cutting began again. She was a girl, and they called her Catherine. By Palm Sunday, which fell on 7 April, the crop had been going for three months. Many mills stopped for some hours on a Sunday and started again at dusk, and that evening a full moon rose out of the sea on the Nicola Town side of the island. At a quarter to one in the morning there was a roar, and the whole island shook. Baker, who was woken by it in Basseterre, called it “the most violent earthquake”. If the Mansion was boiling that night, there were men at the coppers with ladles of scalding syrup in their hands, and in the house there was a baby three months old. Nothing is reported to have fallen, and in the morning the work went on.
 
+[note]
+Catherine’s birth: *The King’s Candlesticks*, [page 763](https://www.thekingscandlesticks.com/webs/pedigrees/763.html). The earthquake: Baker’s *Diary*, 8 April 1754, pp. 74 to 75. The Sunday and the full moon were worked out from the calendar. The mills that ran at night: Ramsay, *Essay*, pp. 75 to 77. That the Mansion was boiling then is not known, as the paragraph says.
+
 A son was born on 17 July 1755, when that year’s crop was in, and twelve days later he was christened William John in the parish church. By then the peace was failing. Britain and France had been fighting in North America for a year, and the French islands were a day or two’s sail from St Kitts. In December the island sounded an alarm to count the men who were fit to bear arms. In May 1756 the owners handed in lists of their slaves at church, for a tax of so much a head to pay for the forts. War was declared that month, and the news reached St Kitts on 25 June. The sugar ships went home together that summer, with two warships to guard them, and at least one family from the island sailed with them on 24 July.
+
+[note]
+William John: *The King’s Candlesticks*, [page 765](https://www.thekingscandlesticks.com/webs/pedigrees/765.html), from the register of Christ Church, Nicola Town. The counting of the men, 13 December 1755, the lists of slaves, 13 May 1756, the news of the war, 25 June, and the sailing of 24 July: Baker’s *Diary*, pp. 86 to 88. The tax, of 5 shillings a head for the forts and a new gaol: the *Laws* (1791), read in the machine text.
 
 After the christening of July 1755 William and Jane are not heard of on St Kitts again for twenty years. If they stayed for the crop of 1756, they left in the first summer of the war.
 
@@ -201,7 +321,13 @@ Anne Mary’s baptism: the register of St Margaret’s, Westminster, 14 November
 
 They may have come with the sugar fleet of 1756, which was seven weeks at sea. On the way a French man-of-war of 74 guns took one of its ships, the Falmouth, and three days passed before she was retaken. The fleet came into Plymouth in the middle of September. Anne Mary had been born on 4 September, so if William and Jane were in the fleet, Jane had her third child on board, about ten days short of land.
 
+[note]
+*General Evening Post*, [14 to 16 September 1756](https://books.google.com/books?id=Nn1MAAAAcAAJ&pg=RA30-PA1), read on the page. Anne Mary’s birth: *The King’s Candlesticks*, [page 4510](https://www.thekingscandlesticks.com/webs/pedigrees/4510.html). Nothing says in which ship, or in which month, the family crossed.
+
 St Margaret’s stands beside Westminster Abbey. Inside the Abbey was a marble tablet to Captain William Julius of the Navy, on which the mason had spelt the name wrong. The captain was very probably William’s grandfather, and William had now brought a child of his own to be christened next door.
+
+[note]
+The captain’s monument and his burial: *The King’s Candlesticks*, [page 689](https://www.thekingscandlesticks.com/webs/pedigrees/689.html). That he was William’s grandfather is very probable and not proved (see the note on his will in chapter 2).
 
 By the following spring the family was living in Downing Street, a short walk from the church. The street ran off Whitehall towards St James’s Park, and the Prime Minister had a house in it already. But it had been put up cheaply seventy years before, and among its good houses were others where a stranger to London could take rooms. James Boswell, who lodged in it, thought it “a genteel street, within a few steps of the Parade; near the House of Commons, and very healthful”.
 
@@ -215,6 +341,9 @@ Credit: Canaletto. Through Wikimedia Commons. Public domain. Cropped
 Source: https://commons.wikimedia.org/wiki/File:Canaletto_-_London,_The_Old_Horse_Guards_from_St_James_Park_L02305.jpg
 
 William kept a carriage in London, with his own coachman. On Wednesday 6 April 1757 the carriage was bringing him and Jane home from Faversham, in Kent. At Strood an axle broke and the carriage turned over. All its glass was broken and the coachman was badly bruised, but William and Jane got out unhurt. Three days later a London newspaper reported the accident, and it gave his name as “William Julius, Esq; of Downing-street”. It added that Mrs Julius was “big with child”. She was five months pregnant with twins.
+
+[note]
+*Public Advertiser*, Saturday 9 April 1757, copied on *The King’s Candlesticks*, [page 685](https://www.thekingscandlesticks.com/webs/pedigrees/685.html). The twins were born on 12 August, from which the five months are reckoned.
 
 William did not sell his sugar himself. A planter’s hogsheads were consigned to a merchant, who took charge of them on the quay, paid the captain his freight and the King his duty, sold them to a grocer or a sugar refiner, kept his commission, and wrote what was left to the planter’s credit. The merchant was his banker as well. A planter in England paid his way with bills drawn on that credit, and when the bills came to more than the sugar, the merchant lent him the difference against the next crop. A man could go on spending more than his estate made for as long as his merchant would let him. On St Kitts, since William was a child, planters had been shipping their crop and ordering goods to twice its value, until the merchant refused. The only merchants of William’s whose name is known are Mills and Swanston, who had his sugar twenty years later. Their house grew out of the London business of the Mills family, his neighbours at Nicola Town, and he may have dealt with the Millses from the day he landed.
 
@@ -254,6 +383,9 @@ The notice of the twins’ birth is copied from a London newspaper of August 175
 
 Oakingham was the old name of Wokingham, a small market town in Berkshire on the edge of Windsor Forest, a little over thirty miles from London. Holt House stood near the town on a rise, with a “most attractive and pleasing prospect”. It was of brick, gabled and rambling, with four great chimneys. Its oldest parts had been built in the reign of Elizabeth, and it had been enlarged in 1648. It had thirty-five acres, a double coach house, plenty of stabling and “a good dog kennel in one of the fields”. William was very likely its tenant and not its owner, but the newspapers called it his seat for as long as he had it. The twins were christened at Wokingham three days after they were born. The boy was called Robert Edwards, which was the name of Jane’s father, the surgeon on St Kitts, and the girl was called Jane. Their mother now had five children, and the eldest was three and a half.
 
+[note]
+The house is very probably the one that is now the Holt School: [Historic England](https://historicengland.org.uk/listing/the-list/list-entry/1118055), for its age, its brick and its chimneys. The thirty-five acres, the coach house and the kennel are from an advertisement in the [*Reading Mercury*, 4 September 1786](https://www.wokinghamsociety.org.uk/Boxsoft_Wokingham_in_the_News_1771_to_1999/files/basic-html/page99.html), twenty-two years after William left it. That he was a tenant is an inference: no lease has been found, and the estate was often let. “His Seat at Holthouse, near Oakingham”, and the christening of the twins on 15 August 1757: *The King’s Candlesticks*, [page 24152](https://www.thekingscandlesticks.com/webs/pedigrees/24152.html).
+
 [picture w25h]
 Kind: P
 Caption: The old part of The Holt, near Wokingham in Berkshire, seen from the air in 2025. It is very probably the Holt House where the family lived from 1757 to 1764, though parts of it are later. It now belongs to a girls’ school.
@@ -276,6 +408,9 @@ Robert, the boy of the twins, died in the first days of 1759. He was sixteen mon
 Robert’s burial: the register of St Paul’s, Covent Garden, 8 January 1759, as copied on *The King’s Candlesticks*, page 24152. The second Robert’s baptism: the register of Wokingham, 17 June 1759 ([page 773](https://www.thekingscandlesticks.com/webs/pedigrees/773.html)). The son of 14 August 1761, born “at his seat near Reading”: the notice and the baptism are on [page 24395](https://www.thekingscandlesticks.com/webs/pedigrees/24395.html). No baptism has been found for the younger William, and his year of birth is reckoned from the gap between his brothers.
 
 On Monday 28 December 1761 William, Jane and two of the children were going up to London in a post chaise, a light closed carriage, drawn by four horses. They had reached Turnham Green, a village on the road a few miles short of London, and were between its two inns, both of which were called the Pack Horse. A wagon with no driver came down on them at full speed, struck the carriage and broke it to pieces. Jane was cut “in a most terrible Manner”, and so was a child of about four. The newspaper says nothing of William or of the other child. The wagoner came up behind his team, and in the confusion he got away. The family was carried on to London, where two surgeons saw to Jane and the child, and it was thought that both would do well. Both recovered. The child was most likely the younger Jane, Robert’s twin, who was four years and four months old.
+
+[note]
+*General Evening Post*, 31 December 1761, copied on *The King’s Candlesticks*, [page 685](https://www.thekingscandlesticks.com/webs/pedigrees/685.html). The newspaper does not name the child, and that it was the younger Jane is an inference from the age it gives.
 
 [picture 30inn]
 Kind: P
@@ -349,6 +484,9 @@ Fleming: [Legacies of British Slavery](https://www.ucl.ac.uk/lbs/person/view/214
 
 On St Kitts the law made the people at the Mansion William’s property. In London the courts had not yet settled whether one man could own another, and in the winter of 1766 the question came up round the corner from his house. On Sunday 7 December a man of about thirty-two walked out of Fleming’s door in Wigmore Street and stayed away. Fleming claimed him as a slave, like the people on his plantations, and called him Jack. The man called himself John Dixon. Thirteen days later Fleming advertised for him in the Public Advertiser, the newspaper in which William’s own family notices appeared, as “a Negro Man Slave” who had “withstood repeated Solicitations to return to his Duty”, and warned that anybody who hid him would be prosecuted. Fleming could ask, advertise and threaten, and it was doubtful whether he could do more. He printed the notice again twice in February, so Dixon was presumably still free then.
 
+[note]
+*Public Advertiser*, 20 December 1766, and again on 19 and 20 February 1767: [Runaway Slaves in Britain](https://www.runaways.gla.ac.uk/database/table/), University of Glasgow, number r0359. Fleming and his plantations: [Legacies of British Slavery](https://www.ucl.ac.uk/lbs/person/view/2146644407). That the law was not settled until a judgment of 1772 went some way towards it is general knowledge. Nothing more has been found of John Dixon.
+
 In the spring of 1767 William was ill. He was forty. On Monday 11 May he left Wimpole Street with Jane and the children, and the next morning’s paper said that they had set out for Scarborough, “for the recovery of his health”.
 
 [note]
@@ -356,7 +494,13 @@ In the spring of 1767 William was ill. He was forty. On Monday 11 May he left Wi
 
 Scarborough is on the coast of Yorkshire, 235 miles north of London, and a family with small children was several days on the road. People went there to bathe in the sea and to drink the water of two springs that ran out at the foot of the cliff. In the mornings bathing machines, which were huts on wheels, stood on the sands. The bather undressed inside, a horse drew the machine out into the sea, and a man went into the water with any gentleman who needed him. The water of the springs was clear and tasted of salts and iron, and a patient drank two, three or four half pints of it in a morning, until it worked on his bowels.
 
+[note]
+[*The Scarborough Guide*](https://archive.org/details/b28765606), second edition (1796), pp. 38 to 68, read in the machine text. It describes the place nearly thirty years after William was there. What he did at Scarborough is not recorded.
+
 The water was given for long complaints of the stomach and bowels, of the kind that came after a tedious illness, long trouble of mind, too much sitting, too much drink, or “residence in hot climates”. William had lived in a hot climate until he was nearly thirty, so it was perhaps something of that sort that took him there, but what was wrong with him is not known.
+
+[note]
+*The Scarborough Guide*, p. 57, for the complaints and the quotation. That a hot climate had anything to do with William’s illness is only a guess.
 
 [picture w25s]
 Kind: P
@@ -366,7 +510,13 @@ Source: https://commons.wikimedia.org/wiki/File:Sea_Bathing,_from_Poetical_Sketc
 
 Anne Mary had gone to Scarborough with the others, at ten. The next spring she caught what the doctors called a putrid fever, a name that was often given to typhus. It brought a violent headache and great weakness, and the patient’s mind wandered. All that anybody could do was to keep her cool and very quiet, and give her wine and water with orange juice, a little at a time and often. Nobody was to be near her who was not needed, and there were two small children in the family to be kept away, John James, who was five, and Louisa, who was four.
 
+[note]
+The notice of May 1767 says that he went with “his Lady and family”, so that Anne Mary was with them is an inference. The fever and its treatment: William Buchan, [*Domestic Medicine*](https://archive.org/details/b3050532x) (1769), pp. 232 to 244. How she was nursed is not recorded, and this is what was advised at the time. The ages are reckoned from the children’s christenings.
+
 She died on Wednesday 13 April 1768. The next morning it was in the Public Advertiser: “Yesterday died, at her Father’s House in Wimpole-street, of a Putrid Fever, Miss Julius, Daughter of William Julius Esq.” She was eleven. She was the baby whom William and Jane had carried to St Margaret’s in their first autumn in England. On the Saturday they buried her in a vault at St Paul’s, Covent Garden. It was more than a mile away, and it was not their parish church, but the first Robert had been buried there nine years before, and that is probably why they took her there.
+
+[note]
+*Public Advertiser*, Thursday 14 April 1768, copied on *The King’s Candlesticks*, [page 774](https://www.thekingscandlesticks.com/webs/pedigrees/774.html). Her burial on 16 April: the register of St Paul’s, Covent Garden, as copied on [page 4510](https://www.thekingscandlesticks.com/webs/pedigrees/4510.html). The first Robert’s, on 8 January 1759: [page 24152](https://www.thekingscandlesticks.com/webs/pedigrees/24152.html).
 
 Charles, the baby who had been born in the house in June 1765, is not heard of after his christening. No register has been found with his burial, and he is not among the children named in his father’s will. He had very probably died by now as well. If so, seven of William and Jane’s children were living, out of at least eleven.
 
@@ -414,6 +564,9 @@ Source: https://commons.wikimedia.org/wiki/File:Evenley_Hall_-_geograph.org.uk_-
 
 William may have left London to save money. By one reckoning of the time a family could live in the country on £400 a year as well as it could in London on £1,000, and John Baker, whose income came from St Kitts as William’s did, gave up his own London house in the same autumn and moved to Sussex. But a gentleman was expected to live on an estate in the country if he could, and that may have been reason enough.
 
+[note]
+John Trusler, [*The Way to be Rich and Respectable*](https://archive.org/details/waytobe00trus), third edition, about 1776. Baker’s move, in August and September 1770: his *Diary*, pp. 201 to 202. Why William left London is not recorded.
+
 William sent three of his sons to Harrow. William John, the eldest, turned sixteen in July 1771, and he was one of the six monitors, the senior boys who helped the masters to keep order. Robert was twelve. The third was the boy called William, who was about eleven. The headmaster was Dr Robert Sumner. The boys boarded in the village with women whom the school called dames.
 
 [note]
@@ -427,11 +580,23 @@ Source: https://commons.wikimedia.org/wiki/File:HarrowOldPrint.JPG
 
 On the night of 11 September 1771 Dr Sumner had a stroke and died. Nine days later, on Friday 20 September, young William fell ill. The newspapers called it a putrid fever and sore throat, and it would probably now be called scarlet fever or diphtheria. A London doctor who saw the same sickness at Harrow wrote that in the worst cases the patient turned pale all at once and looked like a corpse, that within a few hours he could not stand, and that on the second day a scarlet colour spread over him to the ends of his fingers. Young William had only a few hours of the second day. He died on Saturday 21 September, twenty-nine hours after the sickness began.
 
+[note]
+Dr Sumner’s death: John Johnstone’s [memoir of Samuel Parr](https://archive.org/details/memoirsoflifeand01johnuoft), vol. 1, p. 55. The boy’s: *Public Advertiser*, 27 September 1771, copied on *The King’s Candlesticks*, [page 4509](https://www.thekingscandlesticks.com/webs/pedigrees/4509.html). The sickness at Harrow: William Fordyce, [*A New Inquiry*](https://archive.org/details/newinquiryintoca00ford) (1773), pp. 212 to 222, who saw it there in the summer after, most likely. That it was scarlet fever or diphtheria is the writer’s reading of his account.
+
 In twenty-nine hours his father and mother may not have been able to reach him. If they were at Imley, they were more than fifty miles away. A man on a good horse needed six or seven hours to carry the news to them, and a carriage needed longer to bring them back, so they could have been in time only if somebody sent for them in the first few hours. But the register of his burial says that the body was brought “from Westminster”. The family may have had rooms in London that week, and London is ten or twelve miles from Harrow. Whether either of them saw him alive is not known.
+
+[note]
+The burial register of St Paul’s, Covent Garden, as copied on *The King’s Candlesticks*, [page 4509](https://www.thekingscandlesticks.com/webs/pedigrees/4509.html). The distances and the hours are the writer’s reckoning.
 
 He was buried on Thursday 26 September at St Paul’s, Covent Garden, in the vault where Anne Mary had been laid three years before. He was about eleven, and he had his father’s name. The next morning the Public Advertiser reported that Master Julius, “senior Monitor” of Harrow School and son of William Julius, Esq., of Imley Park, had died after no more than twenty-nine hours’ illness. But the monitor was William John, who was alive. Somebody had confused the brothers, and any friend of the family who read the paper learned that William had lost his eldest son. Ten days later the Northampton Mercury copied the report for his neighbours to read.
 
+[note]
+The burial, and the *Public Advertiser* of 27 September 1771: *The King’s Candlesticks*, [page 4509](https://www.thekingscandlesticks.com/webs/pedigrees/4509.html). *Northampton Mercury*, 7 October 1771, p. 3, seen in a search extract only. That the monitor was William John: the Harrow School Register, p. 90, as quoted on [page 765](https://www.thekingscandlesticks.com/webs/pedigrees/765.html). The dead boy’s age is reckoned from the gap between his brothers, since no christening of his has been found.
+
 A week after the burial, on Thursday 3 October, the school at Harrow rose against its governors. The boys wanted Samuel Parr for their new headmaster. Parr had been Dr Sumner’s chief assistant, and he was only twenty-four. The governors chose a master from Eton, Mr Heath. The boys broke the governors’ windows with stones, rolled one governor’s carriage down the hill and burned it, and burned a figure of Mr Heath on a bonfire of the winter’s firewood. William John was a monitor, and it was a monitor’s business to keep order.
+
+[note]
+*Ipswich Journal*, 12 October 1771, p. 2, a letter from somebody who was there, read on the page. Also Johnstone, vol. 1, pp. 52 to 70, for Parr and the governors. What William John did that day is not recorded.
 
 The school was shut until Monday 14 October, and Mr Heath wrote to the parents asking them to send their sons back to be punished. Parr meanwhile borrowed money, took a house at Stanmore, three miles from Harrow, made a schoolroom of its greenhouse, and opened a school of his own on the same Monday, eighteen days after young William was buried. Nearly forty boys went to him, and William John went with them. A boy of sixteen could not go without his father’s leave and his father’s money, so the choice was William’s. He could send his eldest son back to Harrow to be punished under the new headmaster, or he could pay a young man who had just set up against the school on borrowed money, and who believed that the governors had turned him down because he had voted for the radical John Wilkes. William let his son follow Parr.
 
@@ -509,7 +674,13 @@ George was born on 2 June 1775 by the register of Christ Church, Nicola Town, an
 
 They must have landed at Basseterre, where a boat brought the passengers in from their ship and slaves carried them the last of the way through the surf on their backs. Janet Schaw, a Scottish lady who was visiting the islands, had come ashore like that in January. From the town it was eight miles by the high road to Nicola Town, through cane. The white people of the island were about half as many as in William’s boyhood. The Governor had lately counted 1,900 of them, with 417 free people of colour and 23,462 slaves. In the fields the gangs worked as they had in his time. Miss Schaw saw them sorted by size and strength, men and women alike naked to the waist. Behind every ten walked a driver who carried a short whip and a long one, and she could see on their backs where the whips had fallen.
 
+[note]
+Schaw, *Journal of a Lady of Quality*, pp. 117 to 132: p. 117 for the Governor’s figures, and p. 121 for the landing. The comparison is with the count of 1734. How William and Jane themselves came ashore is not recorded, and this is how passengers did.
+
 The road reached William’s land at Scotch Island Gut, and the estate ran up the hill from there to the edge of the forest, as it had when he left it. But there was one sugar works where he had left two. The people of the estate had built a single boiling house out of the wreck of both after the hurricane, and he now saw for the first time the building in which all his sugar was made.
+
+[note]
+*An Account of the Late Dreadful Hurricane* (1772), p. 29, for the two works that were lost and the one boiling house that was built from them. That he had not seen it before rests on his not being found on the island between 1756 and 1775.
 
 No letter says why William went back, and it was not what the planters of St Kitts did. Miss Schaw was told that the island was “almost abandoned to Overseers and managers”, because nearly all its owners lived in England. William had been one of them for nineteen years. The hurricane of 1772 had cost him both his sugar works and thirty or forty hogsheads of sugar, in the year when the banks stopped. He had given up Imley Park, and no other house of his in England is heard of. On St Kitts he had a house on his own land, and an owner who lived on his estate had what was made there, and what was spent, under his own eye. But the price of sugar had come back. In March 1774 John Baker had about £203 for ten hogsheads from St Kitts, which was a fifth more than the same number had brought him four years before. William was also leaving the country that he had chosen at twenty-nine, and his sons with it, for an island that was about to lose its food. In the autumn of 1774 the Americans had given notice that no produce of theirs would go to the British West Indies after 10 September 1775. Whether William went because he could no longer pay for England, or because the Mansion needed its owner, or for a reason that has left no trace, cannot be said. He did not go on a visit. He took his wife, and he stayed four years.
 
@@ -528,9 +699,18 @@ That few owners lived on their estates: Janet Schaw, as above, and the letters o
 
 His brother John had never left the island. John was forty-one. He had an estate of his own, which their half-brother Caesar had been managing for him at the time of the hurricane, and his wife, Mary, was very probably a sister of William Wharton, a planter who was William’s friend. John also had a daughter whom the parish register names. On Sunday 14 December 1766 a girl of about ten was christened at Christ Church, Nicola Town. The entry calls her Frances, a mulatto, the reputed daughter of John Julius, Esquire, by a black woman who belonged to Charles Taylor. The Taylors were the family into which Mary, the sister of William and John, had married, and their works were a mile or so from the Mansion. A child took its mother’s condition, so Frances was born a slave of the Taylors, in about 1756, the year in which William sailed. She was about nineteen when he came back, and, if John was her father, she was William’s niece.
 
+[note]
+John’s family: *The King’s Candlesticks*, [page 696](https://www.thekingscandlesticks.com/webs/pedigrees/696.html). Caesar as his manager: the *Account* of 1772, pp. 28 to 30. Frances: the register of Christ Church, Nicola Town, 14 December 1766, as copied on [page 12075](https://www.thekingscandlesticks.com/webs/pedigrees/12075.html), which says only that her mother belonged to Charles Taylor. That she was born a slave follows from the law, and the year of her birth from the age of about ten that the register gives.
+
 June was the month in which a planter went round his fields and settled which of them were to be dug up and replanted. William had last done it at twenty-nine. The corn and flour on which the slaves of St Kitts were fed came from North America, and so did the salt fish, the timber and the staves for the sugar casks. The fighting in America had begun in April, and after 10 September no more was to come. A planter could put some of his cane land into yams, corn and peas, which was the old custom of the island. His people would then have food whatever happened at sea, and he would have less sugar to send to London, where William was probably in debt. Or he could plant cane as usual, and trust that food would be found and that he could pay for it. A planter on Nevis, the next island, had the same choice before him in the same weeks. “I am determined to plant provisions if I make no sugar,” he wrote on 1 June. By February he was less sure. “We must either starve or be ruined,” he wrote then. Some planters on St Kitts did give fields to yams and peas again, and Ramsay, the rector of Nicola Town, saw that it answered.
 
+[note]
+The planter on Nevis was John Pinney: David Small and Christine Eickelmann, [*Mountravers Plantation*](https://seis.bristol.ac.uk/~emceee/mountravers~part2chapter4.pdf), part 2, chapter 4, pp. 276 to 284, which quotes his letters of 1 June 1775 and 12 February 1776. Yams and peas again on St Kitts: Ramsay, *Essay*, p. 79. That no more was to come after 10 September is the Americans’ agreement of October 1774, given from general knowledge. What William planted is not recorded, and his debt is an inference from his will.
+
 The baby was christened George Charles on 12 August, in Christ Church at Nicola Town, very probably by Ramsay. Ramsay had been rector for a dozen years. He was a doctor as well as a clergyman, and the slaves of several estates round his house were under his care.
+
+[note]
+The register of Christ Church, Nicola Town, as copied on *The King’s Candlesticks*, [page 51](https://www.thekingscandlesticks.com/webs/pedigrees/51.html). Ramsay as doctor to the estates round his house: F. O. Shyllon, [*James Ramsay: the Unknown Abolitionist*](https://archive.org/details/jamesramsayunkno0000shyl) (1977), pp. 10 to 17. That it was Ramsay who christened the boy is an inference from his being the rector.
 
 [picture w25e]
 Kind: L
@@ -539,6 +719,9 @@ Credit: Carl Frederik von Breda. Through Wikimedia Commons. Public domain
 Source: https://commons.wikimedia.org/wiki/File:James_Ramsay_by_Carl_Frederik_von_Breda.jpg
 
 In that year Ramsay wrote an address to the inhabitants of St Kitts, which he afterwards printed. A custom had come in “within these last ten months” and had spread from one plantation to each end of the island. Planters were working their slaves on Sundays at the ordinary business of the estate. Sunday was the slaves’ own day, the only one on which they could work their plots of ground and go to the market to sell what they grew. Some planters paid for the Sunday’s work, and Ramsay asked them to “tell why, till now, they have provided so scantily for their slaves, as to make this addition necessary”. Others used it as a punishment, so that a man who had displeased the overseer in the week lost his Sunday. Ramsay asked whether the Sabbath was to be set aside at the pleasure of “every unthinking boy, set over a few helpless wretches, with a whip in his hand”.
+
+[note]
+Ramsay, “An Address to the Inhabitants of St. Christopher’s. Anno 1775”, in his *Essay*, pp. 132 to 145, read in the machine text.
 
 [picture w25y]
 Kind: P
@@ -552,6 +735,9 @@ Ramsay named nobody. William was one of the inhabitants to whom he wrote, and he
 James Ramsay, “An Address to the Inhabitants of St. Christopher’s. Anno 1775”, in *An Essay on the Treatment and Conversion of African Slaves in the British Sugar Colonies* (1784), pp. 132 to 145, read in a machine text that breaks off before the end of the Address. Ramsay was rector of Christ Church, Nicola Town, which was William’s parish. Whether the Mansion worked on Sundays is not recorded, and that Sunday work would have paid William is the writer’s reading.
 
 After September 1775 the American ships stopped coming. On Nevis, in the first half of 1776, some estates had no allowance to give their people for several weeks together. Then a fire broke out in Basseterre, at about one or two in the morning of 5 September 1776. Hardly a storehouse was left, and the storehouses had held nearly all the food and timber that the island had for sale. The next night a storm struck the crops in the ground. Everything that an estate like the Mansion did not grow for itself was bought from those storehouses.
+
+[note]
+Nevis: *Mountravers Plantation*, part 2, chapter 4, as above. The fire and the storm: the acting Governor’s letter of 21 September 1776, in [*Naval Documents of the American Revolution*, vol. 6](https://ibiblio.org/anrs/docs/E/E3/ndar_v06p05.pdf), p. 946. What the Mansion lost by them is not recorded.
 
 By then the Americans were fitting out private ships of war, and in the spring of 1777 the newspaper at Basseterre reckoned that twenty-six of them were cruising out of the French island of Martinique. They took the ships that brought beef, pork, butter and herrings from Ireland. Whatever food did reach the island had to be paid for, and what William had to pay with was sugar. Between January and June of 1777 the people of the Mansion cut the cane, carted it and boiled it. The sugar was worth nothing to him while it lay on St Kitts. It became money only when it reached his merchants in London, and to get there it had to cross a sea full of privateers. The Navy collected the sugar ships in the road at Basseterre and took them home under guard, and in 1777 they were ordered to sail on 13 June.
 
@@ -606,6 +792,9 @@ The King’s highway ran through William’s land, and by 1778 heavy rains had l
 *The Laws of the Island of St. Christopher* (1791), Act No. 236, pp. 144 to 148, read in the text of the book. The Act names the plantations by and through which the King’s Upper High Way ran, William’s first, and says that several owners had built bridges and turned the road through their own land at their own expense; its new line runs through the land of Woodley, Phipps and Julius. It does not say in so many words that William was one of those who did the work, or why his name comes first. That the digging was done by slaves is an inference. The Governor signed the Act on 30 October 1778, and the King did not approve it until 11 February 1782.
 
 France had come into the war that year, and in September the French had taken the island of Dominica. On St Kitts the tax on each slave, which had been six shillings at the end of 1777, was twelve shillings and sixpence in 1779. In April 1779 Nevis sent one slave in every hundred to work on its forts, and St Kitts did much the same. From January to June of that year the people of the Mansion made the crop again. William was fifty-two. It was the last crop that he saw made.
+
+[note]
+The tax: Acts No. 233 and No. 239 in the *Laws* (1791). Dominica, and the slaves sent to the forts of Nevis on 13 April 1779: *Mountravers Plantation*, part 2, chapter 4, pp. 281 to 282. The crop of 1779 is not recorded: that it was made follows from the season.
 
 ## Of St Kitts, 1779 to 1780
 
@@ -806,6 +995,7 @@ The £1,834 2s 6d, for 104 people: Legacies of British Slavery, estate 3508. Chi
 
 [sources Family papers]
 William Julius’s will, 5 June 1779, and the paper added to it on 1 September 1779: St Kitts Archives, wills 10110 and 10111, and the copy made by his son George in 1802, as transcribed and pictured on [*The King’s Candlesticks*, page 685](https://www.thekingscandlesticks.com/webs/pedigrees/685.html).
+The will of Captain William Julius, 2 October 1698, as transcribed on [*The King’s Candlesticks*, page 689](https://www.thekingscandlesticks.com/webs/pedigrees/689.html).
 Robert Julius’s deed to John Stanley, about 1780: St Kitts Archives 10380, as transcribed on [*The King’s Candlesticks*, page 773](https://www.thekingscandlesticks.com/webs/pedigrees/773.html).
 John Julius to Mrs Parnel Seaton, 3 December 1788: London Metropolitan Archives, ACC 1366/3, as transcribed on [*The King’s Candlesticks*, page 696](https://www.thekingscandlesticks.com/webs/pedigrees/696.html).
 *Julius Jottings*, the family’s magazine, January 1900 and January 1901, as quoted on *The King’s Candlesticks*.
@@ -813,53 +1003,74 @@ Florence Stevens’s account of what the family remembered, as quoted on *The Ki
 Extracts from the letter books of the Mills family (London Museum Docklands, 2006.178), as printed in *History Today*, March 2007.
 
 [sources Archives and registers]
+Reports from St Kitts, 1734: [*Calendar of State Papers, Colonial, America and West Indies*, vol. 41](https://www.british-history.ac.uk/node/63302).
 National Archives, London: the wills of John Julius (PROB 11/1550), John Julius the younger (PROB 11/1574), Jane Smith Julius (PROB 11/1673) and her daughter Jane (PROB 11/1797), as transcribed or abstracted on *The King’s Candlesticks*.
 National Archives, T 71: the returns of slaves for St Kitts, 1817 to 1834, through [Ancestry](https://www.ancestry.com/search/collections/62711/).
 National Archives, C 54: the Close Roll of 8 George III, part 4, for the two deeds of 1768, known from the index only.
 The papers of the prize ship Rebecca, 1777, through [FamilySearch](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR4-V9WN-B).
 Norfolk Record Office, [MC 2782/D/1/2/1](https://nrocatalogue.norfolk.gov.uk/index.php/wade-sugar-plantations-at-st-kitts-west-indies/informationobject/inventory), for the sale of 1826, seen in the catalogue only.
-Parish registers of Christ Church, Nicola Town; St George’s and St Peter’s, Basseterre; St Margaret’s and St James’s, Westminster; St Marylebone; St Paul’s, Covent Garden; Wokingham; and St James’s, Bristol, as copied on *The King’s Candlesticks*.
+Parish registers of Christ Church, Nicola Town; St George’s and St Peter’s, Basseterre; St Thomas’s, Middle Island; St Margaret’s and St James’s, Westminster; St Marylebone; St Paul’s, Covent Garden; Wokingham; and St James’s, Bristol, as copied on *The King’s Candlesticks*.
 The admission register of Lincoln’s Inn, 1772, and the register of Harrow School, as quoted on *The King’s Candlesticks*.
 The register of Bunhill Fields Burial Ground, Redcross Street, Bristol, as copied on *The King’s Candlesticks*.
 
 [sources Newspapers and magazines]
-*Public Advertiser*, 1757 to 1770, and *Gazetteer and New Daily Advertiser*, 1765 and 1767.
-*General Evening Post*, 1761; *London Chronicle*, *London Evening Post* and *St James’s Chronicle*, 1764 and 1780.
+*Public Advertiser*, 1757 to 1771, and *Gazetteer and New Daily Advertiser*, 1765 and 1767.
+*General Evening Post*, [1756](https://books.google.com/books?id=Nn1MAAAAcAAJ&pg=RA30-PA1) and 1761; *London Chronicle*, *London Evening Post* and *St James’s Chronicle*, 1764 and 1780.
 *Northampton Mercury* and *Aberdeen Journal*, 1771 and 1772; *Gloucester Journal*, 1775, seen in search extracts only.
 *Exeter Flying Post*, *Kentish Weekly Post*, *Belfast News-Letter* and *Caledonian Mercury*, August 1779, seen in search extracts only.
 *Bath Chronicle*, 1784 and 1785; *Jackson’s Oxford Journal*, 1823.
 *Gentleman’s Magazine*, 1757 and 1780; *Scots Magazine*, 1757.
+*Ipswich Journal*, 12 October 1771.
 *London Gazette*, [issue 11304](https://thegazette.co.uk/London/issue/11304/page/2/data.pdf), 1772.
+[*Reading Mercury*, 4 September 1786](https://www.wokinghamsociety.org.uk/Boxsoft_Wokingham_in_the_News_1771_to_1999/files/basic-html/page99.html).
 
 [sources Books and websites]
 [*The King’s Candlesticks*](https://www.thekingscandlesticks.com/), the Julius family history run by Edward Fenn.
 *An Account of the Late Dreadful Hurricane, which happened on the 31st of August, 1772* (St Christopher, 1772).
 *An Answer to the Reverend James Ramsay’s Essay*, [“by some Gentlemen of St. Christopher”](https://archive.org/details/bim_eighteenth-century_an-answer-to-the-reveren_1784) (Basseterre, 1784).
-*Acts of Assembly, passed in the Charibbee Leeward Islands* (1740), and *The Laws of the Island of St. Christopher* (1791).
+[*Acts of Assembly, passed in the Charibbee Leeward Islands*](https://archive.org/details/bim_eighteenth-century_acts-of-assembly-passed_leeward-islands_1740/page/n24/mode/1up) (1740), and [*The Laws of the Island of St. Christopher*](https://archive.org/details/bim_eighteenth-century_laws-of-the-island-of-st_saint-kitts_1791) (1791).
 John Baker, *The Diary of John Baker*, ed. Philip C. Yorke (1931).
+Samuel Baker, [*A New and Exact Map of the Island of St. Christopher*](https://commons.wikimedia.org/wiki/File:A_new_and_exact_map_of_the_island_of_St._Christopher_in_America,_according_to_an_actual_and_accurate_survey_made_in_the_year_1753._Describing_the_several_parishes,_with_their_respective_limits,_LOC_74691676.jpg), surveyed in 1753. Library of Congress.
 Maxine Berg, “Consumption in eighteenth and early nineteenth-century Britain”, in *The Cambridge Economic History of Modern Britain*, vol. 1 (2004), one table, as [copied here](https://euro.sites.umassd.edu/files/2018/02/Consumption-per-head-of-colonial-groceries-in-Britain-1693-1799.pdf).
+William Buchan, [*Domestic Medicine*](https://archive.org/details/b3050532x) (1769).
+Christ’s College, Cambridge, [Peter Matthew Mills](https://www.christs.cam.ac.uk/legaciesofenslavement-at-christs/peter-matthew-mills.html).
 Thomas Clarkson, *The History of the Rise, Progress, and Accomplishment of the Abolition of the African Slave-trade* (1808), [vol. 1](https://archive.org/details/historyriseprog02clargoog).
 Richard Cumberland, [*The West Indian: a Comedy*](https://archive.org/details/westindiancomedy00cumbiala) (1771).
 Brian Dyde, *Out of the Crowded Vagueness* (2005), seen in a search extract only.
 William Field, *Memoirs of the Life, Writings and Opinions of the Rev. Samuel Parr* (1828).
+William Fordyce, [*A New Inquiry into the Causes, Symptoms, and Cure, of Putrid and Inflammatory Fevers*](https://archive.org/details/newinquiryintoca00ford) (1773).
 Elsa V. Goveia, *Slave Society in the British Leeward Islands at the End of the Eighteenth Century* (1965).
+James Grainger, [*The Sugar-Cane*](https://digital-grainger.github.io/grainger/texts/full-text.html) (1764).
 Jonas Hanway, [*A Journal of Eight Days Journey*, with *An Essay on Tea*](https://archive.org/details/journalofeightda1756hanw) (1756).
 Gad Heuman in the [*New West Indian Guide*](https://brill.com/view/journals/nwig/97/3-4/article-p229_1.xml), vol. 97 (2023).
+Historic England, [the Holt, Wokingham](https://historicengland.org.uk/listing/the-list/list-entry/1118055).
+The History of Parliament Trust, [*The House of Commons, 1754 to 1790*](https://www.historyofparliamentonline.org/volume/1754-1790/member/woodley-william-1728-93), and on [Downing Street](https://historyofparliament.com/2022/03/24/the-other-houses-of-downing-street/).
 John Johnstone, *The Works of Samuel Parr* (1828), [vol. 8](https://archive.org/details/worksofsamuelpar08parr) and others.
+[*Journal of the American Revolution*](https://allthingsliberty.com/2013/08/how-far-is-musket-shot-farther-than-you-think/), on the reach of a musket, 2013.
+Landed Families of Britain and Ireland, [the Bassets of Tehidy](https://landedfamilies.blogspot.com/2020/11/435-basset-of-tehidy-park-barons-de.html).
+Roger and Pamela Leech (eds), *The Colonial Landscape of the British Caribbean* (2021).
 [Legacies of British Slavery](https://www.ucl.ac.uk/lbs/), University College London.
 Samuel Martin, [*An Essay upon Plantership*](https://archive.org/details/bim_eighteenth-century_an-essay-upon-plantershi_martin-samuel-of-antig_1750) (1750).
-*Naval Documents of the American Revolution*, vol. 8 and others.
-Vere Langford Oliver, *Caribbeana*.
+*Naval Documents of the American Revolution*, [vol. 6](https://ibiblio.org/anrs/docs/E/E3/ndar_v06p05.pdf), vol. 8 and others.
+John Newton, [*Thoughts upon the African Slave Trade*](https://www.gutenberg.org/cache/epub/68056/pg68056-images.html) (1788), and his [letters to his wife](https://gracegems.org/Newton/140.htm).
+Northamptonshire Historic Environment Record, [Evenley Hall](https://her.northamptonshire.gov.uk/Monument/MNN105985).
+Vere Langford Oliver, *Caribbeana*, [vol. 1](https://archive.org/details/caribbeanabeingm01oliv) (1910) and others.
 Andrew Jackson O’Shaughnessy, *An Empire Divided* (2000).
 Richard Pares, *A West-India Fortune* (1950).
 Frank Wesley Pitman, *The Development of the British West Indies* (1917).
-James Ramsay, *An Essay on the Treatment and Conversion of African Slaves in the British Sugar Colonies* (1784).
+James Ramsay, [*An Essay on the Treatment and Conversion of African Slaves in the British Sugar Colonies*](https://archive.org/details/essayontreatment1784rams) (1784).
 Bonham C. Richardson, *Caribbean Migrants* (1983), as [quoted here](https://edwardsofstkitts.weebly.com/slavery-and-st-kitts.html).
 Robert Robertson, [*A Detection of the State and Situation of the Present Sugar Planters*](https://archive.org/details/detectionofstate00robe) (1732), and [*A Short Account of the Hurricane*](https://archive.org/details/bim_eighteenth-century_a-short-account-of-the-h_robertson-robert_1733) (1733).
+W. Roberts, *Memorials of Christie’s* (1897), vol. 1.
 [Runaway Slaves in Britain](https://www.runaways.gla.ac.uk/database/table/), University of Glasgow.
-Janet Schaw, *Journal of a Lady of Quality* (written 1774 to 1776, printed 1921).
+*The Scarborough Guide*, [second edition](https://archive.org/details/b28765606) (1796).
+Janet Schaw, [*Journal of a Lady of Quality*](https://archive.org/details/journalofladyofq00schauoft) (written 1774 to 1776, printed 1921).
 Richard B. Sheridan, *Sugar and Slavery* (1974).
+F. O. Shyllon, [*James Ramsay: the Unknown Abolitionist*](https://archive.org/details/jamesramsayunkno0000shyl) (1977).
+[Slave Voyages](https://legacy.slavevoyages.org/voyage/90418/variables/), voyage 90418.
 David Small and Christine Eickelmann, [*Mountravers Plantation*](https://seis.bristol.ac.uk/~emceee/mountravers~part2chapter4.pdf), part 2, chapter 4.
+William Smith, [*A Natural History of Nevis*](https://archive.org/details/naturalhistoryof00smit) (1745).
 [*State Trials*](https://archive.org/details/acompletecollec27howegoog), vol. 18, for the trial of John Barbot.
 [*Survey of London*, vols 31 and 32](https://www.british-history.ac.uk/survey-london/vols31-2/pt2/pp566-572), for Old Burlington Street, and the [draft chapter on Wimpole Street](https://discovery.ucl.ac.uk/10198710/3/Thom_Chapter%2013%20Wimpole%20Street%20REVISED%20refs%20out%208%20April.pdf).
-Percy M. Thornton, *Harrow School and its Surroundings* (1885).
+Percy M. Thornton, [*Harrow School and its Surroundings*](https://archive.org/details/harrowschoolitss00thor) (1885).
+John Trusler, [*The Way to be Rich and Respectable*](https://archive.org/details/waytobe00trus), third edition, about 1776.
