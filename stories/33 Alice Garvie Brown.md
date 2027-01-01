@@ -694,10 +694,10 @@ Caption: Alice with her grandson John, Jack’s son, in his Air Force uniform, v
 Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/897.html
 
-She knitted for the Red Cross while the war lasted. By May 1946, when she turned ninety-nine, she could hardly see, but she was still at Kennedy Terrace and still helped to get the meals. In the course of the next year she went to live by the sea, at Scott’s Point, on the Redcliffe peninsula north of the city. Constance, whose husband had just died, had a house there, and it was called Chelsea.
+She knitted for the Red Cross while the war lasted. By May 1946, when she turned ninety-nine, she could hardly see, but she was still at Kennedy Terrace and still helped to get the meals. In the course of the next year she went to live by the sea, at Scott’s Point, on the Redcliffe peninsula north of the city. Constance, whose husband had just died, had a house there, and it was called Chelsea. By the beginning of 1948 Jack’s daughter Beth and her husband had bought the house in Kennedy Terrace, and they lived in it until 1959.
 
 [note]
-[*Telegraph*, 8 May 1946](https://trove.nla.gov.au/newspaper/article/201325094), and the same paper, 8 May 1947. The second says that she had been at Scott’s Point for some years. The life follows the first, which has her still at Kennedy Terrace in May 1946. The death of Constance’s husband: *King’s Candlesticks*, page 892.
+[*Telegraph*, 8 May 1946](https://trove.nla.gov.au/newspaper/article/201325094), and the same paper, 8 May 1947. The second says that she had been at Scott’s Point for some years. The life follows the first, which has her still at Kennedy Terrace in May 1946. The death of Constance’s husband: *King’s Candlesticks*, page 892. Kennedy Terrace: a family account in the same, [page 896](https://www.thekingscandlesticks.com/webs/pedigrees/896.html).
 
 [picture 33sp]
 Kind: P
