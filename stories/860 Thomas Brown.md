@@ -2,13 +2,15 @@
 
 Portrait: 860a
 
-Thomas farmed on a growing scale. In 1851 he was a tenant of the Pratt family at Hill Farm on the Ryston Road, at Denver in Norfolk, with 370 acres and 50 labourers. Ten years later he had 876 acres there. In 1871, when he was 73, he was at the Manor House in Southery, in the fens near by, with about 1,000 acres, and employed 49 men, 14 boys and five women.
+Thomas Brown was about 25 when his father died, and the lease of the farm came to him in a third share. It was at Wimbotsham, near Downham Market in Norfolk. Joseph Brown had been a tenant all his life, and he left the lease to his two sons and his widow to hold together. Thomas’s mother lived there for thirty years more, with his brother and a sister who did not marry. Thomas went three miles away to Denver, on the edge of the Fens, and became a tenant by himself. By the time he was 40 he was very probably at Hill Farm, which belonged to the Pratts of Ryston Hall.
 
-[picture 860a]
-Kind: L
-Caption: Thomas Brown, carte de visite by Nicholls of Cambridge.
-Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
-Source: https://www.thekingscandlesticks.com/webs/pedigrees/4929.html
+[note]
+Will of Joseph Brown, made in March 1823 and proved in February 1824, told on his page (861). Thomas was born at Wimbotsham in 1798: [the Julius family history](https://www.thekingscandlesticks.com/webs/pedigrees/4929.html). The earliest sign of him at Denver is a show of rams in the *Bury and Norwich Post*, 11 July 1838, p. 3. Hill Farm on the Pratt estate: a local history page on Southery, since taken down. No link is known between these Pratts and the Pratts elsewhere in the tree.
+
+He bred Leicester rams, which were big, heavy sheep with long wool. A farmer who wanted to improve his own flock did not have to buy one. He could pay to have it for the season, and send it back. They came to Denver in June to look over Thomas’s, and there was a large number of them in 1849. After the show of 1854 they sat down to a dinner, and Mr Brown was in the chair.
+
+[note]
+*Lynn Advertiser*, 16 June 1849, p. 3, and 17 June 1854, p. 2, the second seen only in an extract. What the letting of rams was is general history.
 
 [picture 860b]
 Kind: P
@@ -16,14 +18,65 @@ Caption: Denver church, Norfolk, the family's parish church.
 Credit: John Salmon, CC BY-SA 2.0
 Source: https://commons.wikimedia.org/w/index.php?search=John%20Salmon%20Denver%20church
 
-He was born at Wimbotsham, near Downham Market, in 1798, the son of Joseph Brown, a farmer. When Thomas was about 25 his father died and left the lease of the farm to his widow and her two sons together. Thomas did not marry until he was 41. Emily Filby was 20, the daughter of a Norwich wool merchant who had been a witness to his father’s will. The wedding was at Norwich on 3 January 1840, by licence, with a notice in the Norfolk Chronicle.
+He did not marry until he was 41. Emily Filby was 20. Her father dealt in wool at Norwich, and had been a witness when Joseph Brown made his will. The wedding was in Norwich on 3 January 1840, by licence. They had seven children, and the last of them was born when Thomas was about 62. One girl, Frances, very probably died small.
+
+[note]
+The wedding was in the *Norfolk Chronicle*. The children, and why Frances is thought to have died, are on Emily’s page (864).
 
 [picture m-brownfilby]
 Kind: L
-Caption: Thomas Brown and his wife Emily Filby, probably in the 1860s. He was some twenty years the older.
+Caption: Thomas Brown and his wife Emily Filby, probably in the 1860s. He was 21 years the older.
 Credit: Studio photograph on a member’s public tree at Ancestry. Photographer unknown, out of copyright by age. Cropped
 Source: https://www.ancestry.com.au/family-tree/person/tree/151741/person/432623636896/gallery
 
-They had seven children, the last of them born when he was about 62. The rector at Southery was Archibald Julius, and in 1875 Thomas’s daughter Alice married the rector’s son Arthur. Alice was the daughter who went to Queensland and lived to 104. Two other daughters, Ellen Anne and Florence, married brothers named Skelton. Ellen’s son Reginald, who was born in 1872, was chief engineer and photographer of the Discovery when Captain Scott took her to the Antarctic in 1901, and he ended as a vice-admiral with a knighthood. He was twelve when his grandfather died.
+In 1851 he had 370 acres and 50 labourers. By 1861 he had 876 acres, and he could pay for his daughters to be taught. Alice was very probably at a school for young ladies in Chelsea that year. The fees were fifty guineas, and a man who worked on her father’s land would have taken more than a year and a half to earn that. French, German, drawing and the piano were extra.
 
-Thomas had his portrait taken by a photographer in Cambridge, and sat with Emily for another. In his eighties he gave up the land and went to live in London, and the census of 1881 has him at Kensington, a retired farmer. He died at 48 Cathcart Road, South Kensington, on 2 February 1885, aged 86, and his will calls him a gentleman. He left £12,675.
+[note]
+Censuses of 1851 and 1861, Ryston Road, Denver, read on the page at Ancestry. The school is told, with its sources, on Alice’s page (33).
+
+In his sixties or soon after, Thomas moved four or five miles south, into the fen itself, and took the Manor at Southery. The village stood on a low rise. All round it was flat black land that had once been marsh, and ditches and pumps kept it dry. In 1871 he was 73, and he had about a thousand acres. He paid 49 men, 14 boys and five women to work them, in a village of about eleven hundred people.
+
+[note]
+Census of 1871, Southery, read on the page at Ancestry. In April 1861 he was still at Denver.
+
+[picture 860a]
+Kind: L
+Caption: Thomas Brown, carte de visite by Nicholls of Cambridge.
+Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
+Source: https://www.thekingscandlesticks.com/webs/pedigrees/4929.html
+
+With that many to pay, he had more to lose than most when the labourers of the eastern counties formed a union and asked for higher wages. In the spring of 1874 the farmers answered by locking the union men out. It happened at Southery too, but no report says which farmers did it, or whether Thomas was one. In July the ratepayers met to choose five people to build the village a school. Thomas very probably stood for it, and so did Emily, and it was Emily who got in.
+
+[note]
+The lock-out at Southery: the accounts of the union’s branch in the *Forest of Dean Examiner*, 30 October 1874, [p. 7](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0002595%2F18741030&page=7&article=061). The eight who stood: *Norwich Mercury*, 18 July 1874, pp. 6 and 8, seen only in extracts. The five who got in: *The Hour*, 20 July 1874, p. 2. That the Thomas Brown who stood was Emily’s husband is very probable, and not proved.
+
+His children married from the two farms. Ellen Anne had gone first, to William Skelton, and her son Reginald was to be the engineer of Captain Scott’s ship, the Discovery. In June 1875 Alice was married to Arthur Julius, whose father was the rector of Southery. She was about six months pregnant. The next May Joseph brought a bride home, and the village was up early putting arches over the road. When somebody called out that they were coming, all work stopped, and the men took the horses out of the carriage and pulled it through the village. In September 1878 Florence married William Skelton’s brother.
+
+[note]
+Ellen Anne was married at Denver on 31 July 1861, by a member’s tree at Ancestry. Alice’s wedding is told on her page (33). Joseph’s homecoming: *Norwich Mercury*, 13 May 1876, p. 6, seen only in an extract. Florence: the same paper, 21 September 1878, p. 6. Reginald’s career: [Reginald Skelton](https://en.wikipedia.org/wiki/Reginald_Skelton).
+
+The winter after that was so hard that men were thrown out of work by the weather, and Thomas’s labourers and the village sent their thanks to the paper for what Mrs Brown had given them. Then came one of the worst summers for corn that anybody could remember. On Monday 6 October 1879 there was a sale at the Manor. Mr Brown was “retiring from business”. He was about 81, and he had been farming for more than fifty years.
+
+[note]
+*Norwich Mercury*, 4 January 1879, p. 7, seen only in an extract. The sale: *Cambridge Independent Press*, 27 September and 4 October 1879, p. 4. His birthday is not known. The summer of 1879 is general history.
+
+He went to live in a London street. In April 1881 he filled in the census at 48 Cathcart Road, South Kensington, as a retired farmer, and put down Alice, who was on a visit. She sailed for Tasmania with Arthur and their four small children that June. She was still in Australia when her father died in Cathcart Road, on 2 February 1885, aged 86. The will calls him a gentleman, and he left £12,675.
+
+[note]
+Census of 1881, read on the page at Ancestry. Death and probate: government probate calendar, 1885. The will itself has not been read. Alice is on her own page (33).
+
+[sources Archives and registers]
+Will of Joseph Brown of Wimbotsham, made in 1823.
+Censuses of 1851, 1861, 1871 and 1881.
+Probate calendar for England, 1885.
+
+[sources Newspapers]
+*Bury and Norwich Post*, 1838.
+*Cambridge Independent Press*, 1879.
+*The Hour*, 1874.
+*Forest of Dean Examiner*, 1874.
+*Lynn Advertiser*, 1849 and 1854.
+*Norwich Mercury*, 1874 to 1879.
+
+[sources Family pages and websites]
+[The King’s Candlesticks](https://www.thekingscandlesticks.com/webs/pedigrees/4929.html), the Julius family history.
