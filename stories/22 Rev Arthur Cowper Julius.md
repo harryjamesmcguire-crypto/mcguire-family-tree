@@ -1161,6 +1161,7 @@ J. H. Backhouse’s letter for Arthur, 2 April 1869, as pictured in *The King’
 Young Archibald’s letter to his mother, probably of Easter 1890, and a memoir by one of his sons, written in 1993, in *The King’s Candlesticks*, [page 884](https://www.thekingscandlesticks.com/webs/pedigrees/884.html).
 Edmund Hull to Percy Julius, undated, in *The King’s Candlesticks*, [page 935](https://www.thekingscandlesticks.com/webs/pedigrees/935.html).
 *Family Jottings*, the family’s history, typed in 1985, and the slip stuck into it, as pictured in *The King’s Candlesticks*, page 877.
+
 [sources Archives and registers]
 Registers of Southery, Norfolk: baptisms, marriages, burials, and [banns, 1880 to 1915](https://www.familysearch.org/ark:/61903/3:1:S3HT-61L9-BWG). Norfolk Record Office, on FamilySearch, and in the FreeREG index.
 [Marriages of South Lynn](https://www.familysearch.org/ark:/61903/3:1:S3HT-D137-ZPG), 1869. Norfolk Record Office, on FamilySearch.
@@ -1183,6 +1184,7 @@ Census of Tasmania, 1881.
 *Sands’ Sydney Directory*, 1891 to 1919. [City of Sydney Archives](https://archives.cityofsydney.nsw.gov.au/).
 [*Queensland Blue Book for the Year 1904*](https://archive.org/details/QueenslandBlueBookForTheYear1904/page/n48/mode/1up).
 The churchyard of St Thomas’s, Enfield, row 10, portion 41, from photographs of the stone.
+
 [sources Newspapers and magazines]
 The Australian papers were read on [Trove](https://trove.nla.gov.au/), which is free. Several of the English ones were seen only in the lines that a search shows, and the notes say which.
 *Albury Banner*, 1883.
@@ -1225,6 +1227,7 @@ The Australian papers were read on [Trove](https://trove.nla.gov.au/), which is 
 *Warwick Argus*, 1885 to 1887.
 *Warwick Examiner*, 1885 and 1887.
 *Western Star and Roma Advertiser*, 1887 and 1888.
+
 [sources Parliament]
 [Queensland Parliamentary Debates, 22 August 1906](https://documents.parliament.qld.gov.au/events/han/1906/1906_08_22_C.pdf).
 Deserted Wives and Children Acts, 4 Vic. no. 5 (1840) and 22 Vic. no. 6 (1858), New South Wales, in force in Queensland.
@@ -1233,6 +1236,7 @@ Marriage Acts of New South Wales, 1855 and 1899. Queensland’s own Act of 1864 
 Deserted Wives and Children Act 1901, New South Wales, no. 17.
 Bursary Endowment Act 1912, New South Wales, no. 14.
 [Census Act 1880](https://freepages.rootsweb.com/~framland/genealogy/acts/1881Census.htm), section 4.
+
 [sources Books and websites]
 [*The King’s Candlesticks*](https://www.thekingscandlesticks.com/webs/pedigrees/877.html), the Julius family’s history on the web: the pages for Arthur, his parents, his brothers and sisters, his children and Marianne Davidson. It copies many registers, letters and newspaper reports, and the notes say where a thing is known only from its copy.
 Edmund Hull, [*A Life’s Record*](https://archive.org/stream/bwb_KV-165-571/bwb_KV-165-571_djvu.txt) (1924).
