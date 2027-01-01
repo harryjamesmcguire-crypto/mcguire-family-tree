@@ -1166,7 +1166,7 @@ The signature sheets for Trory: Ulster Covenant, PRONI, [the women](https://apps
 He died at Rossfad on Friday 8 November 1912, of heart failure. He was 76, and he had been married to Mildred for thirty-two years and master of the house for thirty. Jane and Cicely were still living at home.
 
 [note]
-*Impartial Reporter*, 14 November 1912, pp. 4 and 8, and *Belfast News-Letter*, 9 November 1912, p. 10.
+*Impartial Reporter*, 14 November 1912, pp. 4 and 8, and *Belfast News-Letter*, 9 November 1912, p. 10. The cause: civil registration of his death, 8 November 1912.
 
 They buried him on the Monday in the family’s ground at Trory, above the lake, where he had walked behind his father’s coffin in the hay season of 1882. Inside the church was the brass that he had put up to his father and mother and Charles. Henry, who was stationed at Winchester, was the first of the mourners, with Dean Ovenden, a kinsman of John’s mother, and one of the Pomeroys, whose family had collected his rents. Guy is not named, and was probably back in Australia. The regiment sent an officer and four sergeants to the grave, twenty-three years after John had given it up.
 
@@ -1206,7 +1206,7 @@ Rich Hill: *Return of Advances*, March 1918, pp. 139 to 143 (chapter 10). Ferman
 Mildred lived to see most of that. She was at Rossfad without him for nearly eight years, and through the war, in which Henry was wounded twice and one of her brothers was killed. She died there of cancer on 26 June 1920. Guy was with her. Iris stayed in the family, and in 1926 Henry’s wife won a cup in her.
 
 [note]
-Iris in 1926: the Fairy Class Yacht Association, as above.
+Mildred: the registration of her death, June 1920. Iris in 1926: the Fairy Class Yacht Association, as above.
 
 [picture rbcover]
 Kind: O
