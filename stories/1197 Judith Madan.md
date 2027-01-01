@@ -23,9 +23,9 @@ At about eighteen she replied to Pope himself. In one of his best-known poems a 
 [note]
 *The Madan Family*, pp. 98 and 265. Pope’s “Eloisa to Abelard” came out in 1717.
 
-“My beating Heart sprang fiercely in my Breast;
-Thro’ my whole Frame a guilty Transport glow’d,
-And streaming Torrents from my Eyes fast flow’d.”
+> “My beating Heart sprang fiercely in my Breast;
+> Thro’ my whole Frame a guilty Transport glow’d,
+> And streaming Torrents from my Eyes fast flow’d.”
 
 [note]
 “Abelard to Eloïsa”, 1720: *The Madan Family*, pp. 98 and 265. She was 17 or 18.
@@ -76,8 +76,8 @@ She went on writing poems, and now they were about her husband. In the spring of
 [note]
 “The Thefts of Lysander”, 1724: *The Madan Family*, p. 101.
 
-“So cunningly does still contrive,
-He’s sure the veriest Thief alive.”
+> “So cunningly does still contrive,
+> He’s sure the veriest Thief alive.”
 
 [note]
 *The Madan Family*, p. 101.
@@ -122,11 +122,11 @@ He was not made Governor, and the sugar did badly. “I have led a most melancho
 [note]
 Her letters of [20 January](https://socialbodies.bham.ac.uk/database/letters/1016) and [10 March 1734](https://socialbodies.bham.ac.uk/database/letters/1014/), read in extracts and a summary, and *The Madan Family*, pp. 79 to 80.
 
-“With thee I Long on Lees fair Banks to Rove,
-Those shades Familiar to our Early Love,
-To tell the Joys I felt, & pains I Bore,
-Pains, which thy presence would have Best allayed,
-& Joys, Imperfect by thy absence made.”
+> “With thee I Long on Lees fair Banks to Rove,
+> Those shades Familiar to our Early Love,
+> To tell the Joys I felt, & pains I Bore,
+> Pains, which thy presence would have Best allayed,
+> & Joys, Imperfect by thy absence made.”
 
 [note]
 From the same letter. The Lea is the river at Hertford, near her old home. *The Madan Family*, p. 270, lists them as her poems 34 and 35.
@@ -191,10 +191,10 @@ That year there was a hymn by his mother in his hymn book:
 [note]
 Martin Madan’s *Psalms and Hymns*, 2nd edition, 1763: *The Madan Family*, pp. 113 and 270.
 
-“In this World of Sin and Sorrow,
-Compass’d round with many a Care,
-From Eternity we borrow
-Hope, that can exclude Despair.”
+> “In this World of Sin and Sorrow,
+> Compass’d round with many a Care,
+> From Eternity we borrow
+> Hope, that can exclude Despair.”
 
 [note]
 *The Madan Family*, pp. 103, 113 and 270. It is the first verse of hers that can be dated since March 1734.
@@ -219,9 +219,9 @@ Judith was 79 when she died, in Stafford Row, on 7 December 1781. A few hours ea
 [note]
 *The Madan Family*, pp. 90 to 91.
 
-“Waiting pilgrim, patient stay
-Till He summon thee away
-From thy mould’ring house of clay.”
+> “Waiting pilgrim, patient stay
+> Till He summon thee away
+> From thy mould’ring house of clay.”
 
 [note]
 Her own “Verses to herself”, thirteen lines: *The Madan Family*, p. 271.

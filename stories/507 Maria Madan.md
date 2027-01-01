@@ -23,10 +23,10 @@ She wrote a poem to the boy. At the day of judgment he will rise and be happy, i
 [note]
 Her [*Original Poems, on Various Occasions, by a Lady*](https://archive.org/details/bim_eighteenth-century_original-poems-on-vario_cowper-frances-maria_1792), 1792, pp. 88 to 89.
 
-“Sleep on, soft child! nor ever know
-A parent’s unavailing woe:
-In this thy silent mansion stay
-Till judgment summon thee away.”
+> “Sleep on, soft child! nor ever know
+> A parent’s unavailing woe:
+> In this thy silent mansion stay
+> Till judgment summon thee away.”
 
 [note]
 “Verses written in the Time of Affliction for the Loss of a Son by a melancholy Accident”, in the same, p. 89.
@@ -68,10 +68,10 @@ Maria could carry a sermon home in her head. In November 1765 she went to hear J
 [note]
 *The Madan Family*, pp. 113 and 117 to 125. Wesley preached at West Street Chapel on 24 November 1765.
 
-“In this World of Sin and Sorrow,
-Compass’d round with many a Care,
-From Eternity we borrow
-Hope, that can exclude Despair.”
+> “In this World of Sin and Sorrow,
+> Compass’d round with many a Care,
+> From Eternity we borrow
+> Hope, that can exclude Despair.”
 
 [note]
 *The Madan Family*, pp. 103 and 270. The hymn is in the edition of 1763.
@@ -101,8 +101,8 @@ Seven weeks later her mother died in London. Maria wrote some verses to her:
 [note]
 Her mother (1197) died on 7 December 1781.
 
-“Farewell! but only till, my voyage o’er,
-Grace join us yet again, to part no more.”
+> “Farewell! but only till, my voyage o’er,
+> Grace join us yet again, to part no more.”
 
 [note]
 “Verses in Memory of the Author’s Mother”, *Original Poems*, 1792, pp. 96 to 98. The poem has no date.
