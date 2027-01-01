@@ -47,6 +47,29 @@ The old Claude artifact "McGuire family tree master" is retired. Nothing saved t
 - `Portrait` is the picture used on their card. Leave it out and the first suitable picture is used.
 - Kind is L made in their lifetime, T tomb or monument, S seal or coin, M not from life, H their house, P a place, O an object or document, N from a newspaper.
 
+### Notes and sources in a full life
+
+    A paragraph of the story.
+
+    [note]
+    John to his mother, 3 June 1790, printed in *Richardson of Rossfad*, p. 106. [The book](https://where-it-is-free).
+
+    The next paragraph.
+
+At the very end of the file:
+
+    [sources Newspapers and magazines]
+    *Freeman’s Journal*, 1797 to 1838.
+    [*The Irish Magazine*, 1811](https://where-it-is-free).
+
+- A note goes straight after the paragraph it belongs to, one note to a paragraph. It is all on one line.
+- **Never type a number.** The build numbers the notes afresh in each chapter, puts them folded at the chapter’s foot, and puts the small number at the end of the paragraph. So paragraphs and chapters can be moved, and the note goes with them.
+- Each `[sources ...]` block is one heading in the list at the end of the life, with one source to a line. A source ends with a full stop.
+- `*italics*` and `[words](https://link)` work in both, and nowhere else in a story. Link only to what is free to read.
+- Cite the record itself: paper, date and page; archive and reference; book and page. If a passage rests on one witness, a family account or an inference, say so. If no source can be named, leave the note out.
+- Notes are not counted as words of the story, and are not read aloud.
+- **If a life is replaced, carry its notes over.** The build stops if there are fewer notes than last time.
+
 ## To add something
 1. New person: add a line to `people.json` with an unused row number.
 2. New or changed story: edit or make their file in `stories`.

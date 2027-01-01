@@ -16,7 +16,7 @@ const P=new Map(),REC={};let META,LIFE=[],sel=null,focus=null,view='family',LINK
 const lazy=new IntersectionObserver(a=>a.forEach(e=>{if(e.isIntersecting){lazy.unobserve(e.target);e.target.src=pic(e.target.k)}}),{rootMargin:'900px'});
 const src=(im,k,small)=>{im.decoding='async';if(!SOLO)im.src=pic(k,small);else if(im.loading==='lazy'){im.k=k;lazy.observe(im)}else im.src=pic(k);return im};
 // a person's story and the words under their pictures
-const load=p=>p.b0?Promise.resolve(p):!p.w&&!p.pics.length?(p.b0=[],Promise.resolve(p)):get('s'+p.sh).then(o=>{const d=o[p.id];if(p.b0)return p;d.p.forEach((q,i)=>{p.pics[i][2]=q[0];p.pics[i][3]=q[1];p.pics[i][4]=q[2]});p.b0=d.b;p.t=d.b.filter(b=>typeof b==='string').join('\n');p.q=plain(p.t);return p});
+const load=p=>p.b0?Promise.resolve(p):!p.w&&!p.pics.length?(p.b0=[],Promise.resolve(p)):get('s'+p.sh).then(o=>{const d=o[p.id];if(p.b0)return p;d.p.forEach((q,i)=>{p.pics[i][2]=q[0];p.pics[i][3]=q[1];p.pics[i][4]=q[2]});p.b0=d.b;p.notes=new Map(d.n||[]);p.refs=d.r||[];p.t=d.b.filter(b=>typeof b==='string').join('\n');p.q=plain(p.t);return p});
 let every=null,all4=false;const loadAll=()=>every??=Promise.all([...P.values()].filter(p=>p.w||p.pics.length).map(load)).then(()=>{all4=true}).catch(e=>{every=null;throw e});
 const col=p=>p.b==null?'var(--b9)':`var(--b${p.b})`;
 const line=p=>{const a=[];for(;p;p=P.get(p.c))a.push(p);return a};
@@ -27,7 +27,7 @@ const init=p=>{const w=p.n.replace(/\(.*?\)/g,'').split(' ').filter(x=>/^[A-ZÆ�
 const TOK=/\[((?:\\.|[^\]\\])+)\]\(<?((?:[^()\s<>]|\([^()]*\))+)>?\)|\*\*(.+?)\*\*|\*(.+?)\*|\b([Rr]ows? )((?:\d{2,4}(?:, and |, | and | to )?)+)/g;
 function rich(t,to,q){let i=0;const raw=s=>{s=s.replace(/\\([[\]()*_#|`.\-!>~])/g,'$1');if(q){let a=plain(s),j=0,k;if(a.length===s.length)while((k=a.indexOf(q,j))>=0){to.append(s.slice(j,k),el('mark',s.slice(k,k+q.length)));j=k+q.length}to.append(s.slice(j))}else to.append(s)};
  for(const m of t.matchAll(TOK)){raw(t.slice(i,m.index));i=m.index+m[0].length;
-  if(m[1]){if(/^https?:/.test(m[2]))to.append(el('a',m[1].replace(/\\(.)/g,'$1').replace(/\*\*/g,''),{href:m[2],target:'_blank',rel:'noopener'}));else raw(m[1])}
+  if(m[1]){if(/^https?:/.test(m[2])){const l=el('a',null,{href:m[2],target:'_blank',rel:'noopener'});m[1].replace(/\\(.)/g,'$1').replace(/\*\*/g,'').split(/\*(.+?)\*/).forEach((x,j)=>x&&l.append(j%2?el('em',x):x));to.append(l)}else raw(m[1])}
   else if(m[3]){const b=el('b');rich(m[3],b,q);to.append(b)}else if(m[4]){const b=el('em');rich(m[4],b,q);to.append(b)}
   else{to.append(m[5]);m[6].split(/(\d{2,4})/).forEach(s=>{const p=/^\d{2,4}$/.test(s)&&P.get(+s);if(p){const b=el('button',s,{className:'pl',title:p.n});b.onclick=()=>open(p);to.append(b)}else to.append(s)})}}
  raw(t.slice(i));return to}
@@ -91,15 +91,20 @@ function person(p,keep){const o=$('who');
  // the short name in the bar appears once the heading has gone
  new IntersectionObserver(a=>hd.classList.toggle('on',!a.at(-1).isIntersecting),{root:o,rootMargin:'-60px 0px 0px'}).observe(h)}
 function figure(k,p){const f=el('figure'),b=el('button',null,{ariaLabel:'Enlarge: '+k[2]}),i=src(el('img',null,{alt:k[2],width:k[5],height:k[6],loading:'lazy'}),k);f.k=k;if(k[6]>k[5]*1.15)f.className='tall';if(k[1]==='N')f.className+=' news';b.append(i);b.onclick=()=>enlarge(k,p);const c=el('figcaption',k[2]),s=el('small',KIND[k[1]]+'. '+(k[3]?k[3].replace(/\.$/,'')+'. ':''));if(/^https?:/.test(k[4]))s.append(el('a','Source',{href:k[4],target:'_blank',rel:'noopener'}));c.append(s);f.append(b,c);return f}
-function body(p,n,toc,now,go,pin){const o=$('who'),say=[],heads=[],face=faceOf(p);
+function body(p,n,toc,now,go,pin){const o=$('who'),say=[],heads=[],face=faceOf(p);let srcs=null;
  if(p.w){n.append(p.life?el('p',p.life[0],{className:'sum'}):el('h3','Their life'));
   const at=p.w>1500?keptAt(s=>s[p.id]):null;let back=null;n.append(reader.tools(p));
-  const story=el('div',null,{className:'story'});n.append(story);let h=null;
-  p.b0.forEach(b=>{if(typeof b==='string'){const e=el('p',b);if(h){e.dataset.h=h;h=null}say.push(e);story.append(e)}else if(typeof b==='number'){if(p.pics[b]===face){const c=el('small',face[2],{className:'pcap'});o.querySelector('.top .plate')?.append(c)}else story.append(figure(p.pics[b],p))}else{h=b[1];const e=el('h3',h);e.i=say.length;heads.push(e);story.append(e)}});
+  const story=el('div',null,{className:'story'});n.append(story);let h=null,nl=[];
+  // the notes of a chapter stand at its foot, folded. The numbers are drawn by the style sheet, so that they are neither read aloud nor copied
+  const fold=()=>{if(!nl.length)return;const d=el('details',null,{className:'notes'}),ol=el('ol');d.append(el('summary',`Notes to this chapter (${nl.length})`),ol);nl.forEach(([e,t],i)=>{const li=el('li'),n=i+1,to=el('button',null,{className:'nr',ariaLabel:'Note '+n}),up=el('button','Back to the text',{className:'up',ariaLabel:'Back to the text at note '+n});to.dataset.n=n;rich(t,li);li.append(' ',up);li.tabIndex=-1;
+   to.onclick=v=>{v.stopPropagation();d.open=true;ol.querySelector('.at')?.classList.remove('at');li.classList.add('at');li.scrollIntoView({block:'center'});li.focus({preventScroll:true})};up.onclick=()=>{e.scrollIntoView({block:'center'});to.focus({preventScroll:true})};e.append(to);ol.append(li)});nl=[];story.append(d)};
+  p.b0.forEach(b=>{if(Array.isArray(b))fold();if(typeof b==='string'){const e=el('p',b);if(h){e.dataset.h=h;h=null}const t=p.notes.get(say.length);if(t)nl.push([e,t]);say.push(e);story.append(e)}else if(typeof b==='number'){if(p.pics[b]===face){const c=el('small',face[2],{className:'pcap'});o.querySelector('.top .plate')?.append(c)}else story.append(figure(p.pics[b],p))}else{h=b[1];const e=el('h3',h);e.i=say.length;heads.push(e);story.append(e)}});fold();
+  if(p.refs.length){srcs=el('details',null,{className:'notes refs'});srcs.append(el('summary',`Sources for this life (${p.refs.reduce((a,q)=>a+q[1].length,0)})`));p.refs.forEach(([t,a])=>{const u=el('ul');a.forEach(x=>u.append(rich(x,el('li'))));srcs.append(el('h4',t),u)});story.append(srcs)}
   const i=at?say.findIndex(e=>e.textContent.startsWith(at)):-1;if(i>2){const hh=heads.filter(e=>e.i<=i).at(-1);back=el('button',hh?`Carry on reading from “${hh.textContent}”`:'Carry on reading',{className:'back'});back.onclick=()=>say[i].scrollIntoView({block:'start'});story.before(back)}
  }else{if(p.d>1)n.append(el('p',p.pics.length?'No story has been written for this person yet, but there '+(p.pics.length>1?'are pictures.':'is a picture.'):'No story has been written for this person yet.',{className:'t',style:'margin-top:20px'}));p.pics.forEach(k=>n.append(figure(k,p)))}
  // chapters, and where you are in them
  const items=heads.map(e=>{const b=el('button',e.textContent);b.onclick=()=>{o.classList.remove('toc-on');o.querySelector('.ch').ariaExpanded='false';e.scrollIntoView({block:'start'})};toc.append(b);return b});
+ if(srcs){const b=el('button','Sources');b.onclick=()=>{o.classList.remove('toc-on');o.querySelector('.ch').ariaExpanded='false';srcs.open=true;srcs.scrollIntoView({block:'start'})};toc.append(b)}
  let busy=0;const track=()=>{busy=0;if(shown!==p||o.hidden||!say.length)return;const y=o.getBoundingClientRect().top+150;let a=0,z=say.length-1;while(a<z){const m=(a+z+1)>>1;say[m].getBoundingClientRect().top<=y?a=m:z=m-1}const c=heads.reduce((r,e,j)=>e.i<=a?j:r,-1);if(c!==spot){spot=c;now.textContent=c<0?'':heads[c].textContent;items.forEach((b,j)=>j===c?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));items[c]?.scrollIntoView&&o.classList.contains('wide')&&toc.scrollHeight>toc.clientHeight&&(toc.scrollTop=items[c].offsetTop-toc.clientHeight/2)}
   if(p.w>1500){clearTimeout(o.save);o.save=setTimeout(()=>keptAt(s=>{delete s[p.id];if(a>2&&a<say.length-1)s[p.id]=say[a].textContent.slice(0,60);const k=Object.keys(s);if(k.length>40)delete s[k[0]]}),700)}};
  o.onscroll=()=>{if(!busy)busy=requestAnimationFrame(track)};track();

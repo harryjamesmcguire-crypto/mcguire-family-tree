@@ -52,14 +52,24 @@ for f in sorted(glob.glob('stories/*.md')):
     if len(bl)>1 and re.match(r'(Full life|Portrait|Summary):',bl[1]):
         for l in bl[1].split('\n'): a,_,v=l.partition(':'); head[a.strip().lower()]=v.strip()
         k=2
-    B=[];pics=[];words=0
+    B=[];pics=[];words=0;notes=[];srcs=[];np=-1  # np: the paragraph that a note would belong to
     for b in bl[k:]:
         if b.startswith('[picture'):
             q=picture(b,f)
             if q: B.append(len(pics)); pics.append(q)
-        elif b.startswith('## '): B.append(['h',b[3:].strip()])
+        elif b.startswith('[note'):
+            t=' '.join(b.partition(']')[2].split())
+            if not b.startswith('[note]') or not t: bad.append(f'{f}: a note is “[note]” on a line of its own, then the note: “{b[:60]}”')
+            elif np<0: bad.append(f'{f}: this note has no paragraph before it in its chapter: “{t[:60]}”')
+            elif notes and notes[-1][0]==np: bad.append(f'{f}: two notes follow one paragraph. Make them one: “{t[:60]}”')
+            else: notes.append([np,re.sub(r'\b(pp?|vol|nos?|cols?)\. (?=\d)','\\1.\u00a0',t)])
+        elif b.startswith('[sources'):
+            i=re.match(r'\[sources ([^\]]+)\]',b); ls=[l.strip() for l in b.split('\n')[1:] if l.strip()]
+            if not i or not ls: bad.append(f'{f}: a list of sources is “[sources Newspapers]” on a line of its own, then one source to a line: “{b[:60]}”')
+            else: srcs.append([i[1].strip(),ls])
+        elif b.startswith('## '): B.append(['h',b[3:].strip()]); np=-1
         else:
-            t=' '.join(b.split('\n')); B.append(t); words+=len(t.split())
+            t=' '.join(b.split('\n')); B.append(t); words+=len(t.split()); np=sum(isinstance(x,str) for x in B)-1
     full=head.get('full life','').lower()=='yes'; por=head.get('portrait')
     if por:
         pk=next((i for i,q in enumerate(pics) if q[0]==por),None)
@@ -67,15 +77,15 @@ for f in sorted(glob.glob('stories/*.md')):
     else: pk=next((i for i,q in enumerate(pics) if q[1] not in 'NOH'),next((i for i,q in enumerate(pics) if q[1]!='N'),None))
     if full and not head.get('summary'): bad.append(f'{f}: a full life needs a Summary')
     if full and not any(isinstance(b,list) for b in B): warn.append(f'{f}: a full life with no chapters')
-    S[r]=dict(b=B,p=pics,w=words,f=full,s=head.get('summary',''),k=-1 if pk is None else pk)
+    S[r]=dict(b=B,p=pics,w=words,f=full,s=head.get('summary',''),k=-1 if pk is None else pk,n=notes,r=srcs)
 used={q[0] for s in S.values() for q in s['p']}
 if set(PIC)-used: warn.append(f'{len(set(PIC)-used)} pictures are not in any story: {sorted(set(PIC)-used)[:6]}')
 settings=json.loads(rd('settings.json')); links=json.loads(rd('records/links.json'))
 recs={k[0]:json.loads(rd(f'records/{k[0]}.json')) for k in settings['records']}
-npic=len(used); nst=sum(1 for s in S.values() if s['w']); words=sum(s['w'] for s in S.values())
+npic=len(used); nst=sum(1 for s in S.values() if s['w']); words=sum(s['w'] for s in S.values()); nnote=sum(len(s['n']) for s in S.values())
 if os.path.exists('last-build.json'):
     o=json.loads(rd('last-build.json'))
-    for k,v in dict(people=len(people),pictures=npic,stories=nst).items():
+    for k,v in dict(people=len(people),pictures=npic,stories=nst,notes=nnote).items():
         if v<o.get(k,0) and '--fewer' not in sys.argv: bad.append(f'there are fewer {k} than last time ({v}, was {o[k]}). If that is right, build again with --fewer')
     if words<o.get('words',0)*.97 and '--fewer' not in sys.argv: bad.append(f'the stories are shorter than last time ({words:,} words, was {o["words"]:,}). If that is right, build again with --fewer')
 if bad:
@@ -114,7 +124,7 @@ def flush():
     global cur,size,n
     if cur: D[f's{n}']=cur; n+=1; cur={}; size=0
 for r in [p[0] for p in people if p[0] in S]:
-    s=S[r]; rec={'b':s['b'],'p':[q[2:5] for q in s['p']]}; z=len(J(rec))
+    s=S[r]; rec={'b':s['b'],'p':[q[2:5] for q in s['p']],**({'n':s['n']} if s['n'] else {}),**({'r':s['r']} if s['r'] else {})}; z=len(J(rec))
     if s['f']: flush(); cur={r:rec}; shard[r]=n; flush(); continue
     if size+z>140000: flush()
     cur[r]=rec; shard[r]=n; size+=z
@@ -163,8 +173,8 @@ if ONE:
     out=page(css1,js,'<script>var ONE=1</script>',late)
     ic='data:image/png;base64,'+b64(open('page/icons/icon.png','rb').read()); out=out.replace('href="icon.png"',f'href="{ic}"')
     open('McGuire family tree.html','w',encoding='utf8').write(out); shutil.copy2('McGuire family tree.html',SITE+'/McGuire-family-tree.html')
-json.dump(dict(built=built,people=len(people),pictures=npic,stories=nst,words=words),open('last-build.json','w'))
+json.dump(dict(built=built,people=len(people),pictures=npic,stories=nst,notes=nnote,words=words),open('last-build.json','w'))
 for w in warn: print('note:',w)
 fl=[ROW[r][1] for r,s in S.items() if s['f']]
-print(f'OK. {len(people):,} people, {nst:,} stories, {npic:,} pictures, {words:,} words. Full lives: {", ".join(fl)}.')
+print(f'OK. {len(people):,} people, {nst:,} stories, {npic:,} pictures, {nnote:,} notes, {words:,} words. Full lives: {", ".join(fl)}.')
 print(f'site: {sum(os.path.getsize(os.path.join(a,f)) for a,_,c in os.walk(SITE) for f in c)/1e6:.1f} MB; to open the tree: {os.path.getsize(SITE+"/d/tree.js")/1e3:.0f} KB'+(f'; single file: {os.path.getsize("McGuire family tree.html")/1e6:.1f} MB' if ONE else ''))
