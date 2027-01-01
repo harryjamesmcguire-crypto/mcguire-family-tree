@@ -72,7 +72,7 @@ The will, as in note 1.
 The family very probably sailed for England ten days later, and William died in Bond Street, in London, on 19 February 1780. George was four years old, and the heir to a plantation that three other men controlled. Neither Eton, whose lists for those years are not complete, nor King’s has any record of him. By December 1788, when he was thirteen, the Mansion belonged to his father’s brother John, who called it “my new purchased Estate”. The plantation had very probably been sold to pay William’s debts, although the will gave the trustees no power to sell it while George lived.
 
 [note]
-William’s death: *London Chronicle* and *London Evening Post*, 19 to 22 February 1780. Eton and King’s: a letter from the Eton archivist, 2009, on *The King’s Candlesticks*, page 51. John’s “new purchased Estate”: his will, 3 December 1788 (National Archives, PROB 11/1550), quoted on [page 696](https://www.thekingscandlesticks.com/webs/pedigrees/696.html). No deed of sale has been found. That the plantation was sold for the debts is an inference.
+William’s death: *London Chronicle* and *London Evening Post*, 19 to 22 February 1780. Eton and King’s: a letter from the Eton archivist, 2009, on *The King’s Candlesticks*, page 51. John’s “new purchased Estate”: his letter to Mrs Parnel Seaton, 3 December 1788 (London Metropolitan Archives, ACC 1366/3), quoted on [page 696](https://www.thekingscandlesticks.com/webs/pedigrees/696.html). No deed of sale has been found. That the plantation was sold for the debts is an inference.
 
 His mother had £300 a year out of the Mansion for as long as she lived, whoever owned it, and the work of the people who were held as slaves there paid it. An English farm labourer’s family might see a tenth of that in a year. She lived on the money at 15 Pritchard Street in Bristol with her unmarried daughter, who was also called Jane. George very probably grew up with them there or near by, and the money very probably paid for at least a part of his upbringing.
 
@@ -1044,6 +1044,7 @@ Arabella, in *Jottings*, no. 2, April 1900, on *The King’s Candlesticks*, page
 
 [sources Archives and registers]
 General Register Office, deaths, December quarter 1866, Hastings, vol. 2b, p. 19, entry 425: George Charles Julius.
+London Metropolitan Archives, ACC 1366/3, letter of John Julius to Mrs Parnel Seaton, 3 December 1788. Known from *The King’s Candlesticks*, page 696.
 National Archives, Kew. Wills: John Julius, PROB 11/1550; Jane Julius, PROB 11/1673/268; [John Steight, PROB 11/1741/178](https://discovery.nationalarchives.gov.uk/details/r/D171827). [Steight’s bankruptcy, B 3/4488](https://discovery.nationalarchives.gov.uk/details/r/C480605). The lord chamberlain’s warrants, LC 3/68.
 British Library, India Office Records. Assistant surgeons, L/MIL/10/71. Bengal church registers, N/1/5 and N/1/6.
 London Metropolitan Archives, Royal Humane Society, LMA/4517/B/01.
