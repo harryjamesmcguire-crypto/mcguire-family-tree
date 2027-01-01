@@ -193,7 +193,7 @@ After a year a deacon could expect to be made a priest, if he passed an examinat
 On the following day the Bishop gave him a licence for Crowfield, a village in Suffolk about nine miles from Ipswich. The pay was the same £120, but a house went with it, with stables and a garden. In law Crowfield was an outlying part of the parish of Coddenham, three miles away. The vicar of Coddenham, Robert Longe, was seventy-eight and had held the parish for about forty-five years, as his father had before him, and he paid a curate to live at Crowfield and look after it. So at twenty-six Arthur had a parsonage, a small church with an old timber chancel that stood by itself in the fields, a school that the widow of the chief landowner had built, and nearly four hundred people who had in practice no other clergyman.
 
 [note]
-The licence of 9 June 1879, pictured in *King’s Candlesticks*, [page 877](https://www.thekingscandlesticks.com/webs/pedigrees/877.html). Mr Longe and his father: [Wikipedia, John Longe](https://en.wikipedia.org/wiki/John_Longe_%28priest%29). The number of people: [Suffolk Heritage, Crowfield](https://heritage.suffolk.gov.uk/media/pdfs/crowfield.pdf), which gives 402 in 1871.
+The licence of 9 June 1879, pictured in *King’s Candlesticks*, [page 877](https://www.thekingscandlesticks.com/webs/pedigrees/877.html). Mr Longe: [directory of 1865](https://pubwiki.co.uk/Suffolk/Coddenham/index1865.shtml), and, for his age and his father, who died in 1834, [Wikipedia, John Longe](https://en.wikipedia.org/wiki/John_Longe_%28priest%29). The people, 402 in 1871, the chancel and the school: [Suffolk Heritage, Crowfield](https://heritage.suffolk.gov.uk/media/pdfs/crowfield.pdf).
 
 [picture 22cr]
 Kind: P

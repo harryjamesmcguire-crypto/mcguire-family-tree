@@ -54,6 +54,7 @@ for f in sorted(glob.glob('stories/*.md')):
         k=2
     B=[];pics=[];words=0;notes=[];srcs=[];np=-1  # np: the paragraph that a note would belong to
     for b in bl[k:]:
+        if re.search(r'\n\[(note|sources|picture)\b',b): bad.append(f'{f}: leave an empty line before this, or it shows on the page: “{re.search(r"\n(\[(?:note|sources|picture).{0,40})",b)[1]}”')
         if b.startswith('[picture'):
             q=picture(b,f)
             if q: B.append(len(pics)); pics.append(q)
