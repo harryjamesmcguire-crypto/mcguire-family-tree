@@ -284,7 +284,12 @@ Caption: Power looms in a cotton mill, a print of about 1835. James and his part
 Credit: Drawn by T. Allom, engraved by J. Tingle. Wellcome Collection, CC BY 4.0
 Source: https://commons.wikimedia.org/wiki/File:Power_loom_weaving._Wellcome_L0011293.jpg
 
-By then the family had come to live beside it. Park Place had been a straggling old farmhouse as late as 1822. Now it had Banister Eccles’s old spinning mill, the new one and a shed for the looms, and in the same few acres James and William each had a house. There was another little girl in James’s, Mary Elizabeth, who was a year old. Rows of cottages went up around the gates, some of them the firm’s and most of them other people’s, and the lanes between them turned into streets. James could have moved out to the country and driven in to the mill, as other Lancashire masters did when they had made enough money. He lived beside it for more than twenty years.
+The mills filled up with people. By 1850 there would be 1,400 at work in them, eight hundred in one and six hundred in the other, and only three other firms in Blackburn were as large. A good many of them were children. Roger Crook, who was ten, was a creeler, one of the boys who kept the spinning machines supplied with cotton. Early in March 1846 he had just been paid, and was playing in the mill yard, when some flagstones fell on him and killed him. It was found to be an accident.
+
+[note]
+The numbers were given in court by John Baynes: [*Preston Chronicle*, 19 October 1850, p. 6](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000099%2F18501019&page=6&article=022). Roger Crook: *Manchester Courier*, 7 March 1846.
+
+James’s family was living beside the mills by the summer of 1845. Park Place had been a straggling old farmhouse as late as 1822. Now it had Banister Eccles’s old spinning mill, the new one and a shed for the looms, and in the same few acres James and William each had a house. There was another little girl in James’s, Mary Elizabeth, who was a year old. Rows of cottages went up around the gates, some of them the firm’s and most of them other people’s, and the lanes between them turned into streets. James could have moved out to the country and driven in to the mill, as other Lancashire masters did when they had made enough money. He lived beside it for more than twenty years.
 
 [note]
 Park Place in 1822 and the two houses: Miller, pp. 382 to 384. The family’s address is Park Place by August 1845. Mary Elizabeth was born on 2 May 1844: Abram, p. 402.
@@ -299,11 +304,6 @@ Kind: L
 Caption: The Anti-Corn-Law League filling Exeter Hall in London in 1846, the year that it won. James was one of its chief supporters in Blackburn.
 Credit: Artist unknown, public domain
 Source: https://commons.wikimedia.org/wiki/File:1846_-_Anti-Corn_Law_League_Meeting.jpg
-
-The mills beside his house were filling up. By 1850 there would be 1,400 people at work in them, eight hundred in one and six hundred in the other, and only three other firms in Blackburn were as large. A good many of them were children. Roger Crook, who was ten, was a creeler, one of the boys who kept the spinning machines supplied with cotton. Early in March 1846 he had just been paid, and was playing in the mill yard, when some flagstones fell on him and killed him.
-
-[note]
-The numbers were given in court by John Baynes: [*Preston Chronicle*, 19 October 1850, p. 6](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000099%2F18501019&page=6&article=022). Roger Crook: *Manchester Courier*, 7 March 1846.
 
 That spring John William was eight and a half. He had been the eldest son from the day that he was born, and he was living at Park Place, with the mill on the other side of the garden. He died there on Tuesday 7 April 1846. There was no epidemic in the town, as there had been when his brother died, and nothing that has been found says what was the matter with him. The Blackburn Standard gave his age, to the month, and nothing else is known about him.
 
@@ -422,7 +422,7 @@ One of the 602 was Charles Tiplady, the Conservative bookseller. He wrote in his
 [note]
 Charles Tiplady’s [diary, 29 July 1847](https://cottontown.org/collection/page-163), on the Cotton Town website.
 
-That winter cotton was in trouble again, after a crash in the money market. The Pilkingtons’ people were said to have been on full time for some weeks when others were working three and a half days. In January 1848 the masters of the town gave notice that they would cut wages from February. For six years the masters had been telling these people that they would be better off when the Corn Laws were gone. “First see that we have the cheap bread you promised us,” they said now.
+That winter cotton was in trouble again, after a crash in the money market. The Pilkingtons’ people were said to have been on full time for some weeks when others were working three and a half days. In January 1848 the masters of the town gave notice that they would cut wages from February. James’s firm is not named in the notice. For six years the masters had been telling their people that they would be better off when the Corn Laws were gone. “First see that we have the cheap bread you promised us,” they said now.
 
 [note]
 [*Blackburn Standard*, 19 January 1848, p. 3](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000151%2F18480119&page=3&article=036). The notice was from the masters of the town together, and James’s firm is not named in it. That his people were on full time: *Manchester Examiner*, 30 November 1847, p. 5, seen in a search extract only.
@@ -454,7 +454,7 @@ The Monday passed off quietly, in the rain. But the government, which was of Jam
 [note]
 Hansard: [6 April 1848](https://api.parliament.uk/historic-hansard/commons/1848/apr/06/pardon-of-political-offenders) (Frost, Williams and Jones, 23 to 91); [18 April 1848](https://api.parliament.uk/historic-hansard/commons/1848/apr/18/crown-and-government-security-bill) (the Crown and Government Security Bill, 295 to 40); [14 March 1848](https://api.parliament.uk/historic-hansard/commons/1848/mar/14/punishment-of-death) (hanging, 66 to 122); 24 May 1849 and later years (the ballot).
 
-James had told the crowd on Blakeley Moor that he was against interference between a master and his men, and the first time that the question came up he voted as he had spoken. In March 1848 the framework knitters of the Midlands asked the House to appoint a committee to look into their trade. They made stockings at home, on frames that they had to rent from the men who gave them the work, and they were among the poorest people in England. John Hornby, the Conservative who sat for Blackburn beside him, voted for the committee. James voted against it, and it was refused.
+James had told the crowd on Blakeley Moor that he was against interference between a master and his men, and in March 1848 he voted as he had spoken. The framework knitters of the Midlands asked the House that month to appoint a committee to look into their trade. They made stockings at home, on frames that they had to rent from the men who gave them the work, and they were among the poorest people in England. John Hornby, the Conservative who sat for Blackburn beside him, voted for the committee. James voted against it, and it was refused.
 
 [note]
 Hansard, [29 March 1848](https://api.parliament.uk/historic-hansard/commons/1848/mar/29/framework-knitters), 51 for and 85 against.
@@ -547,7 +547,7 @@ The rules of the mill said that nobody could leave without notice. On the Saturd
 [note]
 *Blackburn Standard*, 16 October 1850, p. 3.
 
-In those days a workman who broke his agreement could be sent to prison for it. A master who broke his side of it could only be sued for the money. James knew the law from the bench. He had been refused a place on it at first, apparently because a manufacturer might have to judge his own hands or his neighbours’, but he was a magistrate by now, and on the Friday of that week he happened to have a weaver of 23 in front of him, named Thomas Wolstenholme, whose wages had been kept back at another mill because he had left without notice. Wolstenholme had gone to the manager’s door with a pistol in his hand, asked him, “Aren’t you frightened?”, and fired. There was nothing in it but powder and paper. James sent him for trial for shooting with intent to murder, and the jury found him guilty only of a common assault.
+In those days a workman who broke his agreement could be sent to prison for it. A master who broke his side of it could only be sued for the money. James knew the law from the bench. He had been refused a place on it at first, apparently because a manufacturer might have to judge his own hands or his neighbours’, but he was a magistrate by now, and on the Friday of that week he happened to have a weaver of 23 in front of him, named Thomas Wolstenholme, whose wages had been kept back at another mill because he had left without notice. Wolstenholme had gone to the manager’s door with a pistol in his hand, asked him, “Aren’t you frightened?”, and fired. The pistol was thought to have been loaded with peas. James sent him for trial for shooting with intent to murder. The judge told the jury that he did not think they could say there was anything harmful in it, and they found him guilty only of a common assault.
 
 [note]
 The law was the Master and Servant Act of 1823, 4 Geo. IV c. 34. That he was refused at first as a magistrate: Lewis, p. 138, who gives no year. Wolstenholme before James, on Friday 11 October: *Blackburn Standard*, 16 October 1850, p. 3, where the pistol was thought to have been loaded with peas. The trial: *Preston Chronicle*, 14 December 1850, p. 3, and, for the verdict, *Lloyd’s Weekly Newspaper*, [15 December 1850, p. 3](https://www.newspapers.com/image/390369416/), seen in a search extract only.
@@ -792,12 +792,12 @@ He was overstating it, since one more vote would only have made a tie. But his b
 [note]
 The same report. John Hornby’s vote: [Hansard, 14 June 1850](https://api.parliament.uk/historic-hansard/commons/1850/jun/14/factories-bill).
 
-They had been quarrelling over the children who worked at the machines. At the end of the next month a child was killed at Park Place who did not work for the firm, and whom none of the factory laws covered. George Whittaker was nine. He was apprenticed to a chimney sweep, who had sent him with two others on a Monday morning to clean the flues, the brick passages that carried the smoke away from the boilers. He crept into the ash-pit under one of the boilers to get warm, and there was a tap there for letting the water out. It was presumed afterwards that he had turned it without thinking. The water was scalding, and it poured down on him for about five minutes before anybody could shut it off, and by then he was dead. It had been against the law since 1840 to apprentice a boy of his age to a sweep, but the law was hardly ever enforced.
+Hornby had been speaking of the children who worked at the machines. At the end of the next month a child was killed at Park Place who was not one of them, and whom none of the factory laws covered. George Whittaker was nine. He was apprenticed to a chimney sweep, who had sent him with two others on a Monday morning to clean the flues, the brick passages that carried the smoke away from the boilers. He crept into the ash-pit under one of the boilers to get warm, and there was a tap there for letting the water out. It was presumed afterwards that he had turned it without thinking. The water was scalding, and it poured down on him for about five minutes before anybody could shut it off, and by then he was dead. It had been against the law since 1840 to apprentice a boy of his age to a sweep, but the law was hardly ever enforced.
 
 [note]
 *Morning Post*, 4 November 1853, p. 3, from the *Blackburn Standard*. The sweep was James Tomlinson. The Act of 1840 was 3 & 4 Vict. c. 85.
 
-For the next three years there was no election in Blackburn, and James was asked to quieter meetings. In the House he voted as he had promised to. He voted against church rates, by which everybody in a parish, chapel people too, could be charged for the upkeep of the church. He did not think that the State should pay for anybody’s religion, and so he also voted against the yearly grant to Maynooth, the college in Ireland where Catholic priests were trained. Most of the members who voted with him on that disliked Catholics. James was not one of them, and he often had Father Dunderdale, the priest at Blackburn, to his house.
+In the House of Commons in those years James voted as he had promised to. He voted against church rates, by which everybody in a parish, chapel people too, could be charged for the upkeep of the church. He did not think that the State should pay for anybody’s religion, and so he also voted against the yearly grant to Maynooth, the college in Ireland where Catholic priests were trained. Most of the members who voted with him on that disliked Catholics. James was not one of them, and he often had Father Dunderdale, the priest at Blackburn, to his house.
 
 [note]
 Hansard, [23 February 1853](https://api.parliament.uk/historic-hansard/commons/1853/feb/23/maynooth-college-adjourned-debate) (Maynooth, 162 to 192), 16 May 1855 and 5 March 1856 (church rates). Father Dunderdale: *Preston Guardian*, 10 August 1887, p. 5, seen in a search extract only.
@@ -967,7 +967,7 @@ In the spring of 1861 James was 56 and in his fourteenth year as a member of Par
 [note]
 The four fifths, and who grew it: Baynes, *The Cotton Trade*, p. 91 and after. The war and the blockade are general history.
 
-Blackburn lived on cotton. About 25,000 of its 63,000 people worked in the mills, and some 56,000 were thought to depend on them. James employed about a thousand mill hands at Park Place, and some of them were his firm’s tenants as well. He was also one of the town’s two members of Parliament, and if the mills closed the whole town would expect him to speak for it.
+Blackburn lived on cotton. About 25,000 of its 63,000 people worked in the mills, and some 56,000 were thought to depend on them. James employed perhaps a thousand mill hands at Park Place, and some of them were his firm’s tenants as well. He was also one of the town’s two members of Parliament, and if the mills closed the whole town would expect him to speak for it.
 
 [note]
 The 63,000 people and the 25,000 in the mills: Gerald Schofield, [“Hard Times”](https://cottontown.org/collection/hard-times-by-gerald-schofield), on Cotton Town. How many James employed in 1861 is an estimate. It was 1,400 at the firm’s two mills at Park Place in 1850, and 950 in 1871. The firm’s cottages were advertised with the mill in 1873.
@@ -1172,7 +1172,7 @@ All this was in the papers, as subscriptions always were, with the sums beside t
 [note]
 *Blackburn Standard*, [12 November 1862, p. 3](https://www.newspapers.com/image/394616347/). Gourlay, about p. 110, prints James’s name.
 
-At Park Place Mary Jane was at work too. At the beginning of December a large box of clothes arrived for her “for immediate distribution”, from a Lady Donaldson, of London. The school up the road had been turned into a sewing room. It was thought bad for anybody to be given money for nothing, so girls who had lost their places in the mills were paid a shilling or two a week to come and sew there, and to be taught to read and write if they could not do it. On the Monday after Christmas 560 of the town’s mill girls walked through the streets to the Town Hall, with blue ribbons pinned to their shoulders and great crowds looking on, and were given boiled beef and plum pudding.
+At Park Place Mary Jane was at work too. At the beginning of December a large box of clothes arrived for her “for immediate distribution”, from a Lady Donaldson, of London. Sewing classes had been opened in the town that May, and one of them was at the chapel in Chapel Street. It was thought bad for anybody to be given money for nothing, so girls who had lost their places in the mills were paid a shilling or two a week to come and sew, and to be taught to read and write if they could not do it. On the Monday after Christmas 560 of the town’s mill girls walked through the streets to the Town Hall, with blue ribbons pinned to their shoulders and great crowds looking on, and were given boiled beef and plum pudding.
 
 [note]
 The box of clothes: *Blackburn Standard*, [3 December 1862, p. 3](https://www.newspapers.com/image/394616770/). The sewing classes and the dinners at the Town Hall: Gourlay.
@@ -1495,7 +1495,7 @@ Her body was brought back from Yorkshire, and on Thursday 7 December, a week aft
 
 ## Twenty-two to one, 1866 to 1875
 
-When the House of Commons met in February 1866 James was at home, for the first time in eighteen years. He was 61. Within a few months he had lost his seat in Parliament and his wife. He still had the mills, with his brother-in-law Edward Eccles for his only partner, and he still lived in the house beside them. Ann Jane lived there with him. She was 33 and had not married.
+When the House of Commons met in February 1866 James was not a member of it, for the first time in eighteen years. He was 61. Within a few months he had lost his seat in Parliament and his wife. He still had the mills, with his brother-in-law Edward Eccles for his only partner, and he still lived in the house beside them. Ann Jane lived there with him. She was 33 and had not married.
 
 [note]
 The partners: *London Gazette*, 21 March 1862.
@@ -1570,22 +1570,22 @@ On the night of the census in the spring of 1871 there were only James and Ann J
 [note]
 The census of 1871: RG10/4175, folio 32, page 12, seen in the index.
 
-That September the women in the card room asked for more money. They minded the machines that combed the raw cotton and drew it out into a soft rope, finer and finer, until it was fit to go to the spinners. By their account some of them were being paid two or three shillings a week less than they could have had at any other mill in the town. Children worked with them, changing the bobbins, and the women paid the children. The firm forced them, they said, to take on beginners and to pay a beginner as much as a child who knew the work, so that they were teaching the children for the firm and losing money while they did it. The firm gave them part of what they asked. About sixty of them gave notice, and on Thursday 12 October they left. The manager locked out the rest of the card room at once, and then both the mills were shut, and 950 people were out of work.
+That September the women in the card room asked for more money. They minded the machines that combed the raw cotton and drew it out into a soft rope, finer and finer, until it was fit to go to the spinners. By their account some of them were being paid two or three shillings a week less than they could have had at any other mill in the town. Children worked with them, changing the bobbins, and the women paid the children. The firm forced them, they said, to take on beginners and to pay a beginner as much as a child who knew the work, so that they were teaching the children for the firm and losing money while they did it. The firm gave them part of what they asked. About sixty of them, all at the new mill, gave notice, and on Thursday 12 October they left. The manager at once locked out the card room of the old mill as well, and then both the mills were shut, and 950 people were out of work.
 
 [note]
-[*Preston Chronicle*, 21 October 1871, p. 5](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000099%2F18711021&page=5); *Manchester Guardian*, 21 October 1871, p. 8, and 23 October 1871, p. 3; and, for the manager, *Liverpool Albion*, 16 October 1871, p. 3. The secretaries of the Masters’ Association answered about the children. A child of this kind was “virtually an apprentice”, they wrote, and the women drove them away with “continued harsh usage” to keep the money for themselves.
+[*Preston Chronicle*, 21 October 1871, p. 5](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000099%2F18711021&page=5); *Manchester Guardian*, 21 October 1871, p. 8, and 23 October 1871, p. 3; and, for the manager, *Liverpool Albion*, 16 October 1871, p. 3.
 
-In 1847, when the secretary of the weavers wanted to know what James paid, he had gone and asked him, and James had told him. In 1871 the women had a union, the Cardroom Hands’ Society, to speak for them, and the firm took the question to the Masters’ Association. A committee of other mill owners looked into the wages at Park Place. They found them fair, and they advised the firm not to give way. The association thought that the unions were picking off the mills one at a time, and on Wednesday 18 October about thirty masters agreed on a notice to be put up at every mill in the town. “In consequence of the action taken by the card-room hands at Messrs. Pilkington’s mill,” it said, “we regret to close these works in 14 days.” If it was carried out 30,000 people would have no work. James was the senior partner in the firm that the notice named, and nothing is recorded of what he said or did about it.
+In 1847, when the secretary of the weavers wanted to know what James paid, he had gone and asked him, and James had told him. In 1871 the women had a union, the Cardroom Hands’ Society, to speak for them, and the firm took the question to the Masters’ Association. A committee of other mill owners looked into the wages at Park Place. They found them fair, and they advised the firm not to give way. The women had asked for 11 per cent and been given it in two steps, the association’s secretaries wrote, and then they had asked for 17 more and been refused. As for the children, they said, a beginner was “virtually an apprentice”, and the women drove the beginners away with “continued harsh usage” so as to keep the money for themselves. The association thought that the unions were picking off the mills one at a time, and on Wednesday 18 October about thirty masters agreed on a notice to be put up at every mill in the town. “In consequence of the action taken by the card-room hands at Messrs. Pilkington’s mill,” it said, “we regret to close these works in 14 days.” If it was carried out 30,000 people would have no work. James was the senior partner in the firm that the notice named, and nothing is recorded of what he said or did about it.
 
 [note]
-*Preston Chronicle*, 21 October 1871, p. 5, and *Manchester Guardian*, 21 October 1871, p. 8. James is called “the senior partner” in the *Oldham Evening Express*, 18 October 1871, seen in a search extract only. The secretary of 1847 is in chapter 4.
+*Preston Chronicle*, 21 October 1871, p. 5, and *Manchester Guardian*, 21 October 1871, p. 8, and 23 October 1871, p. 3, for the association’s secretaries, who were Ainsworth and Son. James is called “the senior partner” in the *Oldham Evening Express*, 18 October 1871, seen in a search extract only. The secretary of 1847 is in chapter 4.
 
 A week later the two sides sat down together, and the notices were withdrawn. The women went back at the pay that they had been offered, and they were to have the difference if a price list for the whole district showed that Park Place was paying less than the average. About the children they got most of what they wanted.
 
 [note]
 *Manchester Guardian*, 26 October 1871, p. 8. A woman who was teaching a beginner could keep 5s 6d of the 8s 6d a week that she was given for a child’s wages, and a shilling less each week after that until the child had learned the work. Whether the list for the district was ever made was not looked into.
 
-The next summer Parliament passed the Ballot Act. James had asked for it ever since he first stood for Blackburn, so that a man could vote without being afraid of his master, and it came seven years after he had left the House. In February 1874 the town chose its members in secret for the first time. A Liberal got in by fifteen votes, the first since James himself. In September 1875 one of the seats fell empty, and James, who was 71, proposed the Liberal, whose name was Hibbert. He lost by 960 votes to a brewer. No book was printed this time to say who had voted for whom, and nobody could tell how they had gone in Primrose Hill.
+The next summer Parliament passed the Ballot Act. James had asked for it ever since he first stood for Blackburn, so that a man could vote without being afraid of his master, and it came seven years after he had left the House. In February 1874 the town chose its members in secret for the first time. A Liberal got in by fifteen votes, the first since James himself. In September 1875 one of the seats fell empty, and James, who was 71, proposed the Liberal, whose name was Hibbert. Hibbert lost by 960 votes to a brewer. No book was printed this time to say who had voted for whom, and nobody could tell how they had gone in Primrose Hill.
 
 [note]
 1874: [UK Parliament, *General Elections*, Blackburn, 1874](https://api.parliament.uk/uk-general-elections/elections/4051): H. M. Feilden 5,532, W. E. Briggs (the Liberal) 5,338, Daniel Thwaites 5,323, Richard Shackleton 4,851. The election of 30 September 1875, Thwaites 5,792 and Hibbert 4,832: [Wikipedia](https://en.wikipedia.org/wiki/1875_Blackburn_by-election). That James proposed Hibbert: *Bolton Daily Chronicle*, 29 September 1875, seen in a search extract only.
@@ -1612,7 +1612,7 @@ Before he sat down he “briefly glanced at the crisis which had made the last y
 [note]
 The same report. That people from the mill were in the room is an inference: it was the mill’s own school and its yearly tea.
 
-The minister gave him the thanks of the congregation. Then a Mr Leaver came forward with a present from the teachers and the children. He was very probably the Joseph Leaver who was afterwards head overlooker at the mill, and no connection has been found between him and William Leaver, the boy who was killed in 1849. The present was a great Bible with pictures by Gustave Doré. James was “deeply moved”. He had had so much to do with the school, he told them, that he had come to be known as the owner of it, and there had been “some disputes in the way”. But William and Edward Eccles had paid their share too, and nothing in the address, he said, would make them envious. He had been making speeches in that town for twenty-five years, and the newspaper says that he now found it impossible to express his feelings.
+The minister read him an address of thanks from the congregation. Then a Mr Leaver came forward with a present from the teachers and the children. He was very probably the Joseph Leaver who was afterwards head overlooker at the mill, and no connection has been found between him and William Leaver, the boy who was killed in 1849. The present was a great Bible with pictures by Gustave Doré. James was “deeply moved”. He had had so much to do with the school, he told them, that he had come to be known as the owner of it, and there had been “some disputes in the way”. But his brother and Edward Eccles had had their share in building it too. They would not envy him what was said in the address, he told the people, and they would agree with what had been done. He had been making speeches in that town for twenty-five years, and the newspaper says that he now found it impossible to express his feelings.
 
 [note]
 The same report, which says only “Mr. Leaver”. Joseph Leaver had been at the mill for “a great number of years” and was its head overlooker by 1888: *Cotton Factory Times*, 23 March 1888, p. 5 ([British Newspaper Archive](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0002596%2F18880323&page=5&article=054), free). That the two are one man is an inference.
@@ -1627,10 +1627,10 @@ In January 1873 a notice appeared on the front page of the Blackburn Standard. T
 [note]
 *Blackburn Standard*, January to November 1873, p. 1 (for example [26 March](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000151%2F18730326&page=1)), seen in a search extract. Edward: *Blackburn Times*, 18 February 1882, p. 5, seen in a search extract only.
 
-The notice had been in the paper for about six months when Edward Eccles died, on 26 June. He was a cotton broker in Liverpool, the husband of James’s sister Mary, and the last of his partners at the mills. It was he who had had to tell the town, at the dinner in 1865, that Mary Jane was dying. With his death the partnership came to an end. Everything that the firm owed was now to be paid by James, and everything that was owed to it was to be paid to him. Eccles had a son, another James, but he is not known to have had any part in the mills either. He climbed mountains. Seven weeks after his father died he made the first ascent of the Aiguille de Rochefort on Mont Blanc.
+The notice had been in the paper for about six months when Edward Eccles died, on 26 June. He was a cotton broker in Liverpool, the husband of James’s sister Mary, and the last of his partners at the mills. It was he who had had to tell the town, at the dinner in 1865, that Mary Jane was dying. With his death the partnership came to an end. Everything that the firm owed was now to be paid by James, and everything that was owed to it was to be paid to him. Eccles had a son, another James, who climbed mountains, but he is not known to have had any part in the mills either.
 
 [note]
-[*London Gazette*, 15 August 1873, issue 24008, p. 3839](https://www.thegazette.co.uk/London/issue/24008/page/3839), dated 2 August and signed by James and by one of Eccles’s executors. Abram’s *History of Blackburn*, p. 402, has the marriage, on 18 May 1837, and prints the year of his death as 1875, which is wrong. Whether he was already ill when the mills were first advertised is not known. The son: [*Alpine Club Register, 1864 to 1876*](https://archive.org/details/mumm-1925-alpine-club-register-1864-1876-v-2), pp. 120 to 121.
+[*London Gazette*, 15 August 1873, issue 24008, p. 3839](https://www.thegazette.co.uk/London/issue/24008/page/3839), dated 2 August and signed by James and by one of Eccles’s executors. Abram’s *History of Blackburn*, p. 402, has the marriage, on 18 May 1837, and prints the year of his death as 1875, which is wrong. Whether he was already ill when the mills were first advertised is not known. The son, who made the first ascent of the Aiguille de Rochefort on Mont Blanc seven weeks after his father died: [*Alpine Club Register, 1864 to 1876*](https://archive.org/details/mumm-1925-alpine-club-register-1864-1876-v-2), pp. 120 to 121.
 
 John Baynes died in the same year. He had managed the mills for James until 1862. In August he went to America for the sake of his chest, and early one morning in October, as the ship that was bringing him home came into the Mersey, he died. He was 68.
 
@@ -1680,27 +1680,22 @@ In the night a second telegram told James that there had been an accident. He se
 [note]
 London, and the guard: *York Herald*, 12 June 1875, p. 14 ([British Newspaper Archive](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000499%2F18750612&page=14&article=078)). Blackburn, and the special train: *Preston Herald*, 9 June 1875, p. 5, seen in search extracts only.
 
-The inquest was held on the Monday at an inn, the Bolton Arms, and nobody was blamed. Then she was taken to Blackburn by train, and on Wednesday 9 June, as privately as it could be done, she was buried beside her mother in the family vault at Chapel Street. Her death was “the general theme of conversation” in the town. It “completely overcame” her father, a man who knew him said, and “it was years before he recovered his wonted serenity”.
+The inquest was held on the Monday at an inn, the Bolton Arms, and nobody was blamed. Then she was taken to Blackburn by train, and on Wednesday 9 June, as privately as it could be done, she was buried beside her mother in the family vault at Chapel Street. Her death was “the general theme of conversation” in the town. It “completely overcame” her father, a man who knew him said, and “it was years before he recovered his wonted serenity”. But that September, less than four months after he buried her, he proposed the Liberal at the election in Blackburn.
 
 [note]
-The inquest: *York Herald*, 12 June 1875, p. 14. The burial: *Preston Chronicle*, 12 June 1875, p. 3 ([British Newspaper Archive](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000099%2F18750612&page=3&article=015)). James afterwards: *Blackburn Standard*, 22 February 1890, p. 5.
+The inquest: *York Herald*, 12 June 1875, p. 14. The burial: *Preston Chronicle*, 12 June 1875, p. 3 ([British Newspaper Archive](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000099%2F18750612&page=3&article=015)). James afterwards: *Blackburn Standard*, 22 February 1890, p. 5. The election is in chapter 12.
 
-She had been the last of his children at home. Mary Elizabeth was at Southport with her girls, and the next spring she married again. Her husband was George Coombe, a doctor of 27 who had come to the town as the first house surgeon of its infirmary. She was nearly 32.
+He had the mills too. In November 1875 the inspector took the firm to the Borough Court for employing a child who had no certificate to show that it had been at school. The children at Park Place had had a school up the road since 1851. On the same day a mill hand named Mary Morley, of Crook Street, who was very probably the child’s mother, was brought up for neglecting to send her child to school. Both charges were withdrawn, hers when she paid costs of two shillings and James’s when the firm paid five. It must have been his managers and overlookers who saw to such things from day to day. One of them, John Higginson, had come with the old mill when James and William bought it, and he was manager of the spinning when he gave up work in October 1876.
+
+[note]
+[*Report of the Chief Inspector of Factories and Workshops* for the half-year to 30 April 1876, p. 126](https://books.google.com.au/books?id=Rd8lAQAAIAAJ&pg=PA126): 27 November 1875, on the information of Mr Cramp. That the two cases are about one child is an inference, and so is the part that the managers had. Higginson: *Blackburn Standard*, 21 October 1876, p. 5 (British Newspaper Archive, free). Some of the hands gave him a supper and a gold watch chain, and an old workman, James Law, who had known him for forty-two years under two firms, said that he had always been “one anxious to do his duty to both master and workman”. The report does not name James.
+
+Ann Jane had been the last of his children at home. Mary Elizabeth was at Southport with her girls, and in the spring of 1876 she married again. Her husband was George Coombe, a doctor of 27 who had come to the town as the first house surgeon of its infirmary. She was nearly 32.
 
 [note]
 The licence was of 4 April 1876, for St Andrew’s, Southport. It is set out on Mary Elizabeth’s own page.
 
-James had the mill. In November 1875 the inspector took the firm to the Borough Court for employing a child who had no certificate to show that it had been at school. The children at Park Place had had a school up the road since 1851, and by law a child could not be kept at work without that piece of paper. On the same day a mill hand named Mary Morley, of Crook Street, who was very probably the child’s mother, was brought up for neglecting to send her child to school. Both charges were withdrawn, hers when she paid costs of two shillings and James’s when the firm paid five.
-
-[note]
-[*Report of the Chief Inspector of Factories and Workshops* for the half-year to 30 April 1876, p. 126](https://books.google.com.au/books?id=Rd8lAQAAIAAJ&pg=PA126): 27 November 1875, on the information of Mr Cramp. That the two cases are about one child is an inference.
-
-He had men there whom he had known for longer than the school. One of them, John Higginson, had come with the old mill when James and William bought it, and had risen to be manager of the spinning. In October 1876 he gave up work, and some of the hands took him to supper at the Sebastopol Inn and gave him a gold watch chain. An old workman named James Law had known him for forty-two years, under the last master and under this one. He had always found him straightforward, Law said, and “one anxious to do his duty to both master and workman”. There were hundreds of people at the mill, and it must have been with Higginson and the overlookers, far more than with James, that they had to do from day to day.
-
-[note]
-*Blackburn Standard*, 21 October 1876, p. 5 (British Newspaper Archive, free). The chain was worth £5 10s. James is not named in the report. The last sentence is an inference from the size of the mill: 950 people in 1871.
-
-In the spring of 1878 he lost William, who died in London on 3 April, in Addison Road, Kensington, where he had lived for some years. He was 70. He and James had gone into their father’s business one after the other. They had bought two old mills together, built a new one, and put up a house each in the same five acres. At elections it was William who struck the bargains and called on the tradesmen, if the Hornbys were to be believed, while James stood up on the platform. He had given the town £2,000 to start its infirmary and £100 a year ever after, and he left no children. They brought him home on Tuesday 9 April. The Mayor and the council walked in front, and James came in the first of the coaches. Many hundreds of people stood in the graveyard at Chapel Street while the coffin was put down into the vault, at the chapel where the two brothers had been taken as boys. Of the nine children four had grown up. Elizabeth, who never married, had died in 1864, and now William was gone. There was James left, and perhaps Mary. The infirmary asked James to be its president in William’s place.
+In the spring of 1878 he lost William, who died in London on 3 April, in Addison Road, Kensington, where he had lived for some years. He was 70. He and James had gone into their father’s business one after the other. They had bought two old mills together, built a new one, and put up a house each in the same five acres. At elections it was William who struck the bargains and called on the tradesmen, if the Hornbys were to be believed, while James stood up on the platform. William had given the town £2,000 to start its infirmary and £100 a year ever after. They brought him home on Tuesday 9 April. The Mayor and the council walked in front, and James came in the first of the coaches. Many hundreds of people stood in the graveyard at Chapel Street while the coffin was put down into the vault, at the chapel where the two brothers had been taken as boys. Of the four who had grown up together, Elizabeth had died in 1864 and now William was gone. There was James left, and perhaps Mary. The infirmary asked James to be its president in William’s place.
 
 [note]
 *Blackburn Standard*, 6 April 1878, p. 5 ([British Newspaper Archive](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000152%2F18780406&page=5&article=015), free); the funeral, *Preston Chronicle*, 13 April 1878, p. 5 ([the same](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000099%2F18780413&page=5&article=016), free). Elizabeth: Abram, p. 402. When Mary, Edward Eccles’s widow, died has not been found. The infirmary: *Blackburn Standard*, 5 April 1890, p. 5 ([Newspapers.com](https://www.newspapers.com/image/394608913/)).
@@ -1732,10 +1727,10 @@ James was at Harrogate, where people went to drink the waters, when the hoist fe
 [note]
 The letter from Harrogate is in the reports cited in the next note. That managers ran the mills is an inference from the same reports, where Mr Lawson answers for the firm.
 
-The hoist had been there since the new mill was built. It went up and down through all the floors with the bobbins, and with the beams, the heavy rollers on which the thread was wound for the looms, and the hands were allowed to ride in it as well. At least two of them had come to harm that way. In 1847 John Laycock, a weaver of 14, got into a hoist at Park Place without leave, could not make it stop, jumped, and was dead when they picked him up. About 1876 a young man was hurt when he tried to get out while it was moving. The firm now paid a man, John Law, who was 63, to do nothing else all day but mind it.
+The hoist had been there since the new mill was built. It went up and down through all the floors with the bobbins, and with the beams, the heavy rollers on which the thread was wound for the looms, and the hands were allowed to ride in it as well. About 1876 a young man was hurt when he tried to get out while it was moving. Long before that, in 1847, John Laycock, a weaver of 14, had got into a hoist at Park Place without leave, and it was perhaps the same one. He could not make it stop, jumped, and was dead when they picked him up. The firm now paid a man, John Law, who was 63, to do nothing else all day but mind it.
 
 [note]
-*Blackburn Standard*, 21 June 1879, p. 5 ([British Newspaper Archive](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000152%2F18790621&page=5&article=022), free), and *Preston Chronicle*, 21 June 1879, p. 3 ([the same](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000099%2F18790621&page=3&article=013), free), for this paragraph and the next five. John Laycock: *Blackburn Standard*, 3 November 1847, p. 2 ([the same](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000151%2F18471103&page=2&article=044), free). That it was the same hoist is not certain.
+*Blackburn Standard*, 21 June 1879, p. 5 ([British Newspaper Archive](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000152%2F18790621&page=5&article=022), free), and *Preston Chronicle*, 21 June 1879, p. 3 ([the same](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000099%2F18790621&page=3&article=013), free), for this paragraph and the next five. John Laycock: *Blackburn Standard*, 3 November 1847, p. 2 ([the same](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000151%2F18471103&page=2&article=044), free).
 
 A little before eight on the morning of Tuesday 17 June seven men started down in it from the upper floors with a beam. Four of them were sixty or older, and one of the four was Law. A shaft snapped at the top of the building, and he found that he could do nothing to hold it. They fell thirty feet to the ground, and the great lead weight that balanced the hoist came down after them. It was heard all over the mill. William Hewson, the oiler, got out and went for help, and none of the others seemed able to move. John Pickup was dead. He was an overlooker, a widower of 60, and he had been at the mill for about thirty years. The other six were taken up the hill to the infirmary of which James was president. For a time there was no hope for Christopher Law, who was 65, but he lived. Nobody at Park Place did any more work that day.
 
@@ -1757,7 +1752,7 @@ Thirty years had gone by since William Leaver was killed under the mule, and oth
 [note]
 Richard Walton: *Preston Chronicle*, 17 December 1864, p. 7 ([British Newspaper Archive](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000099%2F18641217&page=7&article=021), free). The others are in the notes to chapters 1 and 7.
 
-Whether the professional man came is not recorded, but by the end of the next year there had been some changes at the hoist. Every landing had a gate on a spring, which shut by itself. There was a paper up to say that nobody was to ride, and that anyone who did went at his own peril. There was a new man in charge, Thomas Griffiths, who could refuse to take people up, and often did, especially the young ones.
+Whether the professional man came is not recorded, but by the end of the next year the hands were no longer allowed to ride. There was a paper up to say so, and that anyone who did went at his own peril. The man in charge now was Thomas Griffiths, who could refuse to take people up, and did, especially the young ones. Every landing had a gate on a spring, which shut by itself, though how long the gates had been there is not said.
 
 [note]
 *Blackburn Standard*, 1 January 1881, p. 8, as in the next note.
@@ -1777,12 +1772,12 @@ The Blackburn Standard took it up the same day. It did not think that anybody wa
 [note]
 “Notes by the way”, *Blackburn Standard*, 1 January 1881, p. 2 ([British Newspaper Archive](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000152%2F18810101&page=2&article=003), free). Nothing later about the hoist has been found. The factory inspectors’ own yearly reports for 1879 to 1881 have not been seen.
 
-James lost a granddaughter, and then his last son, in little more than a year. Annie Louisa was the second of Mary Elizabeth’s three girls. She died at Southport in the last months of 1880, and she was 12.
+At Southport, in the last months of 1880, Mary Elizabeth lost Annie Louisa, the second of her three girls, who was 12. Mary and Ethel were left, and no other grandchildren of James’s are known.
 
 [note]
 The General Register Office’s index, last quarter of 1880 (Ormskirk, vol. 8b, p. 536). The certificate, which would give the cause, has not been bought.
 
-Edward had been living abroad for years. He was the one son that James and Mary Jane had left after John William died in 1846, when Edward was three. At 20 he had sat in his father’s chair at the tea party, in the worst winter of the famine, and he had been a captain in the volunteers. After the wedding at Terregles he and Agatha lived for a time in a country house near Blackburn. He did not see much of the people of the town, and before long he left England for the Continent. He and Agatha are not known to have had any children. A Preston paper said that he had led “on the whole a somewhat eccentric life”. He “never took an active part either in the business of his father at Park-place Mills, or in public”, a Blackburn one said.
+Edward had been living abroad for years. He was the one son whom James and Mary Jane had left after John William died in 1846, when Edward was three. At 20 he had sat in his father’s chair at the tea party, in the worst winter of the famine, and he had been a captain in the volunteers. After the wedding at Terregles he and Agatha lived for a time in a country house near Blackburn. He did not see much of the people of the town, and before long he left England for the Continent. He and Agatha are not known to have had any children. A Preston paper said that he had led “on the whole a somewhat eccentric life”. He “never took an active part either in the business of his father at Park-place Mills, or in public”, a Blackburn one said.
 
 [note]
 *Preston Chronicle*, 18 February 1882, p. 3 ([British Newspaper Archive](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000099%2F18820218&page=3&article=014)); *Blackburn Times*, 18 February 1882, p. 5, seen in a search extract only. Burke’s *Peerage* of 1898, under Herries, names no children.
@@ -1804,55 +1799,15 @@ E. Bland, [*Annals of Southport and District*](https://archive.org/details/annal
 
 ## The counting-house, 1882 to 1890
 
-James could not bear to have nothing to do, a man who knew him said. In the summer after Edward died he turned 78. He had managers, and he lived more and more at Swinithwaite, but the mills at Park Place were still his. So was a smaller one not far off, in Audley Range, which the firm had had since 1878 at the latest. He still went over to them.
+James could not bear to have nothing to do, a man who knew him said. In the summer after Edward died he turned 78. He lived more and more at Swinithwaite, and he had managers, but the mills at Park Place were still his. So was a smaller one not far off, in Audley Range, which the firm had had since 1878 at the latest, and he still went over to them now and then.
 
 [note]
-*Blackburn Standard*, 22 February 1890, pp. 4 and 5 ([Newspapers.com](https://www.newspapers.com/image/394607161/)), by a writer who had known him for a number of years. The mill in Audley Range is in the same paper’s count of the weavers’ vote, 22 June 1878, p. 2. It had 324 looms in 1881: Grace’s Guide, in the next note.
+*Blackburn Standard*, 22 February 1890, pp. 4 and 5 ([Newspapers.com](https://www.newspapers.com/image/394607161/)), by a writer who had known him for a number of years. The mill in Audley Range is in the same paper’s count of the weavers’ vote, 22 June 1878, p. 2. It had 324 looms in 1881: Grace’s Guide, in the next note but one.
 
-They did not employ as many people as they had. There had been 1,400 in 1850 and 950 in 1871, and now there were about 450. The cotton trade had gone on being bad. In the autumn of 1879 the mills at Park Place were stopped every week from four o’clock on Friday until six on Tuesday morning. In March 1881 the weavers walked out one Thursday without giving a reason, and it was thought that the material was bad. In September that year the mills stood for a week. Then in December 1883 the masters of Blackburn took five per cent off the weavers’ wages, and the weavers would not have it. Park Place was shut by the middle of the month, and in January a notice went up that Audley Range would stop altogether. Extra policemen were brought into the town. The masters “live like Indian princes”, the weavers said in their report, and yet they thought that a pound a week was plenty to keep a family on. They meant all the masters, and not James in particular. They went back in the middle of February with the five per cent gone, and a promise that it would be looked at again in May.
-
-[note]
-The numbers: *Preston Chronicle*, 19 October 1850, p. 6; the same paper, 21 October 1871, p. 5; and *The Exhibition Record* of 1884, in the next note. Why they fell has not been found. 1879: *Blackburn Standard*, 20 September 1879, p. 5, “until further notice”. March 1881: the same paper, 19 March 1881, p. 5, and 26 March, p. 8. September 1881: *Manchester Courier*, 23 September 1881, as copied by [Grace’s Guide](https://www.gracesguide.co.uk/Pilkington_Brothers_%28Cotton_Mills%29). 1883 and 1884: *Blackburn Standard*, 15 December 1883, p. 8, 19 January 1884, p. 8, 16 February 1884, p. 8, and 23 February 1884, p. 3 (British Newspaper Archive, free).
-
-That summer James’s firm let the hands buy their fish at the mills. A Mr Mills sent it over from Grimsby, skate and cod and haddock at about twopence a pound, and turbot for anybody who could run to sixpence. It was shared out on the premises, and the firm helped. The first lot went so well that they sent for four hundredweight more.
+At Swinithwaite he had 932 acres, let mostly to farmers who held their land from one year to the next, and they brought in about £1,000 a year in rent. It was said that he was proud of the place, that he put most of the rents back into it, and perhaps all of them, and that whenever a neighbour’s ground came up for sale he bought it. He sat as a magistrate at Leyburn, and he was one of the Guardians there, who looked after the poor of the district. And he bred sheep. In 1874 he had won a first prize for a long-woolled ram lamb, of the kind that the hill farmers put to their own small black-faced ewes, so as to get heavier lambs. In July 1883 the Royal Show, the greatest farming show in the country, came to York, and James was first and second there with his young ewes. They were Wensleydales, a tall new breed whose wool hangs in long curls. There were three entries.
 
 [note]
-[*The Exhibition Record*](https://books.google.com.au/books?id=ZrIEAAAAQAAJ&pg=PA16), July 1884, p. 16.
-
-William Henry Hornby died that September, at 79. He and James had been on opposite sides for very nearly fifty years, through the groans and the broken windows and the stories about what had been promised to whom, and by the account of the man who knew James they had ended as the best of friends.
-
-[note]
-The friendship: *Blackburn Standard*, 22 February 1890, p. 4.
-
-James began to give things up. In February 1886 he left the board of the railway, “owing to advancing years”. He was 81, and it was nearly forty years since he had ridden in the first train out of Blackburn. He still had the mills, and the quarrels that came with them. On Thursday 11 November 1886 the weavers at Park Place stopped work for a day, because the material that they were given was so bad, they said, that they could not earn their wages by it. Five hundred looms stood still. The next morning it was settled and they came back. In the new year there was a meeting in Blackburn about a technical school, where young people from the mills could learn the science of what they were doing all day, and a letter from James was read out. “I am glad to find that Blackburn has bestirred itself in earnest,” he had written. “I shall be happy to subscribe £500 to the undertaking. I only wish I were able to give personal exertions in its favour.” They applauded.
-
-[note]
-The railway: *Railway News*, 6 February 1886, seen in a search extract. The strike: *Blackburn Standard*, 13 November 1886, p. 5, and *Cotton Factory Times*, 19 November 1886, p. 5 (both British Newspaper Archive, free). The letter: *Blackburn Standard*, 12 February 1887, p. 6 ([Newspapers.com](https://www.newspapers.com/image/394721417/)).
-
-By the end of June 1887 the mills belonged to a firm called D. and W. Taylor, who by the autumn had four others in the town. Nothing has been found to say on what day James sold them, or for how much, or why then, when he had been trying to find somebody to take them fourteen years before. He and William had bought the old mill when neither of them was forty. He had kept it through the ten hours, the famine, the lock-outs and the fire, and for most of that time he had lived beside its wall. Until the day that it was sold, the Blackburn Standard wrote, “the venerable master might occasionally have been seen in the counting-house”.
-
-[note]
-The Taylors at Park Place: *Blackburn Standard*, 2 July 1887, p. 6, and 8 October 1887, p. 1, where their six mills are named, Audley Range among them (British Newspaper Archive, free). The old master: the same paper, 22 February 1890, p. 4.
-
-Some of the people were there longer than he was. In March 1888 fifty of the spinners met at a coffee house in Darwen Street to give a marble clock to George Smith, an overlooker who had worked at Park Place for forty-six years and had had to stop because his health was gone. Joseph Leaver, the head overlooker, was in the chair. Whenever there was anything wrong or injurious to the men, Leaver told them, he “had always spoken plainly to the master, and done his best to get it rectified”. For nearly all of his time there the master had been James.
-
-[note]
-*Cotton Factory Times*, 23 March 1888, p. 5 ([British Newspaper Archive](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0002596%2F18880323&page=5&article=054), free). “He (Mr. Leaver) had always spoken plainly”, in the newspaper’s words.
-
-He had been a master for about forty-five years. He said that his people might vote as they liked, and although the other side accused him of frightening them, nobody is known to have proved it. That was worth a great deal to families who lived in his cottages and sent their children to his school, and men like Smith stayed at his mill for most of their working lives. But he had told them in 1847 that he did not want Parliament to come between a master and his men, and about money his firm stood with the other masters. When the women in the card room asked together for more of it, the firm shut its gates on everybody. After William Leaver was killed the firm fought the inspector in front of the magistrates. After John Pickup was killed James asked for somebody to come and look at the hoist, and the firm hung gates on the landings, put up a notice and set a man in charge. Eighteen months later the hoist killed John Archibald, when a door on it might have saved him.
-
-[note]
-Each of these is told, with its sources, in its own chapter: 1, 4 to 7, 12 and 14. The judgement is the writer’s.
-
-One man who had worked for him is known to have spoken about him in public. That was John Norris, the weavers’ secretary, who told the great meeting in 1847 that he had asked James what he paid, and that James had told him. Few masters would have done it. No other word about him by name has been found from any of the people who worked in his mills.
-
-[note]
-Norris: *Blackburn Standard*, 9 June 1847, p. 2, and chapter 4.
-
-Now Swinithwaite had all of him. He had 932 acres there, let mostly to farmers who held their land from one year to the next, and they brought in about £1,000 a year in rent. It was said that he was proud of the place, that he put most of the rents back into it, and perhaps all of them, and that whenever a neighbour’s ground came up for sale he bought it. A Liverpool newspaper said that he had owned coffee plantations in Ceylon as well, which is now Sri Lanka, and one of them was very probably an estate up in the hills called Udahena.
-
-[note]
-The land: *Return of Owners of Land, 1873*, [vol. 2, York, North Riding, p. 28](https://books.google.com.au/books?id=NThDAQAAMAAJ&pg=RA17-PA28). The rents: *Liverpool Mercury*, 19 February 1890, p. 6 ([Newspapers.com](https://www.newspapers.com/image/815626659/)). Ceylon: *Liverpool Daily Post*, 19 February 1890, p. 4 ([Newspapers.com](https://www.newspapers.com/image/800292345/)). A J. Pilkington is listed as the owner of Udahena from 1885 to 1891, and it passed afterwards to James’s son-in-law George: [History of Ceylon Tea, “Pilkington, J.”](https://www.historyofceylontea.com/tea-planters/planters-registry/pilkington-j--11115951.html).
+The land: *Return of Owners of Land, 1873*, [vol. 2, York, North Riding, p. 28](https://books.google.com.au/books?id=NThDAQAAMAAJ&pg=RA17-PA28). The rents: *Liverpool Mercury*, 19 February 1890, p. 6 ([Newspapers.com](https://www.newspapers.com/image/815626659/)). The bench: *York Herald*, 29 June 1874, p. 7. The Guardians: *Liverpool Daily Post*, 19 February 1890, p. 4 ([Newspapers.com](https://www.newspapers.com/image/800292345/)). The sheep: *Northern Echo*, 11 September 1874, p. 3 ([Newspapers.com](https://www.newspapers.com/image/391624109/)), which does not name the breed; *North British Agriculturist*, 18 July 1883, p. 10, and *Northern Echo* of the same day, both seen in search extracts.
 
 [picture 897b]
 Kind: H
@@ -1860,43 +1815,56 @@ Caption: Swinithwaite Hall in Wensleydale, which James owned from 1849 until he 
 Credit: Gordon Hatton, CC BY-SA 2.0
 Source: https://en.wikipedia.org/wiki/James_Pilkington_%28Blackburn_MP%29
 
-[picture 897tea]
-Kind: M
-Caption: Women and girls picking tea in Ceylon late in the nineteenth century, with a man in white directing them. On the estate there that was very probably James’s, tea was taking the place of coffee in his last years.
-Credit: Photographer unknown, public domain. Cropped
-Source: https://commons.wikimedia.org/wiki/File:Tea-pickers,_Columbo,_Ceylon;_an_albumen_photo,_late_1800%27s.jpg
-
-With his own land he had his own sheep. They were Wensleydales, which were a new breed then, tall, with wool that hangs in long curls, and the hill farmers wanted the rams to put to their own small black-faced ewes, so as to get heavier lambs. James had been breeding them since at least 1874. When the Royal Show, the greatest farming show in the country, came to York in July 1883, he was first and second with his young ewes. There were three entries.
-
-[note]
-*Northern Echo*, 11 September 1874, p. 3 ([Newspapers.com](https://www.newspapers.com/image/391624109/)); *North British Agriculturist*, 18 July 1883, p. 10, and *Northern Echo* of the same day, both seen in search extracts.
-
 [picture 897ram]
 Kind: M
-Caption: A Wensleydale ram, in a photograph printed in 1911. James bred sheep of this kind at Swinithwaite, and at York in July 1883 he was first and second at the Royal Show with his young ewes.
+Caption: A Wensleydale ram, in a photograph printed in 1911. James bred sheep of this kind at Swinithwaite, and he took the first and second prizes for young ewes at the Royal Show in July 1883, when there were three entries.
 Credit: F. Babbage, Encyclopaedia Britannica, 1911, public domain
 Source: https://commons.wikimedia.org/wiki/File:EB1911_Sheep_-_Wensleydale_Ram.jpg
 
-A housekeeper named Mary Rae had charge of the hall, and a coachman, a joiner, a bailiff and a gamekeeper lived round about it. On a Friday James sat as a magistrate at Leyburn with three or four other gentlemen, fining people whose horses had been found straying on the road. In May 1885 the magistrates there fined his own gamekeeper, George Smithson. He had taken hold of a miner who was walking home by a footpath, called him “a liar and scoundrel”, and gone through his pockets for pheasants’ eggs, and there was nothing in them. The report does not say whether James was among the magistrates that day. He was on the Leyburn Board of Guardians too, which looked after the poor of the district, and he was still on one of its committees in his eighties.
+That winter there was trouble at the mills. In December 1883 the masters of Blackburn took five per cent off the weavers’ wages, and the weavers would not have it. Park Place was shut by the middle of the month, and in January a notice went up that Audley Range would stop altogether. Extra policemen were brought into the town. The masters “live like Indian princes”, the weavers said in their report, and yet they thought that a pound a week was plenty to keep a family on. They meant all the masters, and not James in particular. They went back in the middle of February with the five per cent gone, and a promise that it would be looked at again in May. James’s firm employed about 450 people by then, where there had been 1,400 in 1850 and 950 in 1871. Why there were so many fewer has not been found. In the summer it let them buy cheap fish from Grimsby on the premises, and gave some help with it.
 
 [note]
-The household: [Bulmer’s directory of 1890](https://www.genuki.org.uk/big/eng/YKS/NRY/WestWitton/WestWitton90Dry). The bench: *York Herald*, 29 June 1874, p. 7. The gamekeeper: *Northern Echo*, 30 May 1885, p. 4 ([British Newspaper Archive](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000087%2F18850530&page=4&article=010)). The miner was George Clarke, the day was 13 May, and the fine was half a crown, with £1 2s costs. The Leyburn Board of Guardians: *Liverpool Daily Post*, 19 February 1890, p. 4.
+The strike: *Blackburn Standard*, 15 December 1883, p. 8, 19 January 1884, p. 8, 16 February 1884, p. 8, and 23 February 1884, p. 3 (British Newspaper Archive, free). The numbers: *Preston Chronicle*, 19 October 1850, p. 6; the same paper, 21 October 1871, p. 5; and, with the fish, [*The Exhibition Record*](https://books.google.com.au/books?id=ZrIEAAAAQAAJ&pg=PA16), July 1884, p. 16. There had been other stoppages since the strike of 1878. From September 1879 Park Place was stopped every week from four o’clock on Friday until six on Tuesday morning (*Blackburn Standard*, 20 September 1879, p. 5). On 17 March 1881 the weavers walked out without giving a reason, and it was thought that the material was bad (the same paper, 19 March 1881, p. 5, and 26 March, p. 8). In September 1881 the mills stood for a week (*Manchester Courier*, 23 September 1881, as copied by [Grace’s Guide](https://www.gracesguide.co.uk/Pilkington_Brothers_%28Cotton_Mills%29)).
 
-[picture 897clk]
-Kind: N
-Caption: What the magistrates at Leyburn heard about the search of George Clarke on 13 May 1885. Smithson and the man with him worked for James.
-Credit: Northern Echo, 30 May 1885, page 4. British Newspaper Archive. Cropped, and joined from two views of the same column
-Source: https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000087%2F18850530&page=4&article=010
-
-The Liberals had split down the middle. In 1886 Mr Gladstone proposed to give Ireland a parliament of its own again, which was called Home Rule, and John Bright went against his old leader over it. James “kept a very close mind on the Home Rule question”. People supposed that he agreed with Bright, but he is said to have sent money to the fund for the defence of Charles Parnell, the leader of the Irish members, whom The Times had accused on the strength of letters that turned out to be forged.
+William Henry Hornby died in September 1884, at 79. He and James had been on opposite sides for very nearly fifty years, through the groans and the broken windows and the stories about what had been promised to whom, and by the account of the man who knew James they had ended as the best of friends.
 
 [note]
-*Liverpool Mercury*, 19 February 1890, p. 6. His name has not been found in a list of the fund.
+The friendship: *Blackburn Standard*, 22 February 1890, p. 4.
 
-He was seldom seen in Blackburn any more. At Christmas in 1888 the Blackburn Standard printed a piece about the oldest people of the town, to wish them well, and James came first. He was in fair health, it said. In 1832, when Blackburn chose its first members of Parliament, he had been number 444 on the list of the 627 men who could vote, and he is said to have been the last of them alive.
+James began to give things up. In February 1886 he left the board of the railway, “owing to advancing years”. He was 81, and it was nearly forty years since he had ridden in the first train out of Blackburn. That year the Liberals split down the middle. Mr Gladstone proposed to give Ireland a parliament of its own again, which was called Home Rule, and John Bright went against his old leader over it. James “kept a very close mind on the Home Rule question”. People supposed that he agreed with Bright, but he is said to have sent money to the fund for the defence of Charles Parnell, the leader of the Irish members, whom The Times had accused on the strength of letters that turned out to be forged.
 
 [note]
-*Blackburn Standard*, 22 December 1888, p. 5 (British Newspaper Archive), “though we seldom see him”. The voters’ list: the same paper, 22 February 1890, p. 6 ([Newspapers.com](https://www.newspapers.com/image/394607186/)).
+The railway: *Railway News*, 6 February 1886, seen in a search extract. Home Rule and the Parnell fund: *Liverpool Mercury*, 19 February 1890, p. 6. His name has not been found in a list of the fund.
+
+He still had the mills, and the quarrels that came with them. On Thursday 11 November 1886 the weavers at Park Place stopped work for a day, because the material that they were given was so bad, they said, that they could not earn their wages by it. Five hundred looms stood still. The next morning it was settled and they came back. In the new year there was a meeting in Blackburn about a technical school, where young people from the mills could learn the science of what they were doing all day, and a letter from James was read out. “I am glad to find that Blackburn has bestirred itself in earnest,” he had written. “I shall be happy to subscribe £500 to the undertaking. I only wish I were able to give personal exertions in its favour.” They applauded.
+
+[note]
+The strike: *Blackburn Standard*, 13 November 1886, p. 5, and *Cotton Factory Times*, 19 November 1886, p. 5 (both British Newspaper Archive, free). The letter: *Blackburn Standard*, 12 February 1887, p. 6 ([Newspapers.com](https://www.newspapers.com/image/394721417/)).
+
+By the end of June 1887 the mills belonged to a firm called D. and W. Taylor, who by the autumn had four others in the town. Nothing has been found to say on what day James sold them, or for how much, or why then, when he had been trying to find somebody to take them fourteen years before. He and William had bought the old mill when neither of them was forty. He had kept it through the ten hours, the famine, the lock-outs and the fire. Until the day that it was sold, the Blackburn Standard wrote, “the venerable master might occasionally have been seen in the counting-house”.
+
+[note]
+The Taylors at Park Place: *Blackburn Standard*, 2 July 1887, p. 6, and 8 October 1887, p. 1, where their six mills are named, Audley Range among them (British Newspaper Archive, free). The old master: the same paper, 22 February 1890, p. 4.
+
+Some of the people were there longer than he was. In March 1888 fifty of the spinners met at a coffee house in Darwen Street to give a marble clock to George Smith, an overlooker who had worked at Park Place for forty-six years and had had to stop because his health was gone. Joseph Leaver, the head overlooker, was in the chair. Whenever there was anything wrong or injurious to the men, Leaver told them, he “had always spoken plainly to the master, and done his best to get it rectified”. For nearly all the time that Leaver had been at the mill, the master had been James.
+
+[note]
+*Cotton Factory Times*, 23 March 1888, p. 5 ([British Newspaper Archive](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0002596%2F18880323&page=5&article=054), free). “He (Mr. Leaver) had always spoken plainly”, in the newspaper’s words.
+
+He had been a master for about forty-five years. He said that his people might vote as they liked, and although the other side accused him of frightening them, nobody is known to have proved it. That could matter a great deal to families who lived in his cottages and sent their children to his school. Men like Smith stayed at his mill for most of their working lives. But he had told them in 1847 that he did not want Parliament to come between a master and his men, and about money his firm stood with the other masters. When some of the women in the card room left over their pay, it shut its gates on everybody. After William Leaver was killed the firm fought the inspector in front of the magistrates. After John Pickup was killed James asked for somebody to come and look at the hoist. Eighteen months later there were gates on the landings, a notice, and a man who could refuse people, and the hoist killed John Archibald all the same, when a door on it might have saved him.
+
+[note]
+Each of these is told, with its sources, in its own chapter: 1, 4 to 7, 12 and 14. The judgement is the writer’s.
+
+One man who had worked for him is known to have spoken about him by name in public. That was John Norris, the weavers’ secretary, who told the great meeting in 1847 that he had asked James what he paid, and that James had told him. Few masters would have done it. No other word about him by name has been found from any of the people who worked in his mills.
+
+[note]
+Norris: *Blackburn Standard*, 9 June 1847, p. 2, and chapter 4.
+
+Now Swinithwaite had all of him, and he was seldom seen in Blackburn any more. At Christmas in 1888 the Blackburn Standard printed a piece about the oldest people of the town, to wish them well, and James came first. He was in fair health, it said. In 1832, when Blackburn chose its first members of Parliament, he had been number 444 on the list of the 627 men who could vote, and he is said to have been the last of them alive. Mary Elizabeth’s girls very probably came to stay with him in the country. In November 1889 a Miss Pilkington of Swinithwaite Hall was one of the two sopranos when Handel’s Messiah was sung in the church at Bedale, lower down the dale, and she was very probably Mary, who was 23.
+
+[note]
+*Blackburn Standard*, 22 December 1888, p. 5 (British Newspaper Archive), “though we seldom see him”. The voters’ list: the same paper, 22 February 1890, p. 6 ([Newspapers.com](https://www.newspapers.com/image/394607186/)). The Messiah: *York Herald*, 8 November 1889, p. 5 ([British Newspaper Archive](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000499%2F18891108&page=5&article=039)). That she was Mary is very probable and not proved. A Miss Pilkington and a Miss Ethel Pilkington sang at a concert in West Witton, the next village, in November 1887, seen in a search extract only. The change of the girls’ name is in the notes to the last chapter.
 
 He had told the people of the town once that they knew him inside and out, and better than he knew himself. What they had seen was a careful man, and a rather dry one, who kept out of a quarrel when he could. He had not much of a voice, and he knew it, and he went on standing up in front of those crowds for more than twenty years. He gave away a great deal of money, and he did not always want it known. What people valued in him was what John Bright had named at the dinner, that he could be trusted. What he was like at home they did not see, and no letter of his to his wife or to any of his children has been found.
 
@@ -1908,10 +1876,10 @@ He lived to see most of what he had voted for. The Jews were let into Parliament
 [note]
 The Acts of 1858, 1867, 1868 and 1872. His votes are in chapters 5, 8 and 11.
 
-In the autumn of 1889 he was ill, and got over it. On 7 November there was a performance of Handel’s Messiah in the church at Bedale, lower down the dale, with sixty in the choir, and one of the two sopranos was a Miss Pilkington from Swinithwaite Hall. She was very probably his granddaughter Mary, who was 23. She had been born just before her grandmother Mary Jane died, and had been given her name. Two years before, she and her sister Ethel had very probably been the two Miss Pilkingtons who sang at a concert in West Witton, the next village. Then he was ill again. He could not walk any more, and they wheeled him about in a chair, and Mary Elizabeth and George came to look after him. In the middle of February the infirmary at Blackburn held its yearly meeting without its president. It had had twenty-five beds in 1865, and now it had eighty-nine. The meeting sent him a message of sympathy, but he may never have known of it, because he was unconscious for the last few days. He died at Swinithwaite on Monday 17 February 1890, of congestion of the lungs. He was 85.
+In the autumn of 1889 he was ill, and got over it, and then he was ill again. He could not walk any more, and they wheeled him about in a chair, and Mary Elizabeth and George came to look after him. In the middle of February the infirmary at Blackburn held its yearly meeting without its president, and sent him a message of sympathy. He may never have known of it, because he was unconscious for the last few days. He died at Swinithwaite on Monday 17 February 1890, of congestion of the lungs. He was 85.
 
 [note]
-*York Herald*, 8 November 1889, p. 5 ([British Newspaper Archive](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0000499%2F18891108&page=5&article=039)); *Blackburn Standard*, 15 February 1890, p. 8 ([Newspapers.com](https://www.newspapers.com/image/394606940/)), and 22 February 1890, pp. 4 to 6, which adds “general breaking up of the system”; *Liverpool Daily Post*, 19 February 1890, p. 4. The concert at West Witton, in November 1887, is in a search extract only. The change of the girls’ name is in the notes to the last chapter.
+*Blackburn Standard*, 15 February 1890, p. 8 ([Newspapers.com](https://www.newspapers.com/image/394606940/)), and 22 February 1890, pp. 4 to 6, which adds “general breaking up of the system”; *Liverpool Daily Post*, 19 February 1890, p. 4. The infirmary had had twenty-five beds in 1865, and now it had eighty-nine.
 
 The family’s vault was at the chapel in Chapel Street, and Mary Jane was in it, and Ann Jane, and William. The first of the little boys was in the yard outside. Where Edward was buried has not been found. James had asked to be buried at West Witton instead, and he is not known to have given a reason. They took him there on the Thursday. George had wanted it to be private, and then he let the Mayor of Blackburn come, with an alderman and the town clerk. There is a stone in the churchyard with his name on it and the day he died.
 
@@ -1930,10 +1898,16 @@ Caption: Swinithwaite Hall, where James died on 17 February 1890.
 Credit: Victuallers, CC BY-SA 4.0
 Source: https://en.wikipedia.org/wiki/James_Pilkington_%28Blackburn_MP%29
 
-He left something between £144,000 and £148,000, for the accounts differ, besides the land. He had made his will in December 1887, a few months after the mills were sold, and nearly everything went to Mary Elizabeth and George together. There was £1,000 for the widow of a man who was very probably his cousin. There was another £1,000 for Mary Rae, which was a great deal of money for a housekeeper, and the two housemaids were to have £50 and £30. Mary Elizabeth and George gave £1,000 to the infirmary, which he had been meaning to send, and £200 to the chapel in Chapel Street, because he had wished it. He had never forgotten that he belonged there as a boy, the paper said, though few of the people who went there now would remember him. Swinithwaite was theirs as well, and long afterwards it went to Mary’s daughter Phyllis. It is through Mary that this family comes down from him.
+He left something between £144,000 and £148,000, for the accounts differ, besides the land. A Liverpool newspaper said that he had owned coffee plantations in Ceylon as well, which is now Sri Lanka, and one of them was very probably an estate up in the hills called Udahena, which passed afterwards to George. He had made his will in December 1887, a few months after the mills were sold, and nearly everything went to Mary Elizabeth and George together. There was £1,000 for the widow of a man who was very probably his cousin. There was another £1,000 for Mary Rae, his housekeeper at Swinithwaite, which was a great deal of money, and two housemaids were to have £50 and £30, though the first of them had died before he did. Mary Elizabeth and George gave £1,000 to the infirmary, which he had been meaning to send, and £200 to the chapel in Chapel Street, because he had wished it. He had never forgotten that he belonged there as a boy, the paper said, though few of the people who went there now would remember him. Swinithwaite was theirs as well, and long afterwards it went to Mary’s daughter Phyllis. It is through Mary that this family comes down from him.
 
 [note]
-The will, 1 December 1887, proved 10 March 1890: *Morning Post*, 21 March 1890, p. 3 ([Newspapers.com](https://www.newspapers.com/image/409951788/)); *Craven Herald*, 21 March 1890 ([Newspapers.com](https://www.newspapers.com/image/1189401789/)), which has £144,844 17s 8d. The chapel: *Blackburn Standard*, 22 March 1890, p. 8 ([Newspapers.com](https://www.newspapers.com/image/394608772/)). One of the two housemaids, Susan Martin, had died at Swinithwaite in December 1888.
+The will, 1 December 1887, proved 10 March 1890: *Morning Post*, 21 March 1890, p. 3 ([Newspapers.com](https://www.newspapers.com/image/409951788/)); *Craven Herald*, 21 March 1890 ([Newspapers.com](https://www.newspapers.com/image/1189401789/)), which has £144,844 17s 8d. The chapel: *Blackburn Standard*, 22 March 1890, p. 8 ([Newspapers.com](https://www.newspapers.com/image/394608772/)). One of the two housemaids, Susan Martin, had died at Swinithwaite in December 1888. Ceylon: *Liverpool Daily Post*, 19 February 1890, p. 4. A J. Pilkington is listed as the owner of Udahena from 1885 to 1891: [History of Ceylon Tea, “Pilkington, J.”](https://www.historyofceylontea.com/tea-planters/planters-registry/pilkington-j--11115951.html).
+
+[picture 897tea]
+Kind: M
+Caption: Women and girls picking tea in Ceylon late in the nineteenth century, with a man in white directing them. On the estate there that was very probably James’s, tea was taking the place of coffee in his last years.
+Credit: Photographer unknown, public domain. Cropped
+Source: https://commons.wikimedia.org/wiki/File:Tea-pickers,_Columbo,_Ceylon;_an_albumen_photo,_late_1800%27s.jpg
 
 The Blackburn Standard had been against his politics for more than forty years. Now it gave him a leading article and a column besides. He had been “too cold and cautious in temperament and action for the political plungers”, it said, but Blackburn “has produced in this century no more estimable man”. A Liverpool paper had heard about the last autumn at Swinithwaite. The old man had travelled a good deal in his time, it said, and three months before he died, between his two illnesses, he had “entered with spirit into a description of a rapid coach ride from Cork to Dublin many years since”.
 
@@ -1980,7 +1954,7 @@ Marriage licence allegation of Walter Flynn and Mary Elizabeth Pilkington, [25 F
 *Glossop Record*, 1861.
 *Herapath’s Journal*, 1843.
 *Lancaster Gazette*, 1844 and 1873.
-*Liverpool Albion*, 1837.
+*Liverpool Albion*, 1837 and 1871.
 *Liverpool Daily Post* and *Liverpool Mercury*, 1890.
 *Lloyd’s Weekly Newspaper*, 1850.
 [*London Gazette*](https://www.thegazette.co.uk), 1841 to 1873.
@@ -1991,8 +1965,8 @@ Marriage licence allegation of Walter Flynn and Mary Elizabeth Pilkington, [25 F
 *Morning Chronicle*, 1841.
 *Morning Post*, 1853 and 1890.
 *North British Agriculturist*, 1883.
-*Northern Echo*, 1874 to 1885.
-*Oldham Evening Express*, 1868.
+*Northern Echo*, 1874 to 1883.
+*Oldham Evening Express*, 1871.
 *Preston Pilot*, 1843 to 1859.
 *Railway News*, 1886.
 *Richmond and Ripon Chronicle*, 1882.
