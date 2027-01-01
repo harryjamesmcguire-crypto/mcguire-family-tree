@@ -2,7 +2,7 @@
 
 Full life: yes
 Portrait: 24b
-Summary: A surgeon in Bengal, and a doctor to the rich at Richmond. The Lancet called him a saint in mockery, and a story grew up in his family that he had freed all his slaves.
+Summary: A surgeon in Bengal, and a doctor to the rich at Richmond. The Lancet called him a saint in mockery. A story grew up in his family that he had freed all his slaves, but he had none to free.
 
 ## The desponding woman, 1796
 
@@ -52,7 +52,7 @@ On Sunday 26 March 1797, two months after he wrote, the Society’s yearly sermo
 [note]
 Gregory, *A Sermon on Suicide*, for the sermon, the congregation and the festival.
 
-The sermon was printed with about thirty cases at the back of it, all of people who had tried to end their lives and had been brought round, and George’s letter is one of them. Several of the cases say what became of the person afterwards: a mistress took back a girl whose stepmother had put her out of doors, and a clergyman kept visiting a mother of seven until “her peace of mind is perfectly restored”. Nothing more has been found about the woman whom George saved, and nobody recorded whether she was in the church that Sunday, or whether he was. As the Society first printed his letter, it ended with her restored to life. Printed with the sermon it has six words more, which George or the editor had added: “My patient became a sincere penitent.”
+The sermon was printed with about thirty cases at the back of it, all of people who had tried to end their lives and had been brought round, and George’s letter is one of them. Several of the cases say what became of the person afterwards: a mistress took back a girl whose stepmother had put her out of doors, and a clergyman kept visiting a mother of seven until “her peace of mind is perfectly restored”. Nothing more has been found about the woman whom George saved, and nobody recorded whether she was in the church that Sunday, or whether he was. When George’s letter was first printed it ended with her restored to life. Now, behind the sermon, it had six words more, which he or the editor had added: “My patient became a sincere penitent.”
 
 [note]
 Gregory, *A Sermon on Suicide*: cases V and XXX for the girl and the mother of seven, and the second of two cases numbered XXVI for George’s letter with its last six words.
@@ -95,7 +95,7 @@ On 14 September 1795 he was married in London, at St Leonard’s in Shoreditch, 
 [note]
 The marriage register of St Leonard’s, Shoreditch, 14 September 1795, on [*The King’s Candlesticks*, page 52](https://www.thekingscandlesticks.com/webs/pedigrees/52.html), which also has Isabella’s baptism, her parents and her grandchildren’s memories of her looks. The witness was Sarah Jeffreys. That she was the sister is very probable and not proved.
 
-Thirteen days after the wedding he became a dresser at St Thomas’s Hospital, under the surgeon Henry Cline. A dresser was a pupil who paid a surgeon for his place and did the plain work of the hospital with his own hands. When his week came round, a dresser took in the cases that arrived on the Thursday, and in the words of one of them he “attended to all the accidents”, “dressed hosts of out-patients, drew innumerable teeth, and performed countless venesections”, which were bleedings from a vein, “till two or three o’clock, as might be, till the surgery was emptied”. He carried a tin box that was filled every day with tow, lint and ointments, and the dressers thought their boxes “a mark of distinction”. On Fridays at twelve the surgeons operated. The other pupils fought for places in the small theatre as people fought for seats in the pit of a playhouse, and the dressers stood on the floor round the table with the surgeon. No drug could put the patient to sleep, and none would for fifty years, so the dressers held him.
+Thirteen days after the wedding he became a dresser at St Thomas’s Hospital, which was in Southwark, near the south end of London Bridge, under the surgeon Henry Cline. A dresser was a pupil who paid a surgeon for his place and did the plain work of the hospital with his own hands. When his week came round, a dresser took in the cases that arrived on the Thursday, and in the words of a man who was one of them eighteen years later he “attended to all the accidents”, “dressed hosts of out-patients, drew innumerable teeth, and performed countless venesections”, which were bleedings from a vein, “till two or three o’clock, as might be, till the surgery was emptied”. He carried a tin box that was filled every day with tow, lint and ointments, and the dressers thought their boxes “a mark of distinction”. On Fridays at twelve the surgeons operated. The other pupils fought for places in the small theatre as people fought for seats in the pit of a playhouse, and the dressers stood on the floor round the table with the surgeon. No drug could put the patient to sleep, and none would for fifty years, so the dressers held him.
 
 [note]
 His place under Cline, from 27 September 1795: *The King’s Candlesticks*, page 51. The dressers’ work: John Flint South, [*Memorials*](https://archive.org/details/memorialsjohnfl00soutgoog), pp. 24 to 30 and 127. South came to the hospital in 1813, eighteen years after George.
@@ -132,10 +132,10 @@ Isabella had a son at Berhampore, Richard Henry, who was christened there on 29 
 [note]
 The christening on 29 December 1798, and the death and burial on 20 July 1799, are in the Bengal church registers (British Library, N/1/5; the burial is on p. 4469).
 
-A daughter, Arabella, was born on 16 February 1800. By 1802 George was surgeon to the Company’s officials at Birbhum, a small civil station, and in February of that year he received from his mother a copy of his father’s will. It was the will of 1779, which had left a boy of four a plantation and the people on it, with Eton and King’s to follow. George was twenty-six. He wrote the whole will out again in his own hand, and headed his copy “Copy of my Fathers Will received from my Mother Feb. 1802”. We do not know why she sent it, or why he made a copy. Another daughter, Amelia, was born that April.
+Two daughters followed, Arabella on 16 February 1800 and Amelia in April 1802. By then George was surgeon to the Company’s officials at Birbhum, a small civil station, and in February of that year he received from his mother a copy of his father’s will. It was the will of 1779, which had left a boy of four a plantation and the people on it, with Eton and King’s to follow. George was twenty-six. He wrote the whole will out again in his own hand, and headed his copy “Copy of my Fathers Will received from my Mother Feb. 1802”. We do not know why she sent it, or why he made a copy.
 
 [note]
-George’s copy of the will, with its heading, is shown on *The King’s Candlesticks*, page 685. Birbhum: the East India Company’s printed registers for 1802 and 1803. The children: the same website, page 51.
+George’s copy of the will, with its heading, is shown on *The King’s Candlesticks*, page 685. Birbhum: the East India Company’s printed registers for 1802 and 1803. The children: the same website, page 51, and for Amelia page 779.
 
 In 1803 he was moved to Arrah, where he was the surgeon of the station for more than five years. Arrah was the chief town of the district of Shahabad, about thirty miles west of Patna. It stood on a rise, with creeks round it and land that went under water in the rains, and it held about twenty-two thousand people in mud-walled houses roofed with tile or thatch, “close huddled together” in a maze of lanes. The road from Patna ran through the town from end to end. Towards the western end, on the north side of the road, was an open lawn, and on the lawn stood the court houses, the lodging of the circuit judge, the house of the judge of the station and the house of the surgeon, “all buildings sufficiently commodious, but in no way ornamental”. Broad roads crossed there at right angles, kept in order by the labour of convicts. The townspeople had small gardens with “a good many flowers”, and mango and mahua trees, and to the north lay the rich land that the Ganges flooded. The banks of the river were unhealthy, and the fevers were worst in autumn.
 
@@ -144,7 +144,7 @@ Francis Buchanan’s survey of 1812 to 1813, printed in Montgomery Martin, [*The
 
 [picture 24patna]
 Kind: P
-Caption: How the richest of the Company’s people lived near Arrah: the summer room of Sir Charles D’Oyly’s house at Patna, about thirty miles away, which he painted himself in 1824.
+Caption: The summer room of Sir Charles D’Oyly’s house at Patna, about thirty miles from Arrah. D’Oyly was one of the richest of the Company’s people there, and he painted it himself in 1824, fifteen years after George had gone home.
 Credit: Sir Charles D’Oyly, Yale Center for British Art, through Wikimedia Commons. CC0
 Source: https://commons.wikimedia.org/wiki/File:Charles_D'Oyly_-_The_Summer_Room_in_the_Artist's_House_at_Patna_-_B1986.29.378_-_Yale_Center_for_British_Art.jpg
 
@@ -153,7 +153,7 @@ More than a million people lived in the district, and George was the only Englis
 [note]
 Thomas Twining, [*Travels in India a Hundred Years Ago*](https://archive.org/details/travelsinindiahu00twin), p. 458. The town’s own doctors: Buchanan in Martin, *Eastern India*, vol. 1, p. 487. George’s pay is reckoned from the rates in Crawford, *Indian Medical Service*, vol. 1, p. 369.
 
-In May 1803 the government ordered vaccination to be carried into the districts. Smallpox killed great numbers of people, and about thirty men in Shahabad already made their living by the older protection against it, which was to give a person a light dose of smallpox itself. Those men owned to losing about one in two hundred of the people whom they treated, and every person whom they treated could give smallpox to everybody near. The vaccine carried neither danger. It was the one thing George had that could prevent a disease which killed.
+In May 1803 the government ordered vaccination to be carried into the districts. Smallpox killed great numbers of people, and about thirty men in Shahabad already made their living by the older protection against it, inoculation, which was to give a person a light dose of smallpox itself. Those men owned to losing about one in two hundred of the people whom they treated, and every person whom they treated could give smallpox to everybody near. The vaccine carried neither danger. It was the one thing George had that could prevent a disease which killed.
 
 [note]
 John Shoolbred, [*Report on the Progress of Vaccine Inoculation in Bengal*](https://archive.org/details/b30795138) (Calcutta, 1804), pp. 27 and 94. The men who gave smallpox in Shahabad: Buchanan in Martin, *Eastern India*, vol. 1, p. 487.
@@ -179,7 +179,7 @@ No clergyman lived at Arrah, and the children were christened when one came thro
 [note]
 Amelia’s christening: Bengal church registers (British Library, N/1/6, f. 197). William’s: Henry Martyn’s journal, 5 October 1807. The births: *The King’s Candlesticks*, page 51.
 
-About twenty-five widows were burned alive every year in the district on the funeral piles of their husbands. Each place was marked afterwards with a cone of clay, almost every manor had three or four of the cones, and women of all ranks left small offerings at them. The government did not forbid the burning. Twining, while he was collector, had tried to check it through his Indian officers.
+In the country round Arrah almost every manor had three or four cones of clay, cut off flat at the top, where women of all ranks left small offerings. Each cone marked a place where a widow had been burned alive on the funeral pile of her husband. It was done to about twenty-five widows in the district every year, and the English called it suttee. The government did not forbid it. Twining, while he was collector, had tried to check it through his Indian officers.
 
 [note]
 Buchanan in Martin, *Eastern India*, vol. 1, pp. 496 to 497. Twining, *Travels in India*, p. 462.
@@ -216,7 +216,7 @@ He took places for the family in one of the ships that were to sail for England,
 [note]
 A family story, written down in about 1900 by two of his granddaughters. The words quoted are Louisa Brewin’s, in *Jottings*, no. 1, January 1900. The other was Florence Stevens.
 
-The ship in which they sailed was the Sovereign, under a Captain Campbell. She was one of the Company’s smaller ships, of about six hundred tons, with three decks. George and Isabella had four children with them. Arabella was nine, Amelia was six, George was four and William had just turned two, and none of the four had ever seen England. On 15 February 1809 the Sovereign left Point de Galle, in Ceylon, in a fleet of fifteen Company ships. Two warships went with the fleet, because the French held Mauritius, and one of the two was the Culloden, of seventy-four guns, which was carrying an admiral home. Nearly every ship of the fifteen was short of good seamen. The Navy had taken the best of them by force when the ships reached India, and their places had been filled with Indian sailors and Danish prisoners.
+The ship in which they sailed was the Sovereign, under a Captain Campbell. She was one of the Company’s smaller ships, of about six hundred tons, with three decks. George and Isabella had four children with them. Arabella was nine, Amelia was six, George was four and William had just turned two, and none of the four had ever seen England. On 15 February 1809 the Sovereign left Point de Galle, in Ceylon, in a fleet of fifteen Company ships. Two warships went with the fleet, because the French held Mauritius, and one of the two was the Culloden, of seventy-four guns, which was carrying an admiral home. Nearly every ship of the fifteen was short of good seamen. When the ships reached India the Navy had pressed the best of them into the warships, and their places had been filled with Indian sailors and Danish prisoners.
 
 [note]
 [*Minutes of the Evidence on Petitions relating to East-India-Built Shipping*](https://archive.org/details/india.history.resource.108050) (1814), pp. 281 to 290, the inquiry into the loss of the ships.
@@ -291,48 +291,48 @@ On 11 December 1809, five months after George had landed, King’s College at Ab
 [note]
 [*Officers and Graduates of University and King’s College, Aberdeen*](https://archive.org/details/officersgraduate00univuoft), p. 150. That he did not go there is an inference.
 
-He stayed at Bristol for about two years, and Isabella’s next child, Frederick, was born there on 28 February 1811. By July 1812 George had moved to Richmond in Surrey, where he was the partner of a surgeon named William Dundas. Isabella and the younger children went with him, and Emily, by the family’s account, stayed in Bristol to look after her grandmother.
+He stayed at Bristol for about two years, and Isabella’s next child, Frederick, was born there on 28 February 1811. By July 1812 George had moved to Richmond in Surrey, where he was the partner of a surgeon named William Dundas.
 
 [note]
-Frederick’s birth: the family Bible, on *The King’s Candlesticks*, page 51. Richmond: [*List of the Members of the Royal College of Surgeons*](https://archive.org/details/b21300975), 17 July 1812, and the *London Gazette*, as in note 8. That Emily stayed behind is the family’s account.
+Frederick’s birth: the family Bible, on *The King’s Candlesticks*, page 51. Richmond: [*List of the Members of the Royal College of Surgeons*](https://archive.org/details/b21300975), 17 July 1812.
 
-Richmond stood on a hill above the Thames, about ten miles from London, and it lived on the people who came out to it. A guide to the town gives it “the air of competence and bustle to be expected in a busy and attractive watering-place dependant on arrivals”. Its inns were “excellent and numerous”. It had “several superior schools”, “three good libraries” and a theatre on the Green, it had balls, concerts, “music and evening parades”, and it drew “the rank and fashion of England, together with numerous foreigners”. The only poor in the guide are the poor of the town’s charities: the children of a charity school, twenty-seven poor women and ten poor men in almshouses, and the “travelling mendicants” for whose relief there was a small house under the Hill. Of the people who washed, cooked, rowed and drove for the visitors the guide says nothing at all.
-
-[note]
-Barbara Hofland, [*Richmond and its Surrounding Scenery*](https://archive.org/details/richmonditssurro00hofl) (1832), pp. 16 to 20.
-
-Richmond, unlike Arrah, had plenty of people who could pay a doctor, and it had doctors already. The chief of them was David Dundas, who had been a surgeon in the town since before George was born. By 1786 Dundas was apothecary to the royal household at Kew, the next village down the river, where the King had a palace, and in the winter of 1788 to 1789, when George III went out of his mind, he was one of the men who sat up with him at night. Three years later he asked the King himself for the place of Serjeant Surgeon, which was the first place in his profession, and the King answered that he “never could forget my attention & attachment to Him during His illness”. In 1815 Dundas was made a baronet. George’s partner William was all but certainly his eldest son, and the practice that George had joined was the one that the father had made.
+Isabella went with him, and Arabella, Amelia, George, William and the baby went too. Emily did not. She had been left in Bristol when she was one, twelve years had gone by before her father and mother came home, and she had now lived with them for two or three. By the family’s account she stayed to look after her grandmother, who was in her late seventies. Emily was about fifteen, and Bristol was more than a hundred miles from Richmond. Who decided it is not recorded.
 
 [note]
-Dundas at Kew by 1786: [*Diary and Letters of Madame D’Arblay*](https://archive.org/details/diaryandletterso03burnuoft), vol. 3, p. 25. The nights with the King: David Dundas to his brother James, [24 January 1789](https://www.americanhistory.amdigital.co.uk/Documents/Details/David-Dundas-to-James-Dundas-discussing-David-s-work--probably-the-treatment-of-King-George-III/GLC02549.44) (Gilder Lehrman Collection, New York, GLC02549.44). The King’s words: the same to the same, [27 December 1791](https://www.americanhistory.amdigital.co.uk/Documents/Details/GLC02549.50) (GLC02549.50). That George’s partner was this man’s son rests on the same name, town, trade and post. No paper that has been seen says it outright.
+That Emily stayed to look after her grandmother is the family’s account: *The King’s Candlesticks*, [page 775](https://www.thekingscandlesticks.com/webs/pedigrees/775.html). She was born on 2 July 1796, and the family moved at some time between February 1811 and July 1812.
 
-By 1812 the place at Kew had passed from the father to William, who was thirty-four that year, two and a half years younger than George. George’s place at Richmond came to him through the Dundases, and how he came to know them is not recorded. William had been sent to Edinburgh as a boy, in the care of an uncle, and was there until May 1793, when he was fifteen. George had begun as a medical student at Edinburgh in the autumn of 1792, and the two may have met then.
-
-[note]
-William’s journey from Edinburgh: [his own letter of 11 May 1793](https://www.americanhistory.amdigital.co.uk/Documents/Details/William-Dundas-to-James-Dundas-reporting-on-his-journey-from-Edinburgh-and-thanking-him-for-recent/GLC02549.55) (GLC02549.55).
-
-On 9 July 1812 George was appointed apothecary to the King’s household at Kew, “in place of William Dundas who had previously held the appointment”. Such places were given by a warrant of the lord chamberlain, the great officer who ran the King’s household. George’s name very probably went up to him from Richmond, and there is no sign that anybody else was thought of. The duty was to attend everybody in the King’s service at Kew and to supply their medicines: housekeepers, porters, gardeners and maids. George III himself was at Windsor by then, blind and out of his mind, and nothing shows that George ever attended him. The pay was very probably small, for in 1783 the apothecary who then looked after the King’s servants in London, at Windsor and at Kew together had been offered only £1 a year for each of them, with £100 for his journeys, and had refused it. The place at Kew was worth having because the apothecary to the King’s household was a man whom other people sent for. George held it for at least twenty-four years, under three kings.
+The practice that he had joined was another family’s work. William was all but certainly the eldest son of David Dundas, who had been a surgeon in the town since before George was born. In the winter of 1788 to 1789, when George III went out of his mind, David Dundas was one of the men who sat up with him at night, and three years later the King made him his Serjeant Surgeon, which was the first place in the profession. How George came to know the Dundases is not recorded. William was two and a half years the younger, and he had been sent to Edinburgh as a boy, in the care of an uncle. He was still there in the winter when George began his classes, and the two may have met then.
 
 [note]
-A letter from the Royal Archives, 1984, on *The King’s Candlesticks*, page 51, and the lord chamberlain’s warrant book (National Archives, LC 3/68, p. 144). The offer of 1783: [*The Correspondence of King George the Third*](https://archive.org/details/correspondenceof0000unse_v9t3), ed. Fortescue, vol. 6, pp. 239 to 241.
+The nights with the King: David Dundas to his brother James, [24 January 1789](https://www.americanhistory.amdigital.co.uk/Documents/Details/David-Dundas-to-James-Dundas-discussing-David-s-work--probably-the-treatment-of-King-George-III/GLC02549.44) (Gilder Lehrman Collection, New York, GLC02549.44). Serjeant Surgeon: the same to the same, [27 December 1791](https://www.americanhistory.amdigital.co.uk/Documents/Details/GLC02549.50) (GLC02549.50). Edinburgh: [William’s letter of 11 May 1793](https://www.americanhistory.amdigital.co.uk/Documents/Details/William-Dundas-to-James-Dundas-reporting-on-his-journey-from-Edinburgh-and-thanking-him-for-recent/GLC02549.55) (GLC02549.55). That George’s partner was this William rests on the same name, town, trade and post, and no paper that has been seen says it outright.
+
+Richmond stood on a hill above the Thames, about ten miles from London, and lived on the people who came out to it, “the rank and fashion of England, together with numerous foreigners”. It had “excellent and numerous” inns, “several superior schools”, “three good libraries”, balls and concerts, and a theatre on the Green. At Arrah George had had a million people round him and hardly a patient. Here there were plenty of people who wanted a doctor and could pay him. There were poor people in the town as well, twenty-seven women and ten men of them in almshouses, and others who washed, cooked, rowed and drove for the visitors.
+
+[note]
+Barbara Hofland, [*Richmond and its Surrounding Scenery*](https://archive.org/details/richmonditssurro00hofl) (1832), pp. 16 to 20. The guide does not mention the people who worked for the visitors.
+
+The King had a palace at Kew, the next village down the river, and David Dundas had been apothecary to the household there, and William after him. On 9 July 1812 George was appointed “in place of William Dundas who had previously held the appointment”. His name very probably went up from Richmond to the lord chamberlain, the great officer who ran the King’s household, and there is no sign that anybody else was thought of. He was to attend everybody in the King’s service at Kew and to supply their medicines: housekeepers, porters, gardeners and maids. George III himself was at Windsor by then, blind and out of his mind, and nothing shows that George ever attended him. The pay was very probably small. In 1783 the apothecary who then looked after the King’s servants in London, at Windsor and at Kew together had been offered only £1 a year for each of them, with £100 for his journeys, and had refused it. But the apothecary to the King’s household was a man whom other people sent for, and George held the place for at least twenty-four years, under three kings.
+
+[note]
+David Dundas at Kew by 1786: [*Diary and Letters of Madame D’Arblay*](https://archive.org/details/diaryandletterso03burnuoft), vol. 3, p. 25. George’s appointment: a letter from the Royal Archives, 1984, on *The King’s Candlesticks*, page 51, and the lord chamberlain’s warrant book (National Archives, LC 3/68, p. 144). The offer of 1783: [*The Correspondence of King George the Third*](https://archive.org/details/correspondenceof0000unse_v9t3), ed. Fortescue, vol. 6, pp. 239 to 241.
 
 [picture 24kew]
 Kind: P
-Caption: Kew Palace, where Queen Charlotte died in November 1818. George was apothecary to the King’s servants at Kew.
+Caption: Kew Palace. George was apothecary to the King’s servants at Kew from 1812 until 1836 at least.
 Credit: Ryan Hodnett, through Wikimedia Commons. CC BY-SA 4.0
 Source: https://commons.wikimedia.org/wiki/File:The_Dutch_House_(Kew_Palace)_-_London,_England_2023-10-29.jpg
 
-On 2 November 1812, four months after the appointment, the two partners signed a notice at Richmond: “The Partnership lately subsisting between us the undersigned William Dundas and George Charles Julius, as Surgeons and Apothecaries, has been dissolved by mutual consent”. William was his father’s heir, and very probably he was giving up the work at thirty-four, having handed over to his partner first the King’s servants and then his patients.
+Four months later, on 2 November 1812, the two partners signed a notice at Richmond that the partnership between them “as Surgeons and Apothecaries, has been dissolved by mutual consent”. William was his father’s heir, and very probably he was giving up the work at thirty-four, having handed over to George first the King’s servants and then his patients.
 
 [note]
 [*London Gazette*, issue 16664](https://thegazette.co.uk/London/issue/16664/page/2223/data.pdf), 1812, p. 2223. Why William gave up is an inference.
 
-The partnership had made George an apothecary as well as a surgeon, and from 1812 to 1815 he was an honorary member of the London committee of the Association of Apothecaries, which was asking Parliament for a law on who might practise. The Act of 1815 said that nobody could begin as an apothecary in England or Wales without training and an examination, and it left alone the men who were already in practice. It said nothing about midwifery, although the apothecaries of a town delivered many of its children.
+George was an apothecary now as well as a surgeon, and from 1812 to 1815 he was an honorary member of the London committee of the Association of Apothecaries, which was asking Parliament for a law on who might practise. The Act of 1815 said that nobody could begin as an apothecary in England or Wales without training and an examination, and it left alone the men who were already in practice. It said nothing about midwifery, although the apothecaries of a town delivered many of its children.
 
 [note]
 [*An Inquiry into the Present State of the Medical Profession*](https://archive.org/details/b31890908_0002) (1814), for the committee.
 
-From about 1813 George and his family lived a few yards from David Dundas. The two houses were pieces of the palace that Henry VII had built beside Richmond Green, and in which Elizabeth I had died in 1603. Most of the palace had long since been pulled down. The way to George’s house was through Henry VII’s gatehouse, which still stood on the Green, and into Old Palace Yard.
+From about 1813 George and his family lived a few yards from David Dundas, who was made a baronet in 1815 and became Sir David. The two houses were pieces of the palace that Henry VII had built beside Richmond Green, and in which Elizabeth I had died in 1603. Most of the palace had long since been pulled down. The way to George’s house was through Henry VII’s gatehouse, which still stood on the Green, and into Old Palace Yard.
 
 [note]
 The date is from a letter seen by a later tenant, Lady Cave: [*Memories of Old Richmond*](https://archive.org/details/memoiresofoldri00caveuoft) (1922), p. 281. The two houses: *Excursions in the County of Surrey* (1821), p. 72.
@@ -357,7 +357,7 @@ Source: https://commons.wikimedia.org/wiki/File:The_Wardrobe_of_Richmond_Palace_
 In the garden stood a yew, which the surveyors of 1649 had listed as “a fair Yew tree” in the middle of a round flower garden, and the family’s story was that Elizabeth had planted it. Cups were afterwards turned from its wood.
 
 [note]
-The survey of 1649, as in note 11, and *Excursions in the County of Surrey*, p. 72. That Elizabeth planted the tree is a family story.
+The survey of 1649, quoted in Hofland, *Richmond*, p. 10, and *Excursions in the County of Surrey*, p. 72. That Elizabeth planted the tree is a family story.
 
 [picture 24h]
 Kind: O
@@ -365,17 +365,22 @@ Caption: Cups turned from the wood of the yew in his garden at Richmond that Eli
 Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/51.html
 
-Isabella ran the household, down to the corn, the hay and the drains, and it went on growing. After Frederick came Alfred, in about 1813, and then Anne and Henry. In 1815, by the account of one person who wrote to the family’s historian, another boy was living in the house for a time, Charles Deane. His father, John Deane, is said to have been a judge at Madras, and his mother was Indian or partly Indian. When John Deane died, in about 1821, George was one of the trustees of what he left.
+The house filled up. After Frederick came Alfred, in September 1812, then Anne in 1814 and Henry in 1816. In 1815, by one account, they had another man’s son living with them as well, a boy named Charles Deane. His father, John Deane, is said to have been a judge at Madras, and his mother was Indian or partly Indian. When John Deane died, in about 1821, George was one of the trustees of what he left.
 
 [note]
-Isabella’s housekeeping: *The King’s Candlesticks*, page 52. Charles Deane: one correspondent of that website, on page 51. Nothing else has been found to support it.
+The births: *The King’s Candlesticks*, pages [798](https://www.thekingscandlesticks.com/webs/pedigrees/798.html), [825](https://www.thekingscandlesticks.com/webs/pedigrees/825.html) and [776](https://www.thekingscandlesticks.com/webs/pedigrees/776.html). Charles Deane: one correspondent of that website, on page 51. Nothing else has been found to support it.
 
-On 14 October 1818 the second daughter, Arabella, who was eighteen, was married at Richmond to a clergyman, the Rev. George Quilter. Her sisters signed as witnesses, Amelia at sixteen and Emily at twenty-two, so Emily had come from Bristol for the wedding. Isabella was forty-four, and six months gone with another child.
+In 1818 a surgeon named R. H. Black dedicated a book to George, “for his kind friendship and patronage in early age”. Black had translated it from the French, and it told how to treat people who had taken poison, and people who were thought to be dead and might still be brought round. How George had helped him is not recorded.
+
+[note]
+M. P. Orfila, [*Directions for the Treatment of Persons who have taken Poison, and those in a State of Apparent Death*](https://archive.org/details/b22016235), translated by R. H. Black, Surgeon (1818).
+
+On 14 October 1818 the second daughter, Arabella, who was eighteen, was married to a clergyman, the Rev. George Quilter, in the parish church of St Mary Magdalene at Richmond. Her sisters signed as witnesses, Amelia at sixteen and Emily at twenty-two, so Emily had come from Bristol for the wedding. Isabella was forty-four, and six months gone with another child.
 
 [note]
 The marriage register of Richmond, 14 October 1818, on *The King’s Candlesticks*, page 51.
 
-Five weeks later, on 17 November, Queen Charlotte died at Kew Palace, and her body lay there while her funeral was made ready. The man who was arranging the funeral was her secretary, Major-General Herbert Taylor. On the evening of Wednesday 25 November Taylor dined at Kew with the Princesses, her daughters, and stayed until the Prince Regent had gone. Then he walked back alone through the gardens, to which he had a key. It was dark, and in one of the avenues he fell over tools that workmen had left there. He hurt his knee badly and broke the smaller of the two bones of his right forearm. Somebody went to Richmond for “Mr. Julius, surgeon”.
+George still had the King’s servants at Kew to look after when Queen Charlotte died in the palace there, on 17 November 1818. Her body lay at Kew while her funeral was made ready. The man who was arranging the funeral was her secretary, Major-General Herbert Taylor. On the evening of Wednesday 25 November Taylor dined at Kew with the Princesses, her daughters, and stayed until the Prince Regent had gone. Then he walked back alone through the gardens, to which he had a key. It was dark, and in one of the avenues he fell over tools that workmen had left there. He hurt his knee badly and broke the smaller of the two bones of his right forearm. Somebody went to Richmond for “Mr. Julius, surgeon”.
 
 [note]
 *The Times*, 27 November 1818, p. 2. [*Jackson’s Oxford Journal*, 28 November 1818](https://www.newspapers.com/image/389077343/), p. 2 (the link needs a subscription).
@@ -397,7 +402,7 @@ Caption: A newspaper’s report of General Taylor’s fall in the gardens at Kew
 Credit: Jackson’s Oxford Journal, 28 November 1818, page 2. Newspapers.com. Two views of the page joined, cropped
 Source: https://www.newspapers.com/image/389077343/
 
-The next morning Taylor walked out to pay his respects to the Princesses. By the Friday he was in so much pain that Sir David Dundas was fetched to him as well. Twelve years later Taylor was private secretary to King William IV.
+The next morning Taylor walked out to pay his respects to the Princesses. By the Friday he was in so much pain that Sir David Dundas was fetched to him as well.
 
 [note]
 The same papers, and the *Morning Herald*, 28 November 1818, p. 3.
@@ -429,13 +434,18 @@ George was over six feet tall, with blue eyes and marked features. Another grand
 [note]
 Louisa Brewin in *Jottings*, no. 1, January 1900, and Florence Stevens in no. 3, October 1900, both on *The King’s Candlesticks*, page 51.
 
-[picture 24b]
+[picture 24a]
 Kind: L
-Caption: Dr George Charles Julius, portrait in oils.
+Caption: George in oils. The portrait has no date, but he looks younger in it than in the other two here.
 Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/51.html
 
-After prayers and breakfast he went out on his round in a carriage, and when Arabella was staying in the house he often took her with him. One of his roads went to Kew, to the King’s servants. When one of the servants was ill a piece of putty was stuck on a window, in Arabella’s words “as a signal to save my grandfather’s time, and that he might know he was, or was not wanted”. George IV, who became King in January 1820, was “of an inquisitive turn of mind”, she wrote, and he “amused himself by watching this signal and making enquiries”. When the King’s carriage met the doctor’s on the road to Kew, the King would stop and say, “Dr. Julius, there is nothing in the window,” or, “Yes, you must call today and enquire.”
+Isabella, who was in her fifties for most of those years, ran the house, and she ran the stables with it. She always knew how much corn and hay the horses needed, and “even the drains came under her clever management”, Arabella wrote. She was also the one to whom the young people of the house brought their troubles, because she was “so gentle and sweet, so full of sympathy”. On Sundays she gathered her children and grandchildren round her and talked to them and read to them, and the book was often The Pilgrim’s Progress.
+
+[note]
+Arabella, in *Jottings*, no. 4, January 1901, on *The King’s Candlesticks*, [page 52](https://www.thekingscandlesticks.com/webs/pedigrees/52.html).
+
+After prayers and breakfast George went out on his round in a carriage, and when Arabella was staying in the house he often took her with him. One of his roads went to Kew, to the King’s servants. When one of the servants was ill a piece of putty was stuck on a window, in Arabella’s words “as a signal to save my grandfather’s time, and that he might know he was, or was not wanted”. George IV, who became King in January 1820, was “of an inquisitive turn of mind”, she wrote, and he “amused himself by watching this signal and making enquiries”. When the King’s carriage met the doctor’s on the road to Kew, the King would stop and say, “Dr. Julius, there is nothing in the window,” or, “Yes, you must call today and enquire.”
 
 [note]
 Arabella, as in note 1. Nobody else tells it.
@@ -457,10 +467,10 @@ Caption: A toy drum carved out of ivory. The old label says that it belonged to 
 Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/51.html
 
-Many of his patients, Arabella wrote, “lived in Richmond Park, Lord Sidmouth and others”. Sidmouth had been Prime Minister, and his house in the Park was the White Lodge. She called her grandfather’s practice “the largest, I believe, out of London”, which was what the family said of it, and there is nothing to test it by. She remembered also that Benjamin Brodie, who was one of the leading surgeons in London, was often at the Old Palace.
+Many of his patients, Arabella wrote, “lived in Richmond Park, Lord Sidmouth and others”. Sidmouth had been Prime Minister, and his house in the Park was the White Lodge. She called her grandfather’s practice “the largest, I believe, out of London”, which was what the family said of it, and there is nothing to test it by. She remembered also that Benjamin Brodie, who was one of the leading surgeons in London, was often at the Old Palace. At some time Sir Francis Chantrey, the sculptor, sat at George’s table too, and was remembered for saying there “that every man of genius was born a fly-fisher”. He could joke as well: a friend of his eldest son wrote of “the joking that had passed between” George and a man whom all three of them knew.
 
 [note]
-Arabella, as in note 1.
+Arabella, as in note 1. Chantrey: a letter from the younger George in the [*Memoir of the late James Hope, M.D.*](https://archive.org/details/b21518270) (1842), p. 331. It was Hope who heard him say it, and the year is not given. The joking: p. 45 of the same book, a letter from Hope to the younger George, of the winter of 1827 to 1828. The man was Eneas Mackintosh of Montagu Square in London, and Hope does not say what the joking was about.
 
 [picture 24lodge]
 Kind: P
@@ -473,14 +483,14 @@ When George went in to a patient he could give opium for pain. For most other co
 [note]
 The remedy: Sir John Sinclair, *The Code of Health and Longevity* (1833), p. 127 of the receipts.
 
-“One old countess,” Arabella wrote, “used to accuse him of neglecting her, if her bill did not come to 100 pounds per annum.” A farm labourer then earned about £30 in a year. The countess wanted more than three times as much of George’s visits every year, and felt herself neglected with less. “Another of his lady patients, also a countess,” Arabella went on, “never paid him at all, but left the matter to her executors, and it then came to 700 pounds.” He must have gone on calling on the second countess for years without a penny from her.
+“One old countess,” Arabella wrote, “used to accuse him of neglecting her, if her bill did not come to 100 pounds per annum.” A farm labourer then earned about £30 in a year. “Another of his lady patients, also a countess,” Arabella went on, “never paid him at all, but left the matter to her executors, and it then came to 700 pounds.”
 
 [note]
 Arabella, as in note 1.
 
-[picture 24c]
+[picture 24b]
 Kind: L
-Caption: A small coloured portrait of him, seated with a book in his hand.
+Caption: Another portrait of him in oils, with whiter hair.
 Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/51.html
 
@@ -489,9 +499,9 @@ On the round he ate nothing, for he was, in Arabella’s words, “a most temper
 [note]
 Arabella, as in note 1.
 
-[picture 24a]
+[picture 24c]
 Kind: L
-Caption: Another portrait of him in oils, in a gilt frame.
+Caption: A small coloured portrait of him, white-haired, sitting with a book in his hand.
 Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/51.html
 
@@ -521,12 +531,12 @@ Source: https://www.ancestry.com/search/collections/62711/
 Emily was nearly twenty-seven when her grandmother died. By the family’s account she had stayed with her grandmother to the end, so it was very probably in that summer of 1823 that she came to Richmond to live with her father and mother. They had been back in England for fourteen years. She had been to Richmond at least once, in 1818, for her sister Arabella’s wedding. Arabella had now been married for nearly five years, and at the Old Palace there were five brothers and sisters who had been born since the voyage home, the youngest of them Archibald, who was four. The family called her Pem, and she left nothing that says what she thought of the change.
 
 [note]
-That Emily was with her grandmother to the end is the family’s account, and the date of her move is inferred from the death. The wedding of 1818: as in note 14 of “Dr Julius”.
+That Emily was with her grandmother to the end is the family’s account, and the date of her move is inferred from the death. The wedding of 1818: the marriage register, as in “Dr Julius”.
 
-At Arrah George’s pay had been about £400 a year, and in 1809 he had come home with no work. Three years later he had the practice that David Dundas had made, by about 1814 he held the lease of the Old Palace, and by 1822 his mother could write of his ample fortune. Very probably most of it was made at Richmond in those ten years.
+At Arrah George’s pay had been about £400 a year, and in 1809 he had come home with no work. Three years later, very probably, he had the practice that David Dundas had made, by about 1814 he held the lease of the Old Palace, and by 1822 his mother could write of his ample fortune. Very probably most of it was made at Richmond in those ten years, but no paper has been found that shows how he came by it, and some of it may have come from India. The Company’s surgeons valued a station like Arrah for what they could make there beyond their pay, by contracts, by land, by trade and by growing indigo, and one of the surgeons before George had given up all promotion so that he could stay. George came to own shares in the Bank of Bengal. But when he bought them is not known, and nothing has been found to show that he traded.
 
 [note]
-Crawford, *Indian Medical Service*, vol. 1, p. 369, for the pay. The ample fortune: his mother’s will, as in note 1. No account book or tax paper of George’s has been found, and where the money came from is an inference.
+Crawford, *Indian Medical Service*, vol. 1, p. 369 for the pay, p. 273 for what such posts were worth, and p. 260 for the surgeon who would not leave, Archibald Murray, in 1789. The shares are in George’s will of 1863. The ample fortune: his mother’s will, as in note 1. No account book or tax paper of George’s has been found, and where the money came from is an inference.
 
 The practice was carried on from the Old Palace itself: the surgery, where the medicines were mixed, was in the house, and so were the young men who were learning the business from George. A pupil was bound to a surgeon and apothecary for a term of years and lived in his house, and his parents paid a premium for the place. He made up the medicines in the surgery and carried them out to the patients. George’s eldest son and namesake was not in the surgery, for he had been at Edinburgh since 1821, studying to be a physician.
 
@@ -666,7 +676,7 @@ Then one of the curates came to the inquest, and “at his earnest entreaties, t
 [note]
 *The Lancet*, as in note 19. The Church Missionary Society at Richmond: its [*Proceedings*](https://archive.org/details/per_proceedings-church-missionary-soc-for-africa-a_1828), list for 1827 to 1828. Dundas’s funeral: [*Morning Post*, 21 January 1826](https://www.newspapers.com/image/396883848/), p. 3 (the link needs a subscription). That the curate was Noel or Gilbert is an inference.
 
-George had been in the room, and he had seen the child. To say in Richmond that it was an ordinary child was to say that four doctors had failed to deliver it, and to be asked how its head had come to be parted from its body. One of the four was his son, who was twenty-two and in his first or second year of practice. George held his post at Kew at the King’s pleasure. He and his son stood to lose every woman in the town who had meant to send for either of them. Part of Richmond disliked the Saints, and would be glad of a story against one. Noel told his congregation, in a sermon printed that year, that many of the people in front of him had “vilified the gospel” by the names they called its followers.
+George had been in the room, and he had seen the child. To say in Richmond that it was an ordinary child was to say that four doctors had failed to deliver it, and to be asked how its head had come to be parted from its body. One of the four was his son, very probably the younger George, who was twenty-two and in his first or second year of practice. George held his post at Kew at the King’s pleasure. He and his son stood to lose every woman in the town who had meant to send for either of them. Part of Richmond disliked the Saints, and may well have been glad of a story against one. Noel told his congregation, in a sermon printed that year, that many of the people in front of him had “vilified the gospel” by the names they called its followers.
 
 [note]
 Noel, *Sermons, Delivered in the Parish Church of Richmond* (1827), sermon 2, pp. 26 to 27. What George stood to lose is an inference from his position.
@@ -678,7 +688,7 @@ On the other side were a husband who had been told that everything possible had 
 
 We do not know whether George said anything about the monster to anybody, then or later. We do not know whether he asked the curate to speak, what he told Isabella, or what he and his son said to each other. No word of his about any of it survives, and the histories of the family that his grandchildren wrote do not mention it.
 
-No newspaper report of the inquest is known. The affair first appears in print two months later, in The Lancet, a weekly paper for medical men. A young surgeon named Thomas Wakley had begun it in October 1823, and it printed the lectures and operations of the hospital surgeons without their leave and attacked doctors who covered for one another. On 7 July 1827 it told its readers that a “most curious ‘Accouchement’” had lately taken place at Richmond, and listed “amputation of the head”, “turning” and “rupture of the uterus”. Then it asked: “Will the Practitioners implicated give us an opportunity of publishing their version of the transaction, or must we publish it from other hands?”
+No newspaper report of the inquest is known. The affair first appears in print two months later, in The Lancet, a weekly paper for medical men. A young surgeon named Thomas Wakley had begun it in October 1823, and it printed the lectures and operations of the hospital surgeons without their leave and attacked doctors who covered for one another. On 7 July 1827 it told its readers that a “most curious ‘Accouchement’” had lately taken place at Richmond, and listed “amputation of the head”, “turning” and “rupture of the uterus”. It also listed a Caesarean operation, which the account that it printed later does not bear out. Then it asked: “Will the Practitioners implicated give us an opportunity of publishing their version of the transaction, or must we publish it from other hands?”
 
 [note]
 *The Lancet*, 7 July 1827, in its notices to correspondents.
@@ -716,132 +726,187 @@ Under that sentence the paper set the last four lines of Alexander Pope’s epit
 
 ## One year and one day, 1827 to 1831
 
-George did not answer The Lancet, and nothing from him appeared in the paper in the eight months after it printed its account. John Steight, who had been named beside him, died at Richmond on Saturday 5 January 1828, five months after the paper came out. The notice of Steight’s death called him “a Surgeon of very considerable practice” and said that “he was universally beloved”.
+When The Lancet printed his name, George had ten children living, and only Arabella was married. Emily, who was thirty-one, and Amelia, who was twenty-five, lived at home. The younger George was in practice with him. William had one more year to serve as clerk to a lawyer in London, and Frederick, at sixteen, was six months into his five years as his father’s apprentice. The four younger ones were Alfred, Anne, Henry and Archibald, who was eight. Very probably most of George’s money had been made by being sent for, and a family that stopped sending for him to its births would hardly go on sending for him to its fevers.
 
 [note]
-*Berrow’s Worcester Journal*, 10 January 1828, for Steight. *The Lancet* was looked through to April 1828.
+The births: the family Bible and the pages of the children on [*The King’s Candlesticks*, page 51](https://www.thekingscandlesticks.com/webs/pedigrees/51.html). William was bound to William Sandys of Crane Court, attorney, on 22 July 1823, for five years ([page 797](https://www.thekingscandlesticks.com/webs/pedigrees/797.html)). Frederick’s indenture is dated 6 February 1827 (page 50). That most of his money came from the practice, and what a family would do, are inferences.
 
-George kept his place at Kew, and in August 1828 he was made one of the trustees of the land and houses that belonged to the parish church of Richmond. He became a trustee also of Michel’s Almshouses in the Vineyard, where ten poor men of the town had a small brick house each. The houses had been rebuilt in 1811, at about the time that he came to Richmond.
+Whether families in the town stopped sending for George is not recorded, and no account book of his survives to show it. He did not answer The Lancet, and nothing from him appeared there in the eight months after it printed its account. John Steight, whose patient the woman very probably was, died at his house in Richmond on Saturday 5 January 1828. The notice of his death called him “a Surgeon of very considerable practice” and said that “he was universally beloved”. George kept his place at Kew.
 
 [note]
-*Endowed Charities, Surrey* (Parliamentary Papers, 1894).
+*Berrow’s Worcester Journal*, [10 January 1828](https://www.newspapers.com/image/1212402603/), p. 3, for Steight (the link needs a subscription). *The Lancet* was looked through to April 1828. No newspaper that told the story has been found, but the searches read old print badly.
 
-[picture 24mich]
-Kind: P
-Caption: Michel’s Almshouses in the Vineyard, Richmond, in 2019. There were ten houses when George was a trustee, and six more were added in 1858.
-Credit: AndyScott, Wikimedia Commons, CC BY-SA 4.0
-Source: https://commons.wikimedia.org/wiki/File:Richmond,_Michel%27s_Almshouses.jpg
-
-In July 1828, the month before the parish made George a trustee, a girl of seventeen named Mary Holland took a pain in her left breast to “Mr. Julius of Richmond”, who may have been George or one of his sons. He “ordered some leeches, which, however, did her no good”, in the words of the doctors who saw her next. In August she was taken into St George’s Hospital in London, which treated the poor without charge. She was given more leeches there, and she went home a month later with one breast better and the other worse.
+Patients still came to the practice. In July 1828 a girl of seventeen named Mary Holland went to “Mr. Julius of Richmond”, who may have been George or one of his sons. A boil on her left breast had been broken by a blow when she was five. She had never been quite free of pain since, for three years it had been worse, and until that July she had not asked anybody’s advice. Mr Julius “ordered some leeches, which, however, did her no good”. Another practitioner gave her a blue ointment, “which answered no better than the leeches”. In August she was taken into St George’s Hospital in London, which treated the poor without charge, and was given more leeches, and she went home five weeks later with one breast better and the other worse. The hospital’s doctors, who put much of her illness down to hysteria, wrote that she told her history “with clearness and precision”.
 
 [note]
 [*London Medical Gazette*, vol. 2](https://archive.org/details/s2id13404360) (1828), pp. 604 to 606.
 
-On 23 May 1829, nearly two years after its account of the death at Richmond, The Lancet told its readers that “Saint George Hewett, the Cambridge Professor, and Saint Julius, of Richmond, are likely to meet with a powerful competitor for ‘obstetric fame’” in a practitioner at Leamington Spa. The paper explained nothing, and plainly thought that its readers still knew the name.
+In August 1828, fifteen months after the woman’s death, the parish trusted George with its property. It made him one of the trustees of the land and houses that belonged to its church. He became a trustee also of Michel’s Almshouses in the Vineyard, where ten poor men of the town had a small brick house each, and he still was one thirty years later.
 
 [note]
-[*The Lancet*, 23 May 1829](https://archive.org/details/sim_the-lancet_1829-05-23_2_299), in its notices to correspondents.
+*Endowed Charities, Surrey* (Parliamentary Papers, 1894), for both trusts, and for Michel’s in 1858.
 
-Eleven weeks later, on 8 August 1829, The Times printed George’s own words, inside a long letter headed “Human Sacrifices in India” and signed “An East India Proprietor”, which meant a shareholder in the Company. The Proprietor wanted the Company’s directors shamed into forbidding the burning of widows. “Mr. Julius, by letter of the 25th of February, 1820,” he wrote, “represents the Bramins and a whole mob actually flying before two English ladies”, and he gave George’s letter about the widow at Arrah. “We have here”, he went on after it, “the important fact of a wretched fellow-creature being saved from destruction by two of those angels of mercy, British females, who appear to have had more power to be useful than the whole Court of East India Directors, with all their boasted power”. George had served the Company for eleven years, and whether he had agreed that his letter should be used against its directors is not recorded. The Governor-General made the burning of widows a crime in Bengal on 4 December 1829, and a London paper of August can hardly have reached Calcutta by then.
+[picture 24mich]
+Kind: P
+Caption: Michel’s Almshouses in the Vineyard, Richmond, in 2019. There were ten houses when George became a trustee. Six more were added in 1858, when he still was one.
+Credit: AndyScott, Wikimedia Commons, CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Richmond,_Michel%27s_Almshouses.jpg
+
+That same August the younger George asked James Hope, who had been his closest friend when they were students at Edinburgh, to come with him to the music festival at York. Hope was in Cheshire. He had to go before the College of Physicians in London at the end of September, and to find a house there to practise from, and he was longing to begin. He was “so weary of idleness”, he answered, “and so impatient to expose myself to the onus which you, from repletion, reprobate, that every other object has lost its charms for me”. The younger George, then, seems to have been grumbling to his friend that he had more work than he wanted. Hope’s letter does not say where the work was, but very probably it was still his father’s practice. If it was, there was more of it, in the second summer after the woman’s death, than the son wanted.
 
 [note]
-[*The Times*, 8 August 1829](https://www.newspapers.com/image/32870998/), p. 3 (the link needs a subscription).
+*Memoir of the late James Hope*, p. 54, letter of 28 August 1828. “From repletion” means from having had too much of it. That the younger George was still at Richmond rests on two things: another friend of Hope’s thought that it was there, in the autumn of 1828, that he first met him (p. 94), and “G. Julius, Esq. Surrey” was in the company at the York festival in September ([*Leeds Mercury*, 27 September 1828](https://www.newspapers.com/image/389125283/), p. 3; the link needs a subscription).
+
+William’s five years with the lawyer were up that summer, and he did not stay in the law. On 9 July 1829 he became a cornet, the lowest officer in a cavalry regiment, in the 13th Light Dragoons. Officers’ places in the cavalry were bought and sold, and William’s was bought. The price laid down for a cornet of cavalry was £840, which was more than George had been paid for two years’ work at Arrah. William was twenty-two, and it was very probably his father who found the money. If so, George still had money to spend on a son two years after the woman’s death. The regiment was in India. William sailed for Madras a year later, and his parents did not have him home until 1838.
+
+[note]
+William’s commission and service: War Office papers, and the *Morning Advertiser* of 5 August 1829, both on *The King’s Candlesticks*, page 797. He was abroad from July 1830 to February 1838. The price: [*The Bombay Calendar and Almanac for 1837*](https://archive.org/details/b28739590), and the same in the Army List of 1849. Who paid is not recorded.
+
+The Lancet had not finished with George. On 23 May 1829 it made a joke about a practitioner at Leamington Spa. “Saint Julius, of Richmond”, and a professor at Cambridge were likely, it said, “to meet with a powerful competitor for ‘obstetric fame’” there. Two years after the woman’s death the paper did not think it necessary to say who Saint Julius was.
+
+[note]
+[*The Lancet*, 23 May 1829](https://archive.org/details/sim_the-lancet_1829-05-23_2_299), in its notices to correspondents. The professor was “Saint George Hewett, the Cambridge Professor”.
+
+George’s name had been in print for another reason since 1820. In February of that year he had written a letter about how Isabella and Mrs Trower got the widow away from the fire at Arrah. It was printed in a pamphlet against the burning of widows, and a missionary magazine printed it the year after. In March 1827 John Poynder, one of the East India Company’s shareholders, called on the directors to put a stop to the burnings, and the shareholders’ meeting voted with him by “a decided Majority”. He put George’s letter into the book that he made of his speech.
+
+[note]
+John Poynder, [*Human Sacrifices in India*](https://archive.org/details/in.ernet.dli.2015.41396) (1827), pp. 178 to 180, where the letter is said to have “already appeared in print” and is taken from “Remarks on Immolations in India”, 1820. The magazine: *Missionary Chronicle*, March 1821. Whether Poynder read the letter aloud at the meeting is not known.
+
+On 8 August 1829, eleven weeks after The Lancet’s joke, the letter was in The Times. It stood inside a longer one headed “Human Sacrifices in India” and signed “An East India Proprietor”, which meant a shareholder, and the writer may well have been Poynder again. “Mr. Julius”, he wrote, “represents the Bramins and a whole mob actually flying before two English ladies”. If “two defenceless females, with their unarmed coachman”, could save a life, he went on, the directors “could, if they would, prevent above 600 of these miserable victims from perishing in the flames every year that passes”. George had served those directors’ Company for eleven years. Whether he had agreed to his letter being used against them is not recorded. The Governor-General made the burning of widows a crime in Bengal on 4 December 1829, and a London paper of August can hardly have reached Calcutta by then.
+
+[note]
+[*The Times*, 8 August 1829](https://www.newspapers.com/image/32870998/), p. 3 (the link needs a subscription). That the Proprietor was Poynder, or had his book, is an inference: the cases come in the same order in both.
 
 [picture 24times]
 Kind: N
-Caption: George’s own account of the widow at Arrah, written in 1820, as The Times printed it in August 1829.
+Caption: George’s own account of the widow at Arrah, written in 1820, as The Times printed it in August 1829. The year that it gives, 1804, is probably too early.
 Credit: The Times, London, 8 August 1829, page 3. Newspapers.com. Two views of the page joined, cropped
 Source: https://www.newspapers.com/image/32870998/
 
-By 1829 George’s eldest son was no longer in practice with him. “He began practice with his father, but not for very long,” one of the younger George’s nieces wrote. That year the younger George was the partner of a surgeon in Baker Street in London. In October he was married at Kilrush in Ireland to Jean Spaight, in December the partnership in Baker Street was dissolved, and he went to live in Ireland.
+In the course of 1829, if not before, the younger George left his father’s practice. He and Hope had passed the two best examinations of their year at Edinburgh, and the professors had drunk their health at a public dinner. He had come home to Richmond and “began practice with his father”, his niece wrote, “but not for very long”. Why he left is not recorded. That year he was the partner of a surgeon named Henry Willmer in Baker Street in London. On 13 October he was married at Kilrush, on the west coast of Ireland, to Jean Spaight of Limerick, who was about sixteen. In December the partnership in Baker Street came to an end, and he went to live in Ireland. George was fifty-four. He had now no son who could take a patient for him. Frederick, the next of them who was to be a doctor, was eighteen and had more than two years still to serve.
 
 [note]
-Florence Stevens, *Jottings*, 1900, for the niece’s words. The marriage and the move to Ireland: [*The King’s Candlesticks*, page 781](https://www.thekingscandlesticks.com/webs/pedigrees/781.html). The partnership: [*Aris’s Birmingham Gazette*, 21 December 1829](https://www.newspapers.com/image/782832972/), p. 3 (the link needs a subscription).
+Florence Stevens, *Jottings*, no. 3, October 1900, for the niece’s words and the move to Ireland, and the marriage: [*The King’s Candlesticks*, page 781](https://www.thekingscandlesticks.com/webs/pedigrees/781.html). Jean Spaight’s birth in 1813 is from page 782. The examinations and the dinner: *Memoir of the late James Hope*, p. 31. The partnership: [*Aris’s Birmingham Gazette*, 21 December 1829](https://www.newspapers.com/image/782832972/), p. 3 (the link needs a subscription).
 
-On 5 January 1830 George’s third daughter, Amelia, who was twenty-seven and had been six years old in the storm of 1809, was married from the Old Palace. Her husband was James Quilter of Hadley in Middlesex, a brother of Arabella’s husband, and he was forty-five. They were married in the parish church at Richmond, and Amelia’s father and her sister Emily signed as witnesses.
+Amelia had been born in Bengal and was six years old in the storm of 1809. She was sixteen when Arabella married George Quilter, and she signed the register at the wedding. George Quilter had an elder brother, James, who was a solicitor in Gray’s Inn and lived at Hadley, a village on the north side of London. Eleven years after that wedding, when she was twenty-seven and he was forty-five, Amelia married James. They were married in the parish church at Richmond on 5 January 1830, and her father and Emily signed the register for her.
 
 [note]
-The marriage register of Richmond, on [*The King’s Candlesticks*, page 779](https://www.thekingscandlesticks.com/webs/pedigrees/779.html).
+The registers of St Mary Magdalene, Richmond, 14 October 1818 and 5 January 1830, on *The King’s Candlesticks*, pages [777](https://www.thekingscandlesticks.com/webs/pedigrees/777.html) and [779](https://www.thekingscandlesticks.com/webs/pedigrees/779.html). James Quilter: [page 780](https://www.thekingscandlesticks.com/webs/pedigrees/780.html).
 
-On 6 January 1831 Amelia died at Richmond in childbirth, at twenty-eight, and her child died with her. Nothing records who attended her, whether it was her father, one of her brothers or a doctor from outside the family. The Times of 10 January announced the death, “after short illness”, of “Amelia, beloved wife of James Quilter, to whom she had been united one year and one day”. She was buried a week after she died, in Richmond churchyard, under a slab that gives the day of her death and calls her the wife of James Quilter of Hadley, “To whom she was united one year & one day / And Third Daughter / Of George Charles Julius Esq of This Place”.
+A year later Amelia was at Richmond again. She was expecting a child, and very probably she had come home to the Old Palace to have it. She died at Richmond on 6 January 1831, when she was twenty-eight. The family’s account is that she died in childbirth and that the child died with her, and The Times said that it was “after short illness”. Nothing records who attended her, whether it was her father, one of her brothers or a doctor from outside the family. George and Isabella had lost their first son as a baby in Bengal, and Amelia was the first child whom they had brought up and lost. James lived to be eighty. He had no other children, and he did not marry again.
+
+[note]
+*The Times*, 10 January 1831. That she died in childbirth, and the child with her, is stated without a source on *The King’s Candlesticks*, page 779. Why she was at Richmond is an inference from that. James: page 780, from the census of 1861, where he is a widower, and his will of 1863. He died on 12 December 1864.
+
+She was buried a week after her death in the churchyard of the parish church, where George came on Sundays. The notice in The Times had called her the “beloved wife of James Quilter, to whom she had been united one year and one day”. The slab over her grave gives the day of her death and says the same of James, “To whom she was united one year & one day”, and under that, “And Third Daughter / Of George Charles Julius Esq of This Place”.
 
 [note]
 *The Times*, 10 January 1831. The gravestone: *The King’s Candlesticks*, page 779.
 
-## His word, 1832 to 1847
+## Who was sent for, 1831 to 1855
 
-From about 1833 three medical men named Julius were in practice at Richmond. George, who was fifty-seven in 1832, had been a doctor in the town for twenty years. His eldest son, the younger George, had come back from Ireland, and his son Frederick qualified in 1833. The newspapers and books of these years went on writing simply of “Dr. Julius, of Richmond”, and probably they meant the father. The younger George had patients of his own, and in September 1833 King William IV sent him a silver vase “for his kind attention and successful treatment of His Majesty’s Grand-daughter”.
+In the summer of 1833 George was fifty-eight, and two of his sons could be sent for instead of him. The younger George had come back from Ireland and was in practice with his father again. Frederick had served his five years as an apprentice and spent nine months at St George’s Hospital in London, and in June he was examined at Apothecaries’ Hall and passed. James Hope, who was now a physician in London, signed the testimonial of his character. Frederick was twenty-two, and one of his nieces remembered him as “very witty, clever, and amusing”, and as “very sarcastic and alarming to those who did not know him very well; but very kind and gentle in sickness”.
 
 [note]
-The King’s letter about the vase, 18 September 1833: *The King’s Candlesticks*, page 781. That the father is meant by “Dr. Julius, of Richmond” is probable in each case in this chapter, and the papers do not say so.
+That the younger George was then practising with his father: Louisa Brewin in *Jottings*, no. 1, January 1900, on *The King’s Candlesticks*, [page 51](https://www.thekingscandlesticks.com/webs/pedigrees/51.html). When he came back from Ireland is not recorded. Frederick: the Society of Apothecaries’ entry book, 13 June 1833, and Florence Stevens’s recollections, both on [page 50](https://www.thekingscandlesticks.com/webs/pedigrees/50.html).
+
+It was the younger George who went that year to a house beside the Thames at Isleworth, where a girl of three named Mina Erskine lay ill of what was called brain fever. Her mother was a daughter of King William IV. Mina remembered “a terrible pain in my head”, and then “the sudden appearance of a certain Doctor Julius coming towards my bed, carrying a large china soup-plate full of horrible, struggling, greasy, slimy-looking black things”. They were leeches, and they were put on her head. One of them got hold of a vein and had to be torn off, and she was told afterwards that Dr Julius “had to sit for hours with his finger on the lacerated spot to prevent my bleeding to death”. In September the King gave an order for thirty guineas to be spent on a piece of plate, and a silver vase was made, inscribed “for his kind attention and successful treatment of His Majesty’s Grand-daughter”. The name on the vase is George Charles Julius, Junior.
+
+[note]
+Wilhelmina, Countess of Munster, [*My Memories and Miscellanies*](https://archive.org/details/mymemoriesmiscel00munsuoft) (1904), pp. 7 to 9. She was Mina Erskine as a child. She thought that she was three or four, and the year is that of the King’s note, 10 September 1833. The note, and the inscription, dated 18 September: [*The King’s Candlesticks*, page 781](https://www.thekingscandlesticks.com/webs/pedigrees/781.html).
 
 [picture 24vase]
 Kind: O
-Caption: The silver vase that William IV sent to George’s eldest surviving son in September 1833, for his care of the King’s small granddaughter.
+Caption: The silver vase that William IV gave to George’s eldest son in September 1833, for his care of the King’s small granddaughter.
 Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/781.html
 
-In November 1832 the two daughters of a family named Turton, who lived at East Sheen beside Richmond Park, were at the St James’s Bazaar, a fashionable new place in St James’s Street in London, when some seals and a locket went from a jeweller’s stall. The elder Miss Turton was accused of taking them. On 21 November George signed one line for her family: “I hereby certify, that I have for many years considered Miss Turton as of imbecile mind.” Imbecile was then the medical word for what would now be called an intellectual disability. Ten days later Dr Chambers, one of the most sought-after physicians in London, wrote her father a whole page of sympathy, and said that if the charge against “your poor unfortunate daughter” were proved, “I shall never cease to think that her intellect has been to a certain extent impaired by the repeated attacks of head-ache and Saint Vitus’s dance, from which she has so often suffered”.
+The newspapers and books of these years write of “Dr. Julius, of Richmond” and do not say which of the three they mean. Where the patient had been known to the doctor for many years it was very probably the father. One of those patients was the elder daughter of a family named Turton, who lived at East Sheen, beside Richmond Park. In November 1832 she and her sister were at the St James’s Bazaar, a fashionable new place in St James’s Street in London, when some seals and a locket went from a jeweller’s stall, and she was accused of taking them. On 21 November George signed one line for her family: “I hereby certify, that I have for many years considered Miss Turton as of imbecile mind.” Imbecile was then the medical word for what would now be called an intellectual disability. Ten days later Dr Chambers, one of the most sought-after physicians in London, wrote her father a whole page of sympathy, and said that if the charge were proved he would “never cease to think that her intellect has been to a certain extent impaired by the repeated attacks of head-ache and Saint Vitus’s dance, from which she has so often suffered”.
 
 [note]
-Both papers are printed in the [*Morning Chronicle*, 29 December 1832](https://www.newspapers.com/image/393113309/), p. 1 (the link needs a subscription). The first reports: the same paper, 3 December 1832, p. 1.
+Both papers are printed in the [*Morning Chronicle*, 29 December 1832](https://www.newspapers.com/image/393113309/), p. 1 (the link needs a subscription). The first reports: the same paper, 3 December 1832, p. 1. That George signed the certificate, and not his son, is an inference from “for many years”: the son had been a doctor for seven.
 
-The charge was dropped. The newspapers then printed “contradictory paragraphs” about it, and it began to look as if the Turtons had paid to have it dropped. A friend of the family sent the two doctors’ papers to The Times, which told its readers on 28 December that “certificates of two medical men of great eminence” described “her mind as weakened by her disorder”, and “that nothing in the shape of gift or reward has been either offered, promised, or held out”. The Morning Chronicle printed both papers whole the next day. Within a week newspapers as far away as Bury and Ipswich were telling their readers that “Dr. Julius, of Richmond” had certified the young lady to be “of imbecile mind”. Miss Turton was never tried, and the whole country had now read what her doctor said she was.
-
-[note]
-*The Times*, 28 December 1832. *Morning Chronicle*, as in note 2. *Bury and Norwich Post*, 2 January 1833, p. 1, and *Ipswich Journal*, 5 January 1833, p. 4, both seen only as extracts.
-
-One of the patients whom Dr Julius attended in these years was John Gilchrist, who had been a surgeon in Bengal in the same years as George and had given up medicine there, as he wrote, “disgusted with the uncertainty of success in one line of my business, and the heart-rending operations of the other”. Gilchrist had made his name with dictionaries and grammars of Hindustani instead, and he had been the first professor of the language in London. In 1826, when he was in his late sixties, he fell into what he called “a species of nervous dyspeptic hypochondria, vulgarly yclept the blue devils”. He had “fits of despair, with depression of spirits, loss of flesh and strength”, and “the dread of being alone”, and he had to bear “the unfeeling sneers of blockheads and fools” who swore that he was only imagining his illness.
+The charge was dropped. The newspapers then printed “contradictory paragraphs” about it, and it began to look as if the Turtons had paid to have it dropped. A friend of the family sent the two doctors’ papers to The Times to show that “nothing in the shape of gift or reward has been either offered, promised, or held out”. The Morning Chronicle printed them whole on 29 December, and within a week newspapers as far away as Bury and Ipswich were telling their readers that “Dr. Julius, of Richmond” had certified the young lady to be “of imbecile mind”. George’s line had very probably helped to keep Miss Turton out of a court, and now the whole country could read it. Whether he was asked before it was printed is not recorded.
 
 [note]
-John Borthwick Gilchrist, [*A Practical Appeal to the Public*](https://archive.org/details/b21962674) (1833), pp. 11, 12, 26 and 27.
+*The Times*, 28 December 1832, and the *Morning Chronicle*, as in the last note. *Bury and Norwich Post*, 2 January 1833, p. 1, and *Ipswich Journal*, 5 January 1833, p. 4, both seen only as extracts.
 
-Other doctors burned him with caustic, dosed him with croton oil that got into his eyes and blinded him for days, bled him with leeches and pricked him with needles for two or three months together. “On crawling to bed,” he wrote, “while my attentive and compassionate helpmate was adjusting the coverings and bidding me good-night, I have a thousand times wished to God that my eyes might never again behold the morning light, or that she might never again be troubled with my endless miseries and complaints.” He got through those nights by counting slowly from one to a thousand, or by humming over the songs that he knew best.
-
-[note]
-Gilchrist, *A Practical Appeal*, pp. 29 to 30, 57 and 62.
-
-Gilchrist put all of this into a book in 1833, and nearly every doctor in the book is a fool. Two are not, a Dr Patterson of May Fair and “Dr. Julius of Richmond; because those two most liberal physicians kindly attended me, and were well acquainted with the history of my disease from its commencement”. “Liberal” very probably meant that they had taken no fee from a man who had once been of their own profession. Gilchrist does not mention any remedy that George gave him, and neither of the two doctors had cured him. He got better abroad in the winter of 1832, and he put it down to homoeopathy, which gave its medicines thinned until nothing of them was left, though he allowed that the grapes, the air and the walking might have helped. He thought Patterson and Dr Julius “much more able to judge” of his case than anybody but himself. He had ordered the book of the man who founded homoeopathy for Patterson, and he meant to ask Patterson to lend it to Dr Julius afterwards.
+John Gilchrist had been a patient since 1826. He had been a surgeon in Bengal in the same years as George, and he had given up medicine there, as he wrote, “disgusted with the uncertainty of success in one line of my business, and the heart-rending operations of the other”. He had made his name instead with dictionaries and grammars of Hindustani, and he had been the first professor of the language in London. In his late sixties he fell into what he called “a species of nervous dyspeptic hypochondria, vulgarly yclept the blue devils”. He had “fits of despair, with depression of spirits, loss of flesh and strength”, and “the dread of being alone”, and he had to bear “the unfeeling sneers of blockheads and fools” who swore that he was only imagining his illness. George attended him from the beginning of it, and so did a Dr Patterson of May Fair. Gilchrist called them “those two most liberal physicians”, which very probably meant that they took no fee from a man who had once been of their own profession.
 
 [note]
-Gilchrist, *A Practical Appeal*, pp. 56 to 57 and 67. What he meant by “liberal” is an inference.
+John Borthwick Gilchrist, [*A Practical Appeal to the Public*](https://archive.org/details/b21962674) (1833), pp. 11, 12, 26, 27, 56 and 57. He names “Dr. Julius of Richmond”. That it was the father is an inference from the year, and what he meant by “liberal” is another.
 
-In 1837, when George was sixty-two, a clergyman of twenty-four named Edward Hoare was put in charge of the parish of Richmond, which he called “the difficult post to which I had been called”. “Never can I forget the friendship of Sir Henry and Lady Baker, of Dr. Julius and of Mrs. Delafosse,” Hoare wrote, “to whose loving sympathy and Christian counsel I used continually to resort.”
-
-[note]
-[*Edward Hoare: A Record of His Life*](https://archive.org/details/edwardhoare00hoaruoft), p. 74.
-
-From 1840 Dr Julius and his son Frederick looked after the girls of the Royal Naval Female School on Richmond Green, who were the daughters of naval officers left badly off. In 1845 the school thanked “Dr. Julius and Mr. F. Julius” for five years’ care, for which they had very probably asked no fee.
+Neither of them cured him, and he does not say what either of them tried. “On crawling to bed,” he wrote, “while my attentive and compassionate helpmate was adjusting the coverings and bidding me good-night, I have a thousand times wished to God that my eyes might never again behold the morning light, or that she might never again be troubled with my endless miseries and complaints.” He got through those nights by counting slowly from one to a thousand, or by humming over the songs that he knew best. He got better at last, abroad, in the winter of 1832, and he put it down to homoeopathy, which gave its medicines thinned until nothing of them was left.
 
 [note]
-*Morning Herald*, 12 May 1845, p. 6. That no fee was asked is an inference.
+Gilchrist, *A Practical Appeal*, pp. 29 to 30, 57, 62 and 67.
 
-In 1847 George was seventy-two and no longer in practice. He was a vice-president of the Richmond branch of the Church Missionary Society, and its treasurer was a man named John Hurdis Ravenshaw. On a night in July 1847 two of Ravenshaw’s sons, Thomas, who had just turned twenty, and Edward, were on Richmond Hill. Thomas climbed a lamp post, “broke the glass with his fist, and extinguished the light”, and Edward put out the next lamp. A constable took them both, and Thomas fought all the way down the hill. In Long Lane, “a narrow passage with two high walls”, he tried to knock a serjeant’s head against the wall, and the serjeant, who knew him, “begged him to go quietly”. At the station Thomas drew “a large Spanish clasp knife” with a blade “more than six inches in length” and swore that he would run it into any policeman who came near him. Then he “deliberately jumped up from his seat” and struck a constable “a tremendous blow on the eye”. The police said that he was not drunk, “but he had been drinking”.
-
-[note]
-[*The Times*, 13 July 1847](https://www.newspapers.com/image/33034915/), p. 8 (the link needs a subscription).
-
-The chairman of the magistrates told Thomas Ravenshaw that “he had never had to adjudicate upon a more ruffianly and violent outrage. Had it not been that Dr. Julius had declared that he was not master of his own actions when excited, by reason of an affection of the heart, he should have sent him for trial; as it was, he would pay 5l. for the assault, 2l. for extinguishing the lamp, and 17s. 6d. damages and costs.” The fines were paid.
+In 1833 he put the whole of it into a book, and nearly every doctor in the book is a fool. Patterson and Dr Julius are not. They had “kindly attended” him, he wrote, and he thought them “much more able to judge” of his case than anybody but himself.
 
 [note]
-*The Times*, 13 July 1847, as in note 9.
+Gilchrist, *A Practical Appeal*, pp. 56 and 57.
 
-## What each of them was to have, 1846 to 1901
-
-George had given up his practice by 1846, when he was about seventy-one, and his son Frederick had the patients. George, Isabella and Emily, who had never married, stayed on in the Old Palace, where the census of 1851 put him down as a physician “not practising”. Near Christmas in about 1850 there was a family dinner there, with Archibald and his wife and two of their children, Frederick’s family and a crowd of cousins. Three of the grandsons dressed up as old women “and were most amusing”, and there was a Punch and Judy show, which his granddaughter Louisa Brewin remembered as “the first I had ever seen”.
+A child of eight months was sent on from “Mr. Julius, of Richmond” to Caesar Hawkins, a surgeon at St George’s Hospital. Which Mr Julius that was is not known. The child had a growth on its neck that had been as big as a small orange when it was born, and that now reached from the cheekbone down to the throat and pushed the tongue across inside the mouth. Hawkins pricked the growth and let out the fluid again and again for about a year, until it was a third of the size, and then he lost sight of the child. Mr Julius had gone on seeing it. When Hawkins wrote about the case in 1839 he asked him, and Mr Julius could tell him that at the last visit “there was no tumour remaining”.
 
 [note]
-Census of England, 1851, Richmond. The dinner: Louisa Brewin in *Jottings*, no. 1, January 1900, on *The King’s Candlesticks*, page 51.
+Caesar Hawkins in [*Medico-Chirurgical Transactions*, vol. 22](https://archive.org/details/medicochirurgica22roya) (1839), pp. 233, 234 and 244. He does not date the case, and says in 1839 that the child had been gone from Richmond “for several years”.
 
-In August 1853 Archibald, who was a clergyman in Essex, gave a feast on his lawn for the children of the village school. George, at seventy-eight, “entered with much spirit into the proceedings”, and in the evening there were fireworks, which were let off by George’s butler, Joseph Bell.
+George’s other sons were not to be doctors. William was with his regiment in India, and Henry and Archibald went in time into the Church. Alfred became a solicitor, and he was the best amateur sculler on the Thames. In the summer of 1832, when he was nineteen, he won the silver sculls, and at a regatta at Richmond in August he “was up in a galley as the winner”. He won them again in 1834 and 1835. He built a canoe so light that a man who wrote of it half a century later had never seen or heard of one like it before, and “used to flit in it up and down the Thames”. Anne, the youngest daughter, was married at Petersham in August 1835 to a captain of the 16th Lancers.
+
+[note]
+Alfred: W. B. Woodgate, [*Boating*](https://archive.org/details/boating00wood) (1889), in the list of winners of the Wingfield Sculls, and [*The King’s Candlesticks*, page 798](https://www.thekingscandlesticks.com/webs/pedigrees/798.html), with his obituary from *Bell’s Life in London*, 9 September 1865. The regatta: *The Sun*, London, 11 August 1832, p. 2, seen only as an extract. The canoe: [*Notes and Queries*, 8 March 1884](https://archive.org/details/sim_notes-and-queries_1884-03-08_9_219). Anne: *The King’s Candlesticks*, [page 825](https://www.thekingscandlesticks.com/webs/pedigrees/825.html).
+
+That left the younger George and Frederick for the practice, and neither of them stayed. Frederick went to Bognor, on the coast of Sussex, and was a doctor there for a few years, and his eldest sister went with him to keep his house. Emily had lived with her parents for ten years at least, since her grandmother died, and she was now about forty. Then Frederick “fell to bad health, and had to travel abroad”. The younger George left Richmond again as well, and neither the date nor the reason is recorded. In October 1840 his wife, who was twenty-seven, died at her family’s house near Limerick, and he took their three boys to live at Wakefield in Yorkshire. One of his nieces wrote that he “would probably have done well in his profession if only he had kept to it”.
+
+[note]
+Frederick and Emily at Bognor: *Jottings*, no. 4, January 1901, on *The King’s Candlesticks*, page 50. The dates are not given, and they fall between 1833, when he qualified, and 1840. The younger George: Florence Stevens in *Jottings*, no. 3, October 1900, on page 781. His house on Richmond Green was insured in September 1833, and nothing later has been found of him in the town.
+
+So for some part of his sixties George was very probably without either of them, and he went on working. In 1836 he was still the apothecary to the King’s household at Kew. In 1837 the parish was put in the charge of a clergyman of twenty-four named Edward Hoare, who was an Evangelical like George, and who called it “the difficult post to which I had been called”. He found some older people at Richmond whose “ripened experience and tried wisdom” he could use. “Never can I forget”, he wrote, “the friendship of Sir Henry and Lady Baker, of Dr. Julius and of Mrs. Delafosse, to whose loving sympathy and Christian counsel I used continually to resort.”
+
+[note]
+Kew: the Royal Archives, letter of 1984, on *The King’s Candlesticks*, page 51. [*Edward Hoare: A Record of His Life*](https://archive.org/details/edwardhoare00hoaruoft), p. 74. That his Dr Julius was the father is very probable, and Louisa Brewin, George’s granddaughter, read it so.
+
+When Frederick came home his father took him into partnership. By 1840 the two of them were looking after the girls of the Royal Naval Female School on Richmond Green, who were the daughters of naval officers left badly off, and in 1845 the school thanked “Dr. Julius and Mr. F. Julius” for five years of care, for which they had very probably asked no fee. In February 1841 Frederick married Ellen Smith of Nottingham, and they settled in the town.
+
+[note]
+The partnership: *Jottings*, no. 4, as above. That it had begun by 1840 is an inference from the school’s thanks: *Morning Herald*, 12 May 1845, p. 6. That no fee was asked is another. The marriage: *The King’s Candlesticks*, page 50.
+
+The census was taken that summer on the night of Sunday 6 June, which by the date in his Bible was George’s sixty-sixth birthday. He and Isabella had four of their children under the roof of the Old Palace. Emily was at home again. William, who had come back from India, was there as an army captain, Alfred as a solicitor, and Archibald, who was twenty-two, as a student at Cambridge.
+
+[note]
+Census of England, 1841, Old Palace Yard, Richmond, on *The King’s Candlesticks*, page 51. His birthday is 6 June in the family Bible and 2 June in the parish register of St Kitts.
+
+In about 1845, when he was seventy, George gave up his practice, and Frederick had the patients. William Dundas had handed them to him in the same way, very probably, in 1812. It was nearly fifty years since he had been called to the desponding woman of 1796. Neither the day on which he stopped nor the reason is recorded.
+
+[note]
+The year 1845 is given by a local history of his house at Wrecclesham, quoted on *The King’s Candlesticks*, page 51. One of the family’s own notes there has him working until 1855, but in the census of 1851 he is “not practising”.
+
+About two years after he stopped work, George was very probably the Dr Julius who spoke up for a young man named Thomas Ravenshaw. Thomas’s father was the treasurer of the Richmond branch of the Church Missionary Society, and George was one of its vice-presidents. One night in July 1847 Thomas, who had just turned twenty, climbed a lamp post on Richmond Hill and put out the light with his fist. He fought the police all the way to the station, drew “a large Spanish clasp knife” on them when he got there, and struck a constable “a tremendous blow on the eye”. The chairman of the magistrates said that “he had never had to adjudicate upon a more ruffianly and violent outrage. Had it not been that Dr. Julius had declared that he was not master of his own actions when excited, by reason of an affection of the heart, he should have sent him for trial”. Thomas was fined £7 17s 6d, and the fine was paid.
+
+[note]
+[*The Times*, 13 July 1847](https://www.newspapers.com/image/33034915/), p. 8 (the link needs a subscription). The fine is the total of three sums, for the assault, the lamp and the damage and costs. George was a vice-president from 1845 or 1846: Church Missionary Society, *Proceedings*. That it was he who spoke for Thomas is an inference from the society, and from Frederick’s not being a doctor of medicine yet.
+
+Near Christmas in about 1850 there was a family dinner at the Old Palace, with Archibald and his wife and two of their children, Frederick’s family and a crowd of cousins. Three of the grandsons dressed up as old women “and were most amusing”, and there was a Punch and Judy show, which George’s granddaughter Louisa Brewin remembered as “the first I had ever seen”. Isabella, who was seventy-six, was Granny to all of them. She was “gifted with a keen sense of humour”, Louisa wrote, and she had “a fund of stories to which it was our great delight to listen”.
+
+[note]
+Louisa Brewin in *Jottings*, no. 1, January 1900, on *The King’s Candlesticks*, page 51.
+
+In August 1853 Archibald, who was by then a clergyman in Essex, gave a feast on his lawn for the children of the village school, and George, at seventy-eight, “entered with much spirit into the proceedings”. In the evening there were fireworks, and it was George’s butler, Joseph Bell, who let them off.
 
 [note]
 *Essex Standard*, 19 August 1853, p. 2.
 
-In 1855 or soon after, when he was eighty or more, George left Richmond, where he had lived for more than forty years. His son Henry was the vicar of Wrecclesham, near Farnham, and George built a house there, close to the church, and called it Richmond Lodge. The house had a library, a dining room twenty feet by fourteen, a drawing room twenty-four feet by seventeen, eight bedrooms, rooms for a butler and a housekeeper, a stable with two stalls, and about an acre of walled garden with a view of Farnham Castle. George was a trustee of the new village school from 1860, and on 26 December of that year Isabella, who was eighty-six, gave a supper in the schoolroom for seventy people from the choir and the evening school.
+In 1855 or soon after it George and Isabella left Richmond, and Emily went with them. He was eighty, and he had lived in the town for more than forty years. The lease of the Old Palace, if the family remembered it rightly, still had more than half of its time to run, and the house went to Frederick, who had a wife and a growing family to put in it. Frederick worked from there until 1871. When anybody sent to the Old Palace for Dr Julius, it was he who came.
 
 [note]
-The sale notice of Richmond Lodge, [*Surrey Times*, 24 May 1862](https://www.newspapers.com/image/813155966/), p. 2, and for the supper the [same paper, 5 January 1861](https://www.newspapers.com/image/813153339/), p. 3 (the links need a subscription).
+The year 1855 is Louisa Brewin’s, as above. The voters’ list of 1854 still has George in Old Palace Yard, and that of 1857 has him at Wrecclesham (*The King’s Candlesticks*, page 51). Frederick wrote to *The Times* from the Old Palace in September 1859, and he retired in the summer of 1871 (page 50).
+
+## What each of them was to have, 1855 to 1901
+
+George built himself a house at Wrecclesham, near Farnham in Surrey, next to the church where his son Henry was the vicar. It had a library and eight bedrooms, a lawn in front and a walled garden of about an acre, and it looked across to Farnham Castle, where the Bishop of Winchester lived. George called it Richmond Lodge. The village was in the parish of Farnham, where more than a thousand acres were planted with hops, and Henry’s wife, when she first came to it, had thought it “a dreary and rather savage place, with no gentry”.
+
+[note]
+The house: the sale notice in the [*Surrey Times*, 24 May 1862](https://www.newspapers.com/image/813155966/), p. 2 (the link needs a subscription), and a local history of it on [*The King’s Candlesticks*, page 51](https://www.thekingscandlesticks.com/webs/pedigrees/51.html). The hops: E. W. Brayley, [*A Topographical History of Surrey*, vol. 5](https://archive.org/details/b29350463_0005) (1850), p. 273. Henry’s wife came there in 1845 or 1846: their daughter Florence Stevens, *To the Vicarage Born*, quoted on [page 776](https://www.thekingscandlesticks.com/webs/pedigrees/776.html).
 
 [picture 24g]
 Kind: H
@@ -849,15 +914,25 @@ Caption: Richmond Lodge, later Wrecclesham Grange, the house that he built at Wr
 Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/51.html
 
-In April 1859, when George was eighty-three, his son Frederick was called at Richmond to a Miss Isabella Bankes, who was in lodgings in the town and could keep nothing down. Frederick came to believe that the man who lived with her as her husband, a doctor named Thomas Smethurst, was giving her an irritant poison. He asked his partner, Dr Bird, to see her, and Bird came to the same opinion after Frederick had told him what he feared. Frederick went to the magistrates, and Miss Bankes died the next day, 3 May. In August Smethurst was tried at the Old Bailey, found guilty and sentenced to death, and from the dock he called Dr Julius his murderer. But the chemist’s test for arsenic had been spoiled by his own materials, and the doctors did not agree with one another. Smethurst was pardoned, partly on the advice of Sir Benjamin Brodie, the surgeon whom Arabella had seen so often at the Old Palace.
+Henry’s children were at the vicarage. Isabella had stayed with them there before she came to live in the village, and one very hot day, when the nurse was out of the room, two of the small girls had undressed the baby, got out their paint boxes and painted her in rainbow stripes. Louisa, who was one of them, never forgot Granny’s peals of laughter when the baby was brought for her to inspect.
 
 [note]
-*The Proceedings of the Old Bailey*, 15 August 1859, trial of Thomas Smethurst (t18590815-785 on Old Bailey Online). Frederick’s part: *The King’s Candlesticks*, page 50.
+Louisa Brewin in *Jottings*, no. 1, January 1900, on *The King’s Candlesticks*, page 51. That it was before the move is an inference, because she says that Isabella “came to stay”.
 
-“Grandpapa missed the life and smooth pavements of a town,” Louisa Brewin wrote, “so in 1862 they once more moved”. George was eighty-six that spring, and Richmond Lodge was advertised for sale in May as an hour and a half from Waterloo. The advertisement said that “No expense has been spared by the proprietor to render the property attractive and comfortable.”
+In the summer of 1859 the name of Dr Julius was all over the newspapers again, and this time it was Frederick’s. He had come to believe that one of his patients at Richmond, a Miss Bankes, was being poisoned by the man who lived with her as her husband, a doctor named Thomas Smethurst, and he had gone to the magistrates the day before she died. In August Smethurst was sentenced to death at the Old Bailey, and from the dock he called Dr Julius his murderer. But the doctors had disagreed, the test for arsenic had been spoiled by the chemist’s own materials, and Smethurst was pardoned, partly on the advice of Sir Benjamin Brodie, whom Arabella had seen so often at the Old Palace. Frederick had put at risk the practice that his father had made and handed on to him. George was eighty-four that summer, and what he thought of it is not recorded.
 
 [note]
-Louisa Brewin, as in note 1. The sale notice, as in note 3.
+*The Proceedings of the Old Bailey*, 15 August 1859, trial of Thomas Smethurst (t18590815-785 on Old Bailey Online). Frederick’s part: *The King’s Candlesticks*, [page 50](https://www.thekingscandlesticks.com/webs/pedigrees/50.html).
+
+On the day after Christmas in 1860 Isabella, who was eighty-six, gave a supper in the village schoolroom for seventy people from the choir and the evening school. There was roast beef and plum pudding, and the boys jumped for oranges. By the next spring two more of her sons were living close by. William, who had left the cavalry as a major and had never married, had a house outside Farnham, and a niece, Julia Quilter, lived with him. The younger George was lodging with his daughter Ella in a mill at Wrecclesham, where he stayed for two years. He had given up medicine by then. His niece Florence Stevens called him “a fascinating talker, fond of society, and yet shrinking from it”, and remembered that he was “very kind-hearted, and greatly loved by the poor wherever he lived”.
+
+[note]
+The supper: [*Surrey Times*, 5 January 1861](https://www.newspapers.com/image/813153339/), p. 3 (the link needs a subscription). William: census of England, 1861, Farnham, on *The King’s Candlesticks*, [page 797](https://www.thekingscandlesticks.com/webs/pedigrees/797.html). The younger George: the same census, at Willey Mill, “not practising”, and Florence Stevens in *Jottings*, no. 3, October 1900, both on [page 781](https://www.thekingscandlesticks.com/webs/pedigrees/781.html).
+
+George had meant to stay at Wrecclesham for good. But for more than forty years he had lived in the middle of a town, with Richmond Green at his gate, and Louisa wrote that “Grandpapa missed the life and smooth pavements of a town, so in 1862 they once more moved”. He was eighty-six. Richmond Lodge was advertised in May as “a most desirable, quiet, and picturesque retreat”, an hour and a half by train from Waterloo, on which “No expense has been spared by the proprietor to render the property attractive and comfortable.”
+
+[note]
+Louisa Brewin, as above; she says that they retired to Wrecclesham “as they thought, for good”. The sale notice, as above. George and Isabella transferred the house that year to a Henry Cowlard (*The King’s Candlesticks*, page 51).
 
 [picture 24sale]
 Kind: N
@@ -865,10 +940,15 @@ Caption: His house at Wrecclesham for sale, in the Surrey Times of 24 May 1862.
 Credit: Surrey Times and County Express, Guildford, 24 May 1862, page 2. Newspapers.com. Two views of the page joined, cropped
 Source: https://www.newspapers.com/image/813155966/
 
-The town was St Leonards, on the coast of Sussex, and the house was on Maze Hill. Emily and Joseph Bell went with them, and grandchildren came to stay. George had very white hair by now, and what Florence Stevens called “a rather shambling gait”. One of Frederick’s sons, Churchill, who was afterwards an archbishop in New Zealand, stayed at Maze Hill as a boy and remembered his grandfather with love, and remembered him saying, “Emily, my dear, run up and get my slippers.” Emily was well over sixty, and Churchill said that she could not have run anywhere. Those are the only words to Emily from her father that anybody wrote down.
+They went to St Leonards, on the coast of Sussex beside Hastings. A London builder named James Burton had begun it in 1828, with terraces along the sea and villas on the slopes behind, round a garden that had a maze in it. George took Maze Hill House, above the garden. The builder’s son, the architect Decimus Burton, had the house next door, and is said to have built George’s as well.
 
 [note]
-Florence Stevens in *Jottings*, no. 3, October 1900. Churchill’s memory of the slippers: the biography of him, *A Power in the Land*, quoted on *The King’s Candlesticks*, page 51.
+The town and the garden: [Parks and Gardens UK, St Leonards Gardens](https://parksandgardens.org/places/st-leonards-gardens). The neighbours: the lists of residents in *Brett’s St Leonards Gazette*, November and December 1866, seen only as extracts. That Decimus Burton built Maze Hill House is from [Wikipedia, St Leonards-on-Sea](https://en.wikipedia.org/wiki/St_Leonards-on-Sea), which gives no source for it. The house has been pulled down.
+
+Emily and the butler, Joseph Bell, went with them, and grandchildren came to stay. George had very white hair by now, and a walk that Florence called “a rather shambling gait”. Frederick’s son Churchill, who was afterwards an archbishop in New Zealand, stayed at Maze Hill as a boy and was fond of his grandfather. He remembered him saying, “Emily, my dear, run up and get my slippers.” Emily was well over sixty, and Churchill said that she could not have run anywhere. Nothing else that her father said to her is known to have been written down.
+
+[note]
+Florence Stevens’s “Genealogy”, on *The King’s Candlesticks*, page 51. Churchill: G. and A. Elworthy, *A Power in the Land*, the biography of him, pp. 16 to 20.
 
 [picture 24d]
 Kind: L
@@ -876,20 +956,35 @@ Caption: Photographed in old age, with his cane.
 Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/51.html
 
-On 14 September 1863, at eighty-eight, George made his will. Isabella was to have the money in the house and at the bank, and for her life the use of the furniture and the income of nearly everything else. Each of his sons and daughters was to have £20 for mourning. “My faithful servant Joseph Bell” was to have twenty guineas, and £15 a year for as long as he lived. George owned eighteen shares in the Bank of Bengal, which at 4,000 rupees a share came to 72,000 rupees, or about twenty years of the pay that he had had at Arrah. After Isabella’s death the shares were to be divided into seventy-two parts. Emily was to have thirty of the parts. William, the son who had been christened at Arrah and had become a cavalry officer in India, was to have thirty. Archibald was to have nine, and the copy of the will that survives does not say where the last three were to go. Emily was also to have the furniture and whatever was left over. George gave his reason for the division: “I have taken into consideration the circumstances of my several dear children some of them being well provided for but for all of whom I have an equal affection”.
+Nine of George’s children were living in the autumn of 1863, when he was eighty-eight, and some of them were much better off than others. The elder Arabella was the wife of a vicar in Lincolnshire. Frederick had the practice and the Old Palace, Alfred was a solicitor, and Henry and Archibald had their parishes. William had retired from the Army, and the younger George had given up medicine. Anne had been a widow for nearly four years and had eight children. Emily, like William, had never married. On 14 September George signed a will that set out what each of them was to have.
 
 [note]
-George’s will, 14 September 1863, copied from the Probate Registry on *The King’s Candlesticks*, page 51. The printed copy accounts for sixty-nine of the seventy-two parts.
+The children: their pages on *The King’s Candlesticks*, 775, 776, 777, 781, 797, 798, [825](https://www.thekingscandlesticks.com/webs/pedigrees/825.html) and [847](https://www.thekingscandlesticks.com/webs/pedigrees/847.html), and page 50 for Frederick. Anne’s husband, Colonel Deverell, died on 28 October 1859.
 
-Nine months later, on 24 June 1864, he changed the will by a codicil. Archibald’s nine parts were to go to “my dear daughter” Anne Deverell, who had been a widow for nearly five years and had eight children. The eldest son, the younger George, whom the family remembered as “very kind-hearted, and greatly loved by the poor wherever he lived”, was living in Yorkshire by 1851. He is not singled out in the will or the codicil, and his father’s portrait and his father’s Bible came to him all the same. The executors were to be Emily and her brother Alfred, a solicitor, who had once been the champion amateur sculler of the Thames. Alfred died in September 1865, at fifty-two, and George named nobody in his place.
-
-[note]
-The codicil, 24 June 1864, as in note 7. The younger George: Florence Stevens, *Jottings*, 1900. The codicil gives no reason for the change.
-
-George died at Maze Hill on 6 November 1866, at ninety-one. He and Isabella had been married for seventy-one years. On 12 December Emily, who was seventy, proved the will alone as “the surviving Executor”, and her father’s estate was sworn at under £10,000. Isabella died on 4 January 1867, at ninety-two. They were buried at Hollington, near St Leonards, at the Church in the Wood.
+Isabella came first. The money in the house and at the bank was to be hers, and for the rest of her life she was to have the use of the furniture and the income of nearly everything else. Each of the children was to have £20 for mourning. “My faithful servant Joseph Bell”, if he was still with George at the end, was to have twenty guineas, and £15 a year for as long as he lived. George owned eighteen shares in the Bank of Bengal. At 4,000 rupees a share they came to 72,000 rupees, or about twenty years of his pay at Arrah, and after Isabella’s death they were to be divided into seventy-two parts, a thousand rupees to a part. Emily was to have thirty parts, and William was to have thirty. Archibald was to have nine, and the copy of the will that survives does not say where the last three were to go. Emily was also to have the furniture, the books and the pictures, and whatever was left over. George gave his reason: “I have taken into consideration the circumstances of my several dear children some of them being well provided for but for all of whom I have an equal affection”.
 
 [note]
-[*Pall Mall Gazette*, 9 November 1866](https://www.newspapers.com/image/392821491/), p. 4 (the link needs a subscription). The proving of the will: as in note 7. Isabella: [*The King’s Candlesticks*, page 52](https://www.thekingscandlesticks.com/webs/pedigrees/52.html).
+George’s will, 14 September 1863, copied from the Probate Registry on *The King’s Candlesticks*, page 51. His pay at Arrah is reckoned in the notes to “Scarcely anything to do”.
+
+Nine months later, on 24 June 1864, he signed a codicil that took back Archibald’s nine parts and gave them to “my dear daughter” Anne. It does not say why. The younger George is not singled out in either paper, but his father’s portrait and the family Bible came to him all the same, and he left them to Churchill.
+
+[note]
+The codicil, as in the last note. The portrait and the Bible: the younger George’s will, proved after his death in 1885, on *The King’s Candlesticks*, page 781.
+
+Emily and Alfred were to carry out the will. Alfred, who had once flitted up and down the Thames in his canoe, still lived beside it, at Mortlake, with his wife and children. He died there on 2 September 1865, two days before he would have been fifty-three. Bell’s Life in London, the sporting paper, called him “the best sculler of his day” and said that he had died “while yet in the prime of life”. It did not say what of. George, at ninety, had now outlived three of his eleven children. He named nobody in Alfred’s place, and the will was left to Emily.
+
+[note]
+Alfred: *The King’s Candlesticks*, [page 798](https://www.thekingscandlesticks.com/webs/pedigrees/798.html), with his obituary from *Bell’s Life in London*, 9 September 1865. The other two were Richard, who died in Bengal, and Amelia.
+
+George died at Maze Hill House on Tuesday 6 November 1866. He was ninety-one. The cause that was certified was “Decay of Nature”, which was what was written when somebody had died of old age. He had been married to Isabella for seventy-one years, and she and Emily were living in the house with him. No account of his last days has been found, and it is not known who was with him when he died. On the Saturday the undertaker went to the registrar to have the death entered, and in the column for the dead man’s profession the registrar wrote “Physician”.
+
+[note]
+General Register Office, deaths, December quarter 1866, Hastings, vol. 2b, p. 19, entry 425. The doctor who certified the cause is not named in it. The undertaker, Charles Henry Gausden, is described there only as “in attendance, 48 Marina”; what he was is from his advertisement in the *Hastings and St Leonards News*, 2 November 1866, p. 3, seen only as an extract. The death was in *The Times*, the *Globe* and the [*Pall Mall Gazette*](https://www.newspapers.com/image/392821491/) (p. 4; the link needs a subscription) on 9 November.
+
+Archibald was in St Leonards by the end of the next week, very probably for the funeral. They buried George at Hollington, two miles or so inland, in the churchyard of the Church in the Wood, which stood alone among its trees, half a mile from the nearest house. On 12 December Emily, who was seventy, proved the will alone. Her father’s estate was sworn at under £10,000.
+
+[note]
+Archibald: the list of arrivals in the *Hastings and St Leonards News*, 16 November 1866, p. 2, seen only as an extract. The day of the funeral has not been found. The church: [Wikipedia, Church in the Wood, Hollington](https://en.wikipedia.org/wiki/Church_in_the_Wood,_Hollington). The proving of the will: the national probate calendar, on *The King’s Candlesticks*, page 51.
 
 [picture 24c2]
 Kind: P
@@ -897,20 +992,46 @@ Caption: The Church in the Wood at Hollington, near St Leonards, where George an
 Credit: The Voice of Hassocks, Wikimedia Commons. Public domain
 Source: https://commons.wikimedia.org/wiki/File:Church-in-the-Wood,_Hollington,_Hastings_(South_Side).jpg
 
-Emily stayed on at Maze Hill with three servants. Her will, which she made on 28 August 1871, is the only thing of her own that survives. She left £1,400 to William, £1,000 to Anne, £500 each to the two eldest sons of Archibald, whose nine parts had gone to Anne, and smaller sums to her servants and to two nieces. She died on 31 July 1876, at eighty.
+Isabella lived for two months more. She died in the same house on Friday 4 January 1867, at ninety-two, and was buried at Hollington with George. She very probably left no will, and it was the younger George who was given the settling of what she had, which was under £2,000. She had run the Old Palace for some forty years. Arabella, her eldest granddaughter, wrote that when she was young she “must have been lovely, with her rich, auburn hair, her blue eyes, her perfect figure, and her sweet voice, so low and musical”. Arabella had also been told that once, in India, Isabella found a large snake in the cradle of the baby who was to be Arabella’s mother, caught hold of it, and flung it out of the window.
 
 [note]
-Emily’s will, 28 August 1871, on [*The King’s Candlesticks*, page 775](https://www.thekingscandlesticks.com/webs/pedigrees/775.html).
+*The King’s Candlesticks*, [page 52](https://www.thekingscandlesticks.com/webs/pedigrees/52.html), with the notice in the *Hastings and St Leonards Observer*, 15 January 1867, the grant to her son of 16 February 1867, and Arabella Parkinson in *Jottings*, no. 4, January 1901. That she left no will is an inference from the kind of grant that was made. The entry of her death (March quarter 1867, Hastings, vol. 2b, p. 21) has not been seen, and it would give the cause.
 
-Very little in George’s own hand survives: a letter of 1797, a will that he copied out in 1802, a letter of 1820, a certificate or two, and his own will. The people who wrote of him knew a man who came when he was sent for and kept his hours, who was stern to look at and courteous, and who was kind to small children. Two of them praised him in print, a clergyman of his own party and a man who had once been of his own trade, and the rest had been children in his house. His poor patients left almost nothing about him, good or bad. He is not known ever to have spoken of the day in May 1827, or of where his mother’s £300 a year had come from.
+[picture 31c]
+Kind: L
+Caption: Isabella photographed in old age.
+Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
+Source: https://www.thekingscandlesticks.com/webs/pedigrees/52.html
+
+Emily stayed on at Maze Hill House. She had lived in her grandmother’s house in Bristol, in her father’s and in Frederick’s at Bognor, and now, at seventy, she had a household of her own, with three servants, a coachman, and her father’s books and furniture. Nothing that she wrote has survived except her will, which she made in August 1871. She left £1,400 to William, £1,000 to Anne, £500 each to the two eldest sons of Archibald, and £200 each to her “faithful servants” Sarah and Mary Payne. William died in May 1876. Emily died at Maze Hill House ten weeks after him, on 31 July. She was eighty, and in the family she had always been Aunt Pem.
 
 [note]
-The writers are those cited in the notes to this chapter and the chapters before it: Hoare and Gilchrist in print, and his grandchildren. This is a judgement on what survives.
+Emily’s will, 28 August 1871, the census of 1871 and the probate calendar, on [*The King’s Candlesticks*, page 775](https://www.thekingscandlesticks.com/webs/pedigrees/775.html). Her estate was under £3,000. That she had never before had a household of her own is an inference from where she is known to have lived. What she died of, and where she is buried, have not been found.
 
-In January 1900, thirty-three years after George’s death, his grandchildren began to print a magazine for the family, and they put into it what they had been told about him. Louisa Brewin wrote that Indian chiefs had once asked him to a feast, that at the last minute he was called away to a patient, and that “Every European at that meal died from poison within a few hours!” No record of such a feast has been found. She wrote also that “When Grandpapa was a boy he was heir to considerable property, but his trustees were dishonest, and by the time he became of age it had melted away.” A few pages away, in an account of Archibald, the family read that “Dr Julius, his father, was an only child, and inherited property in the island of St Kitts, near Jamaica; on coming into possession of it he liberated all the slaves.” George was the youngest of a large family, the plantation had very probably been sold by the time he was thirteen, he never came into possession of it or of the people on it, and he freed nobody. A year later Arabella Quilter told the story of the widow at Arrah as it had reached her: “When the poor woman felt the flames mounting around her she sprang up in agony, and Isabella beckoned to her; she scrambled on to the carriage, the coachman drove off like the wind, with the angry mob yelling behind, but the woman’s life was saved.” In George’s own letter the widow had already got away from the pile when the carriage reached it, and the two women found her afterwards in her own house.
+The people who wrote of George knew a man who came when he was sent for and kept his hours, who was stern to look at and courteous, and who was kind to small children. As far as anybody can now tell he was conscientious, and did as much good as he saw his way to doing. But he could be severe, and some people were afraid of him. He stood by people whom he knew: Black, the surgeon, and very probably Miss Turton and Thomas Ravenshaw. When he told the story of the widow at Arrah, he told it as something that Isabella and Mrs Trower had done. At twenty-one he had been pleased to have brought a woman round, and had said so, and at eighty-eight he gave his children his reasons.
 
 [note]
-Louisa Brewin, and an unsigned account of Archibald, in *Jottings*, no. 1, January 1900, on *The King’s Candlesticks*, pages 51 and [847](https://www.thekingscandlesticks.com/webs/pedigrees/847.html). Arabella in no. 4, January 1901, on page 52. Against them: his father’s will, his uncle’s will of 1788, and George’s letter of 1820.
+This is a judgement, made from the letters, recollections and wills cited in this chapter and the chapters before it.
+
+Nearly all of this comes from his family, or from people whom he had helped. The poor whom he treated left hardly a word about him, good or bad. He is not known to have answered The Lancet, or to have spoken to Isabella or to anybody else of the woman who died in May 1827. Nor is it recorded what he thought of the £300 a year that his mother had had from the work of slaves, or of the plantation that had once been left to him. Nothing survives in which he owns to a mistake or a doubt, and very little that he wrote survives at all.
+
+[note]
+In his own words there are only his letters of 1797 and 1820, a certificate or two and his will, with his father’s will, which he copied out in 1802.
+
+In January 1900, thirty-three years after George’s death, his grandchildren began to print a magazine for the family, and they put into it what they had been told about him. Louisa wrote that Indian chiefs had once asked him to a feast, that at the last minute he was called away to a patient, and that “Every European at that meal died from poison within a few hours!” No record of such a feast has been found. She wrote also that “When Grandpapa was a boy he was heir to considerable property, but his trustees were dishonest, and by the time he became of age it had melted away.”
+
+[note]
+Louisa Brewin in *Jottings*, no. 1, January 1900, on *The King’s Candlesticks*, page 51.
+
+A few pages away, in an account of Archibald, the family read that “Dr Julius, his father, was an only child, and inherited property in the island of St Kitts, near Jamaica; on coming into possession of it he liberated all the slaves.” George was the youngest of a large family. The plantation had very probably been sold by the time he was thirteen, he never came into possession of it or of the people on it, and he had no slaves to free. But the story was in print, and a history of the family published in this century still says it is believed that he freed them.
+
+[note]
+An unsigned account of Archibald in the same number of *Jottings*, on *The King’s Candlesticks*, page 847. Against it: his father’s will, and his uncle’s will of 1788. The modern history: *Old Julius* (Farnham and District Museum Society, 2015), p. 20, note 13.
+
+A year later Arabella told the story of the widow at Arrah as it had reached her: “When the poor woman felt the flames mounting around her she sprang up in agony, and Isabella beckoned to her; she scrambled on to the carriage, the coachman drove off like the wind, with the angry mob yelling behind, but the woman’s life was saved.” In George’s own letter the widow had already got away from the pile when the carriage reached it, and the two women found her afterwards in her own house.
+
+[note]
+Arabella Parkinson in *Jottings*, no. 4, January 1901, on *The King’s Candlesticks*, page 52. George’s letter of 1820 is printed on the same page.
 
 Arabella wrote down also what she remembered for herself: the bell for prayers, the putty in the window at Kew and the piece of sugar from somebody’s basin. With them she put one thing that she had heard said at the Old Palace as a small girl. “I remember often seeing Sir Benjamin Brodie at my grandfather’s,” she wrote, “and one thing they said made a lasting impression on my young mind”. She did not say which of the two men said it. “It is such a comfort, when we lay our heads on our pillows at night, to feel how much we have done for our fellow-creatures during the day.”
 
@@ -918,36 +1039,46 @@ Arabella wrote down also what she remembered for herself: the bell for prayers, 
 Arabella, in *Jottings*, no. 2, April 1900, on *The King’s Candlesticks*, page 51.
 
 [sources Family papers]
-[*The King’s Candlesticks*](https://www.thekingscandlesticks.com/webs/pedigrees/51.html), the website of the Julius family’s history, pages 50, 51, 52, 685, 686, 696, 775, 779, 781 and 847. It prints or shows George’s letter of 1797, his copy of his father’s will, his own will, the family Bible, the bill from St Helena, gravestones, and letters from archives to the family’s historians.
+[*The King’s Candlesticks*](https://www.thekingscandlesticks.com/webs/pedigrees/51.html), the website of the Julius family’s history, pages 50, 51, 52, 685, 686, 696, 775 to 777, 779 to 782, 797, 798, 825 and 847. It prints or shows George’s letter of 1797, his copy of his father’s will, his own will and codicil, the wills of Emily and of the younger George, the family Bible, the bill from St Helena, gravestones, and letters from archives to the family’s historians.
 *Jottings*, the family’s magazine, nos. 1 to 4, January 1900 to January 1901: Louisa Brewin, Florence Stevens and Arabella Parkinson, born Quilter. Read in the extracts on *The King’s Candlesticks*.
 
 [sources Archives and registers]
+General Register Office, deaths, December quarter 1866, Hastings, vol. 2b, p. 19, entry 425: George Charles Julius.
 National Archives, Kew. Wills: John Julius, PROB 11/1550; Jane Julius, PROB 11/1673/268; [John Steight, PROB 11/1741/178](https://discovery.nationalarchives.gov.uk/details/r/D171827). [Steight’s bankruptcy, B 3/4488](https://discovery.nationalarchives.gov.uk/details/r/C480605). The lord chamberlain’s warrants, LC 3/68.
 British Library, India Office Records. Assistant surgeons, L/MIL/10/71. Bengal church registers, N/1/5 and N/1/6.
 London Metropolitan Archives, Royal Humane Society, LMA/4517/B/01.
 Gilder Lehrman Collection, New York. Letters of David Dundas, [1789](https://www.americanhistory.amdigital.co.uk/Documents/Details/David-Dundas-to-James-Dundas-discussing-David-s-work--probably-the-treatment-of-King-George-III/GLC02549.44) and [1791](https://www.americanhistory.amdigital.co.uk/Documents/Details/GLC02549.50), and [William Dundas, 1793](https://www.americanhistory.amdigital.co.uk/Documents/Details/William-Dundas-to-James-Dundas-reporting-on-his-journey-from-Edinburgh-and-thanking-him-for-recent/GLC02549.55).
 Edinburgh University Library, letter of 1984 on his classes, and the Royal Archives, letter of 1984 on his appointment. Both are on *The King’s Candlesticks*, page 51.
 Registers of St Leonard’s, Shoreditch; St James’s, Bristol; and St Mary Magdalene, Richmond, from transcripts and indexes.
-Census of England, 1851.
+Census of England, 1841, 1851, 1861 and 1871, and the national probate calendars, as copied on *The King’s Candlesticks*.
+The Society of Apothecaries’ entry book, 13 June 1833, as copied on *The King’s Candlesticks*, page 50.
 
 [sources Newspapers and magazines]
 *Aris’s Birmingham Gazette*, 21 December 1829.
+*Bell’s Life in London*, 9 September 1865, as copied on *The King’s Candlesticks*.
 *Berrow’s Worcester Journal*, 10 January 1828.
+*Brett’s St Leonards Gazette*, November and December 1866, extracts only.
 *Bristol Mirror*, 5 July 1823.
 *Bury and Norwich Post*, 2 January 1833, and *Ipswich Journal*, 5 January 1833.
 *Calcutta Gazette*, 8 March 1798.
 *Essex Standard*, 19 August 1853.
+*Hastings and St Leonards News*, 2 and 16 November 1866, extracts only, and *Hastings and St Leonards Observer*, 15 January 1867, as copied on *The King’s Candlesticks*.
 *Jackson’s Oxford Journal*, 28 November 1818.
 *The Lancet*, 7 July 1827, [4 August 1827](https://archive.org/details/sim_the-lancet_1827-08-04_12_205) and [23 May 1829](https://archive.org/details/sim_the-lancet_1829-05-23_2_299).
+*Leeds Mercury*, 27 September 1828.
 *London Chronicle* and *London Evening Post*, February 1780.
 [*London Gazette*, issue 16664](https://thegazette.co.uk/London/issue/16664/page/2223/data.pdf), 1812.
 [*London Medical Gazette*, vol. 2](https://archive.org/details/s2id13404360), 1828.
-*Morning Chronicle*, 24 January 1824, and 3 and 29 December 1832. *Morning Advertiser*, 24 January 1824.
+[*Medico-Chirurgical Transactions*, vol. 22](https://archive.org/details/medicochirurgica22roya), 1839.
+*Missionary Chronicle*, March 1821, as copied on *The King’s Candlesticks*.
+*Morning Chronicle*, 24 January 1824, and 3 and 29 December 1832. *Morning Advertiser*, 24 January 1824 and 5 August 1829.
 *Morning Herald*, 15 July 1809, 28 November 1818 and 12 May 1845.
 *Morning Post*, 22 and 28 January 1824, and 21 January 1826.
-*Pall Mall Gazette*, 9 November 1866.
+[*Notes and Queries*, 8 March 1884](https://archive.org/details/sim_notes-and-queries_1884-03-08_9_219).
+*Pall Mall Gazette* and *Globe*, 9 November 1866.
+*The Sun*, London, 11 August 1832, extract only.
 *Surrey Times*, 5 January 1861 and 24 May 1862.
-*The Times*, 27 November 1818, 8 August 1829, 10 January 1831, 28 December 1832 and 13 July 1847.
+*The Times*, 27 November 1818, 8 August 1829, 10 January 1831, 28 December 1832, 13 July 1847 and 9 November 1866.
 
 [sources Parliament and the courts]
 [*Minutes of the Evidence on Petitions relating to East-India-Built Shipping*](https://archive.org/details/india.history.resource.108050), 1814.
@@ -956,10 +1087,12 @@ Census of England, 1851.
 
 [sources Books and websites]
 [*An Inquiry into the Present State of the Medical Profession*](https://archive.org/details/b31890908_0002), 1814.
+[*The Bombay Calendar and Almanac for 1837*](https://archive.org/details/b28739590).
+Brayley, E. W., [*A Topographical History of Surrey*](https://archive.org/details/b29350463_0005), vol. 5, 1850.
 Burney, Frances, [*Diary and Letters of Madame D’Arblay*](https://archive.org/details/diaryandletterso03burnuoft), vol. 3, 1854.
 Burns, John, [*The Principles of Midwifery*](https://archive.org/details/principlesofmidw00burn), 1823.
 Cave, Lady, [*Memories of Old Richmond*](https://archive.org/details/memoiresofoldri00caveuoft), 1922.
-Church Missionary Society, [*Proceedings*](https://archive.org/details/per_proceedings-church-missionary-soc-for-africa-a_1828), 1827 to 1828.
+Church Missionary Society, [*Proceedings*](https://archive.org/details/per_proceedings-church-missionary-soc-for-africa-a_1828), 1827 to 1828, and 1845 to 1847.
 Cooper, Bransby, [*The Life of Sir Astley Cooper*](https://archive.org/details/lifeofsirastleyc01coop), vol. 1.
 Crawford, D. G., [*A History of the Indian Medical Service*](https://archive.org/details/b21352148), vol. 1.
 *Excursions in the County of Surrey*, 1821.
@@ -969,18 +1102,27 @@ Gregory, George, [*A Sermon on Suicide*](https://archive.org/details/bim_eightee
 Hamilton, Alexander, [textbook of midwifery](https://archive.org/details/b3288669x), edition of 1794.
 [*Edward Hoare: A Record of His Life*](https://archive.org/details/edwardhoare00hoaruoft).
 Hofland, Barbara, [*Richmond and its Surrounding Scenery*](https://archive.org/details/richmonditssurro00hofl), 1832.
+[*Memoir of the late James Hope, M.D.*](https://archive.org/details/b21518270), 1842.
 [*List of the Members of the Royal College of Surgeons*](https://archive.org/details/b21300975), 1812.
 Martin, Montgomery, [*The History, Antiquities, Topography, and Statistics of Eastern India*](https://archive.org/details/b33488320_0001), vol. 1, which prints Francis Buchanan’s survey.
 Martyn, Henry, journal, 1807.
 Merriman, Samuel, *A Synopsis of the Various Kinds of Difficult Parturition*, 1826.
+Munster, Wilhelmina, Countess of, [*My Memories and Miscellanies*](https://archive.org/details/mymemoriesmiscel00munsuoft), 1904.
 Noel, Gerard, [*Sermons, Delivered in the Parish Church of Richmond*](https://archive.org/details/sermonsdelivere00noelgoog), 1827.
 [*Officers and Graduates of University and King’s College, Aberdeen*](https://archive.org/details/officersgraduate00univuoft).
+*Old Julius*, Farnham and District Museum Society, 2015.
+Orfila, M. P., [*Directions for the Treatment of Persons who have taken Poison*](https://archive.org/details/b22016235), translated by R. H. Black, 1818.
 Osler, Edward, [*The Life of Admiral Viscount Exmouth*](https://archive.org/details/lifeofadmiralvis00osleuoft).
+[Parks and Gardens UK](https://parksandgardens.org/places/st-leonards-gardens), on St Leonards Gardens.
 [Our History, University of Edinburgh](https://ourhistory.is.ed.ac.uk/index.php/Midwifery), on the teaching of midwifery.
 Percival, Thomas, [*Medical Ethics*](https://archive.org/details/b29319900), edition of 1827.
 *A Power in the Land*, the biography of Churchill Julius, quoted on *The King’s Candlesticks*.
+Poynder, John, [*Human Sacrifices in India*](https://archive.org/details/in.ernet.dli.2015.41396), 1827.
 Shoolbred, John, [*Report on the Progress of Vaccine Inoculation in Bengal*](https://archive.org/details/b30795138), 1804.
 Sinclair, Sir John, *The Code of Health and Longevity*, 1833.
 South, John Flint, [*Memorials*](https://archive.org/details/memorialsjohnfl00soutgoog).
+Stevens, Florence, *To the Vicarage Born*, quoted on *The King’s Candlesticks*.
 Twining, Thomas, [*Travels in India a Hundred Years Ago*](https://archive.org/details/travelsinindiahu00twin).
+Wikipedia, [St Leonards-on-Sea](https://en.wikipedia.org/wiki/St_Leonards-on-Sea) and [Church in the Wood, Hollington](https://en.wikipedia.org/wiki/Church_in_the_Wood,_Hollington).
+Woodgate, W. B., [*Boating*](https://archive.org/details/boating00wood), 1889.
 [Life and death across the great world belt](https://eaho.substack.com/p/1-patronage-and-profit), on the ships lost in 1809.
