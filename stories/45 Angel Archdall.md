@@ -64,10 +64,10 @@ Henry, who was eight, was sent away to his cousins. He wrote to one of them, Mar
 [note]
 Henry Mervyn Richardson to Mary Archdale, undated, printed in *Richardson of Rossfad*, p. 111. That it was written during Angel’s last illness is an inference, and a strong one.
 
-Angel died on the evening of Friday 22 August 1817. She was 51. On the Sunday she was taken back past Castle Archdale to the church at Ardess, and buried in her own family’s vault. The Enniskillen paper said that she “fell a victim to her charitable feelings”. Her mother lived another eight years. Henry grew up at Rossfad with his father, and married, and had two daughters. He called one of them Jane Angel, and the other Angel Catherine.
+Angel died on the evening of Friday 22 August 1817. She was 51. On the Sunday she was taken back past Castle Archdale to the church at Ardess, and buried in her own family’s vault. The Enniskillen paper said that she “fell a victim to her charitable feelings”. Her mother lived another eight years. Henry grew up at Rossfad with his father, and married, and had two sons and four daughters. He called the eldest girl Jane Angel and the next one Angel Catherine.
 
 [note]
-*Erne Packet*, 28 August 1817, and the [burial register of Ardess, 24 August 1817, transcribed by George Armstrong](https://igp-web.com/IGPArchives/ire/fermanagh/churches/ardess-burials.html). Her mother was buried on 17 December 1825: Kingsley, *Landed Families*, no. 164. Henry’s daughters: *Richardson of Rossfad*, p. 84.
+*Erne Packet*, 28 August 1817, and the [burial register of Ardess, 24 August 1817, transcribed by George Armstrong](https://igp-web.com/IGPArchives/ire/fermanagh/churches/ardess-burials.html). Her mother was buried on 17 December 1825: Kingsley, *Landed Families*, no. 164. Henry’s children: *Richardson of Rossfad*, pp. 84 to 86.
 
 [sources Family papers]
 Guy Carleton Richardson, *Richardson of Rossfad and Rich Hill*, typescript, 1920. Called *Richardson of Rossfad* in the notes. It prints the three letters. The originals have not been seen.
