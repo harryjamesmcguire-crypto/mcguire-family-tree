@@ -38,15 +38,15 @@ On 25 September, when the baby was not yet three months old, Jane was at Lisnask
 [note]
 *Anglo-Celt*, 2 October 1846, p. 6, which names Mrs Tipping, Robert Fowler and the Hon. Mrs Fowler among those there.
 
-Gartside was a magistrate, and was put on the relief committee for their side of the lake, where about 1,500 families lived by labouring on the land. On the last day of the year two men were sentenced for stealing food from Rossferry, and one was to be sent to Tasmania for seven years. Four days later the Enniskillen paper said that the Tippings had gone to Cheshire, to Gartside’s family. Louisa was not quite two and the baby was six months old. They were away for at least the first weeks of the worst winter of the famine. Gartside was back by August. When Jane came is not known.
+Gartside was a magistrate, and was put on the relief committee for their side of the lake, where about 1,500 families lived by labouring on the land. On the last day of the year two men were sentenced for stealing food from Rossferry, and one was to be sent to Tasmania for seven years. Four days later the Enniskillen paper said that the Tippings had gone to Cheshire, to Gartside’s family. Louisa was not quite two and the baby was six months old. They were away for at least the first weeks of the worst winter of the famine. Gartside was back by August, and at the beginning of October he and Jane were at her uncle’s next show.
 
 [note]
-*Enniskillen Chronicle*, 4 January 1847, p. 2. The committee and the two men are told with their sources on Gartside’s page (49). His father had died not long before, which may have been why they went.
+*Enniskillen Chronicle*, 4 January 1847, p. 2. The committee and the two men are told with their sources on Gartside’s page (49). His father had died not long before, which may have been why they went. The show of 1847: *Enniskillen Chronicle*, 4 October 1847, [p. 2](https://www.newspapers.com/image/1390320256/) and [p. 3](https://www.newspapers.com/image/1390320263/).
 
 The boy whom she had next, Henry, was born in Dublin in June 1848. For Mildred, two years after that, she went to Crom. She was staying there on 5 September 1850 when the Queen’s Lord Lieutenant came down the lake in a barge. Hundreds of children from her aunt’s schools cheered him, and were given cakes and tea. Mildred was born in the castle seven weeks later, on 27 October.
 
 [note]
-Mildred’s birth, which is almost certain: *Cork Examiner*, 1 November 1850, p. 2, which says only “a daughter”. Henry’s birth is on his page (48). The Lord Lieutenant’s visit is in the newspapers of September 1850. The notes that we hold do not give the page.
+Mildred’s birth, which is almost certain: *Cork Examiner*, 1 November 1850, p. 2, which says only “a daughter”. Henry’s birth is on his page (48). The Lord Lieutenant’s visit: *Northern Standard*, 14 September 1850, p. 1.
 
 [picture 890crom]
 Kind: H
@@ -65,10 +65,10 @@ Caption: The ruins of the old castle at Crom, burnt in 1764. The archery party o
 Credit: Stephen McKay, Geograph, CC BY-SA 2.0
 Source: https://commons.wikimedia.org/wiki/File:Crom_Old_Castle_-_geograph.org.uk_-_36806.jpg
 
-Her seventh child was born at Rossferry in February 1857. He was a boy, and they called him Cavendish Walter. On Monday 2 March Gartside was thirteen miles away at Enniskillen, sitting on a jury. It was a long case about the rent of an island, and a witness was in the middle of his evidence when somebody came in to say that Mrs Tipping was alarmingly ill. Gartside got up and went out. The judge stopped the trial until he came back, and then he sat down again with the others and heard the rest of it. The case ran into a second day.
+On 3 October 1856 Jane was at the show at Lisnaskea again with Gartside, ten years after the one where her uncle had talked about the potatoes. She was expecting her seventh child, a boy, who was born at Rossferry in February 1857. They called him Cavendish Walter. On Monday 2 March Gartside was thirteen miles away at Enniskillen, sitting on a jury. It was a long case about the rent of an island, and a witness was in the middle of his evidence when somebody came in to say that Mrs Tipping was alarmingly ill. Gartside got up and went out. The judge stopped the trial until he came back, and then he sat down again with the others and heard the rest of it. The case ran into a second day.
 
 [note]
-*Impartial Reporter*, March 1857, told with its source on Gartside’s page (49). The paper does not say where Jane was when she was taken ill.
+The show: *Impartial Reporter*, [16 October 1856, p. 3](https://www.newspapers.com/image/1370484095/). The trial: the same paper, March 1857, told with its source on Gartside’s page (49). The paper does not say where Jane was when she was taken ill.
 
 She died at Rossferry on the Friday of the next week, 13 March. She was 34. Nobody wrote down what she died of, but within weeks of a birth a woman was still in danger from it, and this was her seventh in twelve years. Louisa was twelve, and Mildred was six, which was about the age that Jane had been when her own mother died. Gartside had 33 years still to live, and he did not marry again.
 

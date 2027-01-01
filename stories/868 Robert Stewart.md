@@ -54,10 +54,15 @@ Caption: The Queensland Government’s steam yacht Lucinda on the Brisbane River
 Credit: State Library of Queensland, negative 123182, from Wikimedia Commons. Public domain. Cropped
 Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_123182_Lucinda_(ship).jpg
 
-At the beginning of November 1891, nine days after Emily’s mother died, a steamer on her way up to Brisbane ran down a schooner, the Lismore, which sank in about four minutes with her captain, Robert White. His wife was got out alive, hurt about the legs and body, and so was their son, who was eleven. Robert had known Mrs White in Sydney. When the steamer brought the two of them in to Brisbane, he and Emily took them home to Moray Street.
+His mother died at Renfrew in March 1890, when she was about 70. Nothing shows that they had seen each other since he sailed in the Bowen, fifteen years before. Her name was added to Mary Ann’s stone. Under the words about the chief engineer of the Bowen it says, “Also his mother Grace Shearer”.
 
 [note]
-[*Brisbane Courier*, 4 November 1891](https://trove.nla.gov.au/newspaper/article/3532898). The rest is told on Emily’s page (873).
+Her death, 10 March 1890, and the words: [the stone in Renfrew churchyard](https://www.findagrave.com/memorial/217944574). Her life is told on her own page (871).
+
+At the beginning of November 1891, nine days after Emily’s mother died, a steamer on her way up to Brisbane ran down a schooner, the Lismore, which sank in about four minutes with her captain, Robert White. His wife was got out alive, hurt about the legs and body, and so was their son, who was eleven. Robert had known Mrs White in Sydney. When the steamer brought the two of them in to Brisbane, he and Emily took them home to Moray Street. The boy, whose name was Leonard, went to sea himself when he grew up. He became a saloon steward, and in April 1912 he was drowned in the Titanic.
+
+[note]
+[*Brisbane Courier*, 4 November 1891](https://trove.nla.gov.au/newspaper/article/3532898). Leonard Lisle Oliver White: [Encyclopedia Titanica](https://www.encyclopedia-titanica.org/titanic-victim/leonard-lisle-oliver-white.html). The rest is told on Emily’s page (873).
 
 In August 1895 the Catterthun struck the Seal Rocks, on the coast of New South Wales, in the night, and went down. Robert had run her engines when she was new, and he had known her captain for twenty years. It was Shannon, who had come out with him in the Bowen, and he was drowned.
 
@@ -70,10 +75,10 @@ Caption: The Catterthun sinking off the Seal Rocks in August 1895, drawn at the 
 Credit: Artist not named, from WikiTree
 Source: https://www.wikitree.com/wiki/Space:The_Wreck_Of_The_Catterthun_1895
 
-On 13 February 1896 the ferry Pearl was carried across the anchor cables of the Lucinda in the flooded Brisbane River, with about seventy people on board, and rolled over. Twenty-six were reported drowned. Robert was called to the inquiry as a witness, and the master of the ferry lost his certificate.
+On 13 February 1896 the ferry Pearl was carried across the anchor cables of the Lucinda in the flooded Brisbane River, with more than eighty people on board, and rolled over. At least twenty-nine of them were drowned, and perhaps as many as fifty-seven. Robert was called to the inquiry as a witness, and the master of the ferry lost his certificate.
 
 [note]
-[*The Week*, Brisbane, 17 April 1896](https://trove.nla.gov.au/newspaper/article/183092114).
+The inquiry: [*The Week*, Brisbane, 17 April 1896](https://trove.nla.gov.au/newspaper/article/183092114), which has about seventy on board and twenty-six drowned. The larger numbers: [State Library of Queensland](https://www.slq.qld.gov.au/blog/pearl-ferry-disaster-brisbane-river-13-february-1896) and [Queensland State Archives](https://blogs.archives.qld.gov.au/2023/02/07/australias-worst-river-disaster-the-pearl-ferry-incident/).
 
 [picture 868p]
 Kind: O
@@ -81,10 +86,10 @@ Caption: The ferry Pearl going over between the Lucinda and the Normanby in the 
 Credit: Queensland State Archives. Public domain, from Wikimedia Commons
 Source: https://commons.wikimedia.org/wiki/File:Inquest_into_the_Pearl_Ferry_Disaster_in_1896.jpg
 
-By the end of 1899 he was ill. In November 1900 he and Emily took a round trip by steamer to Melbourne, in the hope that the sea would do him good. In Melbourne he got worse, and he died there on 30 November, aged 56. She brought him home to Brisbane and buried him at Toowong. The Week said that he had been “well known and very popular in shipping and engineering circles”.
+By the end of 1899 he was ill. In November 1900 he and Emily took a round trip by steamer to Melbourne, in the hope that the sea would do him good. In Melbourne he got worse, and he died there on 30 November, aged 56. She brought him home to Brisbane and buried him at Toowong. The Week said that he had been “well known and very popular in shipping and engineering circles”. The register in Melbourne has his mother’s name, and no father’s.
 
 [note]
-[*The Week*, Brisbane, 7 December 1900](https://trove.nla.gov.au/newspaper/article/182863647), and the [death notice](https://trove.nla.gov.au/newspaper/article/19047293).
+[*The Week*, Brisbane, 7 December 1900](https://trove.nla.gov.au/newspaper/article/182863647), and the [death notice](https://trove.nla.gov.au/newspaper/article/19047293). His parents: index of deaths, Victoria, no. 14135 of 1900. Only the index has been seen, and not the entry itself.
 
 He had left Emily everything, £585 and land worth £1,180, and had made her the only executor. She let Aranthro within a few months and moved with the girls to smaller houses near by. She was a widow for thirty-five years, and lived to see Belle married to a grazier and two grandchildren. She died at New Farm in June 1936.
 
