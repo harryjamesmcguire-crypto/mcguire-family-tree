@@ -40,7 +40,7 @@ Barbot was conducting his own defence, and he asked for one of the jurymen to be
 “When he came before the inquest,” William answered, “I asked him if it was Mr. Barbot that he saw in the canoe? He said, he believed it was, but he could not swear positively to him, for he was a musket-shot off.”
 
 [note]
-As above, column 1288. This and the answer about Barbot’s name are the whole of his evidence.
+As above, column 1288. This is the whole of his evidence.
 
 [picture w25t]
 Kind: O
