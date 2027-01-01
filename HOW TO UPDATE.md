@@ -43,6 +43,7 @@ The old Claude artifact "McGuire family tree master" is retired. Nothing saved t
 
 - A picture appears under whatever it follows in the file. Put it straight after the paragraph it belongs to.
 - `## ` starts a chapter.
+- A letter or a document set apart from the story has `> ` at the front of every line, with a bare `>` for an empty line. It is shown indented, with its line breaks kept.
 - `Full life: yes` puts the person on the Full lives page and marks them everywhere. It needs a Summary, and should have chapters. Harry decides who has a full life.
 - `Portrait` is the picture used on their card. Leave it out and the first suitable picture is used.
 - Kind is L made in their lifetime, T tomb or monument, S seal or coin, M not from life, H their house, P a place, O an object or document, N from a newspaper.

@@ -69,7 +69,10 @@ for f in sorted(glob.glob('stories/*.md')):
             else: srcs.append([i[1].strip(),ls])
         elif b.startswith('## '): B.append(['h',b[3:].strip()]); np=-1
         else:
-            t=' '.join(b.split('\n')); B.append(t); words+=len(t.split()); np=sum(isinstance(x,str) for x in B)-1
+            if b.startswith('>'):  # a letter or a document set apart: its line breaks are kept
+                t=re.sub(r'(?m)^>[ \t]?','',b).strip(); words+=len(t.split()); t='> '+t
+            else: t=' '.join(b.split('\n')); words+=len(t.split())
+            B.append(t); np=sum(isinstance(x,str) for x in B)-1
     full=head.get('full life','').lower()=='yes'; por=head.get('portrait')
     if por:
         pk=next((i for i,q in enumerate(pics) if q[0]==por),None)

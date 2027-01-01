@@ -114,6 +114,7 @@ header{padding-left:max(16px,env(safe-area-inset-left))}#q::-webkit-search-cance
 #who .in .sum{font:400 21px/1.42 Alegreya,Georgia,serif;margin:22px 0 18px;max-width:34em}
 .story p{font:400 19.5px/1.56 Alegreya,Georgia,serif;margin:0 0 .95em;max-width:35em;overflow-wrap:break-word}
 #who .story h3{font-size:27px;line-height:1.15;margin:2em 0 .6em;scroll-margin-top:74px}#who .story h3:first-child{margin-top:.6em}
+.story p.quoted{white-space:pre-line;margin-left:1.3em}
 .story p,.story figure{scroll-margin-top:84px}
 /* notes at the foot of a chapter, and the sources at the end */
 #who .nr{display:inline;position:relative;min-height:0;padding:0 0 0 3px;border:0;background:none;color:var(--b1);margin:-8px 0;font:700 14px/1 "Alegreya Sans",system-ui,sans-serif;vertical-align:.45em}.nr::before{content:attr(data-n)}.nr::after{content:'';position:absolute;inset:-16px -12px}
