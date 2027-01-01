@@ -340,10 +340,10 @@ Cricket was still being played on Sundays, though not in church hours. In July A
 [note]
 *Cambridge Independent Press*, 14 July 1855, p. 8, and 4 August 1855, p. 8.
 
-The Oddfellows came to his church that month as well. They were working men who paid a little into a club every week, so that there would be something to live on when one of them was ill. They marched the two miles from the Boat Inn behind a banner and the Southery and Lakenheath brass band, “playing some cheerful airs”, and he preached to them.
+The Oddfellows came to his church that month as well. They were working men who paid a little into a club every week, so that there would be something to live on when one of them was ill. He preached to them, and when they came back the next July they marched the two miles from the Boat Inn behind a banner and the Southery and Lakenheath brass band, “playing some cheerful airs”, and he preached to them again.
 
 [note]
-*Cambridge Independent Press*, 14 July 1855, p. 8, for the visit of 1855. The march, the banner and the band are from the same paper’s report of the next year’s, 12 July 1856, p. 7.
+*Cambridge Independent Press*, 14 July 1855, p. 8, and 12 July 1856, p. 7.
 
 In Archibald’s first twelve months there were thirty funerals at Southery, and thirteen of them were for children under three. Each had to be written up in the burial book, which was printed with a space for the name, the place, the date, the age, and the clergyman who took the service. It had no space for what the person had died of, and the men before him had not put it in. Archibald had been there for less than five weeks when he began to write it down the edge of the page. The first was Sophia Bullock, who was 23, and the word beside her name was “Consumption”. He wrote it for five others that year, and four of them were in their twenties. In August he wrote “accidentally poisoned! by arsenic” beside Ann Torrington, who was 50, and in February “Burnt to death” beside a girl of five.
 
