@@ -2,7 +2,7 @@
 
 Full life: yes
 Portrait: 24b
-Summary: A surgeon in Bengal, and a doctor to the rich at Richmond. The Lancet called him a saint in mockery. A story grew up in his family that he had freed all his slaves, but he had none to free.
+Summary: George was four when his father died and left him a sugar estate on St Kitts with about 150 enslaved people on it. By the time he was thirteen it belonged to his uncle. He trained as a surgeon instead, spent eleven years in Bengal with the East India Company, and then built up one of the best practices in Richmond, near London. In 1827 The Lancet named him as one of four doctors who attended a poor woman in labour and left the house two hours before she died. He went on practising in the town for most of the next thirty years, and lived to be 91.
 
 ## The desponding woman, 1796
 

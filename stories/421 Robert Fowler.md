@@ -2,7 +2,7 @@
 
 Full life: yes
 Portrait: 421r
-Summary: A bishop’s son who went to live among his tenants in County Meath, and told them that a resident landlord was their best friend. He had a threat to his life printed for them all to read, helped to get food into the county in the famine, and was hooted in the courthouse at Trim on the day when he told a crowd why he was not giving leases to his Catholic tenants.
+Summary: Robert was a bishop’s son whose family owned Rathmolyon, a village in County Meath, and the farms round it, where about two thousand people lived. Nearly all the other landlords of the parish lived somewhere else, and he made his home there. When the potato crop failed he helped to organise food and work for the county. He was also a Protestant and a Conservative, and in 1847 he told a hostile crowd in the courthouse at Trim that he would give his Catholic tenants no leases while their priests told them how to vote.
 
 ## Your best friend
 

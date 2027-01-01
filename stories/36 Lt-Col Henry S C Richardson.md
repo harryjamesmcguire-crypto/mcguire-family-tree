@@ -2,7 +2,7 @@
 
 Full life: yes
 Portrait: 36a
-Summary: A landowner’s son from Lough Erne who commanded three battalions on the Western Front, came home to a county cut by a new border, and led the Special Constabulary there for more than twenty years.
+Summary: Henry was Colonel John’s elder son, and grew up as the heir to Rossfad. He was a regular soldier for fifteen years, and commanded three battalions in the First World War. He came home in 1920, as Ireland was being divided, and for more than twenty-three years he was an officer of the Special Constabulary, the almost entirely Protestant force that guarded the Fermanagh side of the new border. For the last sixteen he commanded it in the whole county. He sat in the Senate of Northern Ireland, and in 1950 he stood for the Parliament in London and lost to the Nationalist Cahir Healy.
 
 ## “Gentlemanly and truthful”, February 1950
 

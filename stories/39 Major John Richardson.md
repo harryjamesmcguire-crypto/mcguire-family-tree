@@ -2,7 +2,7 @@
 
 Full life: yes
 Portrait: rb1780
-Summary: An only child who inherited a share of every field on an estate beside Lough Erne, and was 62 before a court told him which of them were his. He was a captain of militia in the year of the rebellion, married a neighbour’s daughter and lost her to a fever, and signed and spoke for years to keep Catholics out of Parliament.
+Summary: John was an only child, and the heir to land at Rossfad, beside Lower Lough Erne in County Fermanagh. His family had owned it jointly with their cousins for so long that he had a share of nearly every field, and he was 62 before a court divided it and told him which were his. He was a captain in the militia during the rebellion of 1798. He married Angel Archdall, from five miles down the lake, and she died of typhus ten years later, when their son was eight. For more than twenty years he put his name to the campaign to keep Catholics out of Parliament.
 
 ## The only son, 1768 to 1789
 

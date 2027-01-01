@@ -27,7 +27,7 @@ The old Claude artifact "McGuire family tree master" is retired. Nothing saved t
 
     Full life: yes
     Portrait: 36a
-    Summary: One or two sentences for the Full lives page.
+    Summary: The description on the Full lives page. See below.
 
     ## Who Henry was
 
@@ -45,6 +45,8 @@ The old Claude artifact "McGuire family tree master" is retired. Nothing saved t
 - `## ` starts a chapter.
 - A letter or a document set apart from the story has `> ` at the front of every line, with a bare `>` for an empty line. It is shown indented, with its line breaks kept.
 - `Full life: yes` puts the person on the Full lives page and marks them everywhere. It needs a Summary, and should have chapters. Harry decides who has a full life.
+- **The Summary is for somebody who has never heard of the person.** In plain sentences and in order: who they were, what they did, and the one or two things that matter most in the life, with enough said for each to make sense. No teasers, no neat last line, and nothing that only makes sense once the life has been read. Every statement in it must be in the life. Harry, 2 January 2027, called the first set of them “AI slop nonsense”.
+- The chart on the Full lives page is made by itself from `people.json`. A new full life takes its place on it, and the line of the family it belongs to is joined up, without any other change.
 - `Portrait` is the picture used on their card. Leave it out and the first suitable picture is used.
 - Kind is L made in their lifetime, T tomb or monument, S seal or coin, M not from life, H their house, P a place, O an object or document, N from a newspaper.
 

@@ -2,7 +2,7 @@
 
 Full life: yes
 Portrait: m-tipping-a
-Summary: A captain’s boy under fire in Japan at 15, turned down by the Navy at 23 because of his heart, who spent thirteen years sending other men out in lifeboats and went back to sea in the war at 66.
+Summary: Henry was Robert Fowler’s grandson, and grew up beside Upper Lough Erne. He joined the Navy at twelve, and was in action in Japan at 15 and again at 16. At 23 he was found to have heart disease, and at 31 he left. For the next thirteen years he was an inspector of lifeboats, and went round the stations of Ireland and the north-west of England to see that the boats and their crews were fit for a rescue. He went back to sea in the First World War, and was killed off Belgium in 1915, at the age of 67, when the yacht that he commanded was sunk by a German shell.
 
 ## Dover, September 1915
 

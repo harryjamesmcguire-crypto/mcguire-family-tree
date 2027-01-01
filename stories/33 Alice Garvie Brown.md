@@ -2,7 +2,7 @@
 
 Full life: yes
 Portrait: 33a
-Summary: A farmer’s daughter from the Fens who was left in Brisbane with six children, sent to England for a typewriter and taught herself to use it, and typed for the Government of Queensland for nearly sixteen years. She lived to be 104.
+Summary: Alice grew up on a large farm at the edge of the Norfolk Fens, married Arthur Julius, and came to Australia with him and their four children in 1881. By 1889 he had left her in Brisbane with six. She took in boarders, sent to England for a typewriter and taught herself to use it, and in 1891 the Queensland Government appointed her as a typist, the first that it is known to have had. She worked there for nearly sixteen years, and lived to be 104.
 
 ## Not a penny reserve, August 1888
 

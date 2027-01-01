@@ -2,7 +2,7 @@
 
 Full life: yes
 Portrait: 23a
-Summary: An oarsman who became rector of a village in the Norfolk fens for forty years. He built two churches, wrote down in the burial book what his people died of, and for one year stopped writing in it. Nobody knows why.
+Summary: Archibald was the youngest of Dr George’s eleven children, and one of the best oarsmen at Cambridge before he went into the Church. In 1855 he became the rector of Southery, a village in the Norfolk fens, and he was there until he died forty years later. He built the village a new church, and wrote beside the names in the burial register what people had died of. For a year from the end of 1868 other clergymen took all his services, and the reason is not recorded. Four of his sons went out to Queensland, and Arthur was one of them.
 
 ## Rowing in black, June 1837
 

@@ -2,7 +2,7 @@
 
 Full life: yes
 Portrait: 22por
-Summary: A clergyman in Norfolk, Suffolk, Tasmania and Queensland, whose family had to ask the police to find him.
+Summary: Arthur went to Queensland at sixteen, came home to Norfolk and was ordained, and then took his wife Alice and their children out to Tasmania and Queensland, where he was the clergyman of one country parish after another. In 1889 he left Alice in Brisbane with six children and went to live in Sydney with Marianne Davison, who was also married. In 1903 the police sent his photograph to every station in Queensland, because one of his brothers could not claim a legacy until Arthur had signed for it. He was living under the name of John Davidson, and he kept it until he died in 1918.
 
 ## The notice, June 1903
 

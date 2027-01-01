@@ -2,7 +2,7 @@
 
 Full life: yes
 Portrait: 37isl
-Summary: The heir to a house on Lough Erne, who waited until he was 46 for the land and signed for his father’s debts while he waited. As High Sheriff he had to announce that William O’Brien, one of the landlords’ chief enemies, had been elected to Parliament. In the end he sold most of the land to his tenants.
+Summary: John was Major John’s grandson. He was the heir to Rossfad, but his father ran the estate until John was 46, and in the meantime John served in the Fermanagh militia, which he later commanded, and signed for his father’s loans. As High Sheriff of Tyrone in 1885 it fell to him to announce that William O’Brien, who had told Irish farmers to pay their landlords no rent, had been elected to Parliament. He married Mildred, a sister of Henry Gartside-Tipping, and they had four children. After the law changed in 1903 he agreed to sell most of the land to his tenants.
 
 ## “I must follow my men”, August 1858
 

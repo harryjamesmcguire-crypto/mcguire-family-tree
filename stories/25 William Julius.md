@@ -2,7 +2,7 @@
 
 Full life: yes
 Portrait: w25a
-Summary: A sugar planter of St Kitts who lived for nineteen years in England on the work of the people he kept as slaves, and then went back to them.
+Summary: William was born on St Kitts, in the West Indies, the heir to a sugar estate and to the enslaved people who worked it. He took it over at 25, and from the age of 29 he lived in England as a gentleman on what it earned. It can hardly have paid for the houses that he took there, and at 48 he went back to the island to run the estate himself. He died in London in 1780, and left it to his youngest son, George, once the debts were paid.
 
 ## A musket-shot off, 1752 to 1753
 

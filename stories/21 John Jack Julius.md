@@ -2,7 +2,7 @@
 
 Full life: yes
 Portrait: 21a
-Summary: A Queenslander who came home from the first war as an officer, and afterwards had charge of other people’s cattle, roads and swimming pool.
+Summary: Jack was the youngest of Arthur and Alice’s six children, and was about three when his father left. He was farming in Queensland when the First World War began. He drove ammunition wagons in the artillery, became an officer with the trench mortars in France in 1916, and was sent home ill the next year. Afterwards he managed a cattle station and then built roads. From his fifties he worked for the council at Dalby, where he looked after the streets, the drains and the town swimming pool, until at 62 he bought a small farm of his own.
 
 ## The papers, 1947 and 1948
 

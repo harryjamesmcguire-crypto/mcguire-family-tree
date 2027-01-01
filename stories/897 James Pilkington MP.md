@@ -2,7 +2,7 @@
 
 Portrait: 897p
 Full life: yes
-Summary: A Blackburn cotton master who was against the ten-hour day, and sat in Parliament for eighteen years for a town full of mill hands who had no vote.
+Summary: James owned cotton mills in Blackburn, in Lancashire, and was one of the largest employers in the town. In 1847 he was against the new law that cut the working day in the mills to ten hours, which people in his own mills had petitioned for. That year he was elected to Parliament as a Liberal, and he held the seat for eighteen years. He voted again and again for the secret ballot, so that a man’s landlord or employer could not know how he had voted. In the 1860s the American Civil War cut off the supply of cotton, and much of Blackburn was out of work.
 
 ## Fluking time
 
