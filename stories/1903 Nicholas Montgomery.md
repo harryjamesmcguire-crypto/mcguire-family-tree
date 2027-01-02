@@ -5,10 +5,10 @@ Nicholas Montgomery was the eldest son of a landowner in Fermanagh, in the north
 [note]
 Each of these is told below, with its sources.
 
-His parents were Captain Hugh Montgomery and Katherine Dunbar, and he grew up at Derrygonnelly, west of Lough Erne. Hugh had got his land by marrying Katherine, who had no brothers. He died in September 1722, and the next year Nicholas was Sheriff of Fermanagh, the King’s chief officer in the county. On 22 April 1724 Nicholas married Angel Archdale, whose family had Castle Archdale on the other side of the lake. She was about 36, and within a year or so they had their only child, a son, Mervyn.
+His parents were Captain Hugh Montgomery and Katherine Dunbar, and he grew up at Derrygonnelly, west of Lough Erne. Hugh had got much of his land by marrying Katherine, who had no brothers. He died in September 1722, and left her the house and the land round it for her life. The next year Nicholas was Sheriff of Fermanagh, the King’s chief officer in the county. On 22 April 1724 Nicholas married Angel Archdale, whose family had Castle Archdale on the other side of the lake. She was about 36, and brought him a portion of £1,500. Within a year or so they had their only child, a son, Mervyn.
 
 [note]
-His parents’ pages are 1904 and 1905. Sheriff, the marriage and the child: [Nick Kingsley, *Landed Families of Britain and Ireland*, no. 164](https://landedfamilies.blogspot.com/2015/04/164-archdale-of-castle-archdale-and.html).
+His parents’ pages are 1904 and 1905. Hugh’s will: [Registry of Deeds, Dublin, memorial 22803](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-S9Q6-K). The portion: the settlement of 19 and 20 March 1724, which is 1725 as years are counted now, [memorial 28575](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSN1-69QR-2). Both are on FamilySearch. Sheriff, the marriage and the child: [Nick Kingsley, *Landed Families of Britain and Ireland*, no. 164](https://landedfamilies.blogspot.com/2015/04/164-archdale-of-castle-archdale-and.html).
 
 [picture 1905arms]
 Kind: O

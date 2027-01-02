@@ -31,7 +31,7 @@ Caption: The arms of Sir John Dunbar, Katherine’s great-grandfather, and of hi
 Credit: Photograph of 1867, Journal of the Association for the Preservation of the Memorials of the Dead in Ireland. Out of copyright
 Source: https://archive.org/details/journalforyear33asso
 
-Her half-brother Gustavus had been ruined by the war. He had borrowed money to arm and fortify Enniskillen, he was never paid back, and after his death his creditors took his estate. By 1704 his eldest son was selling the Hamiltons’ land at Monea, next to Katherine’s. Hugh bought it with another man, and the deed by which they divided it, of March 1706, is in Katherine’s name as well as her husband’s.
+Her half-brother Gustavus had been ruined by the war. He had borrowed money to arm and fortify Enniskillen, he was not paid back in his lifetime, and after his death his creditors took his estate. By 1704 his eldest son was selling the Hamiltons’ land at Monea, next to Katherine’s. Hugh bought it with another man, and the deed by which they divided it, of March 1706, is in Katherine’s name as well as her husband’s.
 
 [note]
 Belmore, as above, pp. 263 to 265. The other buyer was Robert King, who had the castle. The deed is dated 11 March 1705, which is 1706 as years are counted now.
@@ -39,12 +39,12 @@ Belmore, as above, pp. 263 to 265. The other buyer was Robert King, who had the 
 Katherine had three sons and at least four daughters, one of them called Sidney, like her half-sister. The land that her cousin had claimed was divided between the two elder sons, and the eldest, Nicholas, got a second estate by marrying an heiress like his mother. Her daughter Margaret married a Protestant neighbour and then, as a widow, a Catholic: Hugh O’Donnell of Larkfield in County Leitrim. He came of the family that had ruled Donegal until the English took Ulster and gave out its land to settlers like Sir John Dunbar, and the country people still called him an earl.
 
 [note]
-The children: Trimble, as above, pp. 533 and 534, from Burke. Belmore gives only two sons, and says that the estates were divided between them (p. 266). Nicholas’s page is 1903. Margaret’s first husband was Henry Foulque of Monea, who died in 1725: H. B. Swanzy, *Notes and Queries*, [16 December 1922](https://archive.org/details/sim_notes-and-queries_1922-12-16_11_244). Hugh O’Donnell: J. O’Donovan, in his edition of the [*Annals of the Kingdom of Ireland*](https://archive.org/details/annalsofkingdomo06ocle), volume 6, 1856, pp. 2398 and 2399. Whether Katherine lived to see that marriage is not known.
+The children: Hugh’s will, below, names three sons, and the daughters Jane, Margaret, Sidney and Sarah. Trimble, as above, pp. 533 and 534, from Burke, adds Anne. Belmore gives only two sons, and says that the estates were divided between them (p. 266). Nicholas’s page is 1903. Margaret’s first husband was Henry Foulque of Monea, who died in 1725: H. B. Swanzy, *Notes and Queries*, [16 December 1922](https://archive.org/details/sim_notes-and-queries_1922-12-16_11_244). Hugh O’Donnell: J. O’Donovan, in his edition of the [*Annals of the Kingdom of Ireland*](https://archive.org/details/annalsofkingdomo06ocle), volume 6, 1856, pp. 2398 and 2399. Whether Katherine lived to see that marriage is not known.
 
-When and where Katherine died is not known. Her husband died in September 1722, aged 71, and was buried in the little church with her father.
+Hugh was ill when he made his will, in February, very probably of 1721. He called Katherine his “dearly beloved wife”, and left her the house and the estate round it for her life, with the plate and the furniture, twenty of the best of his cows and ten of his horses. He did not say which of the children should have the plate and the furniture after her. She was to give them to those who, “by their dutiful carriage and behaviour towards her”, deserved them best. He died in September 1722, when she was 55. In March 1725 she put her name, with Nicholas, to the settlement of the family’s land. When she died is not recorded.
 
 [note]
-The stone: [*Journal of the Association for the Preservation of the Memorials of the Dead in Ireland*](https://archive.org/details/journalforyear33asso), 1897, pp. 458 and 459.
+Hugh’s will of 10 February 1720, which is very probably 1721 as years are counted now, [Registry of Deeds, Dublin, memorial 22803](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-S9Q6-K), with the spelling modernised. The deed of 19 and 20 March 1724, which is 1725 as years are counted now: [memorial 28575](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSN1-69QR-2). Both are on FamilySearch. Hugh is buried in the little church with her father. The stone: [*Journal of the Association for the Preservation of the Memorials of the Dead in Ireland*](https://archive.org/details/journalforyear33asso), 1897, pp. 458 and 459.
 
 [sources Books and journals]
 The Earl of Belmore, “Monea Castle, Co. Fermanagh, and the Hamiltons”, *Ulster Journal of Archaeology*, volume 1, 1895.
@@ -53,3 +53,6 @@ W. Montgomery, *The Montgomery Manuscripts*, edited by G. Hill, 1869.
 *Notes and Queries*, 16 December 1922.
 J. O’Donovan, *Annals of the Kingdom of Ireland*, volume 6, 1856.
 W. C. Trimble, *The History of Enniskillen*, volume 2.
+
+[sources Records]
+Registry of Deeds, Dublin, on FamilySearch: memorials 22803 (Hugh’s will) and 28575 (1725).
