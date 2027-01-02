@@ -1,0 +1,6 @@
+# 8115 Sir Hugh Meynell the younger
+
+Hugh was thirty-one or more when his father died in 1333. In 1350 the King gave him a charter of free warren, which let him keep the small game on his own land for himself. His second wife, Alice, was the widow of a Basset of Drayton, and the two of them were married before March 1343.
+
+[note]
+[*Calendar of Inquisitions Post Mortem*, volume 11](https://archive.org/details/cu31924011387895), number 518, pages 394 to 396, Hugh de Meignyll, 1363; [*Calendar of Inquisitions Post Mortem*, volume 7](https://archive.org/details/calendarofinquis07lond), number 526, page 362, Hugh de Meignill the elder, 1333; [*The Antiquities of Warwickshire*](https://archive.org/details/b30449133), by William Dugdale, edition of 1765, page 798, Newton; [*The Complete Peerage*, volume 2](https://archive.org/details/completepeerageo02coka), pages 3 and 4, Basset of Drayton. The inquisition of 1333 calls him Hugh’s son, and also says that the elder Hugh had no heir of his blood. His descendants were later counted as heirs of Robert de la Warde, which they were through Joan ([*The History and Antiquities of the County of Leicester*, volume 4, part 2](https://archive.org/details/bim_eighteenth-century_the-history-and-antiquit_nichols-john_1795_4), by John Nichols, under Upton). Probable.

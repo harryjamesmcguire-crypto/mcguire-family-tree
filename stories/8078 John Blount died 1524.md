@@ -1,0 +1,6 @@
+# 8078 John Blount, died 1524
+
+John Blount was a lawyer, and a justice of the peace for Staffordshire from 1485 until he died. In 1493 he and the abbot of Burton were among those who gave a man called Henry Houghton the office of overseer of the bridge at Burton upon Trent, for life. He was probably the builder of Blount’s Hall, near Uttoxeter. Sampson Erdeswick, an early historian of the county, called it “a house of no great account, and but lately built by one that being a little glorious would have it called by his name”.
+
+[note]
+[*Staffordshire Parliamentary History*, volume 1](https://archive.org/details/collectionsforhi191719183staf), by Josiah Wedgwood, page 273, note; [*The History of Parliament: the House of Commons 1509 to 1558*](https://www.historyofparliamentonline.org/volume/1509-1558/member/blount-walter-i-1501-43-or-later), Walter Blount; [*The Genealogical History of the Croke Family*, volume 2](https://archive.org/details/genealogicalhist02crok), by Alexander Croke, 1823, page 289; [*The History and Antiquities of Staffordshire*, volume 1](https://archive.org/details/bim_eighteenth-century_the-history-and-antiquit_shaw-stebbing_1798_1), by Stebbing Shaw, page 12. Probable.
