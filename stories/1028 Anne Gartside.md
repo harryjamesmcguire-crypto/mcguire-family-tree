@@ -31,10 +31,10 @@ But he wanted his eldest son, John, to have the whole of Crumpsall, although the
 [note]
 The condition is on the [last side but one](https://www.familysearch.org/ark:/61903/3:1:S3HY-6PZZ-C2Z) of the will and the one before it. The final concord of 22 March 1777, “third part of messuage, barn, two stables, one shippon, one orchard, one garden...” in Crumpsall: Lancashire Archives, [DDX 224/12](https://discovery.nationalarchives.gov.uk/details/r/5218f85b-8aea-49e8-894f-bba60b588f89), from the catalogue. The questioning of wives is described in W. Blackstone, *Commentaries on the Laws of England*, book 2, chapter 21.
 
-By 1788 her brother Thomas was at law with the rest of the family, Anne’s husband among them, over what his father and mother had left. It was a case that would go on for years. That summer Anne’s daughter Jane, who had been given her grandmother’s name, died on 31 July, when she was 16, and Anne died on 26 August, aged 42. What they died of has not been found. Anne was buried in the Collegiate Church. She left five children, of whom John, the eldest, was 19 and Alice, the youngest, was five.
+By 1788 her brother Thomas was at law with the rest of the family, Anne’s husband among them, over their father’s will and the estate of a cousin, James Moss of Little Bolton. It was a case that would go on for years. That summer Anne’s daughter Jane, who had been given her grandmother’s name, died on 31 July, when she was 16, and Anne died on 26 August, aged 42. What they died of has not been found. Anne was buried in the Collegiate Church. She left five children, of whom John, the eldest, was 19 and Alice, the youngest, was five.
 
 [note]
-The suit, in the Court of Exchequer: National Archives, [E 134/29Geo3/Mich18](https://discovery.nationalarchives.gov.uk/details/r/C6029279), 28 October 1788, from the catalogue. The gravestone is copied in S. Hibbert-Ware, [*History of the Foundations in Manchester*](https://archive.org/details/historyoffoundat02hibb), vol. 2, pp. 336 to 337.
+The suit, in the Court of Exchequer: National Archives, [E 134/29Geo3/Mich18](https://discovery.nationalarchives.gov.uk/details/r/C6029279), 28 October 1788, from the catalogue. What it was about: S. Kyd, [*A Treatise on the Law of Awards*](https://archive.org/details/bim_eighteenth-century_a-treatise-on-the-law-of_kyd-stewart_1799) (1799), pp. 490 to 531, where the papers of the case are printed with initials for names. The gravestone is copied in S. Hibbert-Ware, [*History of the Foundations in Manchester*](https://archive.org/details/historyoffoundat02hibb), vol. 2, pp. 336 to 337.
 
 [sources Wills and papers]
 The [will of Robert Gartside](https://www.familysearch.org/ark:/61903/3:1:S3HY-6PZZ-CYD), 1776, on FamilySearch.
@@ -43,6 +43,7 @@ The [final concord of March 1777](https://discovery.nationalarchives.gov.uk/deta
 *Gartside v Gartside*, Court of Exchequer, [1788](https://discovery.nationalarchives.gov.uk/details/r/C6029279), National Archives, from the catalogue.
 
 [sources Books]
+S. Kyd, [*A Treatise on the Law of Awards*](https://archive.org/details/bim_eighteenth-century_a-treatise-on-the-law-of_kyd-stewart_1799), 1799.
 F. R. Raines, [*The Fellows of the Collegiate Church of Manchester*](https://archive.org/details/fellowscollegia01renagoog), 1891.
 S. Hibbert-Ware, [*History of the Foundations in Manchester*, volume 2](https://archive.org/details/historyoffoundat02hibb), 1834.
 B. Burke, [*Landed Gentry*, volume 2](https://archive.org/details/vol2genealogical00burk), 1850.
