@@ -2,21 +2,20 @@
 
 Portrait: m-emily
 
-On Saturday 11 July 1874 the ratepayers of Southery, a village in the Norfolk fens, voted for five people to build a school and run it. There were eight candidates. Two of them were Thomas Brown, very probably the farmer at the Manor, and his wife Emily. When the votes were counted she had a seat on the board and he did not.
+In July 1874 the village of Southery, in the Norfolk fens, had to choose five people to build a new school for the parish and run it. The voters were the people who paid rates, the local tax on houses and land. Eight candidates stood. One was Emily Brown, born Emily Filby, who was 55 and the wife of the farmer at the Manor. Another was Thomas Brown, who was very probably her husband. Each voter had five votes, and could share them out or give them all to one person. When they were counted, on Saturday 11 July, Emily had 73 and Thomas had 61. She had won the last of the five places, and he was not elected.
 
-She was 55, and why she stood is not recorded. Parliament had set up school boards four years earlier, for places where the churches and charities had not provided enough schools, and they were among the first elected bodies in England to which a woman could belong. Few of them had one. The Englishwoman’s Review, a magazine that campaigned for women’s rights, counted 31 women elected in the whole of England and Wales in the three years when Emily first got in, and in October 1879 it said that only one board in fifty had a woman on it. It printed a list of all it knew of since the boards began. There are four in Norfolk, and Emily is one of them. She very probably could not vote in the election herself, since the votes went with the rates, and the rates on the farm would have been in Thomas’s name.
+[note]
+The date, the eight names and the votes: *Norwich Mercury*, 18 July 1874, pp. 6 and 8, seen only in extracts. Those elected: *The Hour*, London, 20 July 1874, p. 2. That the Thomas Brown who stood was her husband is not proved.
 
-The others who got in were the rector, Archibald Julius, and three men called Thomas Porter, John Sayle and John Wootton. That spring the farmers of the eastern counties had locked out the men who belonged to a union, and at Southery the union’s branch had been paying the ones who were out of work. The Browns were employers. In 1871 Thomas had been farming about a thousand acres and employing sixty-eight people. Whether he turned any of them away is not recorded.
+School boards, as they were called, had been set up by a law of 1870, and they were among the first elected bodies in England that a woman could sit on. Few did. In 1879 a magazine that campaigned for women’s rights reckoned that only one board in fifty had a woman on it, and when it printed the names of all those who had been elected so far, Emily was one of four in the whole of Norfolk. She could stand, but she could probably not vote for herself, because the rates on the farm would have been paid in Thomas’s name.
 
-What Emily said at the board, or how she voted, has not been found, but we know what it did. It built a school with a house for the master, finished in 1876, and charged it to the parish. On 22 April that year the board and the builder gave a dinner at the Bell inn to the men who had done the work, and upwards of forty sat down to it, with the rector there. The school cost about £2,000, which was more than Southery had paid for its new church, and a few years later it had more than 260 children.
+[note]
+*The Englishwoman’s Review*, 15 October 1879, [pp. 446 to 448](https://www.google.com.au/books/edition/The_Englishwoman_s_Review_of_Social_and/wNDABYAjLZkC?gbpv=1&pg=PA448). It calls her “Miss Emily Brown”, which is a mistake.
 
-In 1877 the board had to be elected again, and this time the labourers put up a man of their own. They met at the Bell in June and resolved that the time had come for a working man to be on it. Two men spoke in support, and gave the meeting an account of what the board had done in its three years. One was very probably John Sayle, the member, and the other was a Thomas Brown, who may well have been Emily’s husband.
+Her father, John Filby, was a wool merchant in Norwich, and his family were Dissenters, Protestants who would not belong to the Church of England. The law made them pay a rate for the upkeep of the parish church all the same. When Emily was 17 her cousin John Childs, a printer, refused to pay it and was put in gaol, and there was a debate about him in the House of Commons.
 
-The labourers’ man was Joseph Johnson, a shoemaker who kept a beer-house. Everybody with a vote had five, and could give all five to one person if they liked, so that even a small party in a village could get somebody in if it held together. On 7 July John Wootton came first with 219. The rector had 173, John Sayle 168 and Emily 108. Thomas Porter had about the same as Emily. Johnson had 95, and was out, and the five old members went back for another three years.
-
-## A wool merchant’s daughter
-
-The board made the whole parish pay for a school. Emily had a cousin who had gone to gaol sooner than pay for a church. The Filbys of Norwich were chapel people, Dissenters, who were Protestants but did not belong to the Church of England. Her eldest sister was baptised at the Old Meeting in Colegate, and the Francis and Ann Filby who were buried there were very probably her grandparents. The cousin was John Filby Childs, a printer at Bungay. He was put in gaol when Emily was 17, because he would not pay the rate for the upkeep of the parish church, and it was argued over in Parliament.
+[note]
+Emily was born on 27 April 1819. Her father’s page is 865. That John Filby Childs of Bungay was her first cousin is shown by her father’s will, which calls him “my nephew”.
 
 [picture 864om]
 Kind: P
@@ -24,12 +23,10 @@ Caption: The Old Meeting House in Colegate, Norwich, built in 1693. Emily’s el
 Credit: Keith Edkins, Geograph, CC BY-SA 2.0
 Source: https://commons.wikimedia.org/wiki/File:Old_Meeting_House,_Colegate_-_geograph.org.uk_-_733411.jpg
 
-Emily was born in Norwich on 27 April 1819, in the parish of St Gregory, one of the younger children of John Filby and Ann Watson. John dealt in wool and yarn. The city had lived by its cloth for centuries, and in the years when she was growing up that trade was going to the mills of the north. Nothing has been found about her schooling.
+At 20 she married a man of 41. Thomas Brown was a farmer at Denver, near Downham Market, and his family and hers were old friends. She moved from a street in the middle of a city to a farm on the edge of the Fens where fifty labourers worked. She had seven children in about twenty years, the last when she was 41, and by then the farm had more than doubled. One of the girls, Frances, was born in 1845 and was no longer with the family six years later, and she had probably died.
 
 [note]
-Earlier versions of this page called her Susan Emily, from her father’s will. The codicil has “Susan Emily Brown” in a list of his daughters, and they were two: Susan, born in 1809, married James Wortley of Runton on 30 October 1856 (*Norfolk News*, 1 November 1856). Her mother’s page is 867.
-
-On 3 January 1840, when she was 20, she was married to Thomas Brown, a farmer of 41 from Denver, on the edge of the Fens. Their families had known each other since she was a small child, for her father and her sister had witnessed his father’s will when she was three. For two and a half years the law had allowed Dissenters to be married in their own chapels. Emily was married by licence in the parish church, and she had her children christened in church too.
+They were married in the first days of January 1840: *Norfolk Chronicle*, 4 January 1840, p. 3. The farm was 370 acres in the census of [1851](https://www.ancestry.com.au/search/collections/8860/records/5382912) and 876 in that of [1861](https://www.ancestry.com.au/search/collections/8767/records/17452667), read on the pages at Ancestry. No burial has been found for Frances. Thomas’s page is 860.
 
 [picture m-brownfilby]
 Kind: L
@@ -37,24 +34,41 @@ Caption: Thomas Brown and his wife Emily Filby, probably in the 1860s. He was 21
 Credit: Studio photograph on a member’s public tree at Ancestry. Photographer unknown, out of copyright by age. Cropped
 Source: https://www.ancestry.com.au/family-tree/person/tree/151741/person/432623636896/gallery
 
-## The farm
-
-Hill Farm at Denver had 370 acres and 50 labourers in 1851. That spring Emily had three maids living in, the eldest 25 and the youngest 14, and a farm man. Ten years later the farm was 876 acres, and she had a nursemaid, a house servant, a dairymaid of 17 and a farm boy. The dairy, the poultry and the feeding of whoever lived in were usually the business of a farmer’s wife. The historian Nicola Verdon has written about how hard it is to find such women at work. Nobody paid them for it, and so it was hardly ever written down. Some on the big farms had given it up well before this, she says, but that can be made too much of. What Emily did with her own hands is not known. Every June farmers came to Denver to look at Thomas’s Leicester rams, some of which he let out for the season. A large number of them were there in 1849, and they had their dinner in a tent, with Thomas’s brother as vice president and one of the Filbys among the guests.
-
-[note]
-The dinner: *Norfolk Chronicle*, 23 June 1849, p. 2. The farm and the household: censuses of 1851 and 1861.
-
-She had seven children in about twenty years, the first at 21 and the last at 41. The second, Frances, was born in 1845. She was not at home in 1851, nor in any census of the family after it, and she very probably died small, though no burial has been found. Joseph called one of his own girls Frances Emily.
-
 [picture 864ry]
 Kind: P
 Caption: Ryston church, near Denver. Alice was christened here in 1847, and Emily’s mother has her stone in the churchyard.
 Credit: Andrew Norburn, Geograph, CC BY-SA 2.0
 Source: https://commons.wikimedia.org/wiki/File:Ryston_Church,_Norfolk_-_geograph.org.uk_-_357184.jpg
 
-Of the others, we know something about how three were taught. In 1851 Ellen Anne, the eldest, was very probably at school in Norwich. She was ten, and staying in Theatre Street with a widow, Mrs Story, whose daughter was an “instructress”. In 1861, when Alice was thirteen, she was very probably a boarder at Catharine Lodge, a school in Chelsea. When she was forty and needed the money she could offer lessons in English, French, German, Latin, music and drawing. Archibald, the youngest, was a boarder at ten, in 1871, at the school that the three Miss Mumfords kept in Downham Market. There were twenty-five pupils in the house, and all but one were boys.
+The Manor at Southery, where they moved in about 1867, was a few miles further into the fen. Thomas farmed a thousand acres there and employed 68 people. Most of the children who would go to the new school were the children of farm labourers, and some of them must have been the children of Thomas’s own men. In August 1874, when the board met, one of the farmers on it proposed the rector, Archibald Julius, as chairman. Emily, whose own family had been Dissenters, seconded him.
 
-Her father died in July 1846. Three months before, he had added to his will, and part of an allowance for her sister Elizabeth was to come out of Emily’s share. Whatever came to a wife then was usually her husband’s, unless the will tied it up. Her mother left Norwich and came to live at Downham, a mile or two away, and died there in April 1863, when Emily was 43. Her stone is by the parish church at Ryston.
+[note]
+Census of [1871](https://www.ancestry.com.au/search/collections/7619/records/8552317), Southery, read on the page at Ancestry. The meeting: *Lynn Advertiser*, 8 August 1874, p. 7, seen only in an extract. He was both chairman and clerk: *School Board Directory*, 1876, p. 214.
+
+The next spring Emily’s daughter Alice, who was 28, was expecting a child, and the father was the rector’s son. Arthur Julius was 22 and had no work. The rector married them himself, by licence, on 7 June 1875, when Alice must have been about six months pregnant, and they went to live in Jersey, where the baby was christened in October. In November Emily and the rector and the other three were advertising for a builder.
+
+[note]
+Alice’s own page (33) has the sources for the wedding and the christening. The notice to builders: *Lynn Advertiser*, 6 and 13 November 1875, p. 1.
+
+The board had the school finished by the spring of 1876. It cost about £2,000, more than the village had paid for the new church that was built in the 1850s, and the ratepayers had to find the money. When it was done the board and the builder gave a dinner at the Bell inn to the men who had worked on it.
+
+[note]
+The dinner, on 22 April: *Norwich Mercury*, 6 May 1876, p. 6, and *Lowestoft Journal*, same day, p. 8. The cost: White’s directory of Norfolk, 1883, which says that the school had 265 children by then.
+
+The farm labourers of Southery had formed a union, and when the board had to be elected again, in 1877, they wanted a man of their own on it. Their candidate was Joseph Johnson, a shoemaker who kept a beer-house. If he got in, one of the old members would have to go out, and Emily had won the last place in 1874. On 7 July she had 108 votes and he had 95. All five of the old members were returned.
+
+[note]
+*Lynn Advertiser*, 23 June 1877, p. 4, and *Norwich Mercury*, 14 July 1877, p. 7, seen only in extracts. One of the two men who spoke for the labourers’ resolution was a Thomas Brown. Whether he was Emily’s husband is not known.
+
+A hard frost in the last weeks of 1878 threw the labourers out of work. On 4 January a Norwich paper said that Thomas’s men, and the people of the village, were deeply grateful for the many presents that they had had from Mrs Brown of the Manor House.
+
+[note]
+*Norwich Mercury*, 4 January 1879, p. 7, and *Lowestoft Journal*, same day, p. 6.
+
+Thomas was past 80, and in October 1879 he gave up the farm. At the next election for the board, in July 1880, four of the old members stood and Emily did not. She and Thomas went to live in London, in Cathcart Road in Kensington. In the spring of 1881 Alice came to see them, and in June she sailed for Tasmania with Arthur and four small children.
+
+[note]
+The sale of the farm stock was on 6 October 1879: *Cambridge Independent Press*, 27 September 1879, p. 4. The election of 1880: *Norwich Mercury*, 10 July 1880, p. 6, seen only in an extract. The census of 1881 has Emily both at [48 Cathcart Road](https://www.ancestry.com.au/search/collections/7572/records/13249467) and at [Shangton Hall](https://www.ancestry.com.au/search/collections/7572/records/12166767), her son Joseph’s farm in Leicestershire.
 
 [picture m-emily]
 Kind: L
@@ -62,23 +76,15 @@ Caption: Emily Brown, born Filby, probably in the 1860s. Cut from the photograph
 Credit: Studio photograph on a member’s public tree at Ancestry. Photographer unknown, out of copyright by age. Cropped and enlarged
 Source: https://www.ancestry.com.au/family-tree/person/tree/151741/person/432623636896/gallery
 
-## The Manor
+Thomas died in February 1885 and left £12,675. Emily proved his will with their son Joseph. She was a widow for twenty-three years, and had £13,205 of her own to leave at the end of them. She lived for a time in Kensington with her daughter Florence. By 1899 she had gone back to Norwich, to live with her eldest daughter, Ellen Skelton, in a house that the family had named Denver House. She was nearly eighty then, and still hiring servants: that April she put a notice in a Norwich paper for a good cook, to go to a quiet family in Kensington, which was most likely Florence’s.
 
-By 1871 they had moved four or five miles south to the Manor House at Southery. The rectory was in the same village. There was still a dairymaid, and on the farm there were 49 men, 14 boys and five women. John Denny Gedge, a clergyman who had worked in the next parish, wrote in 1893 that the young people of Southery had to be got used to field work early, or they would resent how lonely and rough it was and leave the country.
+[note]
+Probate calendars, 1885 and 1908. The newspapers of April 1908 have £9,960. Censuses of [1891](https://www.ancestry.com.au/search/collections/6598/records/8914443), 12 Redcliffe Street, and [1901](https://www.ancestry.com.au/search/collections/7814/records/10497188), Denver House, Clarence Road. The advertisement, signed Mrs Brown: *Eastern Evening News*, 11 April 1899, p. 1.
 
-The rector on the board was also a relation by then. In June 1875, when Emily had been sitting with him for less than a year, her daughter Alice was married at Southery to his son Arthur. Alice was 28, and she must have been about six months pregnant, if the copy of the register is right that has the baby christened in Jersey, in the Channel Islands, that October. Nothing says what the two families knew, or what they said to each other. No report of the wedding has been found. When Joseph brought his own wife home the next May, the village was up early putting arches with mottoes over the road, and as soon as somebody called out that they were coming all work stopped. The men who worked for Joseph took the horses out of the carriage and pulled it through the village themselves.
+Alice had moved to Queensland with Arthur in the 1880s, and he had deserted her there for another woman, with six children to keep. She worked for the Government as a typist, and in 1901 she got six months’ leave and came to England. By then she and her mother had not seen each other for twenty years. That summer Ellen’s son Reginald, an engineer in the Navy, sailed for the Antarctic with Captain Scott in the Discovery.
 
-The school that the board had built was used by the grown-ups too. In February 1878 the members of the village institute gave an evening’s entertainment in it, and the piano was lent by Miss Brown of the Manor House, who was very probably Florence. The next winter was a hard one, and the weather threw men out of work. In the first week of January 1879 the paper said that Mr Brown’s labourers and the people of the village were deeply grateful for the presents they had had from Mrs Brown.
-
-In September 1878 Florence was married to John Ashlin Skelton, whose brother William already had Ellen Anne. The next year they gave up the farm. The notice of the sale, on Monday 6 October 1879, said that Mr Brown was “retiring from business”. He was past 80. The late 1870s were also very bad years for corn, and the summer that had just ended was the worst of them. When the school board was elected again, in 1880, Emily had gone.
-
-## Lodgings and grandchildren
-
-She had lived among fields for nearly forty years, and now she lived in a London street, at 48 Cathcart Road in Kensington. In April 1881 the census counted her twice. Thomas put her down at home with him, with Alice on a visit, and Joseph put them both down at Shangton Hall in Leicestershire, where he farmed 700 acres and had a baby of five months. Alice sailed for Tasmania that June with Arthur and four small children.
-
-Thomas died in February 1885, and Emily, at 65, proved his will with Joseph. At some time in the next six years she gave up the house and went to Florence, round the corner at 12 Redcliffe Street. Margaret Abbs, who had been the cook in Cathcart Road in 1881, was the cook at Florence’s in 1891.
-
-Then Emily went home. In 1901 she was in Norwich, at 81, with Ellen Anne and her husband, who was an agent for beer. The house was in Clarence Road, near the station, and it was called Denver House. The census was taken on 31 March. Ten days before that the Discovery, the ship that was to take Captain Scott to the Antarctic, had been launched at Dundee, and Reginald, their son, was the engineer who was seeing her fitted out. Alice was in England that year. Arthur had left her long before, and she was earning her living as a typist for the Queensland Government. She and her mother very probably met again after twenty years.
+[note]
+Alice’s page (33) tells of her life in Queensland and of the visit. That she stayed with her mother at Norwich is very probable, and not recorded. [Reginald Skelton](https://en.wikipedia.org/wiki/Reginald_Skelton).
 
 [picture 864ds]
 Kind: P
@@ -86,7 +92,10 @@ Caption: The officers of the Discovery, about 1901. Emily’s grandson Reginald 
 Credit: Photographer unknown. Alexander Turnbull Library, Wellington, by Wikimedia Commons, CC BY 3.0
 Source: https://commons.wikimedia.org/wiki/File:ATLNZ_11715.jpeg
 
-On 27 April 1906 Emily was 87, and her family gave her two books for church, a prayer book and a hymn book, bound alike in brown leather and kept together in a velvet cover. On the first page of one of them is written “Emily Brown from her children, grand children, & great grand children on her 87th birthday”. Then they signed it. Thirty names can be read on the pages that have been photographed, and more show through from the page behind. Reginald is there, who had come home nineteen months before from three years away with Scott. On the last page in the photographs is a strip of browner paper, pasted in, with seven names on it: Alice Julius and all six of her children. It had very probably been signed in Australia and sent across the world to be there on the day.
+On 27 April 1906 Emily was 87, and her family gave her a prayer book and a hymn book, bound alike. Her children, grandchildren and great-grandchildren had signed them, and thirty of the names can still be read. Reginald’s is one. Alice and her six children had signed a strip of brown paper in Australia, and it was pasted in. The next March one of the six, Archibald, who was the rector’s grandson as well as hers, and was working at a mine in New South Wales, wrote to the girl he was going to marry that he had been sent five pounds for a wedding present by “my old granny in England”. Emily died at Denver House eleven months later, on 7 February 1908, when she was 88.
+
+[note]
+The books are [pictured on the Julius family’s site](https://www.thekingscandlesticks.com/webs/pedigrees/23843.html). That the strip was signed in Australia is inferred from the different paper. The letter: Archibald Julius to Clara Evans, 16 March 1907, on the same site. Her death: *Lynn News*, 15 February 1908, p. 8, which has “Denver House” and “formerly of Southery”, and *Norwich Argus*, 10 April 1908, p. 1.
 
 [picture 864bk]
 Kind: O
@@ -106,6 +115,22 @@ Caption: The next pages. Reginald Skelton is on the left. On the browner strip p
 Credit: The King’s Candlesticks, the Julius family history run by Edward Fenn
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/23843.html
 
-The next year, when Alice’s son Archibald was to be married, he wrote from a mine in New South Wales that he had five pounds as a wedding present “from my old granny in England”. It is the only mention of her that has been found in the family’s letters, and none of her own have turned up. She died on 7 February 1908, aged 88, very probably in Norwich. Thomas had left £12,675. She had been a widow for twenty-three years, and she left £13,205.
+[sources Archives and registers]
+Censuses of 1851, 1861, 1871, 1881, 1891 and 1901.
+Probate calendars for England and Wales, 1885 and 1908.
 
-The birthday books were kept, and somebody went back to them. Under some of the names are the dates when people died. C. G. Gordon Skelton had been the boy of 16 at Denver House in 1901, when his grandmother was living there. Below his signature it says that he was killed in the Great War, on 16 November 1916.
+[sources Newspapers]
+*Cambridge Independent Press*, 1879.
+*Eastern Evening News*, 1899.
+*The Hour*, London, 1874.
+*Lowestoft Journal*, 1876 and 1879.
+*Lynn Advertiser*, 1874 to 1877.
+*Lynn News*, 1908.
+*Norfolk Chronicle*, 1840.
+*Norwich Argus*, 1908.
+*Norwich Mercury*, 1874 to 1880.
+
+[sources Books and websites]
+*The Englishwoman’s Review*, 1879.
+White’s directory of Norfolk, 1883.
+[The King’s Candlesticks](https://www.thekingscandlesticks.com/webs/pedigrees/23843.html), the Julius family history.
