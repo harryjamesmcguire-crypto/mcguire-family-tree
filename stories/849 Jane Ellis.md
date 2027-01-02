@@ -1,6 +1,9 @@
 # 849 Jane Ellis
 
-When her husband died in 1768 Jane Mayor was left in London with six children and a brass foundry, and she ran the foundry herself for 28 years. She came from Dolgellau in the mountains of Merioneth, where her father, Rees Ellis, was very probably a shoemaker. How she got to London is not known.
+When her husband died in 1768 Jane Mayor was left in London with five children and a brass foundry, and she ran the foundry herself for 28 years. She came from Dolgellau in the mountains of Merioneth, where her father, Rees Ellis, was very probably a shoemaker. How she got to London is not known.
+
+[note]
+The children: she had six, and the second, Elizabeth, had died in June 1767: [a descendant’s typescript on the Mayor family](https://ahs.contentfiles.net/media/documents/Mayor_family.pdf).
 
 On 20 March 1754 she married Thomas Mayor there. He was seventeen. That August her brother Griffith, still a boy, was sent up from Dolgellau and bound apprentice to her husband’s stepfather, and in time he became a clock founder too. She went home to have her first child, John, in April 1755.
 
