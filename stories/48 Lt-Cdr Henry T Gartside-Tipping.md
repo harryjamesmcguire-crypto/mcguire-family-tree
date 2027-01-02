@@ -4,75 +4,170 @@ Full life: yes
 Portrait: m-tipping-a
 Summary: Henry was Robert Fowler’s grandson, and grew up beside Upper Lough Erne. He joined the Navy at twelve, and was in action in Japan at 15 and again at 16. At 23 he was found to have heart disease, and at 31 he left. For the next thirteen years he was an inspector of lifeboats, and went round the stations of Ireland and the north-west of England to see that the boats and their crews were fit for a rescue. He went back to sea in the First World War, and was killed off Belgium in 1915, at the age of 67, when the yacht that he commanded was sunk by a German shell.
 
-## Dover, September 1915
+## Clear of the boat
 
-On a Sunday in September 1915 Lieutenant-Commander Henry Gartside-Tipping stood up in front of a room of sailors at Dover and told them about something that had happened to him when he was a boy.
-
-[note]
-*The Church and the Sailor*, the paper of the Missions to Seamen, as printed in the *Mail*, Adelaide, [15 January 1916, p. 13](https://trove.nla.gov.au/newspaper/article/59378804). It says that it was “almost the last Sunday he was ashore”. That this was in September is the writer’s reading.
-
-He was 67, and was said to be the oldest officer in the Navy who was serving at sea. He had left it once already, at 31, and had been out of it for thirty-five years. In that time he had gone round the coast as an inspector of lifeboats, had come into an uncle’s fortune, and had raced small yachts and brought up a family. When the war began he was living beside a river in Norfolk, sailing a dinghy against his daughter on Saturdays, and he offered himself to the Admiralty at once. They gave him back his uniform and a rank that most officers reach at about 30, and now he commanded a steam yacht called the Sanda, which had been built for a man who made linoleum and had been given two small guns.
+Henry Gartside-Tipping was an inspector of lifeboats, in the days when they were open boats, rowed by fishermen, and were sometimes turned over by the sea with everybody in them. They were built to come up again. A boat of that kind had a heavy bar of iron along her bottom and a big box of air at each end, so that if a wave threw her over she would roll on until she was upright. Henry wanted the men to find out for themselves that she would do it. Five days before the Christmas of 1882, at St Annes, on the coast of Lancashire, he had a lifeboat turned upside down with her crew sitting in her, and he sat in her with them. The people he worked for in London had forbidden it.
 
 [note]
-The two records that the Navy kept of him, [ADM 196/17](https://discovery.nationalarchives.gov.uk/details/r/D7588857) and ADM 196/39, National Archives, both read only in small preview copies; *The Lifeboat*, [February 1916](https://lifeboatmagazinearchive.rnli.org/volume/23/259/obituary); for the Sanda, Steve R. Dunn, *Securing the Narrow Sea*, chapter 10.
+The St Annes boat was turned over on 20 December 1882. Henry’s own evidence, *Southport Visiter*, [14 December 1886, p. 5](https://www.newspapers.com/image/807914829/), and [21 December, p. 3](https://www.newspapers.com/image/807925675/). How they turned her over is not in it. The order from London is in the same evidence.
 
-[picture 48deck]
-Kind: L
-Caption: Henry, on the left, on the deck of the Sanda with a younger officer, in September 1915.
-Credit: Birmingham Gazette, 14 January 1916, page 1. Newspapers.com. Out of copyright by age. Joined from two views of the page
-Source: https://www.newspapers.com/image/783645164/
-
-The Sanda belonged to the Dover Patrol. From Dover it is about twenty miles to France, and that summer the Army’s men, guns and food were going across the narrow water every day and every night. The Patrol had to keep German submarines out of it, and most of the work was done by fishermen. They had come to Dover with their own boats, the small steamers called drifters that went after herring, and they were still putting down nets, but the nets were made of wire now and were meant for submarines. By June there were 132 of the boats at Dover, with three yachts to help them, and some fifteen hundred men. Fewer than a dozen of the fifteen hundred had been in the Navy six months before. Henry had first put on its uniform in 1860.
+She stayed upside down. It was dark under there, with the boat lying on top of them like a lid, and the men had caught hold of whatever they could reach and would not let go. As long as they hung on to her she could not roll.
 
 [note]
-R. H. Bacon, [*The Dover Patrol*, volume 2](https://archive.org/details/doverpatrol1915102baco), pp. 415 to 422.
+The same evidence.
 
-That August the fishermen were taken across the North Sea by night to the coast of Belgium, which the Germans held, and Henry and the Sanda went with them. The Navy was going to shell the harbours that the submarines used, and the drifters had to lie round the big ships with their nets down, to keep the submarines off. The German guns could not reach them that time. On 6 September a fleet of them went again, to Ostend, and shells passed over their heads and burst in the water beside them, and aeroplanes dropped bombs. A boat with six hundred yards of net over the side cannot get out of the way, and the men had nothing to fire back with except a rifle. When it was over they hauled in their nets and went home, and told their officers that they had enjoyed it.
-
-[note]
-The same. He describes the day off Ostend from the drifters, and nobody says whether Henry was there on 6 September.
-
-The Germans had laid mines in the Channel too, and there were trawlers at Dover to clear them. Henry was a great friend and admirer of the men who did it. One of their trawlers had eleven dog kennels on her deck, and when an officer who came aboard made a joke about the clutter, an old hand put him right. If a mine blew them up, he said, a kennel would do as well as a boat.
+A little air is shut in under a boat like that, and men beneath her can hear each other shout. It took Henry some time to make them understand that they were all right. At last they let go and came out from under her, and as soon as they were clear of her she came up. “The men were nervous,” he told an inquiry four years later.
 
 [note]
-E. R. G. R. Evans, [*Keeping the Seas*](https://archive.org/details/keepingseas00moun), pp. 216 and 217.
+The same. That there is air under such a boat, and that men can hear each other there, is from the two men who lived through the wreck of December 1886, and not from St Annes.
 
-On shore all of them could go to the hall on the Commercial Quay that belonged to the Missions to Seamen, a Church of England society which kept chaplains and reading rooms for sailors in the ports. Henry had been on its committee for more than twenty years. He was not there as often as he might have been when it met in London, but he used to go out with the chaplains to ships lying at anchor, and to the lightships, whose crews lived on board for weeks at a time, and help with the service on deck or below. At Dover he gave the mission a great part of his spare time. What he liked best was to talk to the men, and he talked to them as another sailor.
-
-[note]
-*The Church and the Sailor*, as above; *Eastern Daily Press*, [30 June 1916, p. 7](https://www.newspapers.com/image/1263709981/), for the time that he gave to the mission at Dover.
-
-That Sunday he told them about the China seas, more than fifty years before. He had been a midshipman, which is to say a boy in his teens who was learning to be an officer and was given a man’s place in the ship while he learned. They had been in action, and an enemy shell had killed one of the other officers at his side.
+He was 34. He had been in the Navy from the age of twelve, and people still called him by his rank, Lieutenant Tipping. When he was 23 the Navy had written down that he had a disease of the heart and could not do manual labour, and for the eight years after that it had kept him ashore, or among boys in training ships. In 1879 he had found himself this post, with the Royal National Lifeboat Institution, the charity that owned the lifeboats. About fifty of them were in his charge, in Ireland, and the Isle of Man, and up the English coast from Liverpool to the Scottish border, and before long in North Wales as well. Twice a year he came to each of them, had it launched, and went out to sea in it with the crew, who were the sailors and fishermen of the place. Where a station was new, as St Annes was, and the men had not yet learned what their boat could do, he had them turned over in her, whatever London said.
 
 [note]
-*The Church and the Sailor*, as above.
+His service records, [ADM 196/39](https://discovery.nationalarchives.gov.uk/details/r/D7601834) and [ADM 196/17](https://discovery.nationalarchives.gov.uk/details/r/D7588857), National Archives; his district and its boats, [*The Lifeboat*, vol. 11, no. 115](https://lifeboatmagazinearchive.rnli.org/), and the lists of stations after it. That he inspected twice a year, and turned over the crews of new stations, is from his evidence of December 1886, as above.
 
-Some of the men in front of him had very probably been shelled themselves for the first time a week or two before, and he told them what he had been afraid of. It was not death, he said, but what should come after it. He had grown up in years when children were taught that everybody who dies is judged, and that some are sent to hell and stay there. The officer beside him had been alive, and a moment later he was dead, and it could as easily have been Henry.
-
-[note]
-*The Church and the Sailor*, as above, for what he said. What he had been taught as a child is what was usual then, and is not recorded of him.
-
-It was all different now, he told them. He was not afraid of death, and he was not afraid of what should come after, since he knew Whom he had believed. The words are from the Bible, and people who went to mission services would have known them. St Paul wrote them in prison, when he was old and expected to be put to death, and he goes on to say that God is able to keep safe what has been given into His care.
+At Whitehaven, a coal port in Cumberland, there was a crane on the dock that could turn a boat over while her crew stood and watched. Henry handed over a new lifeboat there on 8 October 1884. Horses pulled her through the town behind a brass band in heavy rain, she was named the Elizabeth Leicester and launched off the beach, and her crew rowed her round to the crane and climbed out. One of them stayed behind. This man seems to have had the idea that as she went over he could scramble across the bottom of her, and be back in his seat when she came up, without getting wet. The crane tipped her until she was upside down. Then she righted herself, so fast that she flung him into the dock. He floated there in his cork lifebelt, with his head and shoulders out of the water.
 
 [note]
-*The Church and the Sailor*, as above, which reports him in the third person. Other papers put the same words into his own mouth, among them the *Bolton Evening News*, [13 January 1916, p. 4](https://www.newspapers.com/image/1333426996/). The verse is 2 Timothy 1:12.
+*Whitehaven News*, [9 October 1884, p. 8](https://www.newspapers.com/image/1363011822/), part of which is too dark to read; *West Cumberland Times*, [11 October, p. 5](https://www.newspapers.com/image/1367748625/); [*The Lifeboat*, vol. 12, no. 135](https://lifeboatmagazinearchive.rnli.org/volume/12/135/additional-stations-and-new-life-boats).
 
-Henry asked the sailors who came to the hall always to look to God and to trust to Him, as they went out into their uncertain lives. The society’s magazine printed a few lines of what he had said about the China seas, and those lines have the boy who was afraid and the old man who was not, and nothing of how he had got from the one to the other.
-
-[note]
-The Rev. G. F. Wilson of the mission: *Dover Express*, [30 June 1916, p. 8](https://www.newspapers.com/image/790872118/).
-
-The boy had been sent to sea at 13, in the flagship of the squadron that Britain kept off the coast of China.
+The next day, a few miles down the coast, Henry had the Seascale boat out, and a crowd had come to the beach to watch. When she got back a man had ridden along the sands with bad news. A little rowing boat had been swamped at Sellafield, two miles away, with a man and two boys in her. Henry ordered the lifeboat to be rowed there, and whether he went in her himself is not recorded. One of the men at her oars was a labourer called Dockwray Bell, and the boys were his sons.
 
 [note]
-His service record, ADM 196/17.
+*West Cumberland Times*, 11 October 1884, p. 5, as above; the inquest, *Whitehaven News*, [16 October 1884, p. 6](https://www.newspapers.com/image/1363011834/).
 
-## The captain’s boy
-
-Henry was born in Dublin on 11 June 1848, and he grew up beside a lake in the north of Ireland. His father, Gartside Tipping, was an Englishman with land in Lancashire, and he had settled at a place called Rossferry, on the western shore of Upper Lough Erne, in a house with pointed gables and a tall tower. He had probably built it himself, on ground that the Earl of Erne let to him. The lake there winds about between islands and beds of reeds, and people who wanted to see their neighbours mostly went by boat. Gartside raced on it, and in the summer when Henry turned six he had a new yacht, called the Spray. In one race that August the boats were out of sight among the islands for so long that the people waiting on the bank gave up looking, and when they came round again she was in front.
+Bell should have been in the little boat himself. She had been his, and he had let a younger man called Nicholson have her. That morning he was going to help Nicholson to row her home to Sellafield, where a small river runs out to the sea between banks of gravel. At the last moment he was called out for the lifeboat. In place of him he sent William, who was 15, and Thomas, who was 12, and at about noon he pushed the three of them off from the beach. Now he rowed the same two miles in the lifeboat. They found the little boat off the mouth of the river, full of water, with her anchor down and nobody in her. By the time they had brought her back to Seascale, Nicholson’s body had been washed up. Bell went to Sellafield again, by land. He waded across the river and found his sons himself, lying dead between the gravel banks.
 
 [note]
-The house: a letter in the *Impartial Reporter*, 4 January 1849, which tells of two gentlemen who had each built a “spacious and elegant” house on the lake on Lord Erne’s land, and names neither. That Rossferry was one of them is an inference. The race: *Anglo-Celt*, 24 August 1854, p. 2 (Irish Newspaper Archives), and *Fermanagh Mail*, [31 August 1854](https://www.newspapers.com/image/1369114825/).
+The same. The ages are from the father’s oath at the inquest. The two papers differ on whether the little boat had been sold or lent.
+
+“I meant to have gone with Nicholson myself,” he told the coroner the next day, “but owing to the lifeboat practice I was prevented.”
+
+[note]
+*Whitehaven News*, 16 October 1884, p. 6.
+
+* * *
+
+On Saturday 9 January 1886 a telegram from London reached Henry at Kingstown, the harbour outside Dublin, where he seems to have lived. He was to go to Whitehaven at once. The boat that he had seen turned over there with a crane had been turned over by the sea. She had gone out on the Thursday night, in a gale, to a ship that was aground at Workington, a few miles up the coast, and one of her crew had been drowned. He was a sailor of 31 called James Henney, and he left a wife, Eliza Jane, and three small boys. The youngest was about six weeks old. Henry’s orders were to see Mr Tyson, the secretary of the lifeboat, and then to “call at once upon the widow, and convey to her the sincere condolence and sympathy of the Institution”. After that he was to find out how it had happened.
+
+[note]
+*West Cumberland Times*, [9 January 1886, p. 8](https://www.newspapers.com/image/1367749806/), and [13 January, p. 3](https://www.newspapers.com/image/1367749809/). That Henry lived at Kingstown is an inference: the telegram found him there, and the institution’s journal gives his address as Dublin.
+
+They buried Henney on the Sunday, with the town band playing the Dead March, and it was said to be the largest funeral ever seen in Whitehaven. Henry went to see Eliza Jane, as he had been told to. On the Monday afternoon he sat down in the harbour office with Mr Tyson and the other men of the town who looked after the lifeboat, and the crew waited to be called in. Captain Mann, the harbour master, was in the chair. They had met, he said, to get at the particulars of Thursday night.
+
+[note]
+The inquiry of Monday 11 January 1886, here and to the end of this part of the chapter: *West Cumberland Times*, 13 January 1886, p. 3; *Whitehaven News*, 14 January 1886, [p. 5](https://www.newspapers.com/image/1363012888/) and [p. 6](https://www.newspapers.com/image/1363012890/), part of which is too dark to read. Some of what is told between Henry’s questions was said at the inquest at Maryport, and not in the harbour office.
+
+“Lieutenant Tipping has been sent down here to pry into the particulars of the same, I suppose,” he said.
+
+[note]
+*West Cumberland Times*, 13 January 1886, p. 3.
+
+“To assist you in the inquiry and report to our office in London,” said Henry. He read his orders out to them, about the widow and all the rest of it, and said that the best thing would be to have the coxswain in first.
+
+[note]
+The same.
+
+The coxswain was the man who steered the boat and gave the orders in her. His name was James Morris. The ship at Workington had been showing no lights, he told Henry, and in the dark he had sailed the lifeboat straight past her. He saw her only when somebody at the ironworks on the shore tipped out a load of burning waste from the furnaces, and there she was in the glare of it, behind him. He had the sail taken down, and they rowed back until they were about a hundred yards from her and their oars began to hit the rocks. By then they were in among the breakers and could not row out. So Morris had put up the sail again.
+
+[note]
+The same, and the issue of 9 January, p. 8. One account has them fifty yards from the ship, and not a hundred.
+
+Henry interrupted him. That was a risky thing to do, he said. Were they not afraid that it would capsize them? Morris said that it had been quite impossible to row, and that there was no other way out.
+
+[note]
+*West Cumberland Times*, 13 January 1886, p. 3.
+
+It did get them out. They dropped their anchor half a mile off. After a quarter of an hour it lost its hold on the bottom, and the boat swung round until she lay side on to the sea. One wave filled her and the next one turned her over. For about half a minute she was upside down. Then she righted herself.
+
+[note]
+The same, and the issue of 9 January, p. 8.
+
+Each man had a line that he could pass across his knees, to help to hold him on his seat, and Henry asked whether they had been using them. Morris had told them to, he said, but it was so dark that he could not see whether they had.
+
+[note]
+*West Cumberland Times*, 13 January 1886, p. 3.
+
+Eleven of the thirteen had been thrown out of her. Most of them had kept hold of the boat, or had been caught in her ropes, and the others dragged them back in over the side. One of those who were dragged in was Eliza Jane’s brother, Thomas Craddock, who had been hanging from the side of the boat by one leg.
+
+[note]
+The same. Another account says that four were thrown out.
+
+“When did you miss the poor fellow who was drowned?” said Henry.
+
+[note]
+The same source as for the paragraph after this one.
+
+It was when they had got Craddock in, they told him. Craddock had looked round the boat and sung out, “We’ve lost Henney.” Somewhere out in the dark, four or five boat’s lengths away, Henney was still alive, and he was shouting to the coxswain by name. “Jim,” Morris had heard him call, “come for me.”
+
+[note]
+The same, and *Whitehaven News*, 14 January 1886, pp. 5 and 6.
+
+Henry said that the next important thing was what they had done to save him. The anchor rope had got underneath the boat and was holding her, they said, and they had to cut through it before they could move at all. Then they had rowed towards the voice. Had there been a man at every oar? There had. They had rowed for ten minutes or more, and she would not go forward against the waves, and they never saw him. In the end they let the wind take them up the coast to Maryport, the next harbour. At half past five in the morning a man who was walking to work there found James Henney on the shore, lying on his face by a wall, with his lifebelt on.
+
+[note]
+The same. The finding of the body: *West Cumberland Times*, 9 January 1886, p. 8.
+
+It seemed plain, said Henry, how the poor fellow had lost his life. It was “by getting clear of the boat”.
+
+[note]
+*West Cumberland Times*, 13 January 1886, p. 3.
+
+Somebody spoke of lashing the men to the boat. That was forbidden, said Henry. If a man was found to have lashed himself to the boat, the institution would not be responsible for keeping his family. He remembered a crew who had done it. Their boat had gone over among rocks, and her masts had stuck fast in them, and she had been held there upside down with the men tied into her. It was a very serious disaster, he said.
+
+[note]
+*Whitehaven News*, 14 January 1886, p. 6. Where and when the boat was held upside down is not in the report.
+
+Before they finished Henry had a question for Mr Tyson. “What steps are you going to take with regard to the subscription for this poor man’s wife and family?”
+
+[note]
+The same source as for the paragraph after this one.
+
+There would be a book in every bank in the town, said Mr Tyson, where people could put down their names and what they would give.
+
+[note]
+The same, for this and the question before it.
+
+* * *
+
+Henry and the others cleared the crew of all blame. When the Whitehaven News printed what had been said in the harbour office, it printed close to it a question that it had copied from a paper in Leeds. These boats would come up again when they had been turned over. Did the thing that brought them up make them easier to turn over in the first place? “If this be the case,” it said, “surely it is a great defect.”
+
+[note]
+*Whitehaven News*, 14 January 1886, pp. 5 and 6. It had the question from the *Leeds Mercury*.
+
+That December Maryport, where James Henney had been found on the shore, had a new lifeboat of its own, and on the 2nd not less than seven thousand people stood round the dock to see her launched. Henry spoke to them for the institution. He wanted the men to know, he said, that if they were lost their families would be looked after, and he reminded them of the man from the Whitehaven boat. The money from the banks, and £200 that the institution had put to it, had given Eliza Jane £27 to stock a shop, and nine shillings a week until the rest was gone. The crowd clapped. Then he told them about the boat.
+
+[note]
+*West Cumberland Times*, [4 December 1886, p. 2](https://www.newspapers.com/image/1367750364/), and *Maryport Advertiser*, 3 December 1886, p. 5, for this paragraph and the next. What was done with the money: *The Lifeboat*, vol. 13, nos. 141 and 144; *West Cumberland Times*, [6 March 1886, p. 5](https://www.newspapers.com/image/1367749899/), where the word “shop” is dark and is the probable reading.
+
+“It is impossible to sink a boat like this,” he said, “but it sometimes happens that the crews are washed out of the boats and drowned by getting away from them. But if they will hold on to the boat they cannot possibly be drowned, having got their cork belts on.”
+
+[note]
+*West Cumberland Times*, 4 December 1886, p. 2.
+
+The men at St Annes had held on to her from underneath, and that had kept her from coming up. What he wanted a crew to do was to get out from under her, and hold on to the rope along her side until she was upright.
+
+[note]
+His evidence at Southport and Birkdale in December 1886, *Southport Visiter*, 14 December 1886, p. 5, and 21 December, p. 3.
+
+A week later, on the night of 9 December, a German ship called the Mexico went aground in a gale off Southport, in Lancashire, and three of his lifeboats went out to her. One of them took everybody off. The second was the boat from St Annes, the same that he had sat underneath in the dark, and the third was the boat from Southport. Both of those were turned over, and neither of them came up again, and twenty-seven men were drowned.
+
+[note]
+The official report, in [*The Lifeboat*, vol. 13, no. 143](https://lifeboatmagazinearchive.rnli.org/volume/13/143/the-life-boat-disasters-at-southport-and-st-annes). The sources for that night are in the chapter “Nicer talking here”.
+
+## Sound in every limb
+
+When Henry was 15 forty armed men came on board his ship to kill her officers. She was a British warship called the Euryalus, and on 13 August 1863 she was at anchor off Kagoshima, in the south of Japan, with six smaller ships, to make the lord of Satsuma, who ruled that part of Japan, pay for the killing of an Englishman. A nobleman came out from the town to talk to the admiral. He sent up word that he went nowhere without his forty followers, and that they must come on board before him. “Oh let them come up if they like,” said the Admiral. They climbed the side and went down on their knees in line along the deck. The midshipmen, who were boys learning to be officers, as Henry was, stood round and laughed at them. But the marines never took their eyes off them, and for that reason the forty did not do what they had come for, which was to kill the British officers and take the ship. Ernest Satow, a young interpreter with the squadron, learned of it years later, when he had come to know the nobleman well.
+
+[note]
+“The Battle at Kagosima”, a letter of 29 August 1863 from a midshipman of the Euryalus: *Derby Mercury*, [2 December 1863, p. 8](https://www.newspapers.com/image/390718734/); Ernest Satow, [*A Diplomat in Japan* (1921)](https://www.gutenberg.org/ebooks/43541), chapter 8, for the plan to seize the ship.
+
+* * *
+
+Home was a house with a tower and pointed gables on the shore of Upper Lough Erne, in the north of Ireland, and it was called Rossferry. The lake there winds about among islands and beds of reeds, and the neighbours went to see each other by boat. Henry’s father was an Englishman with land in Lancashire, and what he loved was racing a yacht. His name was Gartside Tipping. (His sons put the two names together when he was dead, and until then Henry was plain Tipping.) In the summer when Henry turned six his father had a new yacht, the Spray. She was the first on the lake with a plate that could be let down through her bottom in deep water, to hold her steady, and pulled up again in the shallows.
+
+[note]
+The house: a letter in the *Impartial Reporter*, 4 January 1849, which tells of two gentlemen who had each built one on the lake, and names neither. That Rossferry was one of them is an inference. The Spray of 1854: Michael Clarke, [“The Sailing History of Lough Erne”, *Clogher Record* 18:3 (2005)](https://www.jstor.org/stable/27699526), pp. 514 to 516. Henry was born in Dublin on 11 June 1848, by his service record, ADM 196/17. The change of name, in March 1892, is in ADM 196/39.
 
 [picture 49a]
 Kind: H
@@ -80,25 +175,15 @@ Caption: Rossferry House, on Upper Lough Erne, where Henry grew up. The house is
 Credit: Lisnaskea Historical Society and Richard Gordon, from the Lord Belmont blog
 Source: https://lordbelmontinnorthernireland.blogspot.com/2023/08/gartside-tipping-of-rossferry.html
 
-His mother was Jane Fowler. Her father, Robert Fowler, had an estate in County Meath, and her mother, who died when Jane was five or six, had been the Earl’s sister. So the castle at Crom, two miles from Rossferry, was her uncle’s house. She and Gartside went to his parties there, and sat behind the platform with the other ladies and gentlemen when he gave prizes to his tenants, and one of Henry’s sisters was almost certainly born in the castle. Jane had been married at 21 or 22, and she had seven children in twelve years. Henry was the third of them, and the eldest boy. Nothing that she wrote has been found, and no picture of her.
+His mother, Jane, had seven children in twelve years. Henry was the third, and the eldest of the boys. On 2 March 1857, a few weeks after the seventh was born, his father was sitting on a jury in the courthouse at Enniskillen, thirteen miles from home, when somebody came in to tell him that she was very ill. He got up and went out, and the judge stopped the case until he came back to his seat. She died on the 13th, at 34, when Henry was eight.
 
 [note]
-Her marriage settlement of 15 March 1844, registered in Dublin: [transcripts of memorials of deeds](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-WZ73) (FamilySearch). The prize-giving, at Lisnaskea: *Anglo-Celt*, 2 October 1846, p. 6. A party at Crom in August 1853: *Northern Standard*, 3 September 1853, p. 2. The birth there, almost certainly Mildred’s: *Cork Examiner*, 1 November 1850, p. 2. All three are in Irish Newspaper Archives.
+*Impartial Reporter*, 12 March 1857, [p. 1](https://www.newspapers.com/image/1370484177/) and [p. 2](https://www.newspapers.com/image/1370484178/), for the jury; [19 March 1857, p. 2](https://www.newspapers.com/image/1370484182/), and [*Gentleman’s Magazine*, May 1857](https://archive.org/details/sim_gentlemans-magazine_1857-05_202), for her death. Her age is from the tablet in the church at Rathmolyon, as [copied by Bruce Chandler](https://web.archive.org/web/20090812075229/http://homepage.eircom.net/~Rathmolyongraveyard/directory/CHURCH.html).
 
-The last of the seven, a boy called Walter, was born in February 1857. On Monday 2 March Gartside was sitting on a jury in the courthouse at Enniskillen, thirteen miles from Rossferry, when somebody came to tell him that Jane had been taken alarmingly ill. The newspaper does not say where she was. He got up and went out, and the judge stopped the case until he came back to his seat. She lived for eleven more days, and died at Rossferry on Friday 13 March. She was 34. What she died of is not recorded, but it was only a few weeks after a birth, and in those weeks any woman was in danger. Louisa, the eldest, was twelve. Henry was eight, and Walter was about a month old.
-
-[note]
-*Impartial Reporter*, 12 March 1857, [p. 1](https://www.newspapers.com/image/1370484177/) and [p. 2](https://www.newspapers.com/image/1370484178/), for the jury; [19 March 1857, p. 2](https://www.newspapers.com/image/1370484182/), and [*Gentleman’s Magazine*, May 1857](https://archive.org/details/sim_gentlemans-magazine_1857-05_202), for her death. Her age is from her tablet, which is in the next note.
-
-There is a tablet to her in the church at Rathmolyon, her father’s village in Meath. It says whose daughter she was, and that she left three sons and four daughters, and it ends with a verse from St Paul about those who are asleep, whom God will bring with him. It does not say where she was buried, and that is not known.
+Three and a half years later his father put him into the Navy. The Navy liked to have its officers as children, so that they would grow up in it, and it took them at twelve. Henry was twelve. He was sent to live with some hundreds of other boys in the Britannia, an old wooden battleship at anchor in Portsmouth Harbour, where they slept in hammocks, learned mathematics and knots, and were sent up over the top of a mast every morning. After fifteen months of it he was given to the Euryalus. She had sails and a steam engine, and about five hundred men, and she was going to the other side of the world. In March 1862, when she sailed, he was 13. He was away for three and a half years.
 
 [note]
-The tablet in the church at Rathmolyon, as [copied by Bruce Chandler](https://web.archive.org/web/20090812075229/http://homepage.eircom.net/~Rathmolyongraveyard/directory/CHURCH.html) in 2000 and 2001, which gives her age as 34. The verse is 1 Thessalonians 4:14.
-
-Gartside did not marry again. There must have been nurses and governesses at Rossferry after that, but nobody has left their names. Three and a half years later, in September 1860, he put Henry into the Navy. The Navy took its officers as children, at between twelve and fourteen, so that they would grow up in it, and Henry was twelve. He was sent to live with some hundreds of other boys in the Britannia, an old wooden battleship that lay at anchor in Portsmouth Harbour and was used as their school. They slept in hammocks on the lower deck, learned mathematics and knots, and were sent up over the top of a mast every morning. He was there for fifteen months, and in December 1861 he came out of her with a second-class certificate.
-
-[note]
-His service record, ADM 196/17; E. P. Statham, [*The Story of the “Britannia”* (1904)](https://www.gutenberg.org/ebooks/46788), chapter 4, whose writer was in her in 1862.
+His service record, ADM 196/17; E. P. Statham, [*The Story of the “Britannia”* (1904)](https://www.gutenberg.org/ebooks/46788), chapter 4; *Morning Post*, 25 January 1862, p. 6 (British Library Newspapers), for the cadets; *Penny Illustrated Paper*, 30 September 1865, p. 279, for the ship’s whole voyage.
 
 [picture 48brit]
 Kind: O
@@ -106,20 +191,10 @@ Caption: Officers and cadets of the training ship Britannia in 1861. Henry was a
 Credit: E. P. Statham, “The Story of the Britannia”, 1904, facing page 68. Out of copyright, from Project Gutenberg
 Source: https://www.gutenberg.org/ebooks/46788
 
-His first ship was the Euryalus. She was a wooden warship with sails, a steam engine and about five hundred men, and she was going to the other side of the world, to be the flagship of the admiral who commanded in China and Japan. In March 1862, when she was ready to leave, Henry was made a midshipman. He was 13, and it was three and a half years before he saw England again.
+The captain of the Euryalus was John Josling, who was 36, and had gone to sea himself at about 14. The second-in-command was Edward Wilmot, who was 28. The boys were fond of them both, and one of the other midshipmen wrote about them to his mother. Wilmot was “loved and respected by every one in the ship”, he said, and “we were all extremely fond of the Captain too”.
 
 [note]
-*Morning Post*, 25 January 1862, p. 6 (British Library Newspapers), and *The Times*, [25 January 1862, p. 12](https://www.newspapers.com/image/32765488/), for the cadets; *Penny Illustrated Paper*, 30 September 1865, p. 279, for the ship’s whole voyage.
-
-The captain, John Josling, was 36, and he had been married for less than five years. He had gone to sea himself at about 14, had served in the East Indies and the Pacific, and had been sent to the White Sea in the Crimean War, and the Euryalus was the first ship that he had commanded as a captain. The second-in-command was Edward Wilmot, who was 28 and came from Derbyshire, and the boys were in the hands of the two of them. A midshipman went to lessons, kept watch on deck by day and by night, and was sent away in charge of boats, with sailors twice his age at the oars. He had to keep a journal as well, with drawings, for the captain to look at, and Henry’s has very probably survived.
-
-[note]
-[The officers’ lives at pdavis.nl](https://pdavis.nl/); *Derby Mercury*, 28 October 1863, for Wilmot. The journal “by Tipping, midshipman”, in the Victory and the Euryalus, is in the National Museum of the Royal Navy, [RNM 2006/4](https://discovery.nationalarchives.gov.uk/details/c/F74776). It has not been read.
-
-One of the other midshipmen, whose name is not known, wrote home to his mother about Josling and Wilmot. Wilmot was “loved and respected by every one in the ship”, he told her, and “we were all extremely fond of the Captain too”.
-
-[note]
-“The Battle at Kagosima”, a letter of 29 August 1863: *Derby Mercury*, [2 December 1863, p. 8](https://www.newspapers.com/image/390718734/). It cannot be Henry’s, because the writer’s mother was living.
+[The officers’ lives at pdavis.nl](https://pdavis.nl/); the midshipman’s letter, as above.
 
 [picture 48jos]
 Kind: L
@@ -127,57 +202,49 @@ Caption: Captain John Josling, on the left, and Commander Edward Wilmot, the two
 Credit: Illustrated London News, 14 November 1863, page 501. Newspapers.com. Out of copyright. Cropped and joined
 Source: https://www.newspapers.com/image/1142400781/
 
-Henry turned 14 on the voyage, and in October 1862, at Shanghai, Josling took him to war. China had been torn apart for twelve years by the Taiping rebellion, in which many millions of people died. The British had come in against the rebels to protect their trade, and they had promised to clear them out of all the country within thirty miles of Shanghai. A walled town called Kahding was the last place that was left. British troops had already taken it once, in the spring, and lost it again. A French officer who marched through the same country a little more than a year later wrote of towns with nobody in them and roads strewn with the dead, and of finding men, women and children lying inside the four walls of what had been a house.
+A midshipman went to lessons and kept watch on deck, by day and by night, and he was put in charge of boats with sailors twice his age at the oars. By his family’s account Henry was also the captain’s aide-de-camp, which means that when there was fighting he had to stay beside Josling and run with his orders. He did it for the first time at 14. In October 1862 the British were helping the government of China to drive rebels out of the country round Shanghai, and Josling took a party of his sailors ashore to join the attack on a walled town called Kahding, with Henry to attend on him. The guns were dragged up to it in the dark. By eight in the morning they had broken down the wall in two places, and when the soldiers got to the top of their ladders hardly anybody was waiting for them, for the rebels had gone out at the other side of the town. Four of the men from the Euryalus were wounded. Then they went back to Shanghai. There was cholera in the town, and it got into the ship and killed twenty of her crew.
 
 [note]
-*The Times*, 10 January 1863 ([extracts at pdavis.nl](https://pdavis.nl/Times.php?id=515)). The French officer’s account of January 1864 is in Samuel Mossman, *General Gordon’s Private Diary of His Exploits in China* (1885), p. 260.
+The family’s account: *Manchester Guardian*, [30 September 1915, p. 11](https://www.newspapers.com/image/258447786/). The taking of the town on 24 October 1862, and the cholera: *The Times*, 27 December 1862 and 10 January 1863 ([extracts at pdavis.nl](https://pdavis.nl/Times.php?id=515)); *London Gazette*, 9 January 1863, for Josling.
 
-Sailors were landed from three ships to help the soldiers, and Josling went with the men from his. Henry went as his aide-de-camp, by the family’s account, which means that he had to stay beside the captain and run with his orders to whoever was to have them. They left Shanghai on the 22nd and were in front of the town the next day. The guns were dragged up in the dark. As soon as the gunners could see the wall they began, and by eight o’clock they had broken it down in two places. The soldiers laid bridges over the moat and put up their ladders, but hardly anybody was waiting for them at the top. The rebels were going out by the other side of the town. Four of the men from the Euryalus were wounded, and one from another ship was so badly hurt that he died.
+* * *
 
-[note]
-The family’s account: *Manchester Guardian*, [30 September 1915, p. 11](https://www.newspapers.com/image/258447786/). The taking of the town on 24 October 1862: *The Times*, 10 January 1863; *London Gazette*, 9 January 1863, for Josling.
-
-Cholera killed far more of them. It was in Shanghai when they came back, and twenty of the ship’s officers and men died of it before she got away to Hong Kong for the winter.
+On an afternoon in September 1862, a month before the fighting at Kahding, an English merchant called Charles Richardson was riding with three friends on the road near Yokohama, in Japan, when they met a great nobleman travelling with his armed men. The country had been closed to nearly all foreigners for more than two hundred years, and many of the Japanese hated to see them in it. The four were told to turn back, and while they were turning their horses the men went for them with swords. Richardson was killed. The Euryalus came into Yokohama that same evening, with Henry in her, on his first visit to Japan, and found the foreigners in an uproar.
 
 [note]
-*The Times*, 27 December 1862 (extracts at pdavis.nl).
+Satow, [*A Diplomat in Japan* (1921)](https://www.gutenberg.org/ebooks/43541), chapters 5 to 8.
 
-In the spring of 1863 she was sent to Japan, where an English merchant had been killed and nobody had been punished for it. Henry had first come to that country on the day it happened. The Euryalus had reached Yokohama on the evening of 14 September 1862, and had found the foreigners there in an uproar. Japan had been closed to nearly all of them for more than two hundred years, and many of the Japanese hated to see it opened. That afternoon four English people out riding had met a great nobleman on the road, travelling with his armed men. They were told to go back, and while they were turning their horses the men went for them with swords. Charles Richardson, the merchant, was killed. The nobleman was the father of the lord of Satsuma, who ruled the far south of Japan almost as a king, and Britain now demanded that the killers should be executed and that the family should pay £25,000. The lord of Satsuma would do neither. On 6 August 1863 the Euryalus sailed for his capital, Kagoshima, with six smaller ships behind her.
-
-[note]
-Ernest Satow, [*A Diplomat in Japan* (1921)](https://www.gutenberg.org/ebooks/43541), chapters 5 to 8.
-
-For the midshipman who was fond of the captain it was to be “such a great event as my first action”, as he told his mother when it was over, after he had let her know that “your beloved son is sound in every limb”. Henry was 15, and it was not his first.
+The nobleman’s family ruled Satsuma, in the far south, almost as kings. Britain wanted £25,000 from them, and the men who had killed Richardson, and after eleven months it had got neither. So on 6 August 1863 Admiral Kuper sailed for Kagoshima, which was their capital, with the Euryalus in front and six smaller ships behind her. The midshipman who wrote to his mother thought it a great event. It was his first action, and Henry’s second.
 
 [note]
-The midshipman’s letter, as above.
+Satow, as above; the midshipman’s letter.
 
-The boys had spent the voyage guessing what would happen. On the morning of 12 August they anchored in front of the town and could see soldiers standing at the guns in the forts, on both sides of them, and nobody fired. That evening Josling and Wilmot went off together in a boat to explore the bay, and came back at about ten o’clock with the news that three of the lord’s steamers were lying in a creek. The next day a Japanese of high rank came out to the ship to talk, and sent word up that he went nowhere without his forty followers, and that they must come on board before him. “Oh let them come up if they like,” said the Admiral. The forty climbed up and went down on their knees in line on the deck, and the midshipmen stood and laughed at them. They did not know that the forty had come to kill the British officers and seize the ship, and were held back only because the marines were watching them so closely. Ernest Satow, a young interpreter with the squadron, learned of it years later, when he had come to know the envoy well. At nine o’clock that night they came again and knelt down among the lanterns, and left a letter that said no.
-
-[note]
-The midshipman’s letter; Satow, chapter 8, for the plan to seize the ship.
-
-The Admiral thought that he could make the lord pay without a battle. One of the three steamers in the creek was worth more than the £25,000 by itself. At daybreak on Saturday the 15th he sent the smaller ships to take all of them. A storm was coming up, and it was raining hard. By ten o’clock the steamers had been brought back and tied up alongside, and then for two hours nothing happened. At noon the crew of the Euryalus were sent to their dinners. The midshipmen had just sat down to theirs when they heard two guns, one directly after the other, and they ran up on deck and found that every fort was firing at them.
-
-[note]
-The midshipman’s letter; Satow, chapter 8; an officer’s log and the Admiral’s despatch, in *The Times* (extracts at pdavis.nl).
-
-It took two hours to answer. The anchor had to be got up first, with the shot falling round the ship and cutting pieces out of the rigging, and the men tramped round to a tune while they worked, as they always did, and it was noticed afterwards that the tune was “Oh dear, what can the matter be?” It was said too that the door of the magazine, where the powder was kept, was blocked by boxes of silver dollars, which were money that the government of Japan had paid for its own share in Richardson’s death. By then the storm was blowing as hard as ever. Satow heard that it was Josling who persuaded the Admiral to go in and fight that day in spite of the weather, when the Admiral himself would have waited.
-
-[note]
-The same. The tune is in the midshipman’s letter and in [W. L. Clowes, *The Royal Navy*](https://pdavis.nl/Japan.htm). The dollars, and what Josling said to the Admiral, are things that Satow heard.
-
-The Euryalus led the line. As she came up to the first of the forts the firing stopped on both sides, and for some minutes there was nothing but the wind, with the rain driving into their faces. The midshipman remembered it as an anxious time, and in the next sentence as a very jolly one, with everybody laughing and making jokes. Then they were in front of the guns, and she began to go slowly down the whole length of the town, about four hundred yards from the shore, firing as she went, with nearly forty guns firing back.
+On the 12th they anchored before the town, with soldiers standing at the guns in the forts on both sides of them, and nobody fired. On the 13th the forty came and knelt on the deck, and went away again. At nine o’clock that night they came back and knelt down among the lanterns, and the nobleman handed over a letter, which refused both the money and the men.
 
 [note]
 The midshipman’s letter; Satow, chapter 8.
 
-Josling was on the bridge, which was a narrow platform high up across the middle of the ship, with no shelter of any kind. The Admiral was beside him, and Wilmot, and the officer who was steering her. By one account Henry was there too. The ship’s own report names the four officers and says nothing of a boy, but Josling needed somebody to carry his orders here as he had at Kahding, and it is very likely that he used the same one.
+Three steamers belonging to the lord of Satsuma were lying in a creek up the bay, and one of them by itself was worth more than £25,000. The Admiral thought that if he took them he would be paid. At daybreak on Saturday the 15th, in heavy rain, with a storm coming up, he sent in the smaller ships, and by ten o’clock the three steamers were tied up alongside. For two hours nothing happened. At noon the crew of the Euryalus went to dinner. The midshipmen had just sat down to theirs when they heard two guns, and they ran up on deck and found every fort in the place firing at them. The Admiral had his three steamers set on fire where they lay.
 
 [note]
-*The Lifeboat*, February 1916, says that Henry’s captain “was killed at his side on the bridge”. The ship’s report is in *The Times* (extracts at pdavis.nl). That he was carrying orders there is the writer’s reading.
+The same; an officer’s log and the Admiral’s despatch, in *The Times* (extracts at pdavis.nl). The burning of the steamers is in Satow, who was on board one of them.
 
-None of them knew that the Japanese gunners used that piece of water for practice. They had moored a target in it, and the Euryalus was steered between the target and the fort, at a distance that the gunners knew exactly. At five minutes to three a round iron shot came in over the side and took off the heads of Josling and Wilmot, who had been standing together. It touched nobody else.
+It took the Euryalus two hours to fire back. Her anchor had to be got up first, with shot falling round her and pieces coming down out of the rigging, and the band played while the men tramped round to heave it in, as it always did. What it played was “Oh dear, what can the matter be?” The Japanese government had paid money of its own for Richardson’s death, in silver dollars, which were on board, and it was said that the boxes had been stacked against the door of the gunpowder room, and had to be shifted before anybody could get in.
+
+[note]
+The same. The tune is in the midshipman’s letter and in [W. L. Clowes, *The Royal Navy*](https://pdavis.nl/Japan.htm). The dollars are something that Satow heard.
+
+At last she went in, with the other ships behind her. By now it was blowing a full gale. As she came up to the first fort the guns stopped on both sides, and for some minutes there was only the wind, with the rain driving into their faces. The midshipman who wrote to his mother remembered it as an anxious time, and also as a very jolly one, with everybody laughing and making jokes. Then she was in front of the guns and everything began again, and she went slowly down the whole length of the town, four hundred yards from the shore.
+
+[note]
+The midshipman’s letter; Satow, chapter 8.
+
+Josling was on the bridge, a narrow platform high up across the middle of the ship with nothing round it to stop a shot. The Admiral was up there with him, and Wilmot, and the officer who was steering. An aide-de-camp’s place was beside his captain. The ship’s own report does not mention a boy on the bridge, but when Henry was dead the lifeboat institution printed a few lines about his life, and they say that he was standing at Josling’s side.
+
+[note]
+*The Lifeboat*, [February 1916](https://lifeboatmagazinearchive.rnli.org/volume/23/259/obituary), says that Henry’s captain “was killed at his side on the bridge”. The ship’s report is in *The Times* (extracts at pdavis.nl). That he was carrying orders there is the writer’s reading.
+
+None of them knew that the Japanese gunners used that piece of water for practice. They had moored a target in it, and the Euryalus was steered between the target and the fort, at a distance that they knew to the yard. At five minutes to three one round iron shot came in over the side and took off the heads of Captain Josling and Commander Wilmot together. Nobody else on the bridge was hurt.
 
 [note]
 Satow, chapter 8; the midshipman’s letter.
@@ -188,35 +255,25 @@ Caption: The Royal Navy bombards Kagoshima in Japan in August 1863. The Euryalus
 Credit: Edwin Weedon, Illustrated London News, 7 November 1863, from Wikimedia Commons. Public domain. Cropped
 Source: https://commons.wikimedia.org/wiki/File:KagoshimaShelling.jpg
 
-The two bodies were carried below. At about the same time a shell burst on the deck underneath, at the mouth of one of the guns, and killed seven of the men who were working it. Another, Thomas Harding, who was 17, died of his wounds the next night. The Admiral stayed where he was, with the officer who was steering, and they took the ship on past the rest of the forts with her guns still firing, and then hauled off.
+The two bodies were taken below. At about the same time a shell burst on the deck underneath and killed seven of the men at one of the guns. The Admiral stayed where he was, and she went on past the rest of the forts with her own guns still firing, and then away from the shore.
 
 [note]
 The midshipman’s letter; the surgeon’s list, *The Times* (extracts at pdavis.nl).
 
-Captain Josling was very probably the officer whom Henry told the sailors at Dover about, fifty-two years later. Henry had been under him since he was 13, and had followed him into a battle and out of it again. If he was on the bridge he was a yard or two away. The captain had been talking to the Admiral, and then he was dead, and he had not had the time to say a prayer. Boys like Henry were taught that everybody has to answer to God for his life when it is over. He told the sailors that death was not what had frightened him. It was what should come after.
-
-[note]
-The talk at Dover is in the first chapter. That the officer was Josling is the writer’s reading: he and Wilmot were the only officers of the Euryalus killed in any of her fights.
-
-By the middle of the afternoon the town was on fire. The houses were built of wood and paper, and the ships had been sending rockets into them, and some went on doing it after dark. The wind drove the flames from one street into the next, until the fire was more than a mile long and the smoke over the bay was lit up from underneath. The boys sat up late to look at it. They were all melancholy enough about the captain and the commander, the midshipman wrote, but there was pleasure mixed with it “when we saw the destruction we had made”.
+The ships had been sending rockets into the town, where the houses were wood and paper, and with that wind behind it the fire was soon more than a mile long. In the evening the boys sat up late to look at it. They were all melancholy enough about the captain and the commander, the midshipman told his mother, but there was pleasure mixed with it, “when we saw the destruction we had made”. He told her that “your beloved son is sound in every limb”.
 
 [note]
 The midshipman’s letter; Satow, chapter 8.
 
-In the morning it was still burning. It was a Sunday, and at eleven o’clock they buried Josling and Wilmot in the sea, with the men who had been killed at the gun. In the afternoon the ships got up their anchors and went away down the bay, and shelled what was left of the town as they passed.
+The next day was a Sunday, and the town was still burning. At eleven o’clock they put Josling and Wilmot into the sea, and the men who had been killed at the gun. Then they went away down the bay, and fired into what was left of the town as they passed it. The British had burned about five hundred houses. The lord of Satsuma’s men paid the £25,000 in the end, but they never handed over Richardson’s killers. Nobody in the town had been hurt, they said, because the people had been sent out into the country beforehand, which Satow did not believe.
 
 [note]
-The same.
+The same; Hansard, Commons, [9 February 1864](https://api.parliament.uk/historic-hansard/commons/1864/feb/09/kagosima-japan-bombardment-of-kagosima) and [14 March 1864](https://api.parliament.uk/historic-hansard/commons/1864/mar/14/observations); for the number of houses, [Kagoshima City’s museum](https://www.kagoshima-yokanavi.jp/downloads/media/3651).
 
-About five hundred houses had gone. The men who came from Satsuma in the end to pay the £25,000 brought a present of fruit for the crew of the Euryalus, and told them that nobody had been hurt, because the people had been sent away into the country when the ships were seen. Satow did not believe it. He thought that they had probably killed a good many people who had nothing to do with Richardson’s death. The men who had killed him were never handed over.
-
-[note]
-Hansard, Commons, [9 February 1864](https://api.parliament.uk/historic-hansard/commons/1864/feb/09/kagosima-japan-bombardment-of-kagosima) and [14 March 1864](https://api.parliament.uk/historic-hansard/commons/1864/mar/14/observations); Satow, chapter 8; for the number of houses, [Kagoshima City’s museum](https://www.kagoshima-yokanavi.jp/downloads/media/3651).
-
-The Euryalus went back to Yokohama and lay there for a year under a new captain. Smallpox broke out in her in the spring, and there were forty-two cases at once. In September 1864, when Henry was 16, she fought once more, at Shimonoseki, where the lord of Choshu, another of the great provinces, had been firing at foreign ships. This time two hundred of her men were landed. Among them was Duncan Boyes, a midshipman of 17, whose name had been in the same list as Henry’s when they were sent to her. He carried the flag up a valley against a stockade, in front of everybody else, with the two sergeants who had been put beside him both shot and six bullet holes through the flag, and went on until he was ordered to stop. Whether Henry was landed with the rest or left in the ship is not recorded.
+The Euryalus fought once more in Japan, a year later, and landed two hundred of her men. In September 1865 she came home to Portsmouth, where the crew were paid and sent away. Henry was 17.
 
 [note]
-The smallpox: *The Times*, letter of 1 April 1864. Shimonoseki: Satow, chapter 10; Clowes, as above.
+Shimonoseki, September 1864: Satow, chapter 10. The voyage home: *Penny Illustrated Paper*, 30 September 1865, p. 279.
 
 [picture 48shimo]
 Kind: O
@@ -224,27 +281,22 @@ Caption: British sailors and marines in a Japanese fort that they had taken at S
 Credit: Felice Beato, 1864, from Wikimedia Commons. Public domain
 Source: https://commons.wikimedia.org/wiki/File:Choshu-Battery-Capture-Shimonoseki-1864.jpg
 
-They came into Plymouth on 4 September 1865. Boyes was given the Victoria Cross at Portsmouth on the 22nd, and the next day the crew of the Euryalus were paid and sent home. Henry was 17. He had been away since he was 13, and his brother Walter, whom he had last seen as a child of four or five, was eight years old.
+## Not passed
+
+In August 1871, when Henry was 23 and a lieutenant, he was sent on a short course in gunnery at Devonport, the naval harbour next to Plymouth. The school was an old battleship. Her guns weighed several tons, and were run in and out by hand on ropes, and an officer who was going to drill a crew at them had to have done it himself. On Henry’s second day the captain of the school reported that Henry could not. He had heart disease, the captain wrote, and was unable to do manual labour. They kept him for eight days, and the entry on his record for the course is “not passed (physically unfit)”.
 
 [note]
-*Penny Illustrated Paper*, 30 September 1865, p. 279.
+ADM 196/39 and ADM 196/17. The ship was the Cambridge, and he was there from 21 to 29 August. Why an officer had to be able to work the guns himself is the writer’s reading.
 
-## Unfit
-
-Henry was ashore for four months. In January 1866 he was appointed to the Doris, a wooden frigate that was getting ready at Plymouth for the West Indies, and he went as a midshipman again, at 17, with the surgeon Henry Arnot, whose name was in the same list. The two of them were in her together for most of two years.
+A doctor in 1871 could hear a bad heart through a wooden tube, and could do almost nothing for it. He could tell the man to rest and never to strain himself. The Army’s doctors, who had seen a great deal of heart disease in soldiers, thought that it did not go away. It was a bad thing for a naval officer to have, since his work was all ladders and ropes and wet nights on deck.
 
 [note]
-*Hampshire Telegraph*, 31 January 1866 (British Library Newspapers), for the officers of the Doris; his service records, [ADM 196/39](https://discovery.nationalarchives.gov.uk/details/r/D7601834) and ADM 196/17, here and through the chapter.
+That Army doctors thought it permanent: J. D. Howell, “Soldier’s Heart”, *Medical History*, Supplement 5 (1985), p. 36.
 
-They were in Jamaica in the first weeks of 1867, in the same harbour as yellow fever. Nobody knew then that mosquitoes carried it. It began with a headache and a fit of shivering, and at Port Royal that month everybody who had caught it so far had died. The Doris got away from it, and in June, on the day that he turned 19, Henry was made a sub-lieutenant, which was as young as the rules allowed.
-
-[note]
-The medical journal of the Doris for 1867, kept by C. J. Fennell, [ADM 101/231](https://beta.nationalarchives.gov.uk/catalogue/id/C4107375), seen only in the catalogue’s summary. His promotion on 11 June 1867: *Hampshire Telegraph*, 31 August 1870.
-
-In October 1867 Arnot was sent home, and three of the crew who had been found unfit for any more service went with him. They were passengers in the mail steamer Rhone when a hurricane came up between the Virgin Islands. It broke her cable and drove her on to the rocks, and all four of them were drowned, with more than a hundred others. The Doris had been two hundred miles away. Five days later she came round the end of Salt Island, on her way to bring help, and there was a mast standing up out of the water. In the town at Tortola only eighteen houses were left. The captain of the Doris sent food ashore there, and a complete set of the ship’s light sails, to make shelters for the women and children. It had to be done in less than four hours, and Henry may well have gone in with one of the boats. At St Thomas that afternoon the town looked, the captain wrote, “exactly as if an explosion had taken place”. About five hundred people had been killed in it and in the ships, and many of them were still lying where they had fallen.
+He had been very ill once before. At 20 the Navy had sent him home from the West Indies, “for preservation of life”, his record says, and all that winter he had what he said himself was a fever. But he got over it, and passed his examinations, and was picked to spend a summer in the Queen’s own yacht. Most young officers waited four or five years to be made lieutenants, and the few who were picked for the yacht were promoted at the end of the summer. So he was a lieutenant at 22, over the heads of a great many men who had been waiting longer. It looked as if he would rise fast, and a year after that the captain at Devonport wrote his report.
 
 [note]
-Captain Vesey’s letters of 3 and 5 November 1867: *Morning Post*, 23 November 1867, p. 6 (British Library Newspapers); Fennell’s journal, as above. That Henry went in one of the boats is only a possibility.
+His service records, as above; the fever is from his speech at Ryde, *Isle of Wight County Press*, [16 November 1895, p. 7](https://www.newspapers.com/image/1060650056/). The Queen’s yacht: *Hampshire Telegraph*, 24 and 31 August 1870 (British Library Newspapers); Sir William May, [*The Life of a Sailor*](https://seaburnemay.ca/life-of-a-sailor/chapter-3/), chapter 3.
 
 [picture 48rhone]
 Kind: L
@@ -258,35 +310,10 @@ Caption: The harbour of St Thomas after the hurricane of 29 October 1867, as an 
 Credit: Harper’s Weekly, New York, 28 December 1867, page 829, from Wikimedia Commons. Out of copyright. Cropped and made grey
 Source: https://commons.wikimedia.org/wiki/File:Harper%27s_weekly_(1867)_(14596888807)_(cropped).jpg
 
-Henry stayed another year on that coast, and then he fell ill himself. In November 1868 he was put into a ship for England. His record gives the reason as “for preservation of life”, which means that the surgeons thought he would die if they kept him where he was. By his own account he had a fever.
+The Navy did not dismiss him, but in the eight years that were left to him there it never sent him to sea again, except with boys. First it left him without a ship for two years, on four shillings a day, and he designed a yacht. Every yacht on Upper Lough Erne had a plate in her bottom by then, as the Spray had, and it hung from a hinge at the front, so that the back end went deep and dug into the mud. Henry worked out how to let both ends of it down together, and his father had a yacht built like that and called her the Mischief. The man whom they all wanted to beat on the lake was Edward Saunderson, of Castle Saunderson, and in the spring of 1876 the Mischief beat him by thirty seconds. “So Tipping has at last won,” Saunderson wrote of Henry in a letter, “more power to him.” Before long nearly every boat on the lake had a plate that was hung like hers.
 
 [note]
-ADM 196/39 and ADM 196/17. What “for preservation of life” meant is the writer’s reading. The fever is from his speech at Ryde: *Isle of Wight County Press*, [16 November 1895, p. 7](https://www.newspapers.com/image/1060650056/).
-
-He was sick all that winter, but he got better, and for a while everything went well. In 1869 he passed his examinations at Portsmouth. Most sub-lieutenants then had four or five years to wait before they were made lieutenants, and a quick way round it was to be given a summer in the Queen’s own yacht. The names were shown to her, and those who were chosen were promoted when the summer was over. Henry got one of the places. He joined the Victoria and Albert at the end of June 1870, crossed the North Sea in her when she went to bring the Princess of Wales home from Denmark, and on 18 August he was a lieutenant. He was 22, and had gone past a great many men who had been waiting longer than he had.
-
-[note]
-*Hampshire Telegraph*, 24 and 31 August 1870 (British Library Newspapers); the voyage to Copenhagen, *Stamford Mercury*, 29 July 1870, p. 4. How officers were chosen for the yacht, and the wait for promotion: Sir William May, [*The Life of a Sailor*](https://seaburnemay.ca/life-of-a-sailor/chapter-3/), chapter 3.
-
-A year later he was sent to the Cambridge, at Devonport, for a short course in gunnery. The Cambridge was a gunnery school in an old battleship, and the work there was heavy. The guns weighed several tons, they were run in and out by hand on ropes, and an officer who was going to drill a crew at them had to have done it himself. Henry arrived on 21 August 1871. The next day the captain of the ship reported that he was unable to do manual labour, because he had heart disease. He was there for eight days altogether, and the entry in his record for the course is “not passed (physically unfit)”.
-
-[note]
-ADM 196/39 and ADM 196/17. Why an officer had to be able to work the guns himself is the writer’s reading.
-
-A doctor in 1871 could tap a man’s chest to judge the size of his heart, and could hear the noise that a bad valve makes through a stethoscope, which was a short wooden tube. He could do almost nothing about it. He could give digitalis, which is made from foxgloves, and tell the man to rest and never to strain himself. The Army’s doctors, who had seen a great deal of heart disease in soldiers, thought that it did not go away. So at 23 Henry had a heart that might stop at any time, for all that anybody could tell him, and his profession was one of ladders and ropes and wet nights on deck.
-
-[note]
-That Army doctors thought it permanent: J. D. Howell, “Soldier’s Heart”, *Medical History*, Supplement 5 (1985), p. 36.
-
-The Admiralty could have retired him then and there, and it did not. It left him without a ship for two years, on four shillings a day. That was not a disgrace, because there were always more lieutenants than there were ships to put them in, and many of them had to wait longer than that.
-
-[note]
-[Order in Council of 22 February 1870](https://sites.rootsweb.com/~pbtyc/Navy_List_1879/Retirement.html). Half pay of four shillings a day: May, chapter 3.
-
-He seems to have spent a good part of it at Rossferry, and while he was there he designed a boat. Upper Lough Erne is shallow, with a floor of mud. A yacht needs something deep underneath her or she will slide sideways when she is sailing against the wind, and his father, as a young man, had seen what they used for it in America. It was called a centre-board, and it was a plate that could be let down through a slot in the bottom and pulled up again. When Henry was six his father had built the first yacht on the lake that had one, the Spray, and now they were all made like that. The plate was hinged at the front, so that only the back end went down, and the back end dug into the mud. Henry worked out a way of hanging it so that the front went down as well, and the plate did not have to go so deep. In about 1873 his father had a yacht built to the design at Enniskillen, and called her the Mischief. Their great rival on the lake was Edward Saunderson, of Castle Saunderson, and in May 1876 the Mischief beat him by thirty seconds. “So Tipping has at last won,” Saunderson wrote in a letter, “more power to him.” Before long nearly every boat on the lake had a centre-board that was hung like hers.
-
-[note]
-That he was at Rossferry is an inference from the boat. The America of 1835 and the Spray of 1854: Michael Clarke, [“The Sailing History of Lough Erne”, *Clogher Record* 18:3 (2005)](https://www.jstor.org/stable/27699526), pp. 514 to 516. Henry’s design: *New Zealand Mail*, [4 May 1888, p. 21](https://www.newspapers.com/image/933945118/). Saunderson’s letter and the race: Reginald Lucas, [*Colonel Saunderson, M.P.* (1908)](https://archive.org/details/colonelsaunderso00luca), pp. 21 and 22.
+[Order in Council of 22 February 1870](https://sites.rootsweb.com/~pbtyc/Navy_List_1879/Retirement.html); May, chapter 3, for half pay. Henry’s design: *New Zealand Mail*, [4 May 1888, p. 21](https://www.newspapers.com/image/933945118/). Saunderson’s letter and the race: Reginald Lucas, [*Colonel Saunderson, M.P.* (1908)](https://archive.org/details/colonelsaunderso00luca), pp. 21 and 22.
 
 [picture 49wi]
 Kind: O
@@ -294,32 +321,15 @@ Caption: The Witch and the Sprite on Upper Lough Erne in 1869. They belonged to 
 Credit: Reginald Lucas, “Colonel Saunderson, M.P.”, 1908, facing page 46. Out of copyright, from the Internet Archive
 Source: https://archive.org/details/colonelsaunderso00luca
 
-In September 1873 the Navy sent for Henry again, for a ship that never went to sea. The Ganges was an old sailing battleship that lay at anchor off Falmouth, in Cornwall, and she was a school, as the Britannia had been. But the boys of the Britannia were the sons of gentlemen and were going to be officers, and the five hundred boys in the Ganges were going to be sailors. They came at 15 or so, from families that could not keep them, and their pay was sixpence a day. A small boy who had joined a ship of the same kind at Plymouth the year before remembered being turned out of his hammock at a quarter to six. Half of the boys scrubbed the decks with bare feet, in winter as well as in summer, while the other half were sent through a cold bath and had their names ticked off as they came out of it. They had a spoon but no fork, and had to cut up their meat with the knives that hung round their necks. Between breakfast and noon they had nothing to eat. At nine o’clock they stood in lines to be looked over by their officers, and at Falmouth Henry, who was 25 when he came, was one of the officers who did it.
+By then the Navy had put him to looking after boys. For three years he was in a training ship moored off Falmouth, where five hundred of them, from families that could not keep them, were being made into sailors on sixpence a day. In the spring of 1877 the doctors looked at Henry again, and would not pass him. He was to be left alone for six months, they said, and then they would see, and after six months they gave him six months more. He was 29 when they let him go back to work. He was not to be sent to a hot climate, it seems, and he was given boys again.
 
 [note]
-*Hampshire Telegraph*, 27 September 1873, p. 6. The boys’ day is from another training ship, the Impregnable: Patrick Riley, *Memories of a Blue-jacket*, chapter 2.
+*Hampshire Telegraph*, 27 September 1873, p. 6; ADM 196/39 and ADM 196/17. The ship was the Ganges. His record does not say what the doctors had found.
 
-He was there for three years. He had a small sailing boat of his own, the Message, and raced her in the bay, and in the summer of 1876 he won £3 at the regatta.
-
-On an evening in September 1875, his father was bringing the Mischief home to Rossferry in the dark after a day at Crom Castle. He had missed his mooring, and he sailed round to try for it again while one of his sons was out in a small boat looking for it. He had no lights up. An old farmer called Hugh Fleming, who was 82, was on his way home along the shore in a rowing boat with his wife Anne, a son, a daughter and a servant, and the yacht went over them. The younger three caught hold of the ropes at her bow and were pulled on board. Hugh and Anne were drowned. The jury found that it was an accident, and a good many of the people who had sat and listened thought that it need not have happened. The son in the small boat was very probably Walter, the youngest. By his record Henry was at Falmouth with his ship.
+These were the young officers at Dartmouth, and he was given a ship of his own to teach them in, the Dapper, an old gunboat with a weak engine. On fine afternoons he took the older ones out past the mouth of the river in her, to show them what it was like to sail something, and as a rule they were sick as soon as she began to move. Two of the cadets that year were sons of the Prince of Wales. Edward, the elder, was expected to be King, and was left to do more or less as he liked. His brother George was 13, and he told the men who taught them seamanship not to bother about Edward but to give their time to himself. When the two of them left, in July 1879, there were presents for the people who had looked after them, and Lieutenant Tipping’s was a clock.
 
 [note]
-*Fermanagh Mail*, [23 September 1875, p. 2](https://www.newspapers.com/image/1368595647/), and [27 September, p. 2](https://www.newspapers.com/image/1368595651/). The son is called only “Mr Tipping, jun.”; that he was Walter is the writer’s reading.
-
-Henry left the Ganges in October 1876, and in the next spring he went before the doctors again. They would not pass him. He was to be left without employment for six months, they said, and then they would have another look at him. In October 1877 they looked, and gave him six months more. His record does not say what they had found.
-
-[note]
-ADM 196/39 and ADM 196/17.
-
-While he waited he went back to centre-boards. In an ordinary yacht the case that held the plate stood up in the middle of the cabin and cut it in half, and he drew one that ran nearly the whole length of the boat and folded away underneath the floor. Dixon Kemp, whose book on yachts was the one that everybody used, printed it there with the drawing.
-
-[note]
-Dixon Kemp, [*A Manual of Yacht and Boat Sailing* (1878)](https://archive.org/details/amanualyachtand02kempgoog), pp. 121 to 123, where Henry explains it in his own words as “proposed, in 1877”.
-
-In the spring of 1878 the doctors let him go back to work, on condition, it seems, that it was not in a hot climate, and on 10 May he was sent to Dartmouth. The Britannia had been moved there, and he was given command of her tender, the Dapper, which was the small ship that belonged to her. She was an old gunboat with a weak engine and three masts, and she was used for showing the cadets what it was like to sail something. On fine afternoons she took the older ones out past the mouth of the river, and as a rule they were sick as soon as she began to move.
-
-[note]
-ADM 196/39, where the line about the climate is hardly legible. The Dapper: Statham, *The Story of the “Britannia”*.
+ADM 196/39, where the line about the climate is hardly legible; Statham, *The Story of the “Britannia”*. The presents: *Western Morning News*, [25 July 1879, p. 3](https://www.newspapers.com/image/815271176/).
 
 [picture 48princes]
 Kind: O
@@ -327,114 +337,28 @@ Caption: Prince Edward and Prince George as cadets at Dartmouth, being taught to
 Credit: E. P. Statham, “The Story of the Britannia”, 1904, page 105. Out of copyright, from Project Gutenberg. Photograph by W. & D. Downey
 Source: https://www.gutenberg.org/ebooks/46788
 
-Two of the cadets that year were the sons of the Prince of Wales. Edward, the elder, who was expected to be King, was 14 and was not going to be a sailor, and he was left to do more or less as he liked. George was a year and a half younger, and he told the men who taught seamanship not to bother about his brother and to give their time to him. It was George who became King in the end. By his family’s account Henry had some part in teaching Edward. When they left, in July 1879, presents were given to the people who had looked after them, and “Lieutenant Tipping, commander of the Dapper” had “a very handsome barometer clock”.
-
-[note]
-Statham, as above. The family’s account: *Manchester Guardian*, 30 September 1915, p. 11. The presents: *Western Morning News*, [25 July 1879, p. 3](https://www.newspapers.com/image/815271176/).
-
 [picture 48clock]
 Kind: N
 Caption: The newspaper’s report of the presents that were given when the two princes left Dartmouth, with the barometer clock for “Lieutenant Tipping”.
 Credit: Western Morning News, Plymouth, 25 July 1879, page 3. Newspapers.com. Out of copyright by age. Enlarged. The box round his name was drawn by the website’s search
 Source: https://www.newspapers.com/image/815271176/
 
-A sailor who was paid off at Dartmouth with his wages in his pocket had nowhere to sleep but the lodging houses by the water, and many of those lived by getting the money out of him. Henry helped to raise support for a Sailors’ Home in the town, where a man could have a clean bed and be left alone, and the local paper said that he had taken an active part in “the interest of seamen generally”.
+He left in the same month, and gave up the Navy altogether. He was 31, and a lieutenant still, and a lieutenant without a ship had £73 a year. That spring the lifeboat institution had been looking for naval officers to live on the coast and see to its boats. It paid them something like £400. In June its committee in London voted by ballot, and chose Henry and three others. He was to have forty-eight boats, and to go out in every one of them twice a year, through the surf, in any weather. Whether he told the committee that the Navy had him down as a man with heart disease, who was unable to do manual labour, is not known.
 
 [note]
-*Western Times*, [3 July 1879, p. 4](https://www.newspapers.com/image/816391926/).
+[*The Lifeboat*, vol. 10, no. 113](https://lifeboatmagazinearchive.rnli.org/volume/10/113/summary-of-the-meetings-of-the-committee), pp. 587 to 590, for the vote of 5 June 1879. In 1892 the institution paid its inspectors £2,892 between them: [vol. 15, no. 168](https://lifeboatmagazinearchive.rnli.org/volume/15/168/income-and-expenditure-1st-jan-to-31st-dec-1892). By the writer’s count there were seven of them. What Henry was paid himself, and what it was in 1879, has not been found.
 
-That spring the lifeboat institution in London was looking for naval officers. It meant to divide the coast into five parts, and to have a man living in each of them, so that the boats should be looked at oftener and the crews should know him. Five members of its committee met eight times to settle it, and to read the letters of the men who wanted the work. Two of the five, Colonel Clayton and Colonel Crichton, were yachtsmen on Lough Erne, and Colonel Crichton was a first cousin of Henry’s mother. Whether that helped him is not recorded. On Thursday 5 June 1879 the committee voted by ballot, and Henry was one of four who were elected. The others were a captain and two commanders.
+## He could not make them go
 
-[note]
-[*The Lifeboat*, vol. 10, no. 113](https://lifeboatmagazinearchive.rnli.org/volume/10/113/summary-of-the-meetings-of-the-committee), pp. 587 to 590, for the meetings of 3 April, 22 May and 5 June 1879. Clayton’s cup on the lake: Lucas, pp. 18 to 22. That Crichton was her first cousin is the writer’s own reckoning, from their descent from the family of the Earls of Erne.
-
-So at 31 he left the Navy. He had been in it since he was twelve. He had been under fire at 14, and had been sent home at 20 to save his life, and he was a lieutenant, as he had been at 22. Two years before, the doctors had twice sent him away to wait for six months. When he was without a ship the Navy paid him four shillings a day, which comes to £73 a year, and a lifeboat inspector, some years later at any rate, was paid something like £400. Those are the things that are known. He is not known to have said why he went, or whether he minded.
+One day in 1882 Henry went out in the lifeboat at Ramsey, on the Isle of Man, with a man at the helm who was plainly drunk. This was the coxswain. A man called Galloway was in the boat with them, and told the story afterwards. Lieutenant Tipping was “the most popular man, so far as inspectors are popular”, he said. Henry “tried again and again to get that man to sail his boat reasonably”. Whenever Henry gave an order the coxswain took care to give the opposite one. The crew mostly did what the coxswain told them, “but sometimes there was confusion, and neither was obeyed”.
 
 [note]
-In 1892 the institution paid its inspectors £2,892 between them: [*The Lifeboat*, vol. 15, no. 168](https://lifeboatmagazinearchive.rnli.org/volume/15/168/income-and-expenditure-1st-jan-to-31st-dec-1892). By the writer’s count there were seven of them. What Henry was paid himself has not been found, nor what it was in 1879.
+Mr Galloway’s evidence in the *Report from the Select Committee on the Royal National Lifeboat Institution* (1897), Q. 7807 to 7810, p. 378. He was speaking fifteen years afterwards, and is the only witness to it.
 
-He left the Dapper in the same month as the princes. He was to have the whole of Ireland, the Isle of Man, and the English side of the Irish Sea from Liverpool up to Scotland. There were forty-eight lifeboats in it, open boats that were mostly launched from a beach and rowed out through the surf. Whether anybody told the institution about his heart is not known. Twice a year he was to go out in every one of them.
-
-[note]
-His district: *The Lifeboat*, vol. 11, no. 115, and the lists of stations after it.
-
-## The inspector
-
-Henry seems to have gone to live at Kingstown, the harbour town outside Dublin that is now called Dún Laoghaire, and in the autumn of 1879 he began to go round his lifeboats. There was one at Kingstown itself. Her coxswain, the man who steered her and gave the orders, was Harry Williams, who had had charge of the lifeboats there for about a dozen years. The winter before Henry came, the institution had found that the crew would not go out to practise, and that they had not done it for about eighteen months. What Henry said to them about it is not recorded.
+In the Navy Henry could have had the man locked up. But the lifeboats belonged to a charity, which lived on what people gave it, and the crews were volunteers. Most of them were fishermen. They had ten shillings each for going to a wreck by day, a pound by night, and four shillings for a practice, and nobody could oblige them to do any of it. In 1880, when he had been an inspector for a little more than a year, a crew near Wexford, in the south of Ireland, looked at the sea one morning and refused to go out to a ship with nineteen people in her. The nineteen had to spend another night out there, with the waves breaking over them, before they were brought off alive. Ten days or so later Henry had the men in front of him to explain themselves, and he sent what they said to the committee in London. The committee could dismiss a crew like that. Henry could not make them go.
 
 [note]
-That he lived at Kingstown is an inference: the institution’s journal gives his address as Dublin from January 1880, and a telegram found him at Kingstown in January 1886. His first list of stations was reported on 2 October 1879: [*The Lifeboat*, vol. 11, no. 115](https://lifeboatmagazinearchive.rnli.org/). Harry Williams gave up as coxswain in 1893 after 26 years: *Freeman’s Journal*, 23 January 1896, p. 4. The Kingstown crew, November 1878: the institution’s inspection books, in [Nebiha Guiga, “Between labour and moral duty”, *Labor History* 65:4 (2024)](https://doi.org/10.1080/0023656X.2023.2280048).
-
-In the Navy, which Henry had joined at twelve, a sailor who would not do as he was told was locked up. The lifeboats belonged to a charity, the Royal National Life-Boat Institution, which lived on what people gave it, and the men who rowed them were volunteers. Most of them were fishermen. They had ten shillings each for going to a wreck by day, a pound by night, and four shillings for a practice, at a time when a farm labourer in Ireland earned about nine shillings a week. If they stayed at home Henry could ask them why, and write down what they said for the committee in London, and the committee could dismiss them. He could not make them go.
-
-[note]
-The rates of pay and the rules for crews, May 1880: *The Lifeboat*, vol. 11, no. 116. The labourer’s wage, for 1881: [A. L. Bowley, *Wages in the United Kingdom in the Nineteenth Century* (1900), p. 50](https://archive.org/details/wagesinunitedkin00bowl).
-
-On one of his first rounds, in November 1879, he was at Douglas, on the Isle of Man, over a Sunday. There was a chapel for sailors on the North Quay, and he went to it several times while he was in the town. That Sunday he spoke in the morning to a large number of seafaring men and others, and in the afternoon to the children of the Sunday school and their friends. He spoke again in the evening and on the Monday, and the people who came were said to have been pleased with “the sincerity, simplicity, and earnestness of his manner”.
-
-[note]
-*Mona’s Herald*, 19 November 1879, pp. 4 and 14 (Manx National Heritage). The chapel was the Seamen’s Bethel, and the Sunday was 16 November. The several visits: the mission’s report for the year, *Isle of Man Times*, 14 February 1880, p. 2.
-
-He had forty-eight boats to look after, and within four years there were five more. He had a steam yacht, the Waterwitch, and went round in her when he could, and he must have done the rest by train and by road. The boat at Aranmore, off Donegal, was fifty-four miles from the railway in an open carriage, and after that there was a long trip by sea. Captain Basil Hall, another naval officer, who came to live at Kingstown and had the Irish boats from 1895, wrote down what the work was like. An inspector needed to know something about building boats, he said, and about wheels and accounts, and to be able to make a speech. He spent his time among strangers, in uncomfortable hotels, and had practically no home life.
-
-[note]
-Forty-eight boats: *Portsmouth Evening News*, 24 April 1880, p. 2; fifty-three: Henry’s own count in a speech at Port Erin, *Isle of Man Examiner*, 1 September 1883, p. 2. The Waterwitch “on his round of inspection”: *Isle of Man Times*, 20 August 1881, pp. 4 and 5. That he did the rest by train and road is an inference. [Captain Basil Hall, “Twenty-Five Years of Life-Boat Work”, *The Lifeboat*, vol. 24, no. 268, February 1920](https://lifeboatmagazinearchive.rnli.org/volume/24/268/twenty-five-years-of-life-boat-work-by-captain-basil-hall-rn-late-inspector-of-life-boats), pp. 12 to 15. He was writing of his own years, and not of Henry.
-
-On an ordinary visit Henry had the boat launched and went out in her with the crew. Most of the boats were kept in a house near the beach, on a carriage with four wheels. Horses drew it down to the water and turned it round, and then men and horses together backed it into the sea until the waves were breaking about it. By that time the crew were in their places, with their oars held out over the sides, and the coxswain stood in the stern and watched the seas coming in. When he saw his chance he shouted. Everybody on the beach hauled on the ropes, and the boat ran off the end of the carriage with the men already rowing. If they were slow the next wave would turn her sideways and throw her back up the beach.
-
-[note]
-How a boat was launched: [Richard Lewis, *History of the Life-boat, and its Work* (1874), pp. 95 to 97](https://archive.org/details/historylifeboat00lewigoog). Lewis was the secretary of the institution. Henry told the inquiry of December 1886 that he had taken the Southport boat out twice a year since 1879.
-
-[picture 48lj81]
-Kind: L
-Caption: The Laura Janet, the first lifeboat at St Annes, in Lancashire, on her carriage with her crew in their cork jackets, thought to be on the day that she was named, 24 September 1881. Henry was there to hand her over.
-Credit: Glass negative in St Annes Library, from Red Rose Collections, Lancashire County Council. Out of copyright by age. Cropped
-Source: https://redrosecollections.lancashire.gov.uk/view-item?i=231830
-
-Rough water was what the men needed to practise in. When Henry came to Llandudno, in north Wales, in the first week of March 1886, the snow was deep on the ground, and there was a strong gale and a nasty surf on the beach. It took ten horses to get the boat down there instead of eight, part of the harness broke, and she was out for an hour and a half. “Found all in good working order,” he wrote in her log. “Took the boat afloat in a good deal of surf. Used ten horses. All satisfactory except the shaft horses’ harness, not owned by us.”
-
-[note]
-[*North Wales Chronicle*, 13 March 1886](https://newspapers.library.wales/view/4452668/4452674/60), which prints his entry. The day was Wednesday 3 March.
-
-Captain Hall said that an inspector always had the boat launched, however bad the weather was, and that very often in winter he was wet to the skin and had to stay so for some hours, until he had finished his inspection. Nothing is recorded of how Henry’s heart stood up to it. In 1886 alone he made 117 of these visits.
-
-[note]
-Hall, as above, p. 15. On Henry’s heart, see the notes to the chapter “Unfit”. The visits, to 59 stations, are counted from the lists in *The Lifeboat*, vol. 13, nos. 141 to 143.
-
-In his second winter a crew refused to go to a wreck. At the end of November 1880 a sailing ship called the John A. Harvie, which was bringing corn from New York to Dublin, ran ashore on the south coast of County Wexford with nineteen people on board, and the seas broke over her. The news reached the lifeboat station at Carnsore in the night. The coxswain, Patrick Kavanagh, found horses, and by seven in the morning the boat had been drawn a dozen miles by road towards the wreck. When her crew saw the water they would not go. They thought that any boat that went near the ship would be smashed. Kavanagh was the only one who was willing, and it took him the rest of the day to find twelve other men. They started towards evening, but it got dark, with wreckage floating all round them, and they had to turn back. The people in the ship spent another night in her. By the next morning the wind had dropped. Then the crew who had refused got into their boat, and a clergyman named Manning, who was the honorary secretary, went with them, and they brought off every one of the nineteen, with the captain’s wife and her sister among them.
-
-[note]
-*Wexford People*, 1 December 1880, p. 8, which names the men who went on the first day and says that on the second the boat had “on board her own crew”; [*The Lifeboat*, vol. 11, no. 119, February 1881](https://lifeboatmagazinearchive.rnli.org/volume/11/119/john-a-harvie), for the night journey; [no. 121](https://lifeboatmagazinearchive.rnli.org/volume/11/121/summary-of-the-meetings-of-the-committee), for the thanks voted to the Rev. T. W. Manning. The newspaper has the refusal on Friday 26 November and the rescue on the Saturday, and the journal seems to have them a day later. The newspaper is followed.
-
-On 8 December Henry had them in front of him, in the custom house at Wexford. A reporter had come to listen. Henry was for letting him print it all, and said that “the more publicity these things got the better”, but the officials who were sitting with him thought that it was unfair to the men before anything had been decided, and their evidence was kept out of the paper. Henry sent it to London. What the committee decided is not known. When the institution’s own journal told the story of the John A. Harvie in February, it said that “after some delay” a volunteer crew had been found, and did not say why one had been needed.
-
-[note]
-*Wexford People*, 11 December 1880, p. 6; *Wexford Independent*, the same day, p. 2 (search extract only). *The Lifeboat*, no. 119, as above.
-
-There were two lifeboats at Douglas, a large one and a small one. The small one had been paid for by some thirty thousand Sunday school children in Manchester and Salford, and was named after them. Henry came there in the Waterwitch in August 1881 and took the crew out to practise, and two months after that he was sent for.
-
-[note]
-*Isle of Man Times*, 20 August 1881, p. 5, and 29 October 1881, p. 4. The boats were the John Turner-Turner and the Manchester and Salford Sunday Schools: [*The Lifeboat*, vol. 11, no. 123, February 1882](https://lifeboatmagazinearchive.rnli.org/volume/11/123/lebu).
-
-On 20 October a sailing ship called the Lebu was left at anchor about six miles out in a rising gale, because the steamer that was towing her had begun to fill with water and had let her go. She put up a signal for help. The large lifeboat struggled out towards her for some hours and was nearly there when the signal came down again, and so she turned back. Her crew had hardly landed when they heard a gun. The Lebu wanted them after all, and by then the tide had gone out and left the large boat aground.
-
-[note]
-*Isle of Man Times*, 22 October 1881, p. 5, which reports the inquest in full; *The Lifeboat*, no. 123, as above, which puts the ship about five miles out.
-
-Thirteen men went in the small one. Frank McAlearney, the second coxswain, who had charge of her, was still in the clothes that he had come ashore in, and he could not swim. It was dark when they reached the ship. They got her people down by a rope, the two women first, and last of all the captain, who had said that he would stay with her and then changed his mind. That made twenty-nine in the small boat, and McAlearney said that they had to stow them away as well as they could. There were too many in her for the men to row properly, so they put up a sail and ran for home. They were about a mile from Douglas when a very heavy sea lifted her stern and drove her bow under, and she turned over.
-
-[note]
-McAlearney’s evidence at the inquest, *Isle of Man Times*, 22 October 1881, p. 5. The rowing, the sail and the sea that turned her over: *The Lifeboat*, no. 123, as above.
-
-Like most of the institution’s boats she was made to come upright again, and after about two minutes she did. Those who could climbed back in and looked for their oars. They thought that they heard somebody call, and they stopped and listened, and shouted, “and did not hear the voice again”. Four of the lifeboatmen were drowned, and the captain and six of his crew. George Elliott, who was one of the four, had five children, and the youngest was three weeks old. When the ship’s mate gave his evidence the next day the Lebu was still lying safe at her anchor. On the Sunday the lifeboat was drawn through the town on her carriage behind the coffins, with the nine men who had come back sitting in their places, and four of the seats empty.
-
-[note]
-*Isle of Man Times*, 22 October 1881, p. 5, and 29 October, p. 4; *Mona’s Herald*, 2 November 1881, p. 4. The other three were Thomas Clucas, Thomas Kelly and John Campbell.
-
-Henry answered to an office in London, in a house at 14 John Street, off the Strand, and the secretary there was Richard Lewis. As soon as Lewis heard, he wrote to the people in Manchester who had paid for the boat, and told them that it had come of bad management of the sail. His letter got into the newspapers. He also sent Henry to find out what had happened. On the Wednesday after the wreck Henry and the local committee had the men in and went through the whole of it, in what was called “a most searching investigation”, and they found that the crew were not to blame. It had been “purely an accident”. One of the papers in Douglas said that Lewis owed the crew a full apology. By February the institution had come round to Henry’s view. The “real cause”, its journal said, was a heavy breaking sea, on a night too dark to see it coming, and a boat that was heavily laden.
-
-[note]
-The same papers of 29 October and 2 November 1881; *The Lifeboat*, no. 123, as above. The evidence that the men gave to Henry was not printed. The address is in Captain Hall’s article of 1920.
+The rates of pay and the rules for crews, May 1880: [*The Lifeboat*, vol. 11, no. 116](https://lifeboatmagazinearchive.rnli.org/volume/11/116/life-boat-regulations). The crew near Wexford: The ship was the John A. Harvie, and the lifeboat came from Carnsore. *Wexford People*, 1 December 1880, p. 8, and 11 December 1880, p. 6; [*The Lifeboat*, vol. 11, no. 119, February 1881](https://lifeboatmagazinearchive.rnli.org/volume/11/119/john-a-harvie). What the committee in London decided is not known.
 
 [picture 48john]
 Kind: P
@@ -442,40 +366,38 @@ Caption: John Street, off the Strand in London, in an old engraving. The lifeboa
 Credit: From Austin Brereton, “The Literary History of the Adelphi and its Neighbourhood”, 1909. Out of copyright, from Wikimedia Commons
 Source: https://commons.wikimedia.org/wiki/File:The_Society_of_Arts,_John_Street,_Adelphi.jpg
 
-Henry was at Douglas again on 1 September 1882. He wanted the small boat, the one that had turned over, tried in the large one’s place, and the men would not go out in her. The reason that they gave was the pay, which they said was not enough. Henry said that he had never in his life had to do with a more unruly set of men.
+It might take him a day in the train, and then fifty miles and more in an open carriage, to get to a boat. When he got there he had her launched and went out in her himself, whatever the weather was. Rough water was what the men needed to practise in, and an inspector was very often wet to the skin and had to stay so for hours. Most of the boats stood on a carriage with four wheels, which had to be backed down the beach until the waves were breaking about it. The crew sat in their places with their oars held out, and when the coxswain saw his chance he shouted, and everybody on the beach hauled on the ropes, and she ran off the end of the carriage into the surf. If the men were slow to row, the next wave would turn her sideways and throw her back up the beach. In 1886 he made 117 of these visits.
 
 [note]
-*Isle of Man Times*, 2 September 1882, p. 4. The print is bad here, and “a more unruly set of men” is a reading of it. The paper calls her the boat given by the Salford Sunday schools, which was the one in the wreck of the Lebu and stayed at Douglas until 1887: [list of the boats at Douglas](https://en.wikipedia.org/wiki/Douglas_Lifeboat_Station).
+[Captain Basil Hall, “Twenty-Five Years of Life-Boat Work”, *The Lifeboat*, vol. 24, no. 268, February 1920](https://lifeboatmagazinearchive.rnli.org/volume/24/268/twenty-five-years-of-life-boat-work-by-captain-basil-hall-rn-late-inspector-of-life-boats), pp. 12 to 15, for an inspector’s life. He was writing of his own years, and not of Henry. How a boat was launched: [Richard Lewis, *History of the Life-boat, and its Work* (1874), pp. 95 to 97](https://archive.org/details/historylifeboat00lewigoog). Llandudno, 3 March 1886: [*North Wales Chronicle*, 13 March 1886](https://newspapers.library.wales/view/4452668/4452674/60), which prints his entry. The 117 visits are counted from the lists in *The Lifeboat*, vol. 13, nos. 141 to 143.
 
-At Ramsey, farther up the coast, he went out that year with a coxswain who was plainly drunk. A man named Galloway, who was in the boat with them, remembered how Henry “tried again and again to get that man to sail his boat reasonably”. Whenever Henry gave an order the coxswain took care to give the opposite one. The crew mostly did what the coxswain told them, “but sometimes there was confusion, and neither was obeyed”.
+[picture 48lj81]
+Kind: L
+Caption: The Laura Janet, the first lifeboat at St Annes, in Lancashire, on her carriage with her crew in their cork jackets, thought to be on the day that she was named, 24 September 1881. Henry was there to hand her over.
+Credit: Glass negative in St Annes Library, from Red Rose Collections, Lancashire County Council. Out of copyright by age. Cropped
+Source: https://redrosecollections.lancashire.gov.uk/view-item?i=231830
 
-[note]
-Mr Galloway’s evidence in the *Report from the Select Committee on the Royal National Lifeboat Institution* (1897), Q. 7807 to 7810, p. 378. He was speaking fifteen years afterwards, and is the only witness to it.
-
-In August 1883 Henry had a new lifeboat to hand over at Port Erin, at the other end of the island, and at least five thousand people came to see her, most of them by train, on a wet Tuesday. “All I know about the boat,” he said, “is that she is called the Ann and Mary, of Manchester. She is probably a memorial boat.” He told them what the men were paid, and that it was only for the work they did. Then he spoke to “those who do not understand lifeboats”. Not one of the boats had ever been lost. They had been turned over, and men had been drowned by it, but she would always come up, “and if twenty holes are knocked in the bottom of one she will float just the same”.
-
-[note]
-*Isle of Man Examiner*, 1 September 1883, p. 2 (Manx National Heritage). The Tuesday was 28 August.
-
-The crew showed them. They rowed out into the bay, took off everything that they could spare, got on to one side of the boat all together and jerked at her until she went over, and they went over with her. In eight or ten seconds she was up again. They did it a second time, and then they rowed across to Henry’s yacht, where there were dry clothes for them. It was what had happened to the men at Douglas, but in daylight and in a calm bay, with everybody expecting it. The December before that, at St Annes in Lancashire, Henry had gone over with the crew himself.
+At Llandudno, in North Wales, in March of that year, the snow was deep on the ground, and there was a strong gale blowing. It took ten horses instead of eight to get the boat down to the sea, and part of the harness broke. Henry was out in her for an hour and a half. Then he came in and wrote it up in her log. “Found all in good working order,” he put. “Took the boat afloat in a good deal of surf. Used ten horses. All satisfactory except the shaft horses’ harness, not owned by us.”
 
 [note]
-The same. That he was turned over at St Annes is from his evidence at the Birkdale inquest, *Southport Visiter*, 21 December 1886, p. 3. The day was 20 December 1882: the same paper, 14 December 1886.
+[Captain Basil Hall, “Twenty-Five Years of Life-Boat Work”, *The Lifeboat*, vol. 24, no. 268, February 1920](https://lifeboatmagazinearchive.rnli.org/volume/24/268/twenty-five-years-of-life-boat-work-by-captain-basil-hall-rn-late-inspector-of-life-boats), pp. 12 to 15, for an inspector’s life. He was writing of his own years, and not of Henry. How a boat was launched: [Richard Lewis, *History of the Life-boat, and its Work* (1874), pp. 95 to 97](https://archive.org/details/historylifeboat00lewigoog). Llandudno, 3 March 1886: [*North Wales Chronicle*, 13 March 1886](https://newspapers.library.wales/view/4452668/4452674/60), which prints his entry. The 117 visits are counted from the lists in *The Lifeboat*, vol. 13, nos. 141 to 143.
 
-The leading men of Peel, the fishing port on the west side of the island, did not want a lifeboat. They voted against it on 26 November 1883, because of what it would cost them every year, and wrote to tell Henry not to come. He had been off that coast in his yacht in the summer, when a barge called the Flora was wrecked a few miles to the north, and had been convinced since then that Peel ought to have a lifeboat. He was on the island already. He had had the Port Erin boat out in rough weather on the 22nd, and on the 28th he took the Ramsey boat straight out into a gale. On the 30th he wrote to Peel that they could have their boat whether they subscribed to her or not, and the next day he came. A penny a man from the crews of the fishing fleet would keep her, he told them. They voted for her, and gave him three cheers.
+* * *
 
-[note]
-Peel: *Manx Sun*, 8 December 1883, p. 4; *Mona’s Herald*, 5 December 1883, p. 5; *Isle of Man Examiner*, 8 December 1883, p. 5, for the cheers. Port Erin: *Isle of Man Examiner*, 24 November 1883, p. 5, and Ramsey: *Isle of Man Times*, 1 December 1883, pp. 13 and 21 (search extracts only). That he stayed on the island between the two is an inference.
-
-A month later, in the first week of January, he was off Youghal, in County Cork, in a rough sea, with a bag of oil towing behind the lifeboat, to find out whether it would calm the water. It did when the waves were moderate, but the big ones went on breaking right over her. He was inventing things as well, as he had when the Navy left him without a ship. In April 1882 he had shown a lifebuoy at an exhibition in London, made like a little boat, with oars and food in it, that hung at a ship’s stern and could be let go by a handle. In November 1884 he brought the committee at Douglas a model of a gangway, so that a crew could get into the lifeboat from the pier. By February 1886 they were asking him about lifeboats driven by steam. “Nothing has been tried yet,” he told them. “There has only been a model made.” Then a Captain Gell said that Henry was one of the men who had patented it, and they laughed.
+On the night of 20 October 1881 thirteen men rowed from Douglas, on the Isle of Man, in a gale, to a ship called the Lebu, which was lying at anchor about six miles off and signalling for help. They got sixteen people down out of her by a rope. That made twenty-nine in a small boat, and there was no room left to row her, so they put up a sail and ran for home. A mile from Douglas a heavy sea drove her bow under, and she turned over. In about two minutes she righted herself. Those who could get hold of her climbed back in and looked for their oars. They thought that they heard somebody call, and they stopped and shouted, “and did not hear the voice again”. Four of the lifeboatmen had been drowned, and seven of the people from the ship. Those seven would have been safe if they had stayed where they were, for the Lebu rode out the gale at her anchor.
 
 [note]
-The oil, 2 January 1884: *Irish Examiner*, 4 January 1884, p. 2. The lifebuoy: *Liverpool Mercury*, 13 April 1882; *Manchester Courier*, 18 April 1882, p. 6. The gangway: *Isle of Man Weekly Times*, 8 November 1884. Steam: *Isle of Man Times*, 20 February 1886, pp. 3 and 11. The institution’s first steam lifeboat was the Duke of Northumberland, in 1890.
+McAlearney’s evidence at the inquest, *Isle of Man Times*, 22 October 1881, p. 5; [*The Lifeboat*, vol. 11, no. 123, February 1882](https://lifeboatmagazinearchive.rnli.org/volume/11/123/lebu), which puts the ship about five miles out.
 
-Most places were proud of their boat, and made a holiday of her coming, and Henry spent a good many afternoons on platforms with mayors and brass bands. The grandest was at Blackpool in September 1885, when nearly thirty mayors drove in the procession in their robes. He was in a state carriage with the Mayor of Liverpool, who told the people that the boats were probably the least important part of the work, because without crews no money would be of any use.
+The secretary of the institution in London, Richard Lewis, did not wait to hear any more. He wrote to the people who had paid for the boat, and told them that it had come of bad management of the sail, and his letter got into the newspapers. Then he sent Henry to find out what had happened. On the Wednesday after the wreck Henry and the gentlemen who managed the boat at Douglas questioned the nine survivors, and decided that Lewis was wrong. The crew were not to blame, they said, and it had been “purely an accident”. One of the Douglas papers told Lewis that he owed the men a full apology. It was February before the institution admitted that the men had done nothing wrong. The real cause, its journal said then, was a heavy breaking sea, on a night too dark to see it coming.
 
 [note]
-*Liverpool Mercury*, 30 September 1885, p. 7; *Manchester Courier*, the same day, p. 8 (both British Library Newspapers).
+*Isle of Man Times*, 29 October 1881, p. 4; *Mona’s Herald*, 2 November 1881, p. 4; *The Lifeboat*, no. 123, as above. The evidence that the men gave to Henry was not printed.
+
+That September, eleven months after the wreck, Henry came back to Douglas to take the crew out. The boat was the one that had turned over with them, and they would not get into her. They said that the pay was not enough. He is reported as saying that he had never in his life had to do with a more unruly set of men.
+
+[note]
+*Isle of Man Times*, 2 September 1882, p. 4. The print is bad here, and “a more unruly set of men” is a reading of it. That the boat was the same one is from the paper, and the [list of the boats at Douglas](https://en.wikipedia.org/wiki/Douglas_Lifeboat_Station).
 
 [picture 48black]
 Kind: O
@@ -483,149 +405,59 @@ Caption: The launch of the lifeboat Samuel Fletcher at Blackpool on 29 September
 Credit: The Graphic, 10 October 1885, page 9. Newspapers.com. Out of copyright by age. Joined from two views of the page
 Source: https://www.newspapers.com/image/393784660/
 
-Two weeks after that, on 14 October, a lifeboat was launched at Peel, where they had voted to have one two years before. They drank to the Navy at the lunch, and it was Henry who had to answer. He was sorry that there was no better man to do it, he said, because he was on the retired list. The Navy had kept his name among its officers for five years after he left it, which was as long as a lieutenant could stay there without serving, and in July 1884 it had retired him, at 36, with a pension of about £109 a year. But he was very proud, he told them, of having been brought up in it.
+## Nicer talking here
+
+There were sixteen men in the lifeboat that went out from Southport to the wreck of the Mexico on the night of 9 December 1886, a week after Henry had told the crowd at Maryport that men who held on to their boat could not possibly be drowned. A wave turned her upside down. She did not come up again, and only two of the sixteen lived. One of the two was a fisherman of about 26 called Harry Robinson. He had been underneath her for about an hour, out at sea in the dark, with his mouth against a valve in the floor of the boat, where a little air came through. His brothers Dick and John had been in her with him, and both of them were dead.
 
 [note]
-*Isle of Man Times*, 17 October 1885, p. 2 (iMuseum), which gives the speech in the third person. The boat was the John Monk. His retirement: ADM 196/39 and ADM 196/17, and the Order in Council of 1870.
+*Southport Visiter*, [14 December 1886, p. 5](https://www.newspapers.com/image/807914829/), and [21 December, p. 3](https://www.newspapers.com/image/807925675/). Robinson’s age is from J. Allen Miller, *The Great Lifeboat Disaster of 1886*, ed. Andrew Farthing (Sefton Libraries, 2001), p. 52. Some papers call him Henry.
 
-At Whitehaven, a coal port in Cumberland, Henry had been three miles out to sea with the lifeboat’s crew in October 1882. One of the men who had a place in the boat was a sailor called James Henney. He lived in Catherine Place with his wife, Eliza Jane, whose brother, Thomas Craddock, was in the crew as well. By the end of 1885 they had three small boys, and the youngest was a few weeks old.
-
-[note]
-*West Cumberland Times*, 7 October 1882, p. 5, and [9 January 1886, p. 8](https://www.newspapers.com/image/1367749806/).
-
-On 2 January 1886 one of the newspapers in the town said that the lifeboat’s crew never answered a call as they ought, that some of them were always more or less drunk, and that they had probably never saved a life. On the evening of the 7th they were called out. A Swedish ship, the Cygnus, had run aground in a gale at Workington, a few miles up the coast, and they sailed there in less than half an hour. There was no light on the ship. They had gone right past her in the dark when the ironworks on the shore tipped out its burning slag, and by the glare of it they saw her behind them. They took down the sail and rowed back, and were within fifty yards or so when their oars hit the bottom. The boat was among the breakers there, and they could not row out of them, so they put the sail up again to get clear. They anchored half a mile off to wait for a tug. It was nearly nine o’clock when a wave filled the boat, and the next one turned her over.
+Another lifeboat had gone out that night to the same wreck, from St Annes, on the other side of the mouth of the river Ribble. She had turned over too, and nobody in her had lived at all. On Saturday 18 December an inquest was held on the men from both boats, in the hotel at Birkdale, close to Southport, where they had been laid out on straw in the coach house. Twenty-nine men had gone out in the two boats. John Jackson, the other man who had lived, was ill, and so Robinson was the only one of the twenty-nine who could be there. A number of fishermen had come in to hear what was said to him.
 
 [note]
-*West Cumberland Times*, 9 January 1886, p. 8, and [13 January, p. 3](https://www.newspapers.com/image/1367749809/); what the newspaper of 2 January had said was read out at the inquiry, *Whitehaven News*, [14 January 1886, pp. 5 and 6](https://www.newspapers.com/image/1363012890/).
+The inquest of 18 December 1886, here and to the end of this part of the chapter: *Southport Visiter*, 21 December 1886, p. 3. The coach house: Miller, p. 18. John Jackson’s illness: Miller, pp. 22 and 38.
 
-In about half a minute she came up again. Most of the men were in the water, and Craddock was hanging from her by one leg, which was caught in a rope, and could hear somebody crying out. They hauled him in, and he looked round to see who was missing. “We’ve lost Henney,” he said. James Morris, the coxswain, could hear Henney too. He was four or five boat’s lengths away, and he was shouting to Morris by name. “Jim, come for me.” The anchor rope was caught under the boat, and they could not move until they had cut it. Then they rowed towards the voice for ten minutes or more, with a man at every oar, until they could do nothing more against the sea. The ten men in the Cygnus did not know that a lifeboat had been near them. Nine of them were taken off before it was light, by volunteers in a tug’s boat. A man who was walking to work at half past five the next morning found Henney on the shore at Maryport, with his cork jacket on.
-
-[note]
-*West Cumberland Times*, 9 January 1886, p. 8, and 13 January, p. 3.
-
-The telegram from London reached Henry at Kingstown on the Saturday. He was to go to Whitehaven at once, and when he had seen the honorary secretary there, Mr Tyson, he was to “call at once upon the widow, and convey to her the sincere condolence and sympathy of the Institution”. Henney was buried on the Sunday. The town band went in front playing the Dead March, the lifeboat crew were there, and it was one of the largest funerals that Whitehaven had seen. Henry may not have got there in time for it, but he had been to see Eliza Jane by the Monday afternoon.
+Robinson told the coroner how the boat had stayed upside down, and how he had got out. Then Henry was allowed to question him. He had looked over the Southport boat five weeks before she was lost, and had found nothing wrong with her, and what he wanted to know was why the men underneath had not helped her to come up. There was a rope looped along the outside of every lifeboat for a man in the water to hold. If enough of them had got out from under her, on the sheltered side, and pulled on it, they might have brought her over.
 
 [note]
-*West Cumberland Times*, 13 January 1886, p. 3; *Whitehaven News*, 14 January 1886, pp. 5 and 6.
+The same.
 
-He went from there to the harbour office, where the crew were waiting to be questioned. Captain Mann, the harbour master, was in the chair, and he said that he supposed Lieutenant Tipping had been sent down “to pry into the particulars”.
-
-[note]
-The inquiry, Monday 11 January 1886, here and in the eight paragraphs that follow: *West Cumberland Times*, 13 January 1886, p. 3; *Whitehaven News*, 14 January 1886, p. 6, part of which is too dark to read.
-
-“To assist you in the inquiry,” said Henry, “and report to our office in London.”
-
-They called in Morris. When he came to the sail, Henry said that it was a risky thing to put one up among breakers, and asked whether they had not been afraid that it would turn them over. Morris said that it had been quite impossible to row, and that there was no other way of getting out. Henry asked whether the men had been using the lines that went across their knees to hold them in. Morris had told them to, he said, but the night was so dark that he could not see whether they had done it.
-
-“When did you miss the poor fellow who was drowned?” Henry asked, and they told him what Craddock had called out, and what Morris had heard. “Our people are anxious to know how this accident happened,” he said, “in order to try to avoid them in future.” Then he said that the next important point was what they had done to save Henney after the rope was cut. They told him that as well.
-
-He thought that it was plain how Henney had died. He had come clear of the boat. One of the others said that nobody had been tied in, and Henry said that they must never do it. It was against all the rules, and the institution would not keep the family of any man who was found to have lashed himself in. He remembered a boat where the men had. She had gone over among the breakers and been held there, with her masts jammed in the rocks.
-
-Mr Tyson brought up what the newspaper had said. Had the men been drinking? “No, sir,” said Morris, “it is a lie.” Henney had never touched it at all. Mr Tyson asked Henry whether he could suggest anything that would improve the crew, and Henry said that he could not. What he did think was that nothing would be much better until the Government made every ship carry lights that she could hang in her rigging when she was in trouble. They had gone past the Cygnus because they could not see her.
-
-Then Henry turned to Mr Tyson. “What steps are you going to take with regard to the subscription for this poor man’s wife and family?” he asked. Mr Tyson said that there would be a book for it in every bank in the town.
-
-The report that the two of them signed with Captain Mann cleared the crew of all blame, and the committee in London gave them double pay for the night. The institution put £200 into the fund, and by March there was £277 in it. Eliza Jane had £27 to stock a shop. The rest was put in the savings bank, and she was paid nine shillings a week out of it for as long as it lasted.
+“Did it never occur to you,” said Henry, “to get outside by the life-lines, and let her go over?”
 
 [note]
-*Whitehaven News*, 14 January 1886, p. 6; *The Lifeboat*, vol. 13, nos. 141 and 144; *West Cumberland Times*, [6 March 1886, p. 5](https://www.newspapers.com/image/1367749899/), where the word “shop” is dark and is the probable reading.
+The same source as for the paragraph after this one.
 
-## The men who went
-
-On 29 November 1886 Henry had a new lifeboat to hand over at Lytham, on the coast of Lancashire, and about a thousand people came down to the beach to see her. She had a deep, heavy keel, and tanks that would take in nearly a ton of water to steady her in a bad sea. He told them that she was a better boat in every way. He was 38, and had been an inspector for seven years.
+“Who is going to get outside in a sea like that?” said Robinson. “It is nicer talking here than being there.”
 
 [note]
-*Blackburn Standard*, 4 December 1886, p. 7 (British Library Newspapers); [*The Lifeboat*, vol. 13, no. 143](https://lifeboatmagazinearchive.rnli.org/volume/13/143/additional-stations-and-new-life-boats). That he took each crew out twice a year, in the next paragraph, is from his evidence to the inquiry.
+The same, for the question and the answer.
 
-Lytham stands at the mouth of the River Ribble. St Annes is a few miles along the same shore, nearer the open sea, and Southport faces them both from the other side of the water, behind miles of sand that the tide covers twice a day. A ship caught off that coast in a westerly gale could be driven on to the banks and broken up there, and so each of the three towns kept a lifeboat. Henry inspected all three. Twice a year he came and took the crews out in them, looked over the gear, and sent a report to London.
+* * *
 
-William Johnson, the coxswain at St Annes, was on the beach to see the new boat, and the last that Henry had heard of him was that he was dying. Henry had been at St Annes on the 4th of that month to take the crew out. Johnson was ill at home, and the second coxswain, Charles Tims, had the boat instead. They told Henry that it was consumption, which is tuberculosis, and that Johnson had it very badly. Henry was pressed for time. He spoke to the secretary of the station, left a message to say that he was sorry not to have seen Johnson, and did not expect to see him alive again. Now here he was, a fisherman of 35, looking just as he always had. Henry shook hands with him. “I heard you were very ill,” he said. “I was so,” said Johnson, “but I am better now.” Henry told him that he was glad to see him well again.
-
-[note]
-Henry’s evidence to the Board of Trade inquiry, 15 December 1886: *Manchester Courier*, 16 December, p. 5 (British Library Newspapers); *Southport Visiter*, [16 December, p. 5](https://www.newspapers.com/image/807919353/).
-
-On the Saturday of that week a ship went down on the banks. Johnson took the St Annes boat out to her, and brought in her captain and his men, who were clinging to a mast. A concert was being held at St Annes that night to raise money for the lifeboat, and in the middle of it the crew walked in with the people they had saved.
+Henry had been at St Annes on 4 November, five weeks before the wreck, and he was pressed for time. Charles Tims, the second coxswain, took the boat out for him. The coxswain, who steered the boat and commanded her, was William Johnson, and he was at home. He was a fisherman of 35, and they told Henry that he had consumption, which is tuberculosis, and had it very badly. Henry left a message to say that he was sorry not to have seen him. He did not expect to see him alive.
 
 [note]
-Charles Macara, [*Recollections* (1921), pp. 182 to 186](https://archive.org/details/recollections00macauoft). The ship was the Yan Yean, 4 December 1886.
+Henry’s evidence on 15 December 1886: *Southport Visiter*, [16 December, p. 5](https://www.newspapers.com/image/807919353/); *Manchester Courier*, the same day, p. 5 (British Library Newspapers).
 
-The lifeboat at Southport, which Henry had inspected at the beginning of November, was called the Eliza Fernley. He had been out in her with her coxswain, Charles Hodge, who was 60 and had been a pilot and the skipper of rich men’s yachts, and with Dr George Pilkington, a surgeon in the town, who was the honorary secretary. Everything about her was in good order.
-
-[note]
-*Southport Visiter*, [14 December 1886, p. 5](https://www.newspapers.com/image/807914829/), and for Hodge [16 December, p. 3](https://www.newspapers.com/image/807919209/).
-
-All of these boats were built to right themselves, and were called self-righting boats. There were cases of air in the bow and the stern and a heavy iron keel underneath, so that if a sea rolled one of them over she ought to go on rolling until she was upright again, and the water would run out of her through valves in the floor. As Henry understood it, the only thing likely to stop her was the crew. A man who finds himself in the dark under a boat takes hold of a seat and hangs on, and his weight helps to keep her where she is. Henry had seen it from underneath, in December 1882, when the St Annes boat was turned over on purpose, for practice, with the crew and himself in her. The men were nervous and held on, and she stayed upside down. When he had made them understand that they were all right, and they let go of her, she came up at once. The inspectors used to do this at a new station, to show the men that they could trust the boat. At Southport the men trusted theirs already. She had been there for twelve years, and as far as any of them knew she had never been turned over.
+Three and a half weeks later there was a new lifeboat to be given to Lytham, the next town, and a thousand people came down to the beach. Johnson was there among them, on his feet, looking as well as Henry had ever seen him.
 
 [note]
-Henry’s evidence at the inquiry and the inquest: *Southport Visiter*, 14 December 1886, p. 5, and [21 December, p. 3](https://www.newspapers.com/image/807925675/). The St Annes boat was turned over on 20 December 1882. What he thought the only danger to be is a reading of that evidence.
+The same. The boat for Lytham was handed over on 29 November: *Blackburn Standard*, 4 December 1886, p. 7 (British Library Newspapers).
 
-No crew was kept at Southport to wait for a wreck. When the signal went up the fishermen ran for the boathouse, and those who got there first had the places if Hodge thought them fit. They had a pound each for a night. That winter it was a great deal of money, because the shrimps that they lived by had been scarce for two years, and some of them were taking home eight or nine shillings a week. Thomas Jackson and Timothy Rigby had a house between them in Railway Street, with their two wives and six small children. Rigby had dropped out of the club that would have paid to bury him, because he could not find the money for it. In the second week of December Jackson pulled some mussels off the legs of the pier, which his wife sold for one and sixpence. On Wednesday the 8th there was nothing in their house to eat but dry bread.
-
-[note]
-*Southport Visiter*, [11 December 1886, p. 5](https://www.newspapers.com/image/807925098/), 14 December, p. 5, and 16 December, pp. 3 and 5; J. Allen Miller, *The Great Lifeboat Disaster of 1886*, ed. Andrew Farthing (Sefton Libraries, 2001), p. 33.
-
-The next day it blew a gale. At about noon people on the front at Southport could see a ship a long way out that was trying to ride it out at anchor. She was the Mexico of Hamburg, with twelve men in her, four days out of Liverpool on her way to Ecuador, and after dark she was driven on to the sand. The men tied themselves into the rigging and burned oakum, which is old rope picked to pieces, dipped in turpentine, and when the light was seen on shore all three of the towns sent out their boats.
+“I heard you were very ill,” said Henry.
 
 [note]
-The official report, by Sir Digby Murray and Captain Chetwynd, printed in [*The Lifeboat*, vol. 13, no. 143](https://lifeboatmagazinearchive.rnli.org/volume/13/143/the-life-boat-disasters-at-southport-and-st-annes); *Southport Visiter*, 11 and 14 December 1886.
+The same source as for the paragraph after this one.
 
-The new boat from Lytham was the first away, at five past ten. A sea threw her on to her side and broke three of her oars, but she got to the Mexico at about a quarter to twelve, and in half an hour she had taken off all twelve men. On her way home she passed a crowd on the Southport shore, and her crew burned a green light to let the people know that the men were saved.
-
-[note]
-The official report, as above; *Manchester Courier*, 14 December 1886, p. 8.
-
-At St Annes Johnson had run about two miles to the boathouse. He told the master of the pier that he was not so well as he would like to be, and then he took the boat out. His brother James went with him, and so did Tims, and another man who had five children, and had eaten nothing all that day but a basin of gruel so that there should be more for them. There were thirteen in her. They rowed for a few hundred yards, put up a sail, and went out of sight.
+“I was so,” said Johnson, “but I am better now.”
 
 [note]
-*Liverpool Mercury* and *Manchester Courier*, 14 December 1886; the pier master’s evidence, *Guardian*, [16 December, p. 5](https://www.newspapers.com/image/257677688/); the official report, for the basin of gruel. The man was Thomas Bonney.
+The same as the note before this one, for both of them.
 
-At Southport Jackson and Rigby had both got places. So had three brothers named Robinson, Harry, Dick and John, the youngest of them 18, and so had Thomas Jackson’s brother John, who had been out in the boat nearly every time for fifteen years, and whom Hodge always put in the bow. Hodge’s nephew was going too. He sold fish and vegetables in the main street, so that he did not need the pound, and he had seven children. His eldest son was against his going. As they left the boathouse he called the boy to him and gave him two rings. “Take these home, love,” he said. “Good night.” Dr Pilkington had been at a ball when he heard, and he ran to the boathouse meaning to go himself, but by then all the sixteen places had been taken.
-
-[note]
-*Southport Visiter*, 11 December 1886, p. 5, and 14 December, p. 5; Miller, *The Great Lifeboat Disaster*, p. 33, for Hodge’s nephew and the rings.
-
-Horses had to drag the boat along the sands for more than three miles before she was opposite the wreck, and it was about eleven when she went into the water. George Rockliffe, who had helped Hodge to pick the crew, was staying behind on the beach with the horses. He asked Hodge whether he would come straight back there if he got the men, and Hodge said that he would. The second coxswain said that if they found the weather better than it looked he would show a green light.
+Henry told him that he was glad to see him well again. On Saturday 4 December a steamer was wrecked on the sandbanks offshore, and Johnson took the boat out and brought her people in. Five days after that the Mexico ran aground, with twelve men in her, who tied themselves into the rigging. Lytham, St Annes and Southport all sent out their boats. The Lytham men got there first, and took everybody off. The sixteen from Southport, who rowed for more than an hour in the dark, very likely came up to an empty ship. As they were turning to get alongside, a sea rolled their boat over. She drifted for about an hour, upside down, before she touched the sand. How the boat from St Annes went over was never known, since all thirteen of her crew were drowned. By the next noon she had been found too, bottom up on the sands on the Southport side of the river.
 
 [note]
-George Rockliffe’s evidence at the inquest, *Southport Visiter*, 21 December 1886, p. 3. The distance is three and a half miles in the official report and nearly four by Rockliffe; one paper has less than two.
-
-It took them more than an hour to row out. They could see a torch on the Mexico that was smouldering as if it had just gone out, but they heard nobody, and it is likely that the Lytham boat had emptied her nearly half an hour before. Hodge was bringing the boat round, side on to the waves, to drop his anchor and get alongside. The men wanted to go up to windward of the ship and let the boat fall back to her, and John Jackson told Hodge that he was going to drown them all. Jackson was just going to let the anchor go when what he called “a big green sea” hit the boat and rolled her over.
-
-[note]
-John Jackson’s and Harry Robinson’s evidence, *Southport Visiter*, 14 December 1886, p. 5, and 21 December, p. 3. That the Lytham boat had already emptied the Mexico is likely from the times in the official report. Robinson told the inquest that he thought the Southport men had got there first.
-
-[picture 48iln]
-Kind: L
-Caption: The Southport lifeboat, the Eliza Fernley, turning over beside the Mexico on the night of 9 December 1886, as an artist imagined it for a London magazine nine days later.
-Credit: Illustrated London News, 18 December 1886, from Wikimedia Commons. Out of copyright by age. Enlarged
-Source: https://commons.wikimedia.org/wiki/File:Capsizing_of_the_lifeboat_Eliza_Fernley.jpg
-
-She did not come up again. The anchor had gone out of her on its rope, and nine of the men were underneath. Harry Robinson had caught hold of somebody’s legs, and then of a seat, and then he found one of the valves in the floor. He had heard of men in another boat who had lived by breathing through theirs, and he put his mouth to it and kept it there for as long as he could. None of them could see the others. Each time the water dropped away from them they shouted, to find out whether anybody was missing. John Jackson was outside, holding on to the line along her side, and he called to ask where they were. “We are inside,” Robinson called back. Later he heard Jackson shout that Dick was drowning, and then he could hear his brother choking.
-
-[note]
-The same evidence, for this paragraph and the next three. Some papers call Robinson Henry.
-
-They drifted like that for about an hour, and then Jackson felt the sand under his feet. A man of over fifty was holding on beside him. “Come,” said Jackson, “are you not going to try to get away?” The man said that he did not think he could, because he had cramp in his legs. Somebody under the boat asked if it could not be waded, and Harry Robinson asked how Dick was. Jackson got in to the beach. Robinson was the next to try. He worked his head out under the side of the boat, and when he was clear of her he put it back in again, to tell the others that he had got out and that he was going. There were three men still there, and all of them were alive. One was John Ball, who said that they could not get out at all. The other two were Thomas Jackson and Timothy Rigby.
-
-There was nobody on the beach to go in for them. Some time after midnight Rockliffe had seen a lifeboat coming back under sail, and then she had shown a green light. “Now she’s got the crew,” he said, “and she’s taking them home to the pier.” So the crowd had gone back to the town, and the horses had taken the carriage home. It was the boat from Lytham that he had seen.
-
-Robinson walked across the sands until he met a man who helped him home. When he was able to go out again he went to the house in Railway Street, to see whether Rigby and Thomas Jackson had come in. They had not, and he went back down to the shore to see whether he could meet any of them.
-
-The others were washed up along the shore. A policeman woke Dr Pilkington, and he went from one man to the next on the sands, looking for any sign of life. Rigby and Thomas Jackson were dead. So were Hodge and his nephew. John Robinson was breathing when he was found. Two men carried him up into the sandhills and laid him on some grass, and one of them put his own coat round him and held him until he died. The man with cramp lived for two hours, and Ball until the next night, and he never woke.
-
-[note]
-*Southport Visiter*, 11 December 1886, p. 5, and 21 December, p. 3. The man who gave his coat was Thomas Rimmer.
-
-[picture 48surv]
-Kind: L
-Caption: Harry Robinson and John Jackson, the only two of the sixteen men in the Southport lifeboat who lived, photographed probably in about 1890.
-Credit: Copied by Jonmaddoxuk, CC BY-SA 4.0, from Wikimedia Commons. Cut at the waist, softened and made grey
-Source: https://commons.wikimedia.org/wiki/File:Henry_Robinson_and_John_Jackson._The_two_survivors_from_the_crew_of_the_Eliza_Fernley,_Southport_Lifeboat._Pictured_circa_1890.jpg
-
-When it was light there was still no news of the boat from St Annes. She was found late in the morning, lying bottom up on the sands on the Southport side, and Johnson was one of three men who were hanging head down from her seats. Nobody ever learned what had happened to her, because there was nobody left to tell it. Johnson had kept his mother, who was over eighty, and she had lost two other sons years before, drowned while they were fishing off Blackpool. He and James were brought home to her in carts. As one of them was carried in she said, “Poor thing, I am glad he’s come back again; I had given up all hopes of him.”
-
-[note]
-The official report; *Liverpool Mercury* and *Manchester Courier*, 14 December 1886, for Johnson’s mother; Miller, *The Great Lifeboat Disaster*, p. 36.
+The wreck of 4 December: Charles Macara, [*Recollections* (1921), pp. 182 to 186](https://archive.org/details/recollections00macauoft). The night of the 9th: the official report, by Sir Digby Murray and Captain Chetwynd, in [*The Lifeboat*, vol. 13, no. 143](https://lifeboatmagazinearchive.rnli.org/volume/13/143/the-life-boat-disasters-at-southport-and-st-annes); *Southport Visiter*, 14 and 21 December 1886. That the ship was already empty is likely from the times in the official report. Robinson thought that the Southport men had got there first.
 
 [picture 48lj85]
 Kind: L
@@ -633,92 +465,190 @@ Caption: The Laura Janet, the lifeboat at St Annes, ready to be run off the back
 Credit: Glass negative in St Annes Library, from Red Rose Collections, Lancashire County Council. Out of copyright by age. Cropped
 Source: https://redrosecollections.lancashire.gov.uk/view-item?i=231824
 
-Twenty-seven men had been drowned out of the two boats, and no other night has cost the lifeboats so many of their crews. Where Henry was while it happened is not recorded. When he heard that the St Annes boat was lost he took it, as he told the inquiry, that Johnson had stayed on shore and that Tims had taken her out.
+When Henry heard about St Annes he thought that Johnson had been left on shore, and that it was Tims who had gone.
 
 [note]
-The official report. What Henry took to have happened: his evidence on 15 December, as above.
+*Leeds Mercury*, 16 December 1886 (British Library Newspapers).
 
-By the Monday, 13 December, he was at Southport, where the Government was opening an inquiry in the Cambridge Hall. Sir Digby Murray had come from the Board of Trade to hold it, and beside him sat Captain Chetwynd, the chief inspector of lifeboats, whose orders Henry worked under. The room was crowded. John Jackson was asked whether he knew that there was a rule in the boathouse about tying the anchor down, so that it could not fall out if she went over. He had never seen it. “I was doing what I was told,” he said. Harry Robinson was asked how it had been underneath. He began to tell them what his brother had shouted to the others, and got as far as “stick to”, and burst into tears.
-
-[note]
-*Southport Visiter*, 14 December 1886, p. 5, for this paragraph and the next; *Manchester Courier*, the same day, p. 8.
-
-Henry was called soon after him. He said that he had taken the Southport boat out twice a year since 1879, and that five weeks ago he had found her in excellent condition, with a crew who were fit to handle her. He had never seen her turned over. He handed in a paper from London, which said that in thirty-two years boats of her kind had gone out to wrecks nearly five thousand times and had turned over forty-one times. It was his opinion that the anchor had held her down, and the men who were hanging on inside her.
-
-The Southport men were buried the next day. It rained and sleeted, with a shrill east wind, and there was half-melted snow on the ground. The procession took an hour and ten minutes to go by, between crowds that lined the streets the whole way to the cemetery. Henry and Dr Pilkington were two of the men who carried Hodge. The coffins were set down on a platform beside the grave, with tarpaulins stretched over one end of it. Mrs Hodge was a small old woman, and she sat with her head bowed. The dead men’s children were up there as well, and many of them were crying aloud, from the cold and from grief. There was not room for everybody, and the undertaker had to ask twice for those who were not mourners to get down. Dr Pilkington was the first to go out into the sleet, and the others followed him. One of the dead, who was 24, had been married to Timothy Rigby’s sister, and her baby had been nearly due. It had been born dead since the wreck, and it was buried with him, lying on his arm. When they all said the Lord’s Prayer the voice of one of the orphans could be heard above the rest.
+In fact both of them had gone. Johnson had run two miles to the boathouse. He told the master of the pier that he was not so well as he would like to be, and then he took the boat out. He was found underneath her with two of the others, hanging head downwards from the seats.
 
 [note]
-*Southport Visiter*, 16 December 1886, p. 3. The young man was Peter Wright.
+*Liverpool Mercury*, 14 December 1886; the pier master’s evidence, *Guardian*, [16 December, p. 5](https://www.newspapers.com/image/257677688/).
 
-Johnson was buried at Lytham the same afternoon, and Tims at St Annes, with his brother Reuben, who had been in the boat too. Reuben had played the euphonium in the Fishermen’s Band. The band walked in front of them, and his euphonium lay on his coffin.
+* * *
 
-[note]
-*Blackburn Standard*, 18 December 1886, p. 3 (British Library Newspapers).
-
-On the Wednesday the inquiry met again, and Sir Digby began by reading out a letter that had been sent to him from Blackpool, marked private. The writer had been told by people who helped to launch the St Annes boat that her coxswain was quite unfit to take charge of her, “as he was in the last stage of consumption, and therefore had not the strength to steer”.
+The Government held an inquiry of its own, and did not wait for the inquest. On Monday 13 December Sir Digby Murray of the Board of Trade sat down in a crowded hall at Southport to find out what had gone wrong. Beside him was Captain Chetwynd, the chief inspector of lifeboats, whom Henry worked under. Henry was one of the witnesses, and was to be called after the two men who had lived.
 
 [note]
-*Manchester Courier*, 16 December 1886, p. 5, and *Southport Visiter*, the same day, p. 5, for this paragraph and the next two. In the Courier it is Sir Digby Murray who asks whether he had reported that Johnson was ill. In the Visiter it is Captain Chetwynd.
+*Southport Visiter*, 14 December 1886, p. 5; *Manchester Courier*, the same day, p. 8.
 
-Henry was called back. He told them how he had met Johnson on the beach at Lytham, and what they had said to each other, and that he had not noticed any change in him at all. Sir Digby asked if he happened to know whether the man had been having treatment. Henry said that when he was at St Annes on the 4th he had heard that it was consumption. “In fact I did not expect to see him alive again,” he said, “from the report which I heard of him.”
-
-Then Sir Digby asked what an inspector did when a coxswain was too ill for hard service. Did he not report it, so that the institution could think about whether the man ought to go on? “I cannot remember a case having happened,” said Henry. “I was pressed on that day or I should have gone to see Johnson.” He would have reported it, he said, if he had thought it of vital importance. Tims “was in fact the abler man of the two, and I would rather have seen him coxswain than Johnson”. They asked him whether he had not put it in his report on the station that the first coxswain was ill. “I may have done so,” said Henry, “but I have not a copy of it.” He thought it very probable that he had. The report had gone to London, and what was in it is not known.
-
-The next day he went to St Annes with Sir Digby and Captain Chetwynd to hear what was said there. The men had thought Tims the better commander, as Henry did, but they had wanted Johnson, because nobody knew that piece of the coast so well. The secretary said that Johnson had come to tell him that he was seeing a doctor but was feeling very much better, and that on the day of the other wreck he had looked perfectly fit for it. The three of them went on to Lytham and found the doctor. Johnson used to pay into a club against sickness, and Dr Eason had looked after him for it. He had had consumption for almost the whole of that year, the doctor said, and “had forbidden him to go out in the lifeboat”. He had thought a great deal of Johnson, and was sorry to have to tell them. The reports do not say whether Henry had been told of it.
+John Jackson, the other survivor, was still well enough to come that day. He had been in the bow, with the anchor ready. The coxswain, Charles Hodge, had turned the boat side on to the waves so that they could drop it and come in to the ship. “I told him he was going to drown us all,” said Jackson. Then there came what he called “a big green sea”, and he was in the water holding on to an oar, and Dick Robinson was beside him holding on to another. They asked whether the men who were hanging on inside the boat had not helped to keep her down. “Not in the least,” said Jackson. Had he been satisfied with her? “I have been satisfied up to that time,” he said, “but I have not been satisfied since.”
 
 [note]
-*Liverpool Mercury*, 17 December 1886; *Manchester Courier*, 18 December, p. 5; *Southport Visiter*, 18 December, p. 5.
+*Southport Visiter*, 14 December 1886, p. 5.
 
-The coroner’s inquest was finished on the Saturday, 18 December, at Birkdale, beside Southport, in the Palace Hotel, where the bodies had been laid out. Henry was there for the institution, with leave to put questions to the witnesses. A number of the fishermen had come in to listen. When Harry Robinson had given his evidence, Henry took him back to the hour that he had spent under the boat.
+[picture 48iln]
+Kind: L
+Caption: The Southport lifeboat, the Eliza Fernley, turning over beside the Mexico on the night of 9 December 1886, as an artist imagined it for a London magazine nine days later.
+Credit: Illustrated London News, 18 December 1886, from Wikimedia Commons. Out of copyright by age. Enlarged
+Source: https://commons.wikimedia.org/wiki/File:Capsizing_of_the_lifeboat_Eliza_Fernley.jpg
+
+Harry Robinson was called after him. He had got hold of somebody’s legs under there, and then of a seat, and then he had found the valve. He had heard once of some men at Lytham who had breathed through the valves of their boat. He thought that nine of them were alive under the Southport boat at first. It was too dark to see, and every time the water dropped they shouted, to find out who was missing. He heard Jackson call in from outside that Dick was drowning, and after that he could hear Dick choking. Much later there was sand under them. By then there were only three others left alive with him. “I said to John Ball, have you tried to get out. He said, we cannot at all.” So Robinson had worked his own head and body out under the side of her, and when he was clear he had put his head back in. “I have got out,” he told them. “I’m going.”
 
 [note]
-*Southport Visiter*, 21 December 1886, p. 3, for the whole of the inquest.
+*Southport Visiter*, 14 December 1886, p. 5, and 21 December, p. 3.
 
-“Did it never occur to you to get outside by the life-lines,” he asked, “and let her go over?”
-
-“Who is going to get outside in a sea like that?” said Robinson. “It is nicer talking here than being there.”
-
-“But Jackson got out?”
-
-“Yes, he got out to see which way we were drifting when we were getting cold.”
-
-Henry said that this showed that it could be done. A man with his belt on could put his head underneath the edge of the boat and writhe his body out. Could they not have gone round by the life-lines to the lee side, the one away from the wind?
-
-“It didn’t occur to me at all,” said Robinson, “and it would not do if I were there again.” They had all got over to that side underneath, he said, to see if they could not help her over. He had been lying there himself, and his head had been in the water a lot of the time.
-
-Henry went on to Hodge. He asked whether the coxswain had been as fit as usual to take charge that night.
-
-“He did not go where we wanted,” said Robinson.
-
-“Was he nervous?”
-
-“No, he was not nervous.”
-
-“Did he appear to understand what he was about?”
-
-“Well, we thought so,” said Robinson. “We did not want to go broadside on to the sea.”
-
-When Henry gave evidence himself he told the jury what he had told Sir Digby, that the men who were holding on inside had helped to keep the boat down. If a boat was slow to right herself, he said, the crew should go to the lee side and give her a little assistance. The inspectors were under orders not to turn the boats over with their crews in them, and he told the jury that he did not agree with it. “I think every boat ought to be capsized,” he said, and it should be done at least once a year with the men in her, to give them experience of it. One of those present asked him what the reason was for the order. Henry thought it was that a crew could turn a boat over by standing on her edge and pulling, and that if the fishermen saw how easily it was done they might lose their faith in her.
-
-The jury found that the men had died by misadventure, and they blamed nobody for it. But they agreed with Henry that there had been “a very grave error” in giving up the practice, and asked for it to be brought back. They also had “the gravest suspicion” that there were times when a boat like the Eliza Fernley would not, and could not, right herself.
+He got home across the sands. Then he went out again, to the houses of Timothy Rigby and Thomas Jackson, the two men whom he had left there with Ball, “to see if they had come home, and they had not”. He went back down to the shore to look for them. They had been found dead under the boat. Ball was standing beside it, up to his knees in a pool of water, dazed, and he died that night without having come to himself.
 
 [note]
 The same.
 
-The Government’s report was in the newspapers three days later. It took Henry’s view of the Southport boat. For the boat from St Annes it could give no reason. Her coxswain had been “physically unfit”, and his own doctor had not expected him to live beyond the spring, but by the rules it was the coxswain who answered for a boat once she had been launched, and since he had been drowned “nobody alive is responsible”. The report did not say that the inspector had known he was ill, and no newspaper is known to have taken it up. In London the committee heard with “great satisfaction” that no blame had fallen on the institution. Henry was blamed that winter by people in Ireland, but it was for another wreck.
+[picture 48surv]
+Kind: L
+Caption: Harry Robinson and John Jackson, the only two of the sixteen men in the Southport lifeboat who lived, photographed probably in about 1890.
+Credit: Copied by Jonmaddoxuk, CC BY-SA 4.0, from Wikimedia Commons. Cut at the waist, softened and made grey
+Source: https://commons.wikimedia.org/wiki/File:Henry_Robinson_and_John_Jackson._The_two_survivors_from_the_crew_of_the_Eliza_Fernley,_Southport_Lifeboat._Pictured_circa_1890.jpg
+
+Sir Digby asked what the men had been shouting to each other. “My brother shouted ‘stick to’,” said Robinson, and he burst into tears.
 
 [note]
-The official report, as above, also printed in the *Southport Visiter*, 21 December 1886, p. 5; for the committee in London, *Blackburn Standard*, 24 December, p. 7. That no newspaper took it up rests on those that have been searched.
+*Manchester Courier*, 14 December 1886, p. 8.
 
-The drowned men had left sixteen widows and about fifty children. People all over Britain and in Germany sent money for them, which came to about £31,000 by the next May, and it paid the widows their pensions. Mrs Jackson and Mrs Rigby, from the house in Railway Street, were both still having theirs in December 1936, fifty years after the wreck.
-
-[note]
-*Birmingham Post*, [10 May 1887, p. 5](https://www.newspapers.com/image/816062663/); Miller, *The Great Lifeboat Disaster*, pp. 10 and 52.
-
-The Eliza Fernley had been launched nearly an hour after the boat from Lytham. She and her carriage weighed several tons, and wherever the sand was soft the wheels had gone down into it. Within eleven days of the wreck Henry was at work on a way to stop that. He took seven flat steel plates, each about three feet long, and hinged them end to end in a loose ring round the wheel, so that it laid a road for itself as it turned and picked it up again behind. He had them tried on the beach at Tyrella, in County Down, in June 1888, and four horses went off “at a good trot” with six tons behind them. At Ramsey the next winter a schooner was in trouble, and the lifeboat was afloat eight minutes after the gun. Without the plates, it was said, it would have taken three quarters of an hour. The lifeboats used Tipping’s plates, as they were called, for more than thirty years.
+Henry was called soon after him. He said that he had taken this boat out twice a year since 1879, and that five weeks ago all her gear had been in the best condition. He had brought a paper from London with some figures in it. In thirty-two years lifeboats of this kind had put out to wrecks nearly five thousand times, and they had turned over forty-one times. As for why this one had not come up again, in his opinion it was the anchor, which had fallen out of her as she went over, and it was the men who were holding on inside.
 
 [note]
-The first report of the plates is in *The Times*, 20 December 1886, p. 6; the seven plates of three feet, *Kent Times*, 28 January 1888, p. 4; Tyrella, *Belfast News-Letter*, 19 June 1888, p. 5; Ramsey, 13 February 1889, *Manx Sun*, 16 February 1889, p. 16. The lifeboat journal still had a set of “Tipping’s Plates” in its list of gifts wanted in [June 1923, p. 58](https://rnliarchive.blob.core.windows.net/media/1266/0279.pdf).
+*Southport Visiter*, 14 December 1886, p. 5.
+
+* * *
+
+Charles Hodge, the coxswain of the Southport boat, was buried the next day, and Henry helped to carry him. He had been out in the boat with him at the beginning of November, and with them had been Dr George Pilkington, a surgeon in the town, who was the honorary secretary of the lifeboat. Now he and Dr Pilkington took the weight of the coffin with the other bearers. It took the procession more than an hour to go by, in the sleet.
+
+[note]
+*Southport Visiter*, [16 December 1886, p. 3](https://www.newspapers.com/image/807919209/).
+
+The next morning Sir Digby read out a letter that was marked “private”. The writer lived at Blackpool, and had been talking to some of the people who had helped to launch the boat at St Annes. They said that Johnson ought never to have been in charge of her. He had been “in the last stage of consumption, and therefore had not the strength to steer”.
+
+[note]
+*Southport Visiter*, 16 December 1886, p. 5; *Manchester Courier*, the same day, p. 5.
+
+Henry was called at once. He told them about meeting Johnson on the beach at Lytham. He had not noticed any change in him at all. Did he happen to know, Sir Digby asked, whether the man had been under a doctor? Henry said that when he was at St Annes on the 4th of November he had heard that it was consumption. “In fact I did not expect to see him alive again,” he said.
+
+[note]
+The same.
+
+Sir Digby asked him whether an inspector ought not to report it, when a coxswain was as ill as that.
+
+[note]
+The same source as for the paragraph after this one.
+
+“I do not remember a case,” said Henry. Tims was the abler man of the two, and he would rather have seen Tims coxswain. He would have gone to see Johnson that day, if he had not been pressed. If he had thought that it was of vital importance he would have reported it.
+
+[note]
+The same, for Sir Digby’s question too.
+
+It was Captain Chetwynd who put it to him again. “Did you not report on your station report that the first coxswain was ill?”
+
+[note]
+The same source as for the paragraph after this one.
+
+“I may have done,” said Henry. “I have not a copy. I think it is very probable I did.”
+
+[note]
+The same. In the Courier it is Sir Digby Murray who asks this, and in the Visiter it is Captain Chetwynd.
+
+No such report was produced. By the next morning newspapers in London and Glasgow were telling their readers that the inspector of lifeboats had known that the coxswain of St Annes had consumption, and had not thought him bad enough to be reported.
+
+[note]
+*Portsmouth Evening News*, 15 December 1886; *Morning Post*, *Daily News* and *Glasgow Herald*, 16 December 1886. What was in Henry’s report on the station is not known.
+
+Henry went over to St Annes the next day with Sir Digby and Captain Chetwynd. The boat was back in her house, with hardly a mark on her, and in a corner were the crew’s oilskins and belts and shoes, as they had come off the bodies. They asked the secretary of the St Annes boat about Johnson, and then they went on to Lytham and found the doctor. He had thought a great deal of Johnson, the doctor said. He had been treating him for consumption for most of the year, and he had forbidden him to go out in the lifeboat.
+
+[note]
+*Liverpool Mercury*, 17 December 1886; *Manchester Courier*, 18 December, p. 5; *Southport Visiter*, 18 December, p. 5.
+
+* * *
+
+So by the Saturday, in the hotel at Birkdale, when Henry asked Harry Robinson whether it had never occurred to him to get outside and help her over, he had been answering questions himself all the week. By Robinson’s account John Jackson had got in under the boat with the others for a part of the time.
+
+[note]
+*Southport Visiter*, 21 December 1886, p. 3, for the whole of the inquest, here and as far as the verdict.
+
+“But Jackson got out?” said Henry.
+
+[note]
+The same source as for the paragraph after this one.
+
+“Yes, he got out to see which way we were drifting, when we were getting cold.”
+
+[note]
+The same, for both of them.
+
+“That shows it is possible for a man with his belt on to put his head underneath the gunwale and writhe his body out.” The gunwale is the top edge of a boat’s side, and hers was under the water.
+
+[note]
+The same.
+
+“We could not have turned her over on that side,” said Robinson, “because she always lifted there.”
+
+[note]
+The same.
+
+“Could you not have gone round on the lee side,” said Henry, meaning the side away from the wind, “by the life-lines?”
+
+[note]
+The same source as for the paragraph after this one.
+
+“It didn’t occur to me at all, and it would not do if I were there again. We all got to the lee side, inside, to see if we could not help her over. I was lying there, on the lee side. My head was in the water a lot of times.”
+
+[note]
+The same, for Henry’s question too.
+
+Henry left that, and asked about Hodge. Had he been fit to take charge? Was he nervous?
+
+[note]
+The same source as for the paragraph after this one.
+
+“No, he was not nervous.”
+
+[note]
+The same source as for the lines on either side of this one.
+
+“Did he appear to understand what he was about?”
+
+[note]
+The same source as for the lines on either side of this one.
+
+“Well, we thought so,” said Robinson. “We did not want to go broadside on to the sea.”
+
+[note]
+The same, for the questions and answers about Hodge.
+
+Before they stopped for luncheon Henry took the oath himself. He said that he had been under one of these boats, and had seen her come up as soon as her crew let her. If there was any difficulty about a boat righting, he told the jury, the men should go to the lee side and give her a little assistance. He thought that every lifeboat in the country ought to be turned over with her crew in her, once a year, whatever the orders were, so that they would know what it was like.
+
+[note]
+The same.
+
+The coroner had told the jury at the beginning to put out of their minds anything that they had read in the newspapers that week, and to go by what they heard in that room. The Southport paper took down Henry’s evidence at length. William Johnson was one of the men on whom they were holding the inquest, but so far as the reports go Henry was asked nothing about him that day, and did not say that he had known him to be ill.
+
+[note]
+The same. That nothing was said of it rests on the reports that have been read.
+
+In the afternoon they heard from the people who had been on the beach. Thomas Rimmer had come upon Harry’s brother John lying on the sand, a long way from the boat, just alive. “All we could do was to rub him,” he said. They had carried him up into the sandhills and put some grass under him, and Rimmer had taken off his own coat and put it round him. “He died in my arms.” Near the end there was a fisherman from the St Annes crew, who had got to the boathouse too late that night to have a place. There were thirteen in her, he said, and all in good health, with the exception of the coxswain.
+
+[note]
+*Southport Visiter*, 21 December 1886, p. 3. The man from St Annes was named Hardman.
+
+The jury blamed nobody. London had ordered its inspectors not to turn the boats over with the men in them, and the jury agreed with Henry that the order was a very grave error. But they had “the gravest suspicion”, they said, that there were times when a boat like the one from Southport would not right herself, and could not. Sir Digby’s report was in the papers on the Tuesday. The coxswain of St Annes had been “physically unfit”, it said, but he was the man in charge of the boat, and he was drowned, and so “nobody alive is responsible”.
+
+[note]
+The same; the official report, *Southport Visiter*, 21 December 1886, p. 5, and *The Lifeboat*, vol. 13, no. 143. Henry’s own record is in the chapter “Not passed”.
+
+* * *
+
+The boat from Southport had got away nearly an hour after the one from Lytham that night, because she and her carriage weighed several tons, and the wheels had gone down into the sand. Within eleven days of the wreck Henry was at work on that. He hinged seven flat steel plates end to end in a loose ring round each wheel, so that it laid down a road for itself as it turned, and picked it up again behind. They were still being used on the lifeboats, as Tipping’s plates, more than thirty years later.
+
+[note]
+The official report, as above. The plates: *The Times*, 20 December 1886, p. 6; *Kent Times*, 28 January 1888, p. 4. The lifeboat journal still had a set of “Tipping’s Plates” in its list of gifts wanted in [June 1923, p. 58](https://rnliarchive.blob.core.windows.net/media/1266/0279.pdf).
 
 [picture 48plate]
 Kind: O
@@ -726,35 +656,42 @@ Caption: Henry’s seven plates around a wheel, as a Sydney paper drew them in 1
 Credit: Australian Town and Country Journal, Sydney, 24 November 1888, page 29. Newspapers.com. Out of copyright by age. Enlarged
 Source: https://www.newspapers.com/image/926738779/
 
-Southport and St Annes were both sent another self-righting boat within weeks. On 29 December, off the end of the pier at Southport, Henry had theirs turned over three times. The last time he had her anchor down and her sails up, and she righted herself in less than a minute. A new crew had come forward at St Annes, and in January he went out with them in theirs. The institution tested every boat of the kind that it had, and sent out fifty-nine new ones in a year.
+By Christmas there was another boat in the house at Southport. She was of the same kind, but heavier. It blew a gale all through the night of the 27th, and in the morning there was still a big sea running, and Henry took her out to try her. Twelve fishermen went with him, and Harry Robinson was one of them.
 
 [note]
-*Southport Visiter*, [30 December 1886, p. 5](https://www.newspapers.com/image/807937565/); *Manchester Times*, 1 and 22 January 1887 (British Library Newspapers); *The Lifeboat*, vol. 13, no. 148, and [vol. 16, no. 182](https://lifeboatmagazinearchive.rnli.org/volume/16/182).
+*Southport Visiter*, [30 December 1886, p. 5](https://www.newspapers.com/image/807937565/).
 
-Southport wanted to know whether there was a better kind. It named a small committee to find out, and in the first week of February 1887 they set off to look at the lifeboats on the east coast, with Henry and another inspector. There were Dr Pilkington, the new coxswain and his second, and Robert Ascroft, one of the Southport lifeboat committee, who understood boats. They began at Clacton, in Essex, on Wednesday the 2nd, where a large crowd came to see the self-righting boat put out for them in a good breeze. The new coxswain said that he would like to do away with the cases of air, and give a lifeboat the same sort of ballast as a yacht. The next day they went on to Lowestoft.
-
-[note]
-*Essex Standard*, 5 February 1887, p. 8 (British Library Newspapers); Robert Lamb Ascroft’s evidence, 24 May 1897, in the *Report from the Select Committee on the Royal National Lifeboat Institution* (1897), Q. 6745 to 6747, p. 336. The new coxswains were William Robinson and a man named Rigby. They are not the men of those names in the wreck.
-
-The fishermen on that part of the coast had a lifeboat of another kind. She was a big, broad sailing boat, with no cases of air at her ends, and if she went over she was not meant to come up again. Ascroft had not known until the wreck that there was any such boat, because the institution’s yearly report showed only the self-righting one. They took her out over the sandbanks, to where they could see white water, and tried her in every bit of sea that they could find, and she surprised them all. Henry had been going out in the others for more than seven years. He had told the people at Port Erin that not one of them had ever been lost, and he had told the jury at Birkdale that the men inside the Eliza Fernley had helped to keep her down. Ten years afterwards, when Ascroft was one of the institution’s critics, he told a committee of the House of Commons what Henry had said as he stepped out of the boat at Lowestoft. “My God,” he said, “to think of the number of times I have risked my life in these damned self-righting boats, when such a boat as this exists.”
+They rowed to the end of the pier, put up the masts, and sailed her out over the banks until they were within a few hundred yards of the breakers. It rained and it hailed, and they sat there in their oilskins with the spray coming over them.
 
 [note]
-Ascroft’s evidence, Q. 6748 and 6749, pp. 336 to 337. He is the only witness to what Henry said, and he was speaking ten years later, with a case to make against the self-righting boat.
+The same.
 
-They went on up the coast to Yarmouth, Gorleston, Caister, Cromer and Sheringham, and came back to London. At Southend they tried one more, and a barge came along and left them behind “like smoke”. Captain Chetwynd said that he did not expect a lifeboat to sail like a barge. Ascroft said that she ought to sail like a yacht. By his account he and Henry made drawings at night, when they had time to spare, of the boat that they thought would be right for Southport.
-
-[note]
-Ascroft’s evidence, Q. 6750 to 6755, p. 337.
-
-Ascroft said that the drawings went to a shipbuilder in Liverpool called Claughton, who made the plans from them, and that the institution in London had these changed, so that she would float in three feet of water instead of four. G. L. Watson, who designed yachts and advised the institution, supervised the plans, and he and Henry had talked over the new boat with the survivors and the other fishermen. Afterwards there were several accounts of whose boat she was. The institution’s journal said that Watson had designed her. Claughton said that she was mostly his. “Lieutenant Tipping and myself were designing the boat,” said Ascroft, “and not he.” A newspaper that described her when she was new said that the local committee had drawn her, with Henry’s help. She was eight feet longer than the Eliza Fernley and very broad, with tanks that held water for ballast, and she had a centre-board, as the boat at Clacton had. Which of them thought of giving her one is not recorded. She was not made to right herself.
+The next day he had her turned over at the pierhead, by a rope, with nobody in her. He did it three times, the last time with her anchor down and her sails set, and she came up every time in less than a minute. Hundreds of people had come to look, and the crew were there too. One of them said that he would not be afraid to go anywhere in that boat, in any weather, provided only that if she did upset he could manage to stick to her.
 
 [note]
-Ascroft’s evidence, Q. 6755 to 6767, p. 337; Claughton’s evidence, Q. 6451 to 6465; *The Lifeboat*, vol. 13, no. 148, for the talks with the fishermen; *Lancaster Gazette*, 13 June 1888 (British Library Newspapers), which says that Watson supervised the plans. That the Clacton boat had a centre-board is from Ascroft, Q. 6745 to 6747.
+The same.
 
-The men at St Annes had gone against their new boat by April. They thought her too narrow. Henry had the heavier boat brought over from Lytham and tried her with them on their own sands, and he gave them his support. In May he and another inspector offered them one like her, and they refused that as well. What they asked for was a boat with a deep keel nearly forty feet long, very broad, with two tons of water in her, and in the end they got a big sailing lifeboat too. The person who paid for her would not be named, but asked that she should be called The Brothers. Henry went there to hand her over on 23 May 1888. Earlier in the day the lifeboatmen of all three towns had walked in procession to the promenade, to see a monument to the drowned men unveiled. On the top of it a lifeboatman in stone stands looking out to sea. Another man was the model for him, but it is believed that the sculptor gave him William Johnson’s face.
+* * *
+
+In the first week of February, eight weeks after the wreck, Henry and Dr Pilkington set off for the other side of England to see what other lifeboats there were. They had with them another inspector, Southport’s new coxswain and his second, and Robert Ascroft, who was on the lifeboat committee there.
 
 [note]
-*Liverpool Daily Post*, [26 April 1887, p. 7](https://www.newspapers.com/image/796703646/); *Preston Chronicle*, 21 May 1887, “Stray Notes” (British Library Newspapers); *The Lifeboat*, [vol. 13, no. 150](https://lifeboatmagazinearchive.rnli.org/volume/13/150), for 23 May 1888. The face on the monument: Miller, *The Great Lifeboat Disaster*, p. 54.
+Robert Lamb Ascroft’s evidence, 24 May 1897, in the *Report from the Select Committee on the Royal National Lifeboat Institution* (1897), Q. 6745 to 6747, p. 336; *Essex Standard*, 5 February 1887, p. 8 (British Library Newspapers).
+
+Until the wreck Ascroft had supposed that there was only one kind, the kind that came up again when she was turned over. It was the only one in the institution’s yearly report. But the fishermen of Norfolk and Suffolk had always had another. She was a big, broad sailing boat, and if she went over she was going to stay over. They trusted her not to go over. At Lowestoft they took the party out in her across the sandbanks, to where they could see white water, and tried her in every bit of sea that they could find. Ten years afterwards, when he had fallen out with the institution about its boats, Ascroft told a committee of the House of Commons what Henry had said as he stepped out of her.
+
+[note]
+Ascroft’s evidence, Q. 6746 to 6749.
+
+“My God,” said Henry, “to think of the number of times I have risked my life in these damned self-righting boats, when such a boat as this exists.”
+
+[note]
+Ascroft’s evidence, Q. 6748 and 6749, pp. 336 and 337. He is the only witness to what Henry said, and he was speaking ten years later, with a case to make against the self-righting boat.
+
+They went on up the coast, trying one boat after another, and at night, by Ascroft’s account, he and Henry drew the one that they thought Southport ought to have. A shipbuilder at Liverpool and a man who designed yachts had a hand in her too. She would be eight feet longer than the boat that had been lost, and very broad, with tanks of water low down in her to hold her steady, and she would not right herself. The new men at St Annes would not have the self-righting boat that they had been sent, either. Henry took their side, and they got a big sailing boat as well.
+
+[note]
+Ascroft’s evidence, Q. 6750 to 6767, p. 337; Claughton’s evidence, Q. 6451 to 6465, who said that the boat was mostly his; *The Lifeboat*, vol. 13, no. 148, which says that G. L. Watson designed her; *Lancaster Gazette*, 13 June 1888, which says that the local committee drew her, with Henry’s help. St Annes: *Liverpool Daily Post*, [26 April 1887, p. 7](https://www.newspapers.com/image/796703646/); *Preston Chronicle*, 21 May 1887 (British Library Newspapers); [*The Lifeboat*, vol. 13, no. 150](https://lifeboatmagazinearchive.rnli.org/volume/13/150).
 
 [picture 48stan]
 Kind: P
@@ -762,27 +699,49 @@ Caption: The memorial at St Annes to the lifeboatmen drowned on the night of 9 D
 Credit: Alexander P Kapp, Geograph, CC BY-SA 2.0, from Wikimedia Commons
 Source: https://commons.wikimedia.org/wiki/File:Lifeboat_Memorial,_St_Annes_on_the_Sea_-_geograph.org.uk_-_967104.jpg
 
-Southport had its boat five weeks later. She had been built at Barrow, and was called the Edith and Annie. Dr Pilkington handed her over on 28 June 1888, and Henry took her for the institution, and told the crew that if any of them were lost or maimed it would look after the people who depended on them. Before that the two of them had gone out in her, with Ascroft and the crew. There was a rough sea, and they cruised to and fro in it, and when she came in under sail to the end of the pier Henry sang out that she behaved admirably.
+Southport’s was ready in June 1888. There was a rough sea that day, and before the speeches Henry and Dr Pilkington went out in her with Ascroft and the crew, and cruised to and fro in it. The people on the end of the pier watched her come in under sail. As soon as she was near enough for them to hear him Henry sang out that she behaved admirably.
 
 [note]
-*Liverpool Mercury*, 29 June 1888, and *Manchester Times*, 30 June 1888 (British Library Newspapers); *The Lifeboat*, vol. 14, no. 151. That she was finished at Barrow is from Ascroft’s evidence, p. 337.
+*Liverpool Mercury*, 29 June 1888, and *Manchester Times*, 30 June 1888 (British Library Newspapers); *The Lifeboat*, vol. 14, no. 151.
 
-## The man who would not
+## The boat would live
 
-In the first week of January 1887, four weeks after the wreck of the Mexico, Henry was sent to Dungarvan, in County Waterford, to say whether a coxswain had done wrong by staying at home. On the day before the Mexico was lost a small ship called the Sarah Dickson had been lying in the bay there with a cargo of coal. Her captain’s father, who was an old sea captain himself, had asked him the day before that to move her to a safer anchorage. A gale blew her out to sea, and she was lost with the four men in her. They all came from the town, and had large families there. The lifeboat was kept at Ballinacourty, on the same bay, and she had not gone out. One man told the harbour board that she ought to be burned.
-
-[note]
-The Sarah Dickson, brigantine, lost on 8 December 1886: *Irish Examiner*, 15 December 1886, p. 3, and 28 December, p. 3 (Irish Newspaper Archives). The men were Captain Grady, his brother Stephen, Michael Earner and John O’Brien.
-
-Henry and Captain Nepean, the deputy chief inspector, heard the case in the courthouse, which was packed. The coxswain was a coastguard named Prentice. He said that the wind had been off the land, that the ship had plenty of sea room, and that she had made no signal. But another coastguard had asked him at the time whether he was going to launch, and that man thought that the four of them could have been saved. Then the harbour master was heard. He had seen her go. He thought her the worst vessel that sailed out of Dungarvan, and he had said that she would not be seen again, and he had told nobody. Henry and Nepean had their finding read out the same evening. They cleared the coxswain, and said that they were surprised at the harbour master. The Town Commissioners of Dungarvan passed a resolution censuring the two of them by name “for their judgement”, and sent it to the institution. It is the only time that Henry is known to have been blamed in public for anything.
+On 4 January 1888 an American ship, the Alfred D. Snow, was driven aground in a gale at the mouth of Waterford Harbour, in the south of Ireland. She struck at about eleven in the morning, on the eastern side. On the western side, straight across the water from her, was the village of Dunmore East, where there was a lifeboat. The men there could see the ship, and they could see that the waves were going over her. But the coxswain of the lifeboat would not go. It was three in the afternoon before other men took her out. By then all twenty-nine of the people in the ship were dead.
 
 [note]
-The inquiry, 5 January 1887: *Irish Examiner*, 6 January 1887, p. 4; *Freeman’s Journal*, the same day, p. 7. The resolution: *Waterford News*, 28 January 1887, p. 3, which gives its effect and not its words. That he was never blamed in public again rests on the newspapers that have been searched.
+*Munster Express*, 21 January 1888, p. 6 (Irish Newspaper Archives); [*The Lifeboat*, vol. 13, no. 149](https://lifeboatmagazinearchive.rnli.org/volume/13/149/summary-of-the-meetings-of-the-committee). Some papers say twenty-eight dead.
 
-It was partly Henry’s doing that there was a lifeboat at Dunmore East, farther along the same coast. The village is on the Waterford side of a wide estuary, and across the water, about three miles off, is a shoal where a great many ships had been lost. In November 1882 he had gone there with Captain Chetwynd to see whether it was the right place. They liked it. The harbour was sheltered, so that a boat could be launched from it in any weather, and there were fishermen in it all through the winter. They thought that there would always be a splendid crew to be had.
+The coxswain’s name was Christopher Cherry. Four weeks later he was called to an inquest at Arthurstown, on the other side of the harbour, where the body of the ship’s captain had been washed ashore, and the coroner asked him why he had not tried to reach the ship.
 
 [note]
-The visit of 1 November 1882: [Tides and Tales, “Lifeboats that have served at Dunmore East”](https://tidesandtales.ie/). What he and Chetwynd thought of the harbour and the crew is from his statement at the inquest of 1888, as below.
+The inquest of Wednesday 1 February 1888, here and to the end of this part of the chapter: *Waterford News*, 3 February 1888, p. 3 (Newspapers.com); *Munster Express*, 4 February, p. 8; *Freeman’s Journal*, 3 February (British Library Newspapers).
+
+“Because if I did start I could not turn back,” said Cherry, “and we would have been capsized the minute we got outside the pier.” He said that he could see nothing but death in front of him.
+
+[note]
+The same.
+
+Then Henry stood up to question him. He had been to Dunmore about it already, in the middle of January, and had put his name to a report which said that Cherry’s conduct “cannot be too strongly condemned”.
+
+[note]
+The same. The report is printed whole in the *Munster Express*, 21 January 1888, p. 6, and by David Carroll, [“The Alfred D. Snow Tragedy”](https://www.ourcolourfulpast.ie/tales-from-times-past/the-alfred-d-snow-tragedy).
+
+He asked Cherry about the boat. Cherry said that he had never had her out in heavy breaking seas, and could not tell how she would behave in them. In three and a half years he had taken her to one wreck, on a day when there was not much sea, and brought in three men. The sea on the 4th of January had been the worst that he had seen in thirty years.
+
+[note]
+The same as for the inquest, above.
+
+“When I accepted the position I knew I was liable to be called out at any time,” he said, “but never intended to lose my life in her.”
+
+[note]
+The same.
+
+* * *
+
+It was partly Henry’s doing that Dunmore had a lifeboat. When a gale blew in from the south it drove ships on to Broomhill, a shoal on the Wexford side of the harbour, straight across from the village. Henry and the man he worked under, the chief inspector of lifeboats, went to look at the place in 1882, and they saw that a lifeboat could get away from the pier at Dunmore in smooth water, and would have the gale behind her all the way to the shoal. There were trawlers sheltering in the harbour every winter, so that she need never want for men.
+
+[note]
+The visit of 1 November 1882: [Tides and Tales, “Lifeboats that have served at Dunmore East”](https://tidesandtales.ie/). What he and the chief inspector thought of the harbour is from his statement at the inquest, *Waterford Standard*, February 1888, as printed by Carroll.
 
 [picture 48dunmore]
 Kind: P
@@ -790,132 +749,222 @@ Caption: Dunmore East, photographed some years before the lifeboat came there in
 Credit: Stereo Pairs Collection, National Library of Ireland, STP_1880, taken between about 1860 and 1883, from Wikimedia Commons. No known copyright. Cropped
 Source: https://commons.wikimedia.org/wiki/File:Dunmore_East,_Waterford_(17490918733).jpg
 
-The boat came in 1884, and Christopher Cherry was made her coxswain. He was married, with children, and he had been master for many years of the cutter that took the pilots out to the ships. The other men had great confidence in him. In three and a half years he took the lifeboat out to one wreck, and brought in three men, and there was not much sea that day.
+The boat came in 1884, and Cherry had charge of her from the first day. For years he had been master of the cutter that carried the pilots out to the ships, and now he was retired, with a wife and children in the village, and the lifeboat brought him eight pounds a year.
 
 [note]
-*Munster Express*, 21 January 1888, p. 6 (Irish Newspaper Archives), and David Carroll, [“The Alfred D. Snow Tragedy”](https://www.ourcolourfulpast.ie/tales-from-times-past/the-alfred-d-snow-tragedy).
+*Munster Express*, 21 January 1888, p. 6; Carroll, as above.
 
-Then twenty-seven men were drowned in one night out of the boats at Southport and St Annes, and in 1887 the crew at Dunmore asked to have their own boat turned over, so that they could see what she would do. Henry was there when it was done. She was pulled over in the dock from the quay, with nobody in her, and she came up again each time, and Cherry said to him that he was satisfied.
-
-[note]
-Henry’s and Cherry’s words at the inquest, *Waterford News*, 3 February 1888, p. 3, and *Munster Express*, 4 February, p. 8. Henry said that the crew asked for it after the accident at Southport.
-
-On the morning of 4 January 1888 it was blowing a furious gale from the south, and a big American ship was seen from the village, coming in from the sea. Her name was the Alfred D. Snow, and she was more than four months out from San Francisco with wheat for Liverpool. There were nearly thirty people in her. She was too close to the far shore, with very little sail up, and the tide was running out against the wind. William Jones, the second coxswain, went to look for Cherry, and found him behind the boathouse, watching her. Jones said that they ought to go. He swore afterwards that Cherry asked him whether he was a damned fool, and said that he was not tired of his life, nor his old woman’s.
+She was a self-righting boat, of the same kind as those from Southport and St Annes, and bigger. After those two went over and stayed over, Cherry and his crew wanted to see for themselves what theirs would do. They asked for her to be turned over on purpose, in the dock, and Henry came for it. London would not allow it with the men in her, and this time Henry kept to the rule. They hauled her over with ropes from the quay, empty, until her keel was in the air.
 
 [note]
-*Munster Express*, 21 January 1888, p. 6; *Waterford News*, 3 February 1888, p. 3; for this paragraph and the next two.
+Henry’s and Cherry’s words at the inquest: *Waterford News*, 3 February 1888, p. 3; *Munster Express*, 4 February, p. 8.
 
-At about eleven she struck on the shoal and fell over on her side. Cherry had a spyglass on her when a flag went up in her rigging. The secretary of the lifeboat was a clergyman, Mr Gillmor, and he was standing there. “Won’t you launch the lifeboat?” he said.
+Then they let her go. They did this several times, and each time, to Henry’s eye, she righted at once, “without the least hesitation”. Cherry thought that she was very slow about it, though he told Henry that he was satisfied.
 
-“No,” said Cherry, “I must think of myself.” And he walked away.
+[note]
+The same.
 
-An hour later he held out the keys of the boathouse to Jones. “If you are a better man than me,” he said, “go yourself.” Jones had not been long in the village, and he did not want to take charge of the boat. Mr Gillmor and the harbour master went round asking for volunteers, and got fourteen names, and somebody went to find George Wood, a fisherman from Tenby in Wales, who had been coxswain of the lifeboat there. By the time Wood came it was one o’clock, and only nine of the fourteen were still on the quay. He said that he could not take her without a full crew. The boathouse was locked, and the men went home to their dinners. Cherry sent Mr Gillmor the keys, with a letter to say that he resigned.
+* * *
+
+Henry was not at Dunmore on Wednesday 4 January 1888. He had to put the day together afterwards, from the men who were, at his own inquiry and at the inquest.
+
+[note]
+His inquiry of 11 January 1888 and the inquest at Arthurstown, as below.
+
+A furious gale was blowing from the south. Soon after nine in the morning a big ship was seen two miles out and deep in the water, with hardly any sail on her. Cherry was on the look-out. He expected her to set some more and keep away from the land, but at about ten she turned and ran for the harbour. This was the Alfred D. Snow, four months out from San Francisco with a cargo of wheat. The tide was pouring out of the harbour against the wind, and where the two met the sea was steep and hollow and breaking. Cherry could see that the ship was too near the eastern shore, and was going too slowly to get in. He sent a telegram up to Waterford to ask for a steam tug. William Jones, the second coxswain, came to him and said that they ought to be going out to her themselves.
+
+[note]
+*Munster Express*, 14 January 1888, p. 4, and 21 January, p. 6; *Waterford News*, 13 January, p. 3, and 20 January, p. 4; for this paragraph and the rest of that morning. The same.
+
+“Are you a damned fool?” said Cherry. He was not tired of his life, he said, or of his old woman.
+
+[note]
+The same source as for the paragraph after this one.
+
+Jones told him that if the boat could not go to a ship like that she ought to be cut in two.
+
+[note]
+Jones on his oath at the inquest: *Waterford News*, 3 February 1888, p. 3; *Munster Express*, 4 February, p. 8; for what he and Cherry said to each other.
+
+At about eleven the ship struck on Broomhill, and the seas began to go clean over her. The crew of the lifeboat were at the boathouse, with a crowd of fishermen round them, and Cherry spoke to them there. If the lifeboat was taken outside the harbour into that, he said, every man in her would be lost, and he would not be the one to lead them into it. The crew said that they would go anywhere if he went with them, and that they would not trust their lives to anybody else. Cherry said that any stranger who liked to take her out could have her, and no one came forward.
+
+[note]
+*Munster Express*, 21 January 1888, p. 6; *Waterford News*, 3 February 1888, p. 3.
+
+The secretary of the lifeboat was a clergyman, Mr Gillmor. He found Cherry on the shore, looking at the ship through a spyglass, and as they stood there a flag went up in her rigging. Cherry took it for a signal of distress.
+
+[note]
+The same. On the quay it was disputed whether the flag was a signal of distress.
+
+“Won’t you launch the lifeboat?” said Mr Gillmor.
+
+[note]
+The same source as for the lines on either side of this one.
+
+“No, I must think of myself,” said Cherry, and walked away. Later that morning he gave another reason. “The boat would live,” he said, “but the men would be washed out.”
+
+[note]
+The same.
+
+At noon he called Jones over and held out the keys of the boathouse. “If you are a better man than me,” he said, “go yourself.”
 
 [note]
 The same; *Munster Express*, 4 February 1888, p. 8.
 
-By then the people in the ship were dead. At half past twelve, while the names were being taken, the master of a tug had seen them get down into their own boat and pull for the shore. The first big wave filled her, and he did not see them again. Nobody in Dunmore knew. In the middle of the afternoon, when the tide was low and the sea had dropped, a telegram came to say that there were men in the rigging, and seventeen volunteers ran for the boathouse. Wood took the lifeboat across, and they went up and down among the floating timber, looking for anybody who might be holding on to it.
+Jones told him that this was no time to be talking, and that he should launch her at once.
 
 [note]
-The same, and *The Lifeboat*, [vol. 13, no. 149](https://lifeboatmagazinearchive.rnli.org/volume/13/149/summary-of-the-meetings-of-the-committee). Of the seventeen, some were Dunmore men and the rest mostly from Tenby.
+The same source as for the paragraph after this one.
 
-Henry was sent for, and the next week he sat for two days in Mrs Walsh’s hotel, which was full of boatmen, and on the second of them Captain Nepean sat beside him again. Cherry said what he had said to Mr Gillmor. It was too risky. The boat would live, he had said, but the men would be washed out of her. The chief officer of the coastguard said that Cherry was very likely right about that, and that he doubted whether they could have done the ship the slightest good. He did not think that it excused him for not trying.
+“I give up the job,” said Cherry.
+
+[note]
+The same, for Jones’s words too.
+
+Mr Gillmor turned to Jones, and told him that he must take her. Jones said that he would do it if George Wood would go with him. Wood was a fisherman from Tenby, in Wales, one of a good many who worked out of Dunmore in the winter, and he had been coxswain of the lifeboat at home. They sent for him, and called for volunteers, and fourteen gave in their names. Wood was willing. But by the time he had come only nine of the fourteen were still there, and he would not take her with nine. The boathouse was locked up, and they went to their dinners.
+
+[note]
+The same.
+
+Until half past twelve the people in the ship were alive. The tug had come, and had got within a quarter of a mile, with one of her paddles damaged by the sea. Her captain could see them sitting in a boat of their own, close in under the side of the ship, where the hull kept the waves off them. Then he heard rockets. Nobody has said who fired them, or from which shore, but the men in the boat let go of the ship and began to row towards the land. A wave filled the boat, and every one of them was drowned.
+
+[note]
+*Waterford News*, 6 January 1888, [p. 3](https://www.newspapers.com/image/61110232/). Captain Cotter’s own account: *Waterford News*, 6 January 1888, p. 3. Who fired the rockets is not known.
+
+Nobody in Dunmore knew that it was over. At half past two a telegram came to say that there were still men in the ship’s rigging, and Mr Dunne, the harbour master, went round for a crew himself. He got seven from the village and nine from the Tenby boats. It was low water by then, and the sea had gone down. Wood took them across to the shoal under sail, and they followed the wreckage up the harbour, and looked on all the spars, and found nobody.
+
+[note]
+*Munster Express*, 21 January 1888, p. 6; *Waterford News*, 13 January, [p. 3](https://www.newspapers.com/image/61110253/); *The Lifeboat*, vol. 13, no. 149.
+
+* * *
+
+Everybody in Dunmore was condemning Cherry, the newspaper said. On Saturday 7 January the gentlemen of the village who managed the lifeboat met and dismissed him, although he had already resigned.
+
+[note]
+*Waterford News*, 13 January 1888, p. 3; *Munster Express*, 14 January, p. 4.
+
+The institution sent Henry to hold an inquiry. He had held another on that coast only a year before, at Dungarvan, where a small ship had been lost with four men of the town in her and the lifeboat had stayed in her house. That time he had cleared the coxswain, and the Town Commissioners had passed a censure on Henry and on the officer who sat with him, “for their judgement”.
+
+[note]
+Dungarvan, 5 January 1887: *Irish Examiner*, 6 January 1887, p. 4; *Freeman’s Journal*, the same day, p. 7. The resolution: *Waterford News*, 28 January 1887, p. 3.
+
+This one began on the Wednesday after the wreck, in Mrs Walsh’s hotel at Dunmore, with the boatmen crowding in to listen. Cherry told him how he had answered Jones, and what he had said about the men being washed out. Mr Lowry, the chief officer of the coastguard, had stood and watched the same sea, and he was of the same mind. The boat might have lived in it, but the crew would very likely have been washed out of her, and would probably have done the ship no good. All the same he would not say that it excused them for making no attempt.
 
 [note]
 *Munster Express*, 14 January 1888, p. 4; *Waterford News*, 13 January, p. 3, and 20 January, p. 4. The inquiry was on 11 and 14 January, and the witnesses were not on oath.
 
-The rules said that when a coxswain heard of a ship in distress he was to use his “utmost exertions” to get his crew together and launch. For that he was paid £8 a year. Henry and Nepean wrote their finding that same day. They allowed that there had been a heavy gale, and “a treacherous hollow sea”. But there was smooth water to launch in, and the wind was fair, and the boat was a powerful one, and he ought to have gone “without hesitation”. His conduct “cannot be too strongly condemned”. He “simply did nothing from beginning to end”. His example had demoralised the crew, and then he had made it worse by sending in his resignation “at the very time the vessel was breaking up and the men were drowning”. By the Monday it was in newspapers all over Ireland, England and Scotland that the captain of a lifeboat had been found guilty of cowardice.
+The questions that Henry put to them were not printed, but his judgement was. Captain Nepean, the deputy chief inspector, had joined him by then, and the two of them signed a report on the 14th. It does not mention Mr Lowry. They granted that there had been “a treacherous hollow sea”. But there was a fair wind, and a powerful boat, and she ought to have gone “without hesitation”. Cherry had the confidence of his men, as nobody else there had, and his example had “entirely demoralized” them. “He simply did nothing from beginning to end.” And he had given up his post, they said, “at the very time the vessel was breaking up and the men were drowning”.
 
 [note]
-Rule 14, [regulations of May 1880, *The Lifeboat*, vol. 11, no. 116](https://lifeboatmagazinearchive.rnli.org/volume/11/116/life-boat-regulations). The finding, signed by Nepean and Henry, is printed whole in the *Munster Express*, 21 January 1888, p. 6, and by Carroll, as above. More than fifteen British papers of Monday 16 January have the story.
+The finding, signed by Nepean and Henry: *Munster Express*, 21 January 1888, p. 6, and Carroll, as above.
 
-As far as is known, Henry had not yet been out to a wreck in a lifeboat himself.
-
-[note]
-The writer’s reading: no record of it has been found in the newspapers or the lifeboat journal before August 1891.
-
-There had to be an inquest as well, since some of the bodies had been washed up on the Wexford side, and it was finished on 1 February, across the water at Arthurstown. This time there was a jury, and there were lawyers, and Cherry was on his oath. The coroner asked him why he had made no attempt.
+They thanked George Wood for going in the end. But they expressed “our astonishment that among such a fine body of Dunmore and Tenby seamen” not one had come forward sooner to take the lead.
 
 [note]
-The inquest at Arthurstown, 1 February 1888, here and as far as the verdict: *Waterford News*, 3 February 1888, p. 3; *Munster Express*, 4 February, p. 8.
+The same.
 
-“Because if I did start I could not turn back,” said Cherry, “and we would have been capsized the minute we got outside the pier.” He could see nothing but death ahead of him, he said.
-
-Henry had leave to put questions for the institution. He asked Cherry what he knew of the boat, and Cherry said that he had never had her out in a heavy breaking sea and could not tell how she would behave. It had been the worst sea that he had seen in thirty years.
-
-“When I accepted the position I knew I was liable to be called out at any time,” he said, “but never intended to lose my life in her.”
-
-Henry told the coroner that no lifeboat of that size had ever yet been capsized.
-
-He had seen that one capsized, said Cherry. She had come up very slowly, and there was nobody in her. He had told Lieutenant Tipping at the time that he was satisfied, but that was in the dock, and it was very different from being out in the harbour.
-
-Henry asked to make a statement. Dunmore had the second largest lifeboat in Ireland, he said, and when they turned her over she had come up at once, every time, “without the least hesitation”. Smaller boats had been capsized. It was generally “through carelessness or reckless handling”, and when one of them had not come up again, it was generally because the men had hung on to her and held her down. The weight of the crew on one side would always have brought her upright.
+The report was signed on a Saturday, and by the Monday there were newspapers in England telling their readers that the captain of an Irish lifeboat had been found guilty of cowardice. The report had not used that word. The editor of the paper at Tenby, writing a few days before it came out, had called Cherry “a man whose courage before this sad event has never been questioned”.
 
 [note]
-*Waterford Standard*, February 1888, as printed by Carroll, “The Alfred D. Snow Tragedy”.
+*Bristol Mercury* and *Huddersfield Chronicle*, 16 January 1888 (British Library Newspapers). F. B. Mason of the *Tenby Observer*: *Waterford News*, 13 January 1888, p. 3.
 
-That was not what he had been told at Birkdale. Thirteen months before, Harry Robinson had answered him that the men under the Southport boat did all get over to one side, to see if they could not help her over, and she had stayed where she was. Henry was at Arthurstown to speak for the institution. In the report of what he said there is nothing about the boat that he had tried at Lowestoft.
+* * *
 
-[note]
-*Southport Visiter*, [21 December 1886, p. 3](https://www.newspapers.com/image/807925675/); the boat at Lowestoft, Ascroft’s evidence of 1897, Q. 6748 and 6749.
-
-A man called Walter Power, who had been three years in the crew, spoke up for Cherry. It had been the wrong moment to resign, he said, but if he had been coxswain himself he would have done as Cherry did.
-
-“I am happy to say he is not in it now,” said Henry.
-
-One of the lawyers wanted that taken down as evidence. The coroner would not have it, because Lieutenant Tipping had not been sworn.
-
-Before the end Henry told them that in resolute and skilful hands the boat would in all probability have saved everybody in the ship. The jury censured Christopher Cherry “for his cowardice in refusing to take out the lifeboat”.
+So when Cherry was called to the inquest at Arthurstown, at the beginning of February, he was being questioned by a man who had already condemned him. That man had been out in lifeboats in all weathers for eight years. But he had gone to inspect them, and as far as is known he had never yet been in one that was going to a wreck. Cherry told Henry that he had never intended to lose his life in the boat. Henry turned to the coroner, and told him that no lifeboat of that kind and size had ever been capsized.
 
 [note]
-The jury also censured the pilot boat and the Harbour Commissioners: *Munster Express*, 4 February 1888, p. 8.
+The inquest, here and as far as the verdict: *Waterford News*, 3 February 1888, p. 3; *Munster Express*, 4 February, p. 8. That Henry had not yet been out to a wreck in a lifeboat is the writer’s reading: no record of it has been found before August 1891.
 
-Wood was made coxswain in Cherry’s place, and the Dunmore men would not serve under him. Henry said that they had no sufficient reason. So for that winter most of the crew were to be Welshmen, who had come over for the fishing. In April the Harbour Commissioners at Waterford asked Henry about the boat, and he told them that what had happened with the Alfred D. Snow would never be repeated. Two winters later a steamer was in trouble off the same coast, in another southerly gale, and the Dunmore boat was on her way in less than twelve minutes and took six men off her. Cherry had gone home to the village after the inquest, and he kept a public house there until 1905.
-
-[note]
-*The Lifeboat*, vol. 13, no. 149; *Waterford News*, 13 April 1888, p. 4; the steamer Torredon, 8 January 1890, [*The Lifeboat*, vol. 14, no. 157](https://lifeboatmagazinearchive.rnli.org/volume/14/157/the-ss-torredon); Cherry’s later life, Carroll, as above.
-
-In January 1891 Henry was refused to his face. He had gone to St Annes to take the crew out in the ordinary way. It was the crew that had been got together after Johnson and Tims and the others were drowned. He had been out with them in their first boat, and had backed them when they would not keep her, and had handed over the one that they had now. They came to the boathouse when they were called, and then every one of them refused to get into her. They were said to have some grievance, which was not made public. Henry talked to them for a time, and then he had to go away again without having been out.
+Cherry said that he had seen that very boat capsized, in the dock at Dunmore, and that Henry had seen it too. He had told Henry then that he was satisfied, he said, but there was nobody in her, and it was very different from being out in the harbour. He had telegraphed for the tug, he said. As for the lifeboat, even if she had got to the ship she could not have taken anybody off.
 
 [note]
-The refusal, Thursday 29 January 1891: *Manchester Courier*, [31 January 1891, p. 3](https://www.newspapers.com/image/799752959/), and British Library Newspapers (Gale document GW3221541000). The earlier boats are in the last chapter.
+The same.
 
-A month later he and Captain Chetwynd were at Workington, in Cumberland, where three men had been drowned from a ship called the Go-ahead and the lifeboat had stayed in. They found that the coxswain had shown “good discretion” in not going out. That November Henry was alone at Courtmacsherry, in County Cork, where the gun had been fired in the night for a timber ship and most of the crew had not come. The second coxswain resigned, and Henry struck off several of the others and named a new crew before he left. What the men had said for themselves was not reported. To the ones who had gone he said that without “the courage and pluck” of men like them all the money would be useless.
-
-[note]
-Workington, 23 and 24 February 1891: British Library Newspapers (Gale documents EN3217752851 and R3208498845). Courtmacsherry, 19 November 1891: *Irish Examiner*, 14 November 1891, p. 2, and 20 November, p. 2. The second coxswain was T. Collins, and the ship the Guolph.
-
-In the August between those two inquiries Henry went to a ship in distress himself, for the first time that is known. It was the last day of the month, and he had the lifeboat at Moelfre, on the coast of Anglesey, out for practice in a gale. About two miles from the lighthouse at Penmon they saw a schooner flying a signal. She was the John and Jane, with coal from Liverpool for Carnarvon, and she had lost her head sails. They went alongside her and took off her captain, and brought him in to Penmon, so that he could ask the pilots there what he should do. The pilots told him to leave her where she was. So the lifeboat took him back, and then went home across Red Wharf Bay in what the newspaper called very severe weather, and it was nine at night when they got in. In the morning a steamer came up and towed the schooner to safety.
+Jones had his turn, and told them about the damned fool and the old woman, and said that in his opinion the boat could have gone at any hour of that day. Mr Gillmor swore that Cherry had given him one more reason, which was that he would not risk his life with that crew.
 
 [note]
-[*North Wales Chronicle*, 5 September 1891, p. 6](https://newspapers.library.wales/view/4455242/4455248/41), under Beaumaris.
+The same.
 
-## Private affairs
-
-Henry’s father died in November 1890, at 79. He was at Lanesborough Lodge, near Belturbet, which is just over the border in County Cavan, and why he was there and not at home is not known. He had been left with seven children when Henry was eight, and he had never married again. He had put Henry into the Navy at twelve. But the two of them had always had the boats. It was Gartside who brought the centre-board to the lake, in the Spray, and when Henry thought of a better way of hanging the plate, it was his father who had a yacht built to it, and that was the Mischief. She was also the yacht that had gone over old Hugh Fleming and his wife in the dark, when Gartside was bringing her home.
+Then they called Walter Power, who had been three years in the lifeboat. He said that Cherry had picked the wrong moment to resign. But if he had been coxswain himself that morning he would have done as Cherry did.
 
 [note]
-Gartside died on 21 or 22 November, since the records do not agree: [*Illustrated London News*, 6 December 1890](https://archive.org/details/sim_illustrated-london-news_1890-12-06_97_2694). The America of 1835 and the Spray of 1854: Clarke, “The Sailing History of Lough Erne”, pp. 514 to 516, from notes that Henry left, in which he is called Jack Tipping. That Jack was Henry is shown by Lucas, *Colonel Saunderson, M.P.*, p. 23, who gives the same race to “Lieut. Gartside Tipping”. The Mischief and the Flemings are in the chapter “Unfit”.
+The same.
 
-Henry still had her when he was an inspector, and went round some of his lifeboat stations in her. In the summer of 1887, when she was fourteen years old, he had her pulled over the hills to the sea by a gang of men with a winch, which took five days, and had a lead keel put on her in place of the plate. He took her to Kingstown to race against the best yacht of her size, the Doris, from the Clyde, which had nothing to do with the frigate. Saunderson, their old rival on the lake, sailed with him. Henry asked the secretary of the yacht club what the course would be, and the secretary said, “Yours will be to follow the Doris.” The Mischief beat her twice out of three times. Gartside was 76 that summer, and he still owned a yacht himself when he was 79.
-
-[note]
-Henry’s own account in the *Field*, 26 November 1887, as printed in the *Glasgow Daily Mail*, 29 December 1887, p. 3 (Newspapers.com); *The Times*, 14 July 1887, p. 10; Lucas, p. 23, for Saunderson. In his yacht on his rounds: *North Wales Express*, 14 August 1891, and *Carnarvon and Denbigh Herald*, 8 July 1892 ([Welsh Newspapers Online](https://newspapers.library.wales/)).
-
-In the week that his father died Henry had been at Llandudno, in North Wales, where the lifeboat crew would not go to sea any more with a coxswain who had been drinking. The funeral was on the next Tuesday. Whether he got there in time is not recorded. By the Monday after it he was back at Llandudno, early in the morning, taking a new crew out for their first practice. Gartside had divided what he had equally among the seven of them, the daughters with the sons, and by one account it came to £53,000. Henry gave the yacht club on the lake a cup in his memory. It was called the Squire’s Cup, and they were still racing for it in 2005.
+Power had since left the crew. “I am happy to say he is not in it now,” said Henry.
 
 [note]
-Llandudno, the inquiry of Monday 17 November 1890: British Library Newspapers (Gale documents BB3204338029 and BB3200953594); the practice of 1 December: *Carnarvon and Denbigh Herald*, 5 December 1890 (Welsh Newspapers Online). The funeral: *Fermanagh Times*, 27 November 1890, as in Gartside’s own life on this site, which also tells of Lanesborough Lodge. The will: [*Economist*, 14 March 1891](https://archive.org/details/sim_economist_1891-03-14_49_2481), £53,000; the [*Illustrated London News*](https://archive.org/details/sim_illustrated-london-news_1891-03-14_98_2708) of the same day has £48,000. The cup: Clarke, pp. 530 to 533. Mary Rogers, *Prospect of Erne* (1967), p. 202, has the cup too, and takes the Squire to be Henry.
+The same.
 
-Less than three weeks after the funeral Henry was married. He was 42, and his wife was 25. She was born Mary Flynn. Her father was an Irish artillery officer, and he had died when she was six, and when she was ten her mother had married a young surgeon at Southport. He was Dr Pilkington, the secretary of the lifeboat. He had gone along the sands on the morning after the wreck to see if any of the men were alive, and two months later he had gone round the east coast with Henry to look for a better boat. Mary had grown up in his house and used his name. So it was probably through the doctor and the lifeboat that she and Henry met.
-
-[note]
-Captain Walter Flynn: *Broad Arrow*, 31 August 1872, p. 25 (British Newspaper Archive, search extract only). The journey of February 1887 is in the chapter “The men who went”. How Henry and Mary met is the writer’s reading, and no record says.
-
-Her mother’s father, James Pilkington, had owned cotton mills at Blackburn and sat in Parliament for eighteen years, and her stepfather had been Mayor of Southport and then its Member. She could sing. When they were married, at Holy Trinity, Southport, at two o’clock on Friday 12 December, a good many of the people who came could not get into the church. Mary had large sailor’s knots worked in silk on her train, and a silver sailor’s belt, and she was followed by nine bridesmaids in white sailor suits and three-cornered hats. The next day Henry made his will, and left nearly everything to her for as long as she lived.
+One of the lawyers wanted that taken down, and the coroner had to tell him that it was not evidence, since Henry was not on his oath.
 
 [note]
-The wedding: *Liverpool Daily Post*, [13 December 1890, p. 7](https://www.newspapers.com/image/800307190/); *Impartial Reporter*, [25 December 1890, p. 2](https://www.newspapers.com/image/1370482880/). The will of 13 December 1890: *The Times*, [26 January 1916, p. 11](https://www.newspapers.com/image/32876891/). Her grandfather: W. A. Abram, *A History of Blackburn* (1877), p. 402.
+The same.
+
+Henry asked if he might make a statement. George Wood was coxswain at Dunmore now, he told them, and had filled the post “which Cherry deserted in the time of danger”. As for the boats, some of the small, old sort had gone over and not righted, he said, and he believed that it was their own crews who had kept them down, by clinging to them. He spoke of Southport. They had built more than sixty new boats since then, and had turned over every one, under sail, with weights lashed to the seats in place of the men. Besides, a crew could always help. “The combined weight of the crew on one side,” said Henry, “would have always righted the boat.”
+
+[note]
+His statement: *Waterford Standard*, February 1888, as printed by Carroll. The lengths of the boats are 34 feet and 37.
+
+He had put that to Harry Robinson at Birkdale, thirteen months before, and Robinson had told him that the men under the Southport boat did all get to one side, to see if they could not help her over, and that it had made no difference.
+
+[note]
+*Southport Visiter*, 21 December 1886, p. 3, as in the chapter before this one.
+
+And if Ascroft remembered it rightly, it was a year, almost to the day, since Henry had stepped out of the other kind of boat at Lowestoft and cursed the self-righting ones. In resolute and skilful hands, he told the jury, Dunmore’s boat would in all probability have saved everybody in the ship.
+
+[note]
+Ascroft’s evidence of 1897, Q. 6748 and 6749, as in the chapter before this one; *Waterford News*, 3 February 1888, p. 3; *Munster Express*, 4 February, p. 8.
+
+It went on until late at night. The jury had blame for a good many people, even for the pilots who had tried to get there and been nearly swamped. But they began with the coxswain. “We censure the conduct of Christopher Cherry, ex-coxswain of the Dunmore lifeboat,” they wrote, “for his cowardice in refusing to take out the lifeboat to the assistance of the crew of the Alfred D. Snow.”
+
+[note]
+*Freeman’s Journal* and *Morning Post*, 3 February 1888 (British Library Newspapers), for the verdict; *Munster Express*, 4 February, p. 8.
+
+* * *
+
+The men of Dunmore refused to go out with George Wood. Henry said that he could not tell why. In the spring he promised the Harbour Commissioners that what had happened with the Alfred D. Snow would never be repeated.
+
+[note]
+*The Lifeboat*, vol. 13, no. 149; *Waterford News*, 13 April 1888, p. 4.
+
+Cherry went home to the village, and kept a public house there until 1905. A husband and wife who had watched the ship break up used to tell it to their son, who lived on the other side of the harbour, and fifty or sixty years afterwards he told it to a schoolmaster. In the story Cherry had gone down to the boat that morning with the crew. His wife and his daughter had flung themselves on him, and had not let him go.
+
+[note]
+Carroll, as above, for the public house. The story was told by Lawrence Byrne of Booley to Charles Hearne, a teacher at Templetown, and is given by Donie Fell in a comment at [Tides and Tales](https://tidesandtales.ie/). It is a tradition, and it is not what was sworn at the inquest.
+
+* * *
+
+Henry had told the coroner at Arthurstown that no self-righting boat as large as Dunmore’s had ever gone over on service. In December 1893, when he was no longer an inspector, one of that size did, and it was at Dunmore. The village’s own boat was away being repaired, and this one had been lent to them. They took her out in a hurricane to look for a ship that they thought had struck, and a squall carried away her mast, and she swung broadside on to the waves and went over. She righted herself, as Henry had always said that such a boat would, and the men who were in the water got hold of the lifelines and climbed back in, all but one. He was a pilot’s son of twenty-one called Philip Boucher, and he had been washed out of her and drowned, as Cherry had said that men would be.
+
+[note]
+*Freeman’s Journal*, 14 December 1893 (British Library Newspapers); [Hansard, Commons, 21 December 1893](https://api.parliament.uk/historic-hansard/commons/1893/dec/21/the-dunmore-lifeboat). The same. The institution put it down to bad steering: [*The Lifeboat*, vol. 15, no. 172](https://lifeboatmagazinearchive.rnli.org/volume/15/172/annual-report-1894). The same.
+
+## No. 7
+
+In August 1890 Henry took a new lifeboat out of Kingstown, the harbour outside Dublin, into a whole gale, to see what she would do. He had helped to choose her. The coxswain there was Harry Williams, who had been in charge since before Henry’s time, and he and his crew had asked for a second boat, a big one, and Henry and his chief had agreed to it. She was known as No. 7. She was built to right herself, like the boats that were lost from Southport and St Annes, but she was a much larger one, forty-two feet long. Three years before, when he stepped out of a better boat at Lowestoft, Henry had cursed the ones that were built like that, and nothing that he said shows why he trusted this one. But they all came in very well pleased with her. The crew said that she was fit for any work, and would do anything that she was asked.
+
+[note]
+No. 7, the Civil Service No. 7, tried on 15 August 1890: [*The Lifeboat*, vol. 14, no. 158](https://lifeboatmagazinearchive.rnli.org/volume/14/158/additional-stations-and-new-life-boats). His reports of 1890 and 1892, as read out in January 1896: *Irish Daily Independent*, 9 January 1896, p. 2 (Irish Newspaper Archives), where the print is poor.
+
+On Christmas Eve 1895 she was called out to her first wreck, and turned over, and all fifteen of the men in her were drowned. Henry was not an inspector any more by then. In the five years between he had buried his father, and married, and come into money.
+
+[note]
+The wreck of Christmas Eve 1895 is told, with its sources, later in the chapter.
+
+His father died in November 1890, at 79. He had been left with seven children when Henry was eight, and had never married again. His money was divided equally among the seven of them, the daughters with the sons. In that week Henry had been at work in North Wales, where the lifeboat crew at Llandudno would not go to sea any more with a coxswain who drank. On the Monday after the funeral he was there again, early in the morning, taking a new crew out for their first practice.
+
+[note]
+Llandudno, 17 November and 1 December 1890: British Library Newspapers (Gale documents BB3204338029 and BB3200953594) and *Carnarvon and Denbigh Herald*, 5 December 1890 ([Welsh Newspapers Online](https://newspapers.library.wales/)). He died on 21 or 22 November, since the records do not agree: [*Illustrated London News*, 6 December 1890](https://archive.org/details/sim_illustrated-london-news_1890-12-06_97_2694). The funeral: *Fermanagh Times*, 27 November 1890; whether Henry was at it is not recorded. The will: [*Economist*, 14 March 1891](https://archive.org/details/sim_economist_1891-03-14_49_2481). The sale: *Impartial Reporter*, [18 December 1890, p. 2](https://www.newspapers.com/image/1370482876/). The cup: Michael Clarke, [“The Sailing History of Lough Erne”, *Clogher Record* 18:3 (2005)](https://www.jstor.org/stable/27699526), pp. 530 to 533.
+
+Less than three weeks after the funeral Henry was married, at Southport, to the stepdaughter of the lifeboat’s secretary. So many people came that a good many of them could not get into the church. The bride was Mary Flynn, and she was 25, and he was 42.
+
+[note]
+*Liverpool Daily Post*, [13 December 1890, p. 7](https://www.newspapers.com/image/800307190/); *Impartial Reporter*, [25 December 1890, p. 2](https://www.newspapers.com/image/1370482880/). The wedding was on 12 December.
+
+Her father had been an Irish artillery officer, who died when she was six. When she was ten her mother had married Dr Pilkington, who was then a young surgeon in the town, and Mary grew up in his house and used his name. On the night of the wreck, when she was 21, the doctor had heard that the lifeboat was going, and had run to the boathouse in the hope of a place in her, and found them all taken. Before morning a policeman came to wake him, and he went along the sands from one man to the next, to see whether any of them was alive. It was probably through the doctor and his lifeboat that she and Henry met. The day after the wedding Henry made his will, and left nearly everything to her for as long as she lived.
+
+[note]
+Captain Walter Flynn: *Broad Arrow*, 31 August 1872, p. 25 (British Newspaper Archive, search extract only). Dr Pilkington on the night of the wreck: *Southport Visiter*, 11 December 1886, p. 5, and 14 December, p. 5. How Henry and Mary met is the writer’s reading, and no record says. The will of 13 December 1890: *The Times*, [26 January 1916, p. 11](https://www.newspapers.com/image/32876891/).
 
 [picture m-mary-close]
 Kind: L
@@ -923,30 +972,27 @@ Caption: Mary in 1896, when she and Henry had been married for five years.
 Credit: Debenham, Ryde, from Morgan’s Web. Out of copyright by age. Cropped and enlarged
 Source: https://www.morganfourman.com/articles/gartside-tipping/
 
-Rossferry was given up. What was on the farm was sold a week after the wedding, and by the beginning of 1892 other people were in the house. That March Henry and his brothers put their father’s first name in front of their own. They had been Tippings until then. Henry’s first child was born on the 18th, at Mary’s mother’s house in Southport, and the notice in the newspaper gave the new name, Gartside-Tipping. The child was Mildreda Phyllis, and they called her Phyllis.
+The next summer Henry went to a ship in distress himself, for the only time in his years as an inspector that is known. He had the lifeboat at Moelfre, on the coast of Anglesey, out for practice in a gale, when they saw a schooner that had lost some of her sails and was flying a signal. They went alongside and took her captain ashore to ask the pilots what he should do, and then took him back to her, and it was nine at night before they got home.
 
 [note]
-The sale of 19 December 1890: *Impartial Reporter*, [18 December 1890, p. 2](https://www.newspapers.com/image/1370482876/). The birth: *Daily Graphic*, [22 March 1892, p. 2](https://www.newspapers.com/image/1277508005/). The name: Henry’s service record, ADM 196/39, which says that he took it in March 1892, and, for his brother, *The Times*, 18 May 1892, p. 11.
+[*North Wales Chronicle*, 5 September 1891, p. 6](https://newspapers.library.wales/view/4455242/4455248/41). The ship was the John and Jane. That it was his first is as far as the newspapers and the lifeboat journal show.
 
-Gartside had had a brother in England who was richer than he was. The Rev. Vernon Tippinge spelled the name in his own way, and lived beside the sea near Ryde, on the Isle of Wight, in a house called Quarr Wood. He kept a yacht. He died on 22 April 1892, when he was 79, and the captain and the steward of the yacht walked at his funeral with the coachman and the gardener. He left about £65,000. Henry was one of the two men who were to see to the will, and the house was for him.
-
-[note]
-Probate calendar, 1892: effects £64,776, resworn at £65,178, with Alfred Tippinge and Henry as executors ([probatesearch.service.gov.uk](https://probatesearch.service.gov.uk/)). The will itself has not been read, and what else Henry had from it is not known.
-
-Thirteen days later he wrote to London and resigned. The reason that he gave was “private affairs”. On the Isle of Man, where he had been coming twice a year since he was 31, the newspaper told its readers that it was “not because he was weary of the service”. He had been left a fortune, and it put him “beyond the future necessity of a salary”. The institution gave him its silver medal, “in acknowledgment of the risk of life he had frequently incurred”. What he felt himself about giving it up is not recorded.
+In April 1892, when Henry and Mary had a daughter five weeks old, Henry’s uncle died. This was the Rev. Vernon Tippinge, his father’s brother, who spelled the name in his own way, and lived beside the sea on the Isle of Wight, in a house called Quarr Wood. He left about £65,000, when an inspector of lifeboats was paid something like £400 a year. The house was for Henry, and the newspapers said that there was a fortune with it, though how much is not known. Thirteen days after his uncle’s death Henry wrote to London and resigned. He gave “private affairs” as his reason. The institution gave him its silver medal for the risk of life that he had so often incurred.
 
 [note]
-His letter of 5 May 1892, which says “in consequence of private affairs”, and the medal: [*The Lifeboat*, vol. 15, no. 166](https://lifeboatmagazinearchive.rnli.org/volume/15/166/summary-of-the-meetings-of-the-committee). *Isle of Man Times*, 2 August 1892, pp. 2 and 6 (iMuseum).
+Probate calendar, 1892: effects £64,776, resworn at £65,178 ([probatesearch.service.gov.uk](https://probatesearch.service.gov.uk/)). The will itself has not been read, and what else Henry had from it is not known. An inspector’s pay is the figure of some years later. His letter of 5 May 1892 and the medal: [*The Lifeboat*, vol. 15, no. 166](https://lifeboatmagazinearchive.rnli.org/volume/15/166/summary-of-the-meetings-of-the-committee). *Isle of Man Times*, 2 August 1892, pp. 2 and 6 (iMuseum).
 
-He did not stop at once. On 11 June, which was his 44th birthday, he was at Douglas, and took the crew along close in under the promenade, where the summer visitors could see them. On 22 July he was at Kingstown in a gale. Two years earlier the institution had put a second boat there, because Harry Williams and his crew had asked for her, and Henry and the chief inspector had agreed. She was a self-righting boat, but a large one, forty-two feet long, and she was known as No. 7. Henry had gone out in her with the crew that August, as soon as she came, in a whole gale, and they had thought that she was fit for any work. Now he tried her again, and reported that she had behaved splendidly. It is the last of his reports that is known.
-
-[note]
-Douglas: *Isle of Man Times*, 18 June 1892, p. 18 (iMuseum). No. 7, the Civil Service No. 7, tried on 15 August 1890: [*The Lifeboat*, vol. 14, no. 158](https://lifeboatmagazinearchive.rnli.org/volume/14/158/additional-stations-and-new-life-boats). His reports of 1890 and 1892, as read out in January 1896: *Irish Daily Independent*, 9 January 1896, p. 2 (Irish Newspaper Archives), where the print is poor and the day in July is a careful reading.
-
-By the next spring they were living at Quarr Wood. It was at a village called Binstead, among trees that came down to the edge of the water, next to the ruins of an abbey. In front of it was the Solent, the wide channel between the island and the mainland, where the Navy anchored and many of the best yachts in the country came to race. Vernon was born in the house in April 1893, and was called after the uncle, and Pamela was born there in the summer of 1895. In the village Henry built a reading room in his uncle’s memory. When the villages of England elected their own councils for the first time, in December 1894, the people of Binstead chose him as one of theirs, and he was its first chairman. And Mary sang, at Ryde, in the Town Hall and in the churches, to raise money for one thing and another. More than once the audience made her sing a thing again.
+He went on with the work into the summer all the same. On 11 June, which was his 44th birthday, he was out with the crew at Douglas, and in July he was at Kingstown, and went out in No. 7 once more, in another gale. “The boat behaved splendidly,” he wrote.
 
 [note]
-The reading room, 1893: *Kelly’s Directory of the Isle of Wight*, 1906, p. 18. The council: *Isle of Wight Observer*, [8 December 1894, p. 5](https://www.newspapers.com/image/396456268/); *Isle of Wight County Press*, [22 December 1894, p. 7](https://www.newspapers.com/image/1060646467/), and [22 February 1896, p. 8](https://www.newspapers.com/image/1060650254/). The births: *Southampton Times*, 29 April 1893, and *Hampshire Chronicle*, 20 July 1895. Mary’s singing: *County Press*, 11 and 25 April 1896; *Observer*, 22 October 1898 (British Newspaper Archive, search extracts only).
+Douglas: *Isle of Man Times*, 18 June 1892, p. 18 (iMuseum). Kingstown, the same source as for the first paragraph of this chapter.
+
+* * *
+
+They lived at Quarr Wood for about twelve years. It stood among trees that came down to the edge of the sea, near the town of Ryde, and looked across the water where the Navy anchored and the best yachts in the country came to race. The baby was called Phyllis. Their son was born in the house in April 1893, and was called Vernon after the uncle, and Pamela, the youngest, came two years later. Mary sang at concerts in the town, and then went into politics.
+
+[note]
+The births: *Daily Graphic*, [22 March 1892, p. 2](https://www.newspapers.com/image/1277508005/); *Southampton Times*, 29 April 1893; *Hampshire Chronicle*, 20 July 1895. He let the house in February 1905: *Isle of Wight County Press*, [18 February 1905, p. 4](https://www.newspapers.com/image/1063998345/).
 
 [picture 47qu]
 Kind: P
@@ -954,22 +1000,15 @@ Caption: The ruins of Quarr Abbey in about 1910. Quarr Wood, where Henry and Mar
 Credit: “Pictures in Colour of the Isle of Wight”, Jarrold and Sons, about 1910. Out of copyright, from Project Gutenberg and Wikimedia Commons
 Source: https://commons.wikimedia.org/wiki/File:Quarr_Abbey_c1910_-_Project_Gutenberg_eText_17296.jpg
 
-Now that he was rich he might have had a big yacht with a captain and a steward, as his uncle had. He bought small racing boats instead. One of them was built by Arthur Payne of Southampton. She was light and had no cabin, and at the end of 1894 he wrote to the Field to praise her. She would live in any weather, he said. In the summer of that year, or the one before, he had been out in a nasty sea and had got on to the rocks off Bembridge, at the eastern end of the island. There is a fort there that stands in the water. She bumped over the rocks for about ten minutes, and the waves threw her sideways against the wall of the fort, several times. “I fully expected to see her break up,” he wrote, “every time the seas crashed her down on the rocks.” When he had her out of the water and looked underneath, the lead of her keel was so full of dents that it had to be cast again, and there were pieces of the rock sticking in it, but she had not “leaked a drop”.
+The uncle had kept a big yacht with a captain. Henry bought small fast boats, with no cabin, and steered them himself. He would go to any trouble for a race. As an inspector he had once had the old Mischief, which weighed seven tons, pulled out of Lough Erne and over five miles of hills to the sea by a gang of men with a winch. It took them five days, and then he took her to Kingstown and raced her against the best yacht of her size, and beat her. At Ryde, on a day of nasty seas, he ran one of his new boats on to the rocks at the end of the island, where there is a fort that stands in the water. She bumped over the rocks for about ten minutes, and the waves threw her sideways against the wall of the fort, several times. “I fully expected to see her break up,” he wrote to a sporting paper, “every time the seas crashed her down on the rocks.” He was recommending her. When he had her out of the water there were pieces of the rock sticking in the lead of her keel, and she had not “leaked a drop”.
 
 [note]
-His letter to the *Field*, as printed in the *Isle of Wight Observer*, [29 December 1894, p. 5](https://www.newspapers.com/image/396456825/). He says only that it was “last season”.
+His letter to the *Field*, as printed in the *Isle of Wight Observer*, [29 December 1894, p. 5](https://www.newspapers.com/image/396456825/). He says only that it was “last season”. The Mischief in July 1887: Henry’s own account in the *Field*, 26 November 1887, as printed in the *Glasgow Daily Mail*, 29 December 1887, p. 3 (Newspapers.com); *The Times*, 14 July 1887, p. 10. She won two races out of three.
 
-He did not say who was with him, or how he had got her off. He was writing about the boat. Some people complained that there was no accommodation in these small racers, and he asked them who wanted a cabin in one.
-
-On the island he was still Lieutenant Gartside-Tipping, of the Navy. On a Saturday in November 1895 the new Mayor gave a banquet in the Town Hall, and when they drank to the Navy after dinner it was Henry who had to answer. He told them that he had gone into the Britannia at Portsmouth in 1860, as a small boy of twelve, and that he had been very proud of his uniform. He had gone on until he had to leave, invalided, because of a fever that he had caught in the West Indies. Since then he had been thirteen years with the lifeboats, “engaged in saving life instead of destroying it”.
+In November 1895 the new Mayor of Ryde gave a banquet in the Town Hall, and when they drank to the Navy after dinner it was Henry who had to answer. He told them about going into the Britannia at twelve, as a small boy, and how proud he had been of his uniform. He had gone on, he said, until a fever that he caught in the West Indies obliged him to leave.
 
 [note]
 *Isle of Wight County Press*, [16 November 1895, p. 7](https://www.newspapers.com/image/1060650056/), which gives what he said in the third person.
-
-By the Navy’s own record it had not gone like that. He had been sent home with the fever when he was 20, and the surgeons had thought that he would die of it. But he had got over it. He had been in the Queen’s yacht afterwards, and been made a lieutenant, and he had not left until he was 31. It was his heart that the Navy had refused him for, in 1871, and in the newspaper’s report of what he told the Mayor and the aldermen there is nothing about his heart.
-
-[note]
-His service records, ADM 196/39 and ADM 196/17. They do not say why he left in 1879. That the fever he spoke of was his illness of 1868 is the writer’s reading.
 
 [picture 53r]
 Kind: P
@@ -977,52 +1016,34 @@ Caption: The Town Hall at Ryde, where Henry spoke at the Mayor’s banquet in No
 Credit: Hassocks5489, Wikimedia Commons, CC0. Cropped
 Source: https://commons.wikimedia.org/wiki/File:Ryde_Town_Hall,_Lind_Street,_Ryde_(NHLE_Code_1217046)_(June_2017)_(2).jpg
 
-Six weeks after the banquet, on Christmas Eve, a ship from Finland called the Palme was in trouble off Kingstown in a gale, and No. 7 was launched to go to her. It was the first time that she had been called out to a wreck. Harry Williams had given up his place as coxswain in 1893, after twenty-six years, and his son Alexander was coxswain now, but the father had gone as his assistant. They had her under sail, and were about six hundred yards from the ship, when she turned over. She did not come up again. She lay with her keel in the air, and all fifteen of the men in her were drowned. They left thirteen widows and thirty-one children. Harry Williams’s body was picked up off Howth four weeks afterwards.
+In fact the fever had sent him home at 20, and he had stayed in the Navy until he was 31. In the newspaper’s report he says nothing about his heart. Since then, he told them, he had been thirteen years with the lifeboats, “engaged in saving life instead of destroying it”.
 
 [note]
-[*The Lifeboat*, vol. 16, no. 179](https://lifeboatmagazinearchive.rnli.org/volume/16/179/terrible-life-boat-disaster-at-kingstown); *Freeman’s Journal*, 23 January 1896, p. 4 (Irish Newspaper Archives), for the two Williamses.
+His service records, ADM 196/39 and ADM 196/17. They do not say why he left in 1879. That the fever he spoke of was his illness of 1868 is the writer’s reading.
 
-There was an inquiry at Kingstown in the second week of January, and Captain Nepean read out what the inspectors had written about her. Two of the reports were Henry’s. He had been out in her in a gale both times, and had been very well pleased with her. The inquiry decided that at least one of the cases of air in her ends had been damaged when she went over, and it was the cases of air that should have brought her up. Nine years before, by Ascroft’s account, Henry had damned the self-righting boats when he stepped out of the boat at Lowestoft. No. 7 was much larger than the ones that he had been used to, but what had made him trust her he is not known to have said.
+* * *
 
-[note]
-The inquiry of 6 to 9 January 1896: *Irish Daily Independent*, 9 January 1896, p. 2; the finding, *Freeman’s Journal*, 23 January 1896, p. 4, and *The Lifeboat*, vol. 16, no. 179. Lowestoft is in the chapter “The men who went”.
-
-He had been put on the committee in London that ran the institution, and he went up to it that same week. His name is in the list of those who came to its meetings when they voted £2,200 for the families at Kingstown. Nothing that he said about it there, or anywhere else, has been found. He stayed on the committee for the rest of his life. He used to sit there among admirals and members of Parliament and the Duke of Leeds, while the secretary read out what the boats had done in the month, and they voted the money and the medals.
+Six weeks after the banquet, on Christmas Eve, a ship from Finland called the Palme was in trouble off Kingstown, in a gale, and No. 7 was launched to go to her. It was the first wreck that she had been called to. Harry Williams had given up his place two years before, and his son Alexander was the coxswain, but the old man had got in beside him. They had her under sail, and were about six hundred yards from the Palme, when a sea turned her over. She did not come up. She lay there with her keel in the air, and all fifteen of the men in her were drowned. There were thirteen widows, and thirty-one children. Harry Williams’s body was picked up four weeks afterwards.
 
 [note]
-*Belfast News-Letter*, 11 January 1896, p. 7 (Irish Newspaper Archives). The list is for the week’s meetings together, so that he was in the room when the money was voted is very likely and not certain. The committee at its work: *Folkestone Express*, [21 July 1900, p. 7](https://www.newspapers.com/image/820996537/). His death was reported to it on 14 October 1915: *The Lifeboat*, vol. 23, no. 259.
+[*The Lifeboat*, vol. 16, no. 179](https://lifeboatmagazinearchive.rnli.org/volume/16/179/terrible-life-boat-disaster-at-kingstown). *The Lifeboat*, no. 179; *Freeman’s Journal*, 23 January 1896, p. 4 (Irish Newspaper Archives), for the two Williamses.
 
-At the end of 1897 he was in South Africa with Saunderson and Saunderson’s son, and one day the three of them had dinner at a hotel in Durban with an American sea captain of 53 named Joshua Slocum. Slocum had sailed most of the way round the world by himself, in an old oyster boat that he had rebuilt with his own hands, and she was lying in the harbour. Her name was the Spray, as Gartside’s had been. Slocum put the dinner into the book that he wrote, with “Lieutenant Tipping” at the table, and nothing that Henry said.
-
-[note]
-Joshua Slocum, *Sailing Alone Around the World* (1900), chapter 17. He was at Durban from 17 November to 14 December 1897.
-
-Two years later Britain was at war with the Boers, and Mary had gone into politics. In January 1900 she sang a patriotic song at a meeting of the Primrose League, which had been founded to win ordinary people over to the Conservatives with teas and dances and badges, and where a great part of the work was done by women, who could not vote. That May she was made Dame President at Ryde. Her stepfather was sitting in the House of Commons at the time as a Liberal. She took the chair at the yearly meeting in the Town Hall, and when she had been away the Mayor told them that they could not get on very well without her.
+At the inquest the lifeboat’s signalman still called her “a wonderful boat”, and said that you could go round the world in her. Captain Nepean, who had sat with Henry in judgement on Christopher Cherry, came over for the inquiry, in the second week of January. He read out what the inspectors had written about her, and so the court heard Henry, in 1890 and again in 1892, in two gales, saying how well she had done. She was the first large boat of the kind, Nepean told them, that had ever gone over and stayed over. He thought that the crew must have left the covers off the valves of the boxes of air that should have brought her up. The court would not have it. The men who could have answered were dead, and it would not fasten a charge of that kind on Harry Williams and his son. It found that one of the boxes at least had been broken as she went over.
 
 [note]
-*Morning Post*, 18 January 1900, p. 6; *Isle of Wight Observer*, 19 May 1900, 22 June 1901 and 30 November 1901 (British Newspaper Archive, search extracts only).
+The inquiry of 6 to 9 January 1896: *Irish Daily Independent*, 9 January 1896, p. 2; the finding, *Freeman’s Journal*, 23 January 1896, p. 4, and *The Lifeboat*, no. 179.
 
-For a time Henry looked after the lifeboats of the whole Isle of Wight, without pay, and Mary kept the accounts of a fund that collected for them, and sent in £241. In August 1903 there was a new boat for Totland Bay, at the western end of the island. When she had been named she was let go down the slip into a strong west wind and a fairly heavy sea, and they tried her under oars and under sail, out towards the Needles. Henry was in her with them. He was 55, and it was eleven years since anybody had paid him to do it. That summer he was also collecting £130 for the Missions to Seamen, to have an engine put in the Eirene. She was the sailing boat that took its people off from Ryde to the ships in the Solent, and when there was no wind she could not go. The Prince of Wales sent him £5. This was Prince George, who had been a cadet at Dartmouth when Henry had the Dapper.
-
-[note]
-*Isle of Wight County Press*, [22 August 1903, p. 7](https://www.newspapers.com/image/1063920713/); [*The Lifeboat*, vol. 18, no. 210](https://lifeboatmagazinearchive.rnli.org/). Mary’s fund, £241 13s. 11d.: *The Lifeboat*, vol. 19, no. 214. The Eirene: *The Times*, [22 July 1903, p. 8](https://www.newspapers.com/image/33202771/).
-
-They were at Quarr Wood for about twelve years. In April 1904 the League at Ryde made Mary the head of its branch, and in the same month the lifeboat committee thanked Henry for his work on the island, because he was about to leave it. Why they were going is not known. In February 1905, when Phyllis was twelve, and Vernon eleven, and Pamela nine, he let the house to somebody else. On Thursday the 23rd, at two o’clock, what they were leaving behind was sold there by auction. A buyer could have a wagonette with a hood that would carry six, the harness and the saddles, the plants that had been kept in the greenhouse for the summer beds, the hen-coops, and a great heap of firewood already chopped.
+By now Henry was on the committee in London that managed the lifeboats, and he went up to it that week, when it voted £2,200 for the families at Kingstown. He stayed on it for the rest of his life, and he did not stop going out in the boats. For a time he looked after all of those on the Isle of Wight, without pay, and Mary kept the accounts of a fund that collected for them. In August 1903, when he was 55, there was a new one for Totland Bay, at the western end of the island. She was let go down the slip into a strong west wind and a fairly heavy sea, for the crew to see what she would do, and Henry went in her with them.
 
 [note]
-*Isle of Wight County Press*, 23 April 1904, p. 2 (British Newspaper Archive, search extract only), and [18 February 1905, p. 4](https://www.newspapers.com/image/1063998345/); *The Lifeboat*, vol. 19, no. 213, for the meeting of 14 April 1904.
+The committee: *Belfast News-Letter*, 11 January 1896, p. 7 (Irish Newspaper Archives). The list is for the week’s meetings together, so that he was in the room when the money was voted is very likely and not certain. His death was reported to the committee on 14 October 1915: *The Lifeboat*, vol. 23, no. 259. The island’s boats: [*The Lifeboat*, vol. 18, no. 210](https://lifeboatmagazinearchive.rnli.org/). Mary’s fund: vol. 19, no. 214. Totland Bay: *Isle of Wight County Press*, [22 August 1903, p. 7](https://www.newspapers.com/image/1063920713/).
 
 ## Vernon
 
-In September 1905 Henry sent his only son into the Navy, and he knew what he was sending him to. He had gone himself at twelve and been under fire at 14. At 23 he had been written down as physically unfit, he had been left for as much as two years without a ship, and at 31 he had come out with the same rank that he had held at 22. He was a rich man now, and a son of his had no need of a profession. But Vernon was twelve, and he had passed the examination, and he went in the same month of the year as his father had.
+Vernon was Henry and Mary’s only son, and there was no need for him to have a profession. Henry put him into the Navy all the same, at twelve, as his own father had done with Henry. He sat for the examination in the summer of 1905, and passed it, and that September he went to Osborne, which had been Queen Victoria’s house, a few miles along the coast of the Isle of Wight from the one where he was born. The Navy took more trouble over its boys by then. They had two years there and two at Dartmouth before they went to sea.
 
 [note]
-*Western Morning News*, [17 August 1905, p. 8](https://www.newspapers.com/image/815923459/), for the examination; Henry’s service records, as in the chapter “Unfit”.
-
-In the one photograph of him that is known he is dressed for it already. It was taken at Ryde when he was about three, and he is standing beside his mother in a sailor suit, with the nursemaid’s hand on his shoulder.
-
-[note]
-The photograph and its year are from [Morgan’s Web](https://www.morganfourman.com/articles/gartside-tipping/). The card has the name of a photographer at Ryde.
+*Western Morning News*, [17 August 1905, p. 8](https://www.newspapers.com/image/815923459/), for the examination.
 
 [picture 53m]
 Kind: L
@@ -1030,31 +1051,21 @@ Caption: Vernon at about three, in 1896, with his mother, his sister Phyllis on 
 Credit: Debenham, Ryde, from Morgan’s Web
 Source: https://www.morganfourman.com/articles/gartside-tipping/
 
-By 1905 the Navy took more trouble over its boys than it had over Henry. He had been put to live in an old battleship and sent to sea at 13. Vernon was to have four years on shore first, and the first two of them were at Osborne on the Isle of Wight, which had been Queen Victoria’s house, a few miles along the coast from the one where he was born. The cadets slept in bungalows in the grounds. A boy who was there soon after him remembered the gongs at bedtime, one to clean their teeth and two to say their prayers, and the gold letters on the wall of the hall, which told them that there was nothing the Navy could not do. Every morning they had to go straight from their beds into a cold plunge, but all through the winter a petty officer stood beside the path to the playing fields, and any boy who had come out without his sweater was sent back for it.
-
-[note]
-D. Fairbairn, [*The Narrative of a Naval Nobody, 1907-1924* (1929)](https://archive.org/details/narrativenavalnobody), pp. 1 to 8. He went to Osborne in January 1908, a few months after Vernon should have left it.
-
 [picture 48osb]
 Kind: O
 Caption: Osborne House in about 1910, when the Navy’s youngest cadets were taught in its stables and slept in its grounds.
 Credit: “Pictures in Colour of the Isle of Wight”, Jarrold and Sons, about 1910. Out of copyright, from Project Gutenberg and Wikimedia Commons
 Source: https://commons.wikimedia.org/wiki/File:Osborne_House_c1910_-_Project_Gutenberg_eText_17296.jpg
 
-The cadets did two years at Osborne and two more at Dartmouth before they went to sea, and Vernon did not finish them. By June 1909, when he was 16 and the others of his year were about to finish, he was at home. The word that Henry used for it afterwards was “invalided”, which in the Navy meant that doctors had examined him and found him unfit to serve. Of the first two hundred and twenty-two boys who went to Osborne, twenty-five were soon sent home because they could not do the work, and only two because of their health. Henry had been sent home ill himself, at 20, but he had got better and gone back.
+Vernon left before the four years were up. By June 1909, when he was 16, he was at home. The word that Henry used for it afterwards was “invalided”, which in the Navy meant that the doctors had looked at him and found him unfit to serve. What was wrong with Vernon is not recorded, but it was not a common thing to happen. Of the first two hundred and twenty-two boys who went to Osborne, two had been sent home for their health.
 
 [note]
 At home by June 1909: *Eastern Daily Press*, [25 June 1909, p. 3](https://www.newspapers.com/image/1263685718/), which still calls him “Cadet”. “Invalided”: the census form of 1911, below. The two hundred and twenty-two boys: Hansard, Commons, 15 March 1906.
 
-Home by then was in Norfolk, at Dunburgh House, on the River Waveney near the Broads, and what the family did there was race. Their boats were dinghies, small and open, with one big sail, and in any wind it takes the weight of the people in them, leaning out over the side, to keep them upright. Henry was 61, and he sailed to win. One year he started too soon and had to be called back, and in another he lodged a complaint against a boat that had not given way to him. One June day at Beccles, when it blew so hard that eleven boats out of sixteen gave up, he was first home. Phyllis, who was a year older than Vernon, was soon beating her father, and in the end the newspapers counted the two of them among the most successful racers of small boats in Norfolk and Suffolk.
+Home was not the Isle of Wight any more. Henry had let Quarr Wood in the winter before Vernon went to Osborne. Now they were at Dunburgh House, on the River Waveney, on the edge of Norfolk, and what the family did there was race dinghies. These were small open boats with one big sail, and in any wind it took the weight of the people in them, leaning out over the side, to keep them from going over. Henry sailed to win. One June day at Beccles, when it blew so hard that eleven boats out of sixteen gave up, he was first home. Phyllis was a year older than Vernon, and was soon beating her father.
 
 [note]
-*Eastern Daily Press*, reports of the regattas of 1908 to 1911, among them [29 June 1909, p. 3](https://www.newspapers.com/image/1263685963/), for the complaint, and [13 June 1911, p. 3](https://www.newspapers.com/image/1264774177/), for the early start; [17 January 1916, p. 3](https://www.newspapers.com/image/1263642518/), for the two of them, where the daughter is not named. She is very probably Phyllis.
-
-Vernon had a dinghy as well. She was called the Saionara, which is the Japanese for goodbye, and the word was probably Henry’s, since he had been in Japan as a midshipman at 15. Vernon put her down for seven races that summer, and the reports have him finishing one. Some days he did not start. On others he was last when they had been once round, and turned back, and a week later his name was on the list again. The seventh race was on 14 August at Oulton Broad, a wide sheet of water near Lowestoft. The wind was strong and only six boats came out, but Vernon’s was one of them. So was Henry’s, which was called the Mischief. Dinghies pass within a few yards of each other, and what happened when Henry came up behind his son is one sentence in the Eastern Daily Press. “Mischief passed Sainora,” as the paper spelled her, “which gave up.” Henry sailed on. Five of them finished, and he was the last.
-
-[note]
-*Eastern Daily Press*, 25 and 29 June, [31 July](https://www.newspapers.com/image/1263730738/), 7, 10 and [16 August 1909, p. 8](https://www.newspapers.com/image/1263730984/), which has the sentence.
+*Isle of Wight County Press*, [18 February 1905, p. 4](https://www.newspapers.com/image/1063998345/); *Eastern Daily Press*, reports of the regattas of 1908 to 1911, among them [29 June 1909, p. 3](https://www.newspapers.com/image/1263685963/), for the complaint, and [13 June 1911, p. 3](https://www.newspapers.com/image/1264774177/), for the early start.
 
 [picture 47ge]
 Kind: P
@@ -1062,128 +1073,54 @@ Caption: The River Waveney between Geldeston and Dunburgh, where Henry, Phyllis 
 Credit: Evelyn Simak, geograph.org.uk, CC BY-SA 2.0, from Wikimedia Commons
 Source: https://commons.wikimedia.org/wiki/File:The_River_Waveney_between_Geldeston_and_Dunburgh_-_geograph.org.uk_-_3237997.jpg
 
-About the middle of the next year, when he was 17, Vernon was taken seriously ill with diabetes. It may already have been what sent him home from the Navy, and what turned him back on the river that first summer, but nothing that we have says when it began.
+The boys with whom Vernon had gone into the Navy finished at Dartmouth that summer and went to sea, and he raced a dinghy on the Broads. She was called the Saionara, from the Japanese word for goodbye, and it was probably Henry who knew it, since he had been in Japan at Vernon’s age. On 14 August there was a race at Oulton Broad, near Lowestoft, in a strong wind, and only six boats came to the line. One was Vernon’s. Another was his father’s, which was called the Mischief after the old yacht. Henry, who was 61, came up behind Vernon and passed him, and Vernon gave up. It was his seventh race that summer, and he had finished in one. Some days he did not start, and on others he was last when they had been once round, and turned back, but he put his name down again each time.
 
 [note]
-*Southport Guardian*, 28 June 1911, p. 16 (British Newspaper Archive, search extract only), which says that he was taken seriously ill “some twelve months ago”; his death was registered as from diabetes. That it was one and the same illness is the writer’s reading.
+*Eastern Daily Press*, 25 and 29 June, [31 July](https://www.newspapers.com/image/1263730738/), 7 and 10 August, and [16 August 1909, p. 8](https://www.newspapers.com/image/1263730984/), which has the sentence. That the word was Henry’s is the writer’s reading.
 
-In somebody as young as he was, diabetes means that the body can no longer use sugar, which it makes out of bread and potatoes as well as out of anything sweet. The sugar is passed out of the body instead and takes the water with it, so Vernon would have been thirsty day and night. He would have been hungry all the time too, and getting thinner however much he ate.
+In the middle of 1910 Vernon was taken seriously ill, with diabetes. It may have been what sent him home from the Navy, and what turned him back on the river all through that first summer, but when it began is not known. A body with that disease cannot use sugar, and it makes sugar out of bread and potatoes as well as out of anything sweet. So he would have been hungry all the time, and thirsty day and night, and thinner however much he ate. Nowadays he would be given insulin. Nobody had insulin until 1922, and all that a doctor could do for him in 1910 was to stop him from eating the things that turn to sugar. One of the textbooks of the time gives the meals for a day, and they are beefsteak for breakfast, cold beef for lunch and roast beef for dinner, and hardly any bread. It says that young patients nearly always died, and that they died in a coma, which could come on after some exertion, or with a sore throat, or with no warning at all.
 
 [note]
-William Osler, [*The Principles and Practice of Medicine*](https://archive.org/details/principlespracti00osle) (edition of 1909), pp. 412 to 422. It is the textbook’s account of the illness. Nothing is recorded of what Vernon himself went through, or of what his doctors told him to do. This note covers the next two paragraphs too.
+*Southport Guardian*, 28 June 1911, p. 16 (British Newspaper Archive, search extract only); his death was registered as from diabetes. That it was one and the same illness is the writer’s reading. William Osler, [*The Principles and Practice of Medicine*](https://archive.org/details/principlespracti00osle) (edition of 1909), pp. 412 to 422, is the textbook’s account. Nothing is recorded of what Vernon himself went through, or of what his doctors told him to do.
 
-Today he would be given insulin, but that was not tried on a patient until January 1922, when Vernon would have been 28. All that a doctor could do in 1910 was to cut out the foods that turn into sugar. One of the standard textbooks of the time gives the meals for a day: beefsteak or mutton chops for breakfast, cold beef for lunch and roast beef for dinner, with eggs, butter and green salad. Potatoes, rice and milk puddings were forbidden, and so was nearly all bread, and the author says that it was very hard to find anything for the patient to eat in place of it.
-
-A diet like that could do a good deal for an older patient. For a young one it could do little more than hold the disease back for a time. The same book says that cures were rare, and that young patients nearly always died in a coma, which could come on after some exertion, or with a sore throat, or without any warning, and which lasted from a few hours to a few days.
-
-The book also recommended regular exercise, so long as the patient did not overdo it, and Vernon went on sailing. He could get round the course now, which he had hardly managed the summer before. On a Saturday in August all three of them raced at Beccles. Henry won, Phyllis was twenty-one seconds behind him, and Vernon was fifth out of seven. He had never yet won a race.
+The book also allowed regular exercise, so long as the patient did not overdo it. On a Saturday that August Henry and Phyllis and Vernon all raced at Beccles. Henry won, with Phyllis twenty-one seconds behind him, and Vernon got round the whole course. He was fifth out of seven.
 
 [note]
 Osler, as above; *Eastern Daily Press*, [9 August 1910, p. 3](https://www.newspapers.com/image/1263627225/), for the race.
 
-In September he very probably won one. He had a motor boat by then, called the Elf, which had been the name of the boat in which his grandfather won a cup on Lough Erne, and he took her to a regatta at Burnham in Essex, to race over fifteen miles for a challenge cup. Eleven boats started together. The strongest had an engine of a hundred horse-power and was home in thirty-eight minutes, and she must have gone past Vernon before he had finished the first of his three rounds. The Elf had the smallest engine there. He kept her going for an hour after the big boat was in, and by the time he crossed the line there was nobody still to come. But every boat in the race was allowed so many minutes, according to her power, and when these had been taken off the Elf had won by eight. The owner of another boat protested, but the papers gave the cup to her, and three of the four that name her owner have Vernon’s initial. Vernon was 17. Two days later he entered her again, and gave up.
+* * *
+
+On the night of 2 April 1911 a census was taken, and Henry, as the head of the house, had to write down who was in it and what they did. The form survives, in his own hand. For himself he put “Lieutenant R. Navy (retired)”. It was more than thirty years since he had served. Vernon had been out of the Navy for about two years, and Henry put him down as “Naval Cadet (Invalided)”.
 
 [note]
-*Essex Chronicle*, [23 September 1910, p. 8](https://www.newspapers.com/image/787626189/); *Essex Weekly News*, [the same day, p. 8](https://www.newspapers.com/image/1352021694/); *Daily Telegraph*, [the same day, p. 7](https://www.newspapers.com/image/824532979/), which gives the owner’s initial as W.; *The Times*, [26 September 1910, p. 16](https://www.newspapers.com/image/33223287/), for the second race. What was decided about the protest has not been found.
+Census of 1911, Dunburgh House, Geldeston, National Archives, RG 14/11396, schedule 66 (on Ancestry).
 
-After that there is no word of him until the night of 2 April 1911, when a census was taken, and Henry, as the head of the house, had to put down on a form who was in it and what they did. The form survives, in his own hand. For himself he wrote “Lieutenant R. Navy (retired)”, though it was more than thirty years since he had served. Vernon had no occupation now, and the space beside his name could have been left empty. Henry wrote “Naval Cadet (Invalided)”.
-
-[note]
-Census of 1911, Dunburgh House, Geldeston, National Archives RG 14/11396, schedule 66 (on Ancestry).
-
-Vernon turned 18 that month. Nothing is recorded of how he was in the weeks that followed, but the rest of the family were going about as usual. At the end of May Mary took Phyllis to London to be presented to the King and Queen. On 12 June Phyllis won the dinghy race at the Beccles regatta against nine others, and when somebody lent her a bigger boat for the next race, Henry, who had turned 63 the day before, got in as her crew, and the two of them lost it by ten seconds. On Saturday 24 June there was racing at Beccles again. It blew so hard that only two boats finished, and Henry’s was the first of them home.
+Vernon turned 18 that month. On Saturday 24 June there was racing at Beccles, and it blew so hard that only two boats finished, and Henry’s was the first of them. On the Tuesday Vernon died, at home, with his father beside him. It was almost certainly the coma, and that could come on so fast that he may have been no worse than usual on the Saturday, when his father was racing. Henry went to the registrar the next day to report it.
 
 [note]
-*Southport Visiter*, [1 June 1911, p. 10](https://www.newspapers.com/image/809274266/), for the Court; *Eastern Daily Press*, 13 June 1911, p. 3; *Norwich Argus*, 30 June 1911, p. 6, and *East Suffolk Gazette*, 27 June 1911, p. 5 (British Newspaper Archive, read in the archive’s text and not on the page), for the race of 24 June.
+*Southport Visiter*, [1 June 1911, p. 10](https://www.newspapers.com/image/809274266/), for the Court; *Norwich Argus*, 30 June 1911, p. 6, and *East Suffolk Gazette*, 27 June 1911, p. 5 (British Newspaper Archive, in the archive’s text), for the race. The register of deaths, Loddon, June quarter 1911, volume 4b, p. 112, entry 479, which gives diabetes and no more. That it ended in the coma is the writer’s reading of Osler.
 
-Vernon died at Dunburgh House on the Tuesday, 27 June 1911. Henry was with him. Who else was in the house is not recorded. The cause was diabetes, and at his age it was almost certainly the coma that killed him. It may have come on only after the Saturday, when Henry went out to race.
-
-[note]
-The register of deaths, Loddon, June quarter 1911, volume 4b, p. 112, entry 479, a copy of which the family has. It gives diabetes and no more. That it ended in the coma is the writer’s reading of Osler.
-
-The doctor who certified the death was Henry Wood-Hill of Beccles, who kept a dinghy himself, the Yvette, and had raced her against Henry’s three summers before. Henry reported the death to the registrar the next day, and the register has “Present at the death” beside his name.
+They buried Vernon at Geldeston on the Friday. The gardeners from Dunburgh House had lined the grave with ferns and white flowers, and there were flowers from Mary and from the two girls. He had been a naval cadet for less than four years, and had never got as far as a ship. They laid a Union Jack over the coffin all the same, as they would have done for an officer.
 
 [note]
-The register, as above; *Norwich Argus*, 19 June 1908, p. 7 (British Newspaper Archive, in the archive’s text), for the Yvette.
+*East Suffolk Gazette*, 4 July 1911, p. 5, and *Isle of Wight County Press*, 15 July 1911, p. 7 (British Newspaper Archive, in the archive’s text); *Cheltenham Looker-On*, [1 July 1911, p. 28](https://www.newspapers.com/image/786143825/), for the notice.
 
-They buried Vernon on the Friday, in the churchyard at Geldeston. The gardeners from Dunburgh House had lined the grave with ferns and white flowers. The procession left the house at half past two, with an open carriage in front to carry the flowers, and behind it came the coffin on a wheeled bier, under a Union Jack, as an officer’s would have been. Henry’s brother Robert was among the mourners, and so was Mary’s stepfather, Dr Pilkington, who was Sir George now. There were flowers from Vernon’s mother and his two sisters, from the servants, and from Henry’s sister Mildred, at Rossfad in Fermanagh. The notice in the newspapers gave Vernon’s age and the name of the house, and called him the only son.
-
-[note]
-*East Suffolk Gazette*, 4 July 1911, p. 5, and *Isle of Wight County Press*, 15 July 1911, p. 7 (British Newspaper Archive, in the archive’s text); *Cheltenham Looker-On*, [1 July 1911, p. 28](https://www.newspapers.com/image/786143825/), for the notice. The Robert at the funeral is “Colonel R. Gartside-Tipping (uncle)”.
-
-On the Wednesday after the funeral Henry was at work. When boats had collided and the owners went to law, the judge at Lowestoft could have two men beside him who knew the sea, to tell him whether they had been properly handled, and Henry was sometimes one of them. This time it was a case of two fishing smacks that had run into each other in the harbour while one of them was under tow. A lawyer wanted to know whether the tug had blown her whistle, and asked the skipper if she was not “a bit asthmatical” with it. “I never asked her that question,” the man said, and the court laughed. Henry heard it to the end, gave his opinion of the seamanship, and the judge decided the case by it.
+The next Wednesday Henry was in court at Lowestoft. When the owners of boats went to law there about a collision the judge had men beside him who knew the sea, and Henry was one of them. Two fishing smacks had collided in the harbour. He heard it to the end and gave his opinion, and the judge went by it.
 
 [note]
 *Eastern Daily Press*, [6 July 1911, p. 5](https://www.newspapers.com/image/1265075756/).
 
-A month after Vernon died he was racing again, and he raced all through that August. Phyllis seems to have stayed on shore. Her dinghy, the Midge, came out for one of the big days near the end of the month, entered in her name, but it was Henry who was sailing. He took the lead at the start, kept it for three rounds, and won.
+By the end of July Henry was racing again. Phyllis seems not to have raced that summer. He sailed her dinghy, the Midge, once in August, on one of the big days, and won.
 
 [note]
 *Eastern Daily Press*, [1 August 1911, p. 10](https://www.newspapers.com/image/1265076021/), and [24 August 1911, p. 3](https://www.newspapers.com/image/1265076550/).
 
-If he ever spoke of Vernon in public, it was not reported. The nearest that he is known to have come to it was four years later, in the seamen’s mission at Dover, when he told a room of sailors that as a boy he had been afraid of what should come after death, and that he was not afraid of it now.
-
-[note]
-The report of the talk is in the first chapter.
-
-As far as is known Phyllis left nothing in writing about him either, unless it is the name of a boat. In July 1936, twenty-five years after he died, she went to the Clyde to race for the greatest prize that there was in dinghies. A gale had held the race up for two days, and when they did start it was still blowing so hard that nearly half of the boats never finished. She was 44, and she came in fourth. The boat that she sailed was called the Sayonara.
-
-[note]
-Uffa Fox, [*Sail and Power*](https://archive.org/details/bwb_T5-CRR-198/page/297/mode/1up), p. 297. That the boat’s name had to do with Vernon is only a possibility, and nobody is known to have said so.
-
-[picture 47cl]
-Kind: P
-Caption: Phyllis crossing the finishing line in the Sayonara, number 366, in the race for the Prince of Wales’s Cup on the Clyde, 25 July 1936.
-Credit: Uffa Fox, Sail and Power, page 297. Internet Archive. Enlarged from the page scan
-Source: https://archive.org/details/bwb_T5-CRR-198/page/297/mode/1up
-
 ## An ounce of work
 
-At the end of November 1912, when Vernon had been dead for seventeen months, Henry went down to Cornwall to speak at the yearly meeting of the Missions to Seamen at Falmouth. He was 64. He was one of the men who ran the society from London, and the chairman of its branch at Lowestoft, ten miles or so from Dunburgh House, and he had been doing one thing and another for sailors on shore since he was about 30. He knew Falmouth. Thirty-nine years earlier he had been put into the Ganges, the training ship that lay in the harbour, and he had spent three years there among five hundred boys. Now he stood up and told the meeting about things that had happened to him.
+In January 1915, when Britain had been at war with Germany for five months, Henry was back in the Navy, at 66, and was in command of a patrol boat in the North Sea. She was a long grey yacht called the Aries. At sunset on the 2nd he was standing on the highest gun platform of the castle on Holy Island, off the coast of Northumberland. It was calm for once, and he had walked up to see the place. Beside him was Emma Turner, a photographer of birds, who was staying in the castle that winter and had only just met him. She saw a tall, spare old man in a naval frock coat. On the worst days she had had to go up to the castle gate on her hands and knees, because nobody could stand up in the wind, and from the windows she had watched the patrol boats pitching about in the sea.
 
 [note]
-*Falmouth Packet*, [29 November 1912, p. 3](https://www.newspapers.com/image/1404206551/), which has him giving “some very interesting personal experiences” and does not print them; *Eastern Daily Press*, [30 July 1910, p. 3](https://www.newspapers.com/image/1263626985/), for the branch at Lowestoft.
-
-At some time in all those years he stopped being afraid of what should come after death. When it was, and what had changed his mind, is not known.
-
-[note]
-The talk at Dover is in the first chapter, with its source.
-
-On Saturdays at Beccles he and Phyllis still raced. The little Mischief won so often in 1913 that the Eastern Daily Press called it phenomenal. On 11 July 1914 he came in ahead of Phyllis, and on 15 August she came in just ahead of him. By that second race the country had been at war for eleven days, and he was trying to get back into the Navy.
-
-[note]
-*Eastern Daily Press*, 3 September 1913 (British Newspaper Archive), for the races of 1913. The races of 11 July and 15 August 1914 have been read only as search extracts in the same archive. That he was already trying for a ship is from *The Lifeboat*, February 1916, which says that he offered himself at once.
-
-He was 66. It was thirty-five years since he had served, and nobody expected it of him. The Navy was paying him a pension. Its own record of him said that in 1871 he had been unable to do manual labour because of heart disease, and that afterwards the doctors had twice kept him out of work for six months. He had been out in a great many lifeboats since then, in weather that would have tried anybody’s heart, but whether he told the Admiralty about 1871, or a doctor listened to his chest again, is not known. He is said to have worried the Admiralty day and night until they gave him something to do.
-
-[note]
-His service records, as in the chapter “Unfit”. “He worried the Admiralty day and night”: A. Corbett-Smith, [*The Seafarers* (1919)](https://archive.org/details/seafarers00corb), p. 85, who gives no source, and who is wrong about how long Henry served.
-
-It took six weeks. On 16 September 1914 his pension stopped, he was made a lieutenant-commander, and he was given a steam yacht called the Aries.
-
-[note]
-His service record, ADM 196/39, as given by [WW1 Lives](https://ww1lives.com/lieutenant-commander-henry-thomas-gartside-tipping-67-killed-in-action/) and the [Dreadnought Project](https://www.dreadnoughtproject.org/tfs/index.php/Henry_Thomas_Gartside-Tipping).
-
-[picture m-tipping-a]
-Kind: L
-Caption: Henry in the uniform of a lieutenant-commander.
-Credit: Photograph by Central Press, Illustrated War News, 19 January 1916, page 44, as copied on a member’s public tree at Ancestry. The link goes to the magazine page. Out of copyright by age. Cropped and enlarged
-Source: https://www.newspapers.com/image/1144466316/
-
-The Navy had more coast to guard than it had ships. The Germans were laying mines off the east of England and their submarines had begun to sink ships there, and to meet them it was taking up hundreds of trawlers and drifters with the fishermen who worked them. Rich men’s yachts were taken up too, because they were fast and had cabins and wireless could be put into them, and a yacht with a gun on her deck and a naval officer in command would lead a group of the fishing boats. At the end of September, when the Yare and Bure Sailing Club met in Norfolk to choose its officers, Henry was not there, and the chairman told the members that he was employed by the Admiralty in looking after the mine-sweepers. They cheered, and kept him as their vice-commodore.
-
-[note]
-Naval Staff, [*Home Waters*, part 4](https://archive.org/details/navalstaffmonographshomewaters), for the patrols; *Eastern Daily Press*, [29 September 1914, p. 3](https://www.newspapers.com/image/1267098639/), for the sailing club.
-
-The Aries was in the North Sea all that winter. She had been built for fine weather, long and low, and she was at sea day after day in the gales. An officer of the reserve, who had done the same work, said that it was the most exacting that the Navy did in the whole war. It was as wet below as it was on deck, and there were nights when a man had to wring out his blankets before he could lie down in them. He wondered how Henry, at his age, had stuck it through.
-
-[note]
-*The Lifeboat*, February 1916, which quotes the officer of the reserve.
-
-When the weather was too bad the patrol boats came in behind Holy Island, off the coast of Northumberland. The island has a small castle on a steep rock, which had lately been made into a house, and that winter there was a visitor staying in it, a Miss Emma Turner. She was known for her photographs of birds, and to take them she had lived for months at a time in a boat on Hickling Broad in Norfolk, some twenty miles from Henry’s house. At the castle she could hear the waves all night and the wind booming in the chimneys. On the worst days nobody could stand up on the causeway to the gate, and she had gone up it on her hands and knees. The officers from the patrol boats liked to walk up and see the place when they were in harbour, and at sunset on Saturday 2 January 1915, which was calm for once, she was standing on the highest of the old gun platforms with the commander of the Aries.
-
-[note]
-E. L. Turner, “Our Oldest Naval Hero”, *Country Life*, [22 January 1916, pp. 103 and 104](https://archive.org/details/sim_country-life_1916-01-22_39_994). She wrote it a year after the meeting, when Henry was dead, and she is the only witness to it. This note covers the chapter as far as the visiting card.
+E. L. Turner, “Our Oldest Naval Hero”, *Country Life*, [22 January 1916, pp. 103 and 104](https://archive.org/details/sim_country-life_1916-01-22_39_994). She wrote it a year after the meeting, when Henry was dead, and she is the only witness to it.
 
 [picture 48lin]
 Kind: P
@@ -1191,39 +1128,53 @@ Caption: Lindisfarne Castle on Holy Island, where Henry met Miss Turner at sunse
 Credit: Pablo Vernocchi, CC BY-SA 3.0, from Wikimedia Commons
 Source: https://commons.wikimedia.org/wiki/File:Castillo_de_Lindisfarne.jpg
 
-They had only just met. They looked at the light, and talked about nothing much. Far out at sea the sun was catching the metal on some ships, and it flashed as if guns were being fired. They talked about birds and boats, and about some lights that had been seen on the coast at night and that nobody could account for, and so they came to Hickling, which they both knew. He told her about his home, and the regattas on the Broads, a sentence at a time. Then he stopped talking, and she saw that he was looking to the south.
-
-The breakers were coming in below them, and she pointed to them. “You have left all that, for this,” she said.
-
-He turned round, and she saw his face light up. “Of course,” he said, “I couldn’t stay at home while there was an ounce of work left in me.”
-
-He laughed, and asked whether she was nervous, living on that rock. She said that she had been since Scarborough. It was seventeen days since German warships had come out of the mist and shelled Scarborough, Whitby and Hartlepool, and more than a hundred people had been killed, many of them women and children in their own houses. She wrote that he stiffened, and drew a deep breath. Then he told her that the castle was a pretty target, but that she need not worry, since “there aren’t enough women and children in Holy Island to attract the Germans.”
-
-He shook hands. “Good-bye,” he said, “we will meet at Hickling, after the war, if I don’t foul a mine or something.” She watched him go in through the low doorway and away down the long gallery, a tall, spare man in a naval frock coat. She thought that he looked frail in it, but he held himself very straight and he walked as fast as a young man.
-
-The next day was a Sunday, and the King had asked for it to be kept all over the country as a day of prayer about the war. Henry brought twelve of his men up from the harbour to the island church. Miss Turner was there too. When the service ended he stood in the aisle for a few seconds with one hand raised, while the men fell into line to follow him out.
-
-She did not see him again. She had often watched the Aries from the castle, without knowing who was in her, a long grey shape pitching about in the seas. He had given her his visiting card, and she kept it on her looking-glass until the summer.
-
-A fortnight later the Navy sent him to the west of Ireland. It had divided the seas round Britain and Ireland into areas, each with an officer who had all the patrol vessels in it under him, and Henry was given the one that was worked from Blacksod Bay, on the coast of Mayo. He had another yacht to do it with, the Sanda. Until then he had never had more than one ship. Now he had a stretch of the Atlantic coast.
+They talked about birds, and boats, and found that they both knew Hickling Broad, in Norfolk. He told her about his home, and the regattas there, a sentence at a time. Then he stopped.
 
 [note]
-His service record, as above; *Home Waters*, part 4, for the areas.
+The same.
 
-The Navy thought that the west coast of Ireland was the last place where submarines would come, and it gave him very little to guard it with. He was supposed to have six trawlers, and by the middle of March only one of them had arrived. She was the Grackle, and she had one small gun. On 14 March, which was a Sunday, word reached Blacksod that a German submarine had stopped a little coasting steamer to the south of them, off the island of Inishturk, and had set her on fire. The Grackle went out at a quarter past two under a young officer of the reserve named Lockington. Whether Henry went out as well, in the Sanda, is not recorded. At four o’clock, to the west of Achill Head, the Grackle came upon the submarine, which was twice as long as she was, and opened fire on her. The submarine fired back for a while, and then she dived, and did not come up again.
-
-[note]
-*Home Waters*, part 4, section 52 (pp. 114 and 115).
-
-The crew came home certain that they had sunk her. Lockington did not claim so much in his report. “In my opinion,” he wrote, “the submarine was damaged, but disappeared to get away from me.” He was right. She was the U.29, and she got round the north of Scotland into the North Sea, where four days later the battleship Dreadnought ran her down and sank her, and nobody was saved.
+“You have left all that, for this,” she said.
 
 [note]
-The same, sections 52 and 65 (pp. 115, 139 and 140). Section 52 says that the submarine was seen again “six days later”. By section 65 she was sunk on 18 March, which was four days after she met the Grackle.
+The same source as for the paragraph after this one.
 
-Henry had the area for a little over four months. On 29 May another officer took it over. His record has the date, and the words “ceased command”, and no reason. He kept the Sanda, and by the middle of June they were at Dover.
+He turned round, and she saw his face light up. “Of course,” said Henry. “I couldn’t stay at home while there was an ounce of work left in me.”
 
 [note]
-His service record, as above.
+The same, for her words too.
+
+He had been out of the Navy for thirty-five years when the war began, and it was paying him a pension. On its books he was a man with heart disease. He had offered himself at once, and in six weeks he had a ship. They made him a lieutenant-commander, which was a rank that most officers reached at about 30, and gave him a rich man’s steam yacht with a gun on her.
+
+[note]
+His service record, ADM 196/39, as given by [WW1 Lives](https://ww1lives.com/lieutenant-commander-henry-thomas-gartside-tipping-67-killed-in-action/) and the [Dreadnought Project](https://www.dreadnoughtproject.org/tfs/index.php/Henry_Thomas_Gartside-Tipping); *The Lifeboat*, [February 1916](https://lifeboatmagazinearchive.rnli.org/volume/23/259/obituary), which says that he offered himself at once.
+
+[picture m-tipping-a]
+Kind: L
+Caption: Henry in the uniform of a lieutenant-commander.
+Credit: Photograph by Central Press, Illustrated War News, 19 January 1916, page 44, as copied on a member’s public tree at Ancestry. The link goes to the magazine page. Out of copyright by age. Cropped and enlarged
+Source: https://www.newspapers.com/image/1144466316/
+
+The Navy had far more coast to guard than it had ships to do it with. It was taking up trawlers and herring boats by the hundred, with the fishermen in them, and putting a yacht to lead each group of them, and they went out in all weathers to look for mines and submarines. The Aries was built for summer cruising. An officer who had done the same work said that it was the most exacting that the Navy did in the whole war. It was as wet below as on deck, and there were nights when a man had to wring out his blankets before he could lie down in them. He wondered how Henry, at his age, had stuck it through.
+
+[note]
+Naval Staff, [*Home Waters*, part 4](https://archive.org/details/navalstaffmonographshomewaters), for the patrols; *The Lifeboat*, February 1916, which quotes the officer.
+
+Henry asked Miss Turner if it did not make her nervous, living on that rock. It had, she said, since Scarborough. Seventeen days earlier German warships had come out of the mist and shelled Scarborough and two other towns farther down that coast, and had killed more than a hundred people, many of them women and children in their own houses. She saw him stiffen. Then he told her that the castle was a pretty target, but that she need not worry, because “there aren’t enough women and children in Holy Island to attract the Germans”.
+
+[note]
+Turner, as above.
+
+He shook hands. “Good-bye,” he said, “we will meet at Hickling, after the war, if I don’t foul a mine or something.”
+
+[note]
+The same.
+
+* * *
+
+A fortnight later he was sent to the west of Ireland, to take charge of the patrols on a long piece of the Atlantic coast. He had another yacht to do it from, the Sanda. He was supposed to have six trawlers as well, and by the middle of March one of them had come, with one small gun. At the end of May another officer took over the coast. Henry kept the Sanda, and took her to Dover.
+
+[note]
+His service record, as above; *Home Waters*, part 4, sections 52 and 65 (pp. 114, 115, 139 and 140).
 
 [picture 48sanda]
 Kind: O
@@ -1231,87 +1182,75 @@ Caption: The Sanda, the steam yacht that Henry commanded in the Dover Patrol. Th
 Credit: Daily Graphic, 14 January 1916, page 8. Newspapers.com. Out of copyright by age
 Source: https://www.newspapers.com/image/1318142212/
 
-So he was back in one small ship, and that month he turned 67. The Admiral over him, Reginald Bacon, had been a cadet in the Britannia in 1878, when Henry was the lieutenant who commanded the Dapper. Bacon had gone on in the Navy after Henry left it, and now he had the whole of the Dover Patrol, with its destroyers and its big guns and its hundred and thirty drifters. Henry had come back almost at the point where he had stopped at 31. Bacon said that the higher ranks of the Navy were spared the hard physical work and the long hours in the weather, and that Henry had not been spared them. He was out in the middle of the Channel every day, among men who were a good deal less than half his age.
+Everything that the British Army in France ate and fired was going across the Strait, by day and by night, and the Germans were trying to get submarines into it. To keep them out the Navy had what it called the Dover Patrol, and most of it was fishermen. There were a hundred and thirty fishing boats with their own crews, putting down nets as they had always done, except that the nets were made of wire. The Admiral was Reginald Bacon, who had been a cadet at Dartmouth when Henry commanded the Dapper. Bacon now commanded destroyers, and big guns, and the whole of the Strait. Henry had one small yacht, and was out in the middle of the Channel every day.
 
 [note]
-Bacon’s speech: *Dover Express*, 30 June 1916, p. 8; the strength of the Patrol: R. H. Bacon, [*The Dover Patrol*, volume 1](https://archive.org/details/doverpatrol1915101baco).
+Bacon’s speech: *Dover Express*, [30 June 1916, p. 8](https://www.newspapers.com/image/790872118/); R. H. Bacon, [*The Dover Patrol*, volume 1](https://archive.org/details/doverpatrol1915101baco), for the strength of the Patrol. That Bacon was at Dartmouth when Henry had the Dapper is from what he told the people at Dover.
 
-He had three officers in the Sanda, besides the engineer, and the eldest was 26. Two of them, David Brown and Norman Middleton, came from Sunderland, and John Riding from Liverpool. Many of the crew were older. Samuel Greenway, who was a petty officer, was 52, with a wife at Portsmouth, and he had been called back to the Navy from its reserve. John Everett, who was 56, came from Brightlingsea, a village of yacht hands and oystermen in Essex. There were two young men from the Isle of Lewis, whose homes were a few miles apart. One of the men may have known Henry before the war. Peter Kearns belonged to Beccles, where the dinghies raced, and where Henry used to go to the adult school, in which working men met to read the Bible and to learn what they had missed as boys. He was always welcome there. Kearns was in his twenties. He had four brothers, and all five of them were in the Navy.
+[picture 48deck]
+Kind: L
+Caption: Henry, on the left, on the deck of the Sanda with a younger officer, in September 1915.
+Credit: Birmingham Gazette, 14 January 1916, page 1. Newspapers.com. Out of copyright by age. Joined from two views of the page
+Source: https://www.newspapers.com/image/783645164/
 
-[note]
-The ages and homes are from the Commonwealth War Graves Commission’s records and the list of the dead at [naval-history.net](https://www.naval-history.net/); *East Suffolk Gazette*, 5 October 1915 and 9 July 1918 ([local](http://www.foxearth.org.uk/BecclesAreaNewspapers/EastSuffolkGazzette1914-1916.html) [transcripts](https://www.foxearth.org.uk/BecclesAreaNewspapers/EastSuffolkGazette1917-1918.html)), for Kearns and the adult school. That Kearns may have known Henry there is the writer’s reading.
-
-The youngest person on board was the signal boy, Clement Kendrick, who was 15. His father was the manager of a steel mill in Sheffield, a long way from any sea, and Clement had been thinking about ships since he was small. One Monday in May 1912, when he was eleven, he left school without telling anybody and went to the station with a railway timetable that he had been studying. He waited there until after nine at night for the train to Heysham, and crossed to Belfast in the steamer. He had three hours in Belfast, and came back by the next boat. The police were looking for him by then, and his father had put a notice in the newspaper and gone to Heysham after him at four in the morning. The purser of the steamer had noticed him, and said that the boy had plainly enjoyed himself. “I haven’t thrashed him,” his father told a reporter. “I have packed him off to bed.” Three years later the Navy took him, as soon as he was old enough.
-
-[note]
-*Sheffield Daily Telegraph*, 24 May 1912, as given by [Chris Hobbs](https://chrishobbs.com/sheffield4/kendrick1915.htm).
-
-In August Henry had taken the Sanda over to Belgium by night, with the drifters and their nets. The first time the sea was too rough and the whole fleet had to turn back. The next night they got there, and lay off Zeebrugge for most of a morning while a big ship shelled the harbour, and came home without being touched.
+There were twenty-six people in her. His three officers were all of them under 27. Samuel Greenway, a petty officer with a wife at Portsmouth, was 52, and John Everett, from a village of yacht hands in Essex, was 56. Peter Kearns came from Beccles, where the dinghies raced. The youngest was the signal boy, Clement Kendrick, who was 15. His father managed a steel mill in Sheffield, a long way from any sea. When he was eleven Clement had walked out of school one Monday with a railway timetable, and had got himself across to Belfast by the night steamer and home by the next one, with the police looking for him. He joined the Navy as soon as he was old enough.
 
 [note]
-Bacon, *The Dover Patrol*, volume 2, pp. 420 to 422.
+The ages and homes: the Commonwealth War Graves Commission’s records and the list of the dead at [naval-history.net](https://www.naval-history.net/); *East Suffolk Gazette*, 5 October 1915 and 9 July 1918 ([local](http://www.foxearth.org.uk/BecclesAreaNewspapers/EastSuffolkGazzette1914-1916.html) [transcripts](https://www.foxearth.org.uk/BecclesAreaNewspapers/EastSuffolkGazette1917-1918.html)), for Kearns. Clement Kendrick: *Sheffield Daily Telegraph*, 24 May 1912, as given by [Chris Hobbs](https://chrishobbs.com/sheffield4/kendrick1915.htm).
 
-On Thursday 23 September the King came to Dover to see the Patrol. The fishermen were drawn up on shore for him, and he went aboard one of the drifters and climbed down into the cabin with her skipper. When he came to Henry, Bacon presented him as the oldest officer in the Navy who was serving afloat. Thirty-seven years earlier the two of them had been cadets at Dartmouth together, and Henry had probably had them both to sea in the Dapper. The King was Prince George then, 13 years old, the boy who had told the seamanship instructors not to waste their time on his brother. That brother had died of influenza at 28, and so it was George who was King. He had a whole harbour to see that day, but he stopped and talked to Henry for a long time, and congratulated him.
-
-[note]
-*Dover Express*, [24 September 1915, p. 5](https://www.newspapers.com/image/790900642/); Bacon, volume 2, p. 422; Commander Rigg’s letter in *The Lifeboat*, February 1916, for the long conversation. The same number says that the King had been “a cadet under that officer aboard the Dapper”. That Bacon had been to sea in her too is the writer’s reading: he told the people at Dover that he first met Henry when Henry commanded her.
-
-## Zeebrugge
-
-On the evening of Friday 24 September 1915, the day after he had talked to the King, Henry took the Sanda out of Dover harbour. She was going to Zeebrugge again. The British Army was to attack the Germans at Loos, in the north of France, early the next morning, and it had asked the Navy to help. Bacon was going to shell the Belgian coast in two places for several days, as if an army were about to be landed there, so that the Germans would not dare to take men away from it and send them to Loos.
+On Thursday 23 September 1915 the King came to Dover to look at the Patrol. When he got to Henry, Bacon told him that this was the oldest officer in the Navy who was serving at sea. The King knew him. He was the same George who had been a cadet at Dartmouth when Henry had the Dapper, and had become King because his elder brother died. There was a whole harbour to be seen that day, and the King stopped and talked to Henry for a long time.
 
 [note]
-Bacon, *The Dover Patrol*, volume 1, pp. 89 to 91, and volume 2, pp. 422 and 423.
+*Dover Express*, [24 September 1915, p. 5](https://www.newspapers.com/image/790900642/); Bacon, [volume 2](https://archive.org/details/doverpatrol1915102baco), p. 422; Commander Rigg’s letter in *The Lifeboat*, February 1916, for the long conversation.
 
-The ships that went to Zeebrugge were led by two monitors. A monitor was slow and heavy, and was built to carry one pair of enormous guns. There were destroyers with them, and minesweepers, and twenty-two of the drifters with their nets, and Henry in the Sanda. Two miles outside the harbour one of the drifters, the Great Heart, struck a mine and sank. Her skipper, William Davidson, was killed, with seven of his crew. Two of the others turned back with the men who had been saved, and the rest went on across the North Sea in the dark.
+* * *
 
-[note]
-The same; the Great Heart’s dead are in the lists at [naval-history.net](https://www.naval-history.net/).
-
-At ten minutes to seven in the morning, off the Belgian coast, the drifters put down their nets, and at seven the monitors began to fire at the forts. The Sanda was with the drifters, a little nearer to the shore than the monitors were. For two hours the Germans answered with light guns, and the shells fell a long way short. The drifters had been there in August, and it was going as it had gone then.
+There was a hall on the quay at Dover where sailors could go when they were ashore. It belonged to the Missions to Seamen, a Church of England society which kept chaplains in the ports. Henry had been on its committee for more than twenty years, and used to go out with the chaplains to ships at anchor. He gave it a great part of his spare time. On one of his last Sundays there he stood up in front of a room of them, and told them about something that had happened to him on the other side of the world when he was a boy.
 
 [note]
-Bacon, volume 1, p. 90, and volume 2, pp. 422 and 423, from the drifter patrol’s own record.
+*The Church and the Sailor*, the paper of the Missions to Seamen, as printed in the *Mail*, Adelaide, [15 January 1916, p. 13](https://trove.nla.gov.au/newspaper/article/59378804); *Eastern Daily Press*, [30 June 1916, p. 7](https://www.newspapers.com/image/1263709981/), for the time that he gave to the mission at Dover.
 
-At nine the Germans began to use their heavy guns. About a quarter of an hour later a shell went into the front of the Sanda, just under the bridge, and burst. It was probably an eight-inch shell, which weighed more than two hundred pounds, and she was a yacht, with no armour at all. The commander of the minesweepers, who was called Rigg, was an inspector of lifeboats himself and a friend of Henry’s, and he was looking at her from three-quarters of a mile away. He saw a huge flame and a column of thick black smoke, and when the smoke had cleared the whole of the front part of her was gone. The after part stood up out of the water. In less than three minutes he could see only her funnel and one mast.
-
-[note]
-The same; Commander Rigg’s letter of 11 October 1915, printed in *The Lifeboat*, February 1916. The patrol’s record has the shell at 9.15 and Rigg at 9.20.
-
-Henry was killed, and so were his three young officers, Brown and Middleton and Riding. When a ship was in action her captain’s place was on the bridge, and he was very probably there, as Captain Josling had been on the bridge of the Euryalus at Kagoshima, when Henry was 15. Rigg was sure that none of them could have known anything about it.
+They had been in action, he said, and one of the officers had been killed at his side. He very probably meant Captain Josling. He told them that he had been afraid, and that it was not of death but of what should come after it.
 
 [note]
-Rigg’s letter. That Henry was on the bridge is the writer’s reading: the shell burst under it, and all four of the officers who would have been on deck were killed.
+*The Church and the Sailor*, as above. That the officer was Josling is the writer’s reading: he and Wilmot were the only officers of the Euryalus killed in any of her fights.
 
-The nearest boat was a drifter called the Fearless, under a skipper named James Peck. A drifter with her nets down could not move, but he let his nets go at once and took her alongside the Sanda as she sank. He got three men off the stern, and then he picked up six more who had got away in her boat, and pulled four out of the water. Rigg brought his ship up as fast as she would go and lowered two boats, but so many shells were coming down round him that he had to leave the boats behind and get out again. All the thirteen who were alive were in the Fearless. Peter Kearns of Beccles was one of them, and he was badly wounded. He lived until July 1918, when he died of influenza at 27.
-
-[note]
-Bacon, volume 1, p. 90, and volume 2, p. 423; *London Gazette*, [supplement 29436, p. 547](https://thegazette.co.uk/London/issue/29436/supplement/547/data.pdf), for James Peck; Rigg’s letter. Kearns: *East Suffolk Gazette*, 5 October 1915 and 9 July 1918.
-
-The other thirteen were dead. One of them was Clement Kendrick, the signal boy, who had gone to Belfast by himself when he was eleven. He was 15. Greenway had been killed, and Everett, and both of the young men from Lewis. One of these, William Macleod, had three brothers who died on service in the war too. The other, Murdo Mackay, is buried at home on the island, in the old churchyard at Eye. Nobody else from the Sanda has a grave.
+That was all different now, he told them. He was not afraid of death, and he was not afraid of what should come after, since he knew Whom he had believed. Those are St Paul’s words. When he had stopped being afraid, and what had changed his mind, are not in the report.
 
 [note]
-The dead by name are at naval-history.net, with ages and families from the Commonwealth War Graves Commission. Rigg wrote that there had been 28 on board. The drifter patrol’s 26 is followed here, because thirteen were saved and thirteen dead are named.
+*The Church and the Sailor*, as above, which reports him in the third person. The verse is 2 Timothy 1:12.
 
-The monitors moved further out and went on firing. When the order came at twenty past ten to take up the nets and go home, the skipper of the next drifter to the Fearless stayed under fire until he had every yard of his on board. In some verses that were made about the Patrol one of these fishermen is keeping watch on the nets off Dover at night, and goes over what they have all been through. “We lost the good old Sanda there by one of them German Eights,” he says, “but we’d sooner be ’er on a show like that than watching the Dover Straits.”
+* * *
 
-[note]
-Bacon, volume 1, p. 91, and volume 2, pp. 423 and 442. The verses are “Watching the Dover Straits”, and he does not say who wrote them.
-
-Miss Turner was at Hickling that Saturday, where he had said that they would meet after the war. It was a calm, still day, with what wind there was coming from the east, and she and the people with her could hear guns a long way off across the sea. They asked one another what it could be.
+On the evening of Friday the 24th, the day after the King’s visit, he took the Sanda out of Dover harbour. The Army was to attack at Loos, in France, at daybreak, and it had asked the Navy to make a great noise on the Belgian coast, so that the Germans should think that an army was about to be landed there. Two slow ships with enormous guns were going to shell Zeebrugge. Twenty-two of the fishing boats went with them, to lie round them with their nets down, and Henry went with the fishing boats. Two miles outside the harbour one of these struck a mine and sank, with eight of her men. Two turned back with the men who had been saved, and the rest went on across in the dark.
 
 [note]
-Turner, “Our Oldest Naval Hero”, *Country Life*, 22 January 1916, p. 104.
+Bacon, *The Dover Patrol*, volume 1, pp. 89 to 91, and volume 2, pp. 422 and 423. The drifter was the Great Heart.
 
-Mary was at Southport, near her mother. By the Tuesday she had heard that he was missing, and on the Wednesday his name was printed in the list of the dead. The Navy was not saying how, and when Rigg wrote to the lifeboat institution in October to say what he had seen, he asked the committee to keep it to themselves. They were mourning for Henry at Dover, he said. He would have asked for the death that he got, “for he fell without knowledge in the height of our action”. One of the thirteen men in the Fearless had said something about him, and Rigg passed it on: “And so dies a very gallant officer and perfect gentleman.” At Beccles the newspaper remembered his visits to the adult school, and called him “a kind and good Christian gentleman”.
-
-[note]
-Rigg’s letter, in *The Lifeboat*, February 1916; *East Suffolk Gazette*, 5 October 1915, for Beccles.
-
-In the middle of January the Navy allowed it all to be printed. The Admiral’s report said that Henry had come back to sea in spite of his advanced age “with undemonstrative patriotism”, and the newspapers made him the oldest officer afloat. His photograph was in the London papers, and the story went as far as Australia. Miss Turner still had his visiting card, stained by now, and she wrote down for Country Life what he had said to her at the castle.
+The nets were down by seven in the morning, and the big guns began. Henry had been there with the nets in August, and had gone home without a scratch, and for two hours it looked as though it would be the same again. The Germans were answering, but their shells were falling a long way short. Then at about nine they opened with heavier guns.
 
 [note]
-Bacon’s despatch: *Daily Telegraph*, [13 January 1916, p. 11](https://www.newspapers.com/image/820468081/); Turner, as above.
+Bacon, volume 1, p. 90, and volume 2, pp. 420 to 423, from the drifter patrol’s own record.
+
+Commander Rigg had the minesweepers, and was three-quarters of a mile away from the Sanda. He was an inspector of lifeboats himself, and a friend of Henry’s. He was looking at her when a shell went into her, just under the bridge. He saw a huge flame, and a column of thick black smoke, and when the smoke had cleared the whole of the front part of her was gone. In less than three minutes there was nothing to be seen but her funnel and one mast.
+
+[note]
+Rigg’s letter of 11 October 1915, printed in *The Lifeboat*, February 1916.
+
+A captain’s place was on the bridge. Henry was killed, with all three of his officers, and Rigg was sure that none of them could have known anything about it. Clement Kendrick was killed, and Greenway, and Everett, and six more.
+
+[note]
+The same. That Henry was on the bridge is the writer’s reading. The dead by name are at naval-history.net. Rigg wrote that there had been 28 on board. The drifter patrol’s 26 is followed here, because thirteen were saved and thirteen dead are named.
+
+The nearest boat was a herring drifter called the Fearless, and her skipper was James Peck. A drifter with her nets down cannot move. Peck let the nets go and took her in alongside, under the shells, and got three men off the stern of the Sanda as she went down. He found six more in a boat, and pulled four out of the water. Those thirteen, with Peter Kearns of Beccles among them, were all who lived.
+
+[note]
+Bacon, volume 1, p. 90, and volume 2, p. 423; *London Gazette*, [supplement 29436, p. 547](https://thegazette.co.uk/London/issue/29436/supplement/547/data.pdf), for James Peck; Rigg’s letter; *East Suffolk Gazette*, 5 October 1915 and 9 July 1918, for Kearns.
+
+One man of the Sanda is buried at home, on the Isle of Lewis. Nobody else from her has a grave, and Henry’s name is on a wall at Nieuport in Belgium, with those of men who were never found. The Navy did not say how the Sanda had been lost until the next January. But in October Rigg wrote to the lifeboat committee in London, where Henry had sat for nearly twenty years, to tell them in confidence what he had seen, and he put in what one of the thirteen had said to him: “And so dies a very gallant officer and perfect gentleman.”
+
+[note]
+Commonwealth War Graves Commission; Rigg’s letter, as above; Bacon’s despatch, *Daily Telegraph*, [13 January 1916, p. 11](https://www.newspapers.com/image/820468081/).
 
 [picture m-tipping-b]
 Kind: L
@@ -1325,98 +1264,104 @@ Caption: What the Eastern Daily Press wrote about him when the news was released
 Credit: Eastern Daily Press, 17 January 1916, page 3. Newspapers.com
 Source: https://www.newspapers.com/image/1263642518/
 
-Henry had left about £49,000. His family wanted to give something in his name, and the seamen’s mission at Dover had just lost its boat, which had been run into and sunk. The chaplains needed one to get out to the ships in the harbour, as Henry used to do with them. So the family had a motor launch built on the Clyde, 22 feet long, and gave the mission a sum of money with her, so that when she wore out there would be another, and there would always be a boat at Dover with his name.
-
-[note]
-*The Times*, 26 January 1916, p. 11, for the money; *Eastern Daily Press*, [8 July 1916, p. 6](https://www.newspapers.com/image/1263664119/), for the boat that was sunk; *Dover Express*, 30 June 1916, p. 8, for the new one.
-
-On 28 June 1916 the launch stood on the sands below the town, with a very large crowd round her. Mary had come, with Phyllis and Pamela, and Henry’s brother Robert, and one of his sisters. They sang “Eternal Father, strong to save”, which is the hymn for those in peril on the sea. The chaplain told them that it was in the mission hall that Henry had given his last message to sailors, and that it was from the harbour in front of them that he had put out for the last time.
-
-[note]
-*Dover Express*, 30 June 1916, p. 8. It lists two of his daughters, and calls one of them Mrs. Earle. He had only the two, and neither was married.
-
-Bacon told them how he had first met him, at Dartmouth, when he was a cadet himself and Henry commanded the Dapper. Henry had been passionately fond of boats, he said, and “in no less degree was he also passionately fond of doing everything he could to help those around him”. He did not know of a man in the whole of the war who had shown more patriotism or less selfishness than Henry had, in going back to the hard work out there in the middle of the Channel.
-
-[note]
-The same.
-
-That was said of a dead man, with his widow and his daughters listening. But two men had spoken well of him while he was alive, and they were not there to praise anybody. In 1897 a committee of the House of Commons was hearing complaints about the lifeboat institution, which had Henry on its own committee by then. Galloway, who had been in the boat at Ramsey with the drunken coxswain, and Ascroft, who had gone round the east coast with Henry to look for a better boat, were two of the people who made them. Galloway called him “the most popular man, so far as inspectors are popular”. Ascroft said that it would be very difficult to find another like him. “He gave his heart and soul to the work,” he said.
-
-[note]
-Commons committee on the Royal National Lifeboat Institution, minutes of evidence, 1897, questions 6828 (Ascroft, p. 340) and 7807 to 7810 (Galloway, p. 378), read in extracts.
-
-Other men had met him across the room at an inquiry. He could clear one who had stayed on shore. He and Captain Nepean did that at Dungarvan, and the Town Commissioners passed a censure on the two of them “for their judgement”. They did not clear Christopher Cherry. He “simply did nothing from beginning to end”, they wrote, and within days newspapers in three countries had called it cowardice. At the inquest a man who had been three years in the crew said that he would have done the same as Cherry. “I am happy to say he is not in it now,” said Henry.
-
-[note]
-Each of the things in this paragraph and the next is told, with its source, in the chapters “The inspector”, “The men who went” and “The man who would not”. The judgement is the writer’s.
-
-He believed in the boats, and when one of them turned over he looked first for what the men in her had done. Harry Robinson, who had been under one for an hour, had to tell him that it was nicer talking there than being there, and it was only when he was asked that he said how ill he had heard William Johnson was. But he could say what the people he worked for did not want to hear. When London had blamed the crew at Douglas he and the local committee had the men in, and found that they were not to blame, and he told the jury at Birkdale that one of the institution’s own rules was wrong. And after the Mexico he set to work on things that would give the next men a better chance. He made the plates for the wheels, and he helped to draw another kind of boat.
-
-He liked to win. In the dinghy races he had been called back for starting too soon, and had lodged a complaint against a boat that did not give way to him. What he was like at home is hardly known. No letter of his to Mary or to any of the children has been found.
-
-[note]
-The races are in the chapter “Vernon”.
-
-On the sands the Bishop of Dover said that the war had altered everything, and that death had come very close to them all. There had been a good deal of selfishness before it, he said, even in religion, and people had thought only of their own souls and forgotten that they had a duty to others.
-
-[note]
-*Dover Express*, 30 June 1916, p. 8, for the Bishop and for Mary’s words.
-
-Then Mary named the boat. “In the faith of Jesus Christ we name this boat the Henry Gartside-Tipping,” she said. “May it ever be used to promote the welfare of His people and to extend His Kingdom.”
-
-Mary worked for nearly a year in a canteen for the munition workers at Woolwich, and in January 1917 she went to France, to one of the canteens near the front where Englishwomen got up at four in the morning to make coffee for the French soldiers.
-
-[note]
-*East Suffolk Gazette*, [13 and 20 March 1917](https://livesofthefirstworldwar.iwm.org.uk/story/31057); Margaret L. Woods, “With the Dames Anglaises at Compiègne”, *Windsor Magazine*, [November 1917](https://archive.org/details/acd6136.0046.001.umich.edu/page/613/mode/1up), for the early mornings.
-
-There was a man who had made trouble in hers two or three times and had been put out of it. One night early in March, at a village called Rethondes on the River Aisne, she was walking home at about nine o’clock when he came up to her with a rifle and fired. She was killed at once. That is how they heard it at Southport. The French papers said that a soldier had gone out of his mind and shot her while she was at her work, and had then turned the gun on himself, and lived. Mary was 51. The French laid the Croix de Guerre on her coffin, and she is buried among their soldiers, at Vauxbuin, near Soissons. In London a Requiem Mass was said for her, at the Jesuit church in Farm Street. She had been married in the Church of England, and at some time since then she had become a Catholic. When it was, and whether Henry had lived to know of it, is not known. Phyllis and Pamela had lost their brother, their father and their mother in less than six years.
-
-[note]
-*Evening Express* (Liverpool), [17 March 1917, p. 3](https://www.newspapers.com/image/963552440/); the French papers and her headstone, as collected by [WW1 Lives](https://ww1lives.com/mary-jane-stuart-flynn-or-gartside-tipping-51-52-murdered/); *East Suffolk Gazette*, 13 and 20 March 1917, for the medal and the Mass. The sources do not agree on the day. Her own life on this site has all of it.
-
-The village of Binstead, where the three children had been small, put Henry and Mary together on its war memorial. His name is on the one at Nieuport in Belgium as well, among those who have no grave.
-
-[note]
-[Historic England](https://historicengland.org.uk/listing/the-list/list-entry/1467060), for the memorial at Binstead.
-
 [picture 48a]
 Kind: P
 Caption: The memorial at Nieuport in Belgium to men who have no known grave. Henry’s name is on it.
 Credit: Wernervc, CC BY-SA 4.0
 Source: https://commons.wikimedia.org/w/index.php?search=Wernervc%20The%20Nieuport%20Memorial%20in%20Belgium
 
-Pamela was married in 1917, to an Army captain named Charles Monro, who became known for his work on sea worms at the Natural History Museum. She had a son, and she died at the end of 1924, at 29.
+## Mary
+
+On 28 June 1916 Mary went to Dover with her two daughters to give away a boat. It was for the chaplains of the seamen’s mission, who went out to the ships in the harbour, and had taken Henry with them. Their old boat had been run into and sunk, and the family had had a motor launch built for them, twenty-two feet long, with money enough to replace it when it wore out. Mary stood on the sands below the town beside it, with a very large crowd round her. They sang the hymn for those in peril on the sea. Admiral Bacon told them that he did not know of a man in the whole of the war who had shown more patriotism, or less selfishness, than Henry had in going back to that work at his age. Then Mary named the boat.
 
 [note]
-*Nature*, 18 July 1942, vol. 150, p. 84, an obituary of Charles Monro. Her death is in her sister’s life on this site.
+*Dover Express*, 30 June 1916, p. 8; *Eastern Daily Press*, [8 July 1916, p. 6](https://www.newspapers.com/image/1263664119/), for the boat that was sunk.
 
-Phyllis married her cousin, Colonel Henry Richardson, in March 1918. He was the son of Mildred, who had sent flowers for Vernon. She went to live at Rossfad, his family’s house on the lower of the two lakes that make up Lough Erne. Henry had grown up beside the upper one. Their daughter Daphne, who was born in 1922, was the one who took the family to Australia.
-
-[note]
-*The Times*, [9 March 1918, p. 23](https://www.newspapers.com/image/33260974/), for the wedding. Daphne has her own life on this site, with its sources.
-
-Phyllis went on racing until the next war. In July 1931 she won a race off the Isle of Wight, in the water that she had grown up beside. The Daily Telegraph thought it remarkable to see a woman do it, and told its readers who she was. She was the daughter, it said, of “that great dinghy sailer”.
+“In the faith of Jesus Christ we name this boat the Henry Gartside-Tipping,” she said. “May it ever be used to promote the welfare of His people and to extend His Kingdom.”
 
 [note]
-*Daily Telegraph*, [27 July 1931, p. 18](https://www.newspapers.com/image/786377210/).
+*Dover Express*, as above.
+
+Mary was 50, and she was used to standing up in front of people. On the Isle of Wight she had sung in one concert after another, to help to pay for the organ in the Town Hall, or for repairs to the church. One night she sang an Ave Maria that the newspaper said was “by no means an easy one to render”, and the audience made her sing it again. She was in politics too. When no woman could vote for Parliament she was the head of the ladies at Ryde in the Primrose League, which worked to get Conservatives elected, although Dr Pilkington, who had brought her up, was a Liberal member of the House of Commons. She went on singing in Norfolk, and in the winter when Vernon was ill she sang at a concert for the Catholic church at Beccles. She had been married in the Church of England, but she became a Catholic herself, at a time that is not known.
+
+[note]
+*Isle of Wight County Press*, 11 and 25 April 1896; *Isle of Wight Observer*, 22 October 1898, 19 May 1900, 22 June 1901 and 30 November 1901 (British Newspaper Archive, search extracts only); *Morning Post*, 18 January 1900, p. 6. The concert at Beccles in February 1911 and the rest of her singing are on her own page. When she became a Catholic is not known; the Catholic papers of March 1917 called her one.
+
+She was at Southport, in the same town as her mother, when the Admiralty’s message came to say that Henry was dead. Dr Pilkington died four months later. Her daughters were grown up, and Mary went to work. She was in a canteen at Woolwich, where the Arsenal had taken on thousands of women to fill shells. They worked shifts of eleven hours or so, and ladies volunteered to cook their meals and carry them round. Mary did it for nearly a year. Then she went to France. The British Army would not have let her so near to the fighting. But the French let a small society of Englishwomen feed their soldiers, a few miles behind the trenches, and called them the Dames Anglaises. Mary joined them in January 1917.
+
+[note]
+*East Suffolk Gazette*, [13 and 20 March 1917](https://livesofthefirstworldwar.iwm.org.uk/story/31057); *Wearside Catholic News*, [17 March 1917, p. 2](https://www.newspapers.com/image/1375834369/); Margaret L. Woods, “With the Dames Anglaises at Compiègne”, *Windsor Magazine*, [November 1917](https://archive.org/details/acd6136.0046.001.umich.edu/page/613/mode/1up). Mary’s own life on this site has the dates, with their sources.
+
+* * *
+
+It was a bitterly cold winter, and there was hardly any coal in France. The canteens were in and about Compiègne, twelve miles from the German lines, and at night the women could see the guns flashing. They got up at about four to make the coffee, in cauldrons. There were other canteens farther out, in the villages, where one of the barns would be done up with flags and flowers for the soldiers, and the women slept in some deserted cottage near by.
+
+[note]
+Woods, as above. Nothing here is recorded of Mary herself.
+
+Mary was at one of these, at Rethondes, on the River Aisne, with the forest on both sides of it. By the account that reached her mother at Southport, there was one among the soldiers who made trouble. He was known to be out of his mind, but he had not been thought bad enough to be locked up. Two or three times he had to be removed. He seemed to have a grudge against Mary about it, and nobody knew why.
+
+[note]
+*Evening Express*, Liverpool, [17 March 1917, p. 3](https://www.newspapers.com/image/963552440/), for this paragraph and the next. The paper does not say who had sent it the details.
+
+One night in the first week of March she was walking home from the canteen at about nine o’clock when he came out in front of her with a rifle. He fired straight at her, and she was killed at once.
+
+[note]
+The same.
+
+The French newspapers said that he had shot her while she was at her work, and then had turned the rifle on himself, and lived. What was done with him is not known.
+
+[note]
+Winifred Stobart’s account is quoted in Katherine Storr, *Excluded from the Record*. She also called the soldier “a well-known Apaché”, which was the name for the street gangs of Paris, and no newspaper that has been read says so. The French papers, the *Lady’s Pictorial* and the headstone: [WW1 Lives](https://ww1lives.com/mary-jane-stuart-flynn-or-gartside-tipping-51-52-murdered/). The secretary of the society said, like the account at Southport, that it was at night and on the way back from the canteen, and the *Lady’s Pictorial* called it an accident. The day is given as 4 March in the notice of her death, 5 March in a Liverpool paper and 6 March on her grave. More is on her own page.
+
+The French general had the Croix de Guerre, which was given for courage in the war, laid on her coffin. They buried her at Compiègne with full military honours, on Saturday 10 March, and a great many people came. For long months, said the citation, she had given her time and her strength to the soldiers of France under the enemy’s guns, and she had fallen a victim to the duty that she had freely laid upon herself. She had been there for two months at the most. Her family had been told that she was dead. They did not know how until they read it in their newspapers on the morning of the funeral.
+
+[note]
+Le Figaro, Le Temps, Le Petit Journal and the army’s citation, as collected by [WW1 Lives](https://ww1lives.com/mary-jane-stuart-flynn-or-gartside-tipping-51-52-murdered/); *East Suffolk Gazette*, 13 and 20 March 1917, for the medal; *Hull Daily Mail*, March 1917, for her relatives.
+
+The next Friday there was a Requiem Mass for her in London, at the Jesuits’ church in Farm Street. Her name is on the war memorial at Southport, and with Henry’s on the one at Binstead, the village beside Quarr Wood. She was moved afterwards to Vauxbuin, near Soissons, and lies there among French soldiers.
+
+[note]
+*Wearside Catholic News*, 17 March 1917, p. 2, as above. Her headstone at Vauxbuin, as above. That she was moved follows from her burial at Compiègne. [Historic England](https://historicengland.org.uk/listing/the-list/list-entry/1467060), for the memorial at Binstead.
+
+* * *
+
+Phyllis and Pamela had lost their brother, their father and their mother in less than six years. Pamela was married in 1917, and had a son, but she died at 29. Phyllis had gone to France herself to work for the French. In March 1918 she was married to a soldier, Henry Richardson, whose mother was her father’s sister, and went to live at his family’s house on Lower Lough Erne. She went on racing dinghies until the next war. She and her husband had a daughter, Daphne, who went to Australia with a family of her own.
+
+[note]
+*The Times*, [9 March 1918, p. 23](https://www.newspapers.com/image/33260974/), for Phyllis’s wedding; *Nature*, 18 July 1942, vol. 150, p. 84, an obituary of Pamela’s husband, Charles Monro; Uffa Fox, [*Sail and Power*](https://archive.org/details/bwb_T5-CRR-198/page/297/mode/1up), p. 297, for the race on the Clyde. Phyllis and Daphne have their own lives on this site.
+
+[picture 47cl]
+Kind: P
+Caption: Phyllis crossing the finishing line in the Sayonara, number 366, in the race for the Prince of Wales’s Cup on the Clyde, 25 July 1936.
+Credit: Uffa Fox, Sail and Power, page 297. Internet Archive. Enlarged from the page scan
+Source: https://archive.org/details/bwb_T5-CRR-198/page/297/mode/1up
+
+## Henry
+
+Henry stood up in front of a great many people to tell them that a self-righting boat could be trusted. He told seven thousand of them at Maryport that men who held on to her could not be drowned, and a week later two such boats turned over and twenty-seven men were lost. He had been told that the coxswain of one of them was very ill, and had seen him on his feet again, and could not show that he had told London. Afterwards he helped to design a better boat for Southport, and took the side of the men at St Annes when they wanted one. But the next winter he was vouching for the old kind again, and helped to condemn Christopher Cherry, who had said that the boat would live but the men would be washed out. Six years later Dunmore lost a man in just that way. Henry praised No. 7 in 1890, and again in 1892, and in 1895 fifteen men were drowned in her.
+
+[note]
+The writer’s own judgement, from what is told in the chapters before.
+
+He was wrong about the boats, and as far as is known he never went out to a wreck in one himself, as the crews had to. But he would not send them out to practise in weather that he kept out of. For thirteen years, with a heart that the Navy’s doctors had called diseased, he got into the boats with them in whatever weather there was, and he went on with it when he was rich and had no need to. In the war he offered himself for the same sort of work, in small ships in bad weather, with fishermen for company, and he was killed doing it when he was 67.
+
+[note]
+The same.
 
 ## A note on sources
 
-Henry left no diary that is known, apart from an illustrated journal of his first years at sea, in the naval museum at Portsmouth, which is very probably his and has not been read. He left some notes on the boats of Lough Erne, which are known here only from what a historian of the lake printed of them in 2005. No letter of his to any of his family has been found. What he said is in the reports of other people: the inquiries and inquests at Whitehaven, Southport, Dungarvan, Dunmore East and Arthurstown, which the newspapers printed at length, his speeches, his letters to the yachting papers, and a short account of his last talk to the sailors at Dover in the paper of the Missions to Seamen. It is given in the third person there, and the newspapers that later put it into his own mouth were probably rewording it.
+No letter or diary of Henry’s has been read. An illustrated journal of his first years at sea, which is very probably his, is in the naval museum at Portsmouth. What he said is in the reports of newspapers, inquiries and committees, some of them in the third person, and in one article by Emma Turner.
 
-His ships and dates come from the two records that the Navy kept of him, in the National Archives at Kew. They have been read only in small preliminary copies, and some of the wording may need correcting when better ones are seen. Kagoshima is told from the letter of a midshipman in the same ship and from Ernest Satow’s book, A Diplomat in Japan. That Henry was on the bridge there, and that his captain was killed at his side, is from the account of his life that the lifeboat institution printed in February 1916. The report of his talk at Dover speaks of a shell and of the China seas, which was what sailors called all of those waters, and no other officer of the Euryalus was killed in any of her fights.
+His ships and dates come from the two records that the Navy kept of him, in the National Archives at Kew. They have been read only in small preliminary copies, and some of the wording may need correcting when better ones are seen. Kagoshima is told from the letter of a midshipman in the same ship and from Ernest Satow’s book. That Henry was on the bridge there, and that his captain was killed beside him, is from what the lifeboat institution printed after his death.
 
-The lifeboats are from the journal of the lifeboat institution and from the newspapers of each place, and the night of the Mexico is largely from the Southport Visiter. What happened at Lowestoft, and some of what was thought of Henry, is from the evidence given to a committee of the House of Commons in 1897, which has been read only in extracts. For Vernon there is the register of deaths, which gives the cause as diabetes, and the reports of the racing in the Eastern Daily Press. The winter of 1915 at Lindisfarne is from Emma Turner’s article in Country Life of 22 January 1916, and the Dover Patrol is from Admiral Bacon’s book of that name and from a letter by Commander Rigg.
-
-Where the records differ, the account closest to the event has been followed. How his mind changed about death, why he left the Navy, why his command in Ireland ended, when Mary became a Catholic, and what the committee did about the men of Carnsore are not in any record that has been found. Nor is there any sign of work for sailors before he helped the home at Dartmouth.
+The lifeboats are from the journal of the lifeboat institution and from the newspapers of each place. What he said at Lowestoft, and what happened in the boat at Ramsey, are from evidence given to a committee of the House of Commons in 1897, by one witness in each case, ten and fifteen years afterwards. The committee’s report has been read only in extracts. Where the records differ, the account closest to the event has been followed.
 
 [sources Archives and registers]
 Census of 1911, Dunburgh House, Geldeston, National Archives, RG 14/11396.
 Commonwealth War Graves Commission, and the [naval casualty lists for September 1915](https://www.naval-history.net/).
 [Historic England](https://historicengland.org.uk/listing/the-list/list-entry/1467060), the war memorial at Binstead.
 Journal “by Tipping, midshipman”, in the Victory and the Euryalus, National Museum of the Royal Navy, [RNM 2006/4](https://discovery.nationalarchives.gov.uk/details/c/F74776). Not read.
-Marriage settlement of Gartside Tipping and Jane Fowler, 15 March 1844, Registry of Deeds, Dublin ([FamilySearch](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-WZ73)).
-Medical journal of H.M.S. Doris for 1867, National Archives, [ADM 101/231](https://beta.nationalarchives.gov.uk/catalogue/id/C4107375). Seen only in the catalogue’s summary.
 [Order in Council on the retirement of officers](https://sites.rootsweb.com/~pbtyc/Navy_List_1879/Retirement.html), 22 February 1870.
 Probate calendar for 1892 ([probatesearch.service.gov.uk](https://probatesearch.service.gov.uk/)).
 Register of deaths, Loddon, June quarter 1911, volume 4b, p. 112, entry 479.
@@ -1424,103 +1369,77 @@ Service records of Henry Thomas Gartside-Tipping, National Archives, [ADM 196/17
 The tablets in the church at Rathmolyon, [copied by Bruce Chandler](https://web.archive.org/web/20090812075229/http://homepage.eircom.net/~Rathmolyongraveyard/directory/CHURCH.html), 2000 and 2001.
 
 [sources Newspapers and magazines]
-*Anglo-Celt*, 1846 and 1854.
-*Belfast News-Letter*, 1888 and 1896.
-*Birmingham Post*, 1887.
+*Belfast News-Letter*, 1896.
 *Blackburn Standard*, 1886.
-*Bolton Evening News*, 1916.
+*Bristol Mercury*, *Daily News*, *Glasgow Herald*, *Huddersfield Chronicle* and *Leeds Mercury*, 1886 and 1888.
 *Broad Arrow*, 1872.
-*Carnarvon and Denbigh Herald*, 1890 and 1892, *North Wales Chronicle*, 1886 and 1891, and *North Wales Express*, 1891 ([Welsh Newspapers Online](https://newspapers.library.wales/)).
 *Cheltenham Looker-On*, 1911.
 *The Church and the Sailor*, as printed in the *Mail*, Adelaide, [15 January 1916](https://trove.nla.gov.au/newspaper/article/59378804).
-*Cork Examiner*, later the *Irish Examiner*, 1850 to 1891.
 [*Country Life*, 22 January 1916](https://archive.org/details/sim_country-life_1916-01-22_39_994).
-*Daily Graphic*, 1892.
-*Daily Telegraph*, 1910 to 1931.
+*Daily Graphic*, 1892, and *Daily Telegraph*, 1916.
 *Derby Mercury*, 1863.
 *Dover Express*, 1915 and 1916.
-*East Suffolk Gazette*, 1911 to 1918, in part from [local transcripts](http://www.foxearth.org.uk/BecclesAreaNewspapers/EastSuffolkGazzette1914-1916.html).
+*East Suffolk Gazette*, 1911 to 1918, in part from [local transcripts](http://www.foxearth.org.uk/BecclesAreaNewspapers/EastSuffolkGazzette1914-1916.html) and from [Lives of the First World War](https://livesofthefirstworldwar.iwm.org.uk/story/31057).
 *Eastern Daily Press*, 1909 to 1916.
-[*Economist*, 14 March 1891](https://archive.org/details/sim_economist_1891-03-14_49_2481).
-*Essex Chronicle* and *Essex Weekly News*, 1910, and *Essex Standard*, 1887.
-*Evening Express*, Liverpool, 1917.
-*Falmouth Packet*, 1912.
-*Fermanagh Mail*, 1854 and 1875.
+*Essex Standard*, 1887.
+*Evening Express*, Liverpool, 1917, and *Hull Daily Mail*, 1917.
 *Fermanagh Times*, 27 November 1890.
-*Field*, 1887 and 1894, as printed in other papers.
-*Folkestone Express*, 1900.
-*Freeman’s Journal*, 1887 and 1896.
+*Freeman’s Journal*, 1887 to 1896.
 [*Gentleman’s Magazine*, May 1857](https://archive.org/details/sim_gentlemans-magazine_1857-05_202).
-*Glasgow Daily Mail*, 1887.
-*Hampshire Chronicle*, 1895, and *Hampshire Telegraph*, 1866 to 1873.
-[*Illustrated London News*, 6 December 1890](https://archive.org/details/sim_illustrated-london-news_1890-12-06_97_2694) and [14 March 1891](https://archive.org/details/sim_illustrated-london-news_1891-03-14_98_2708).
+*Hampshire Chronicle*, 1895, and *Hampshire Telegraph*, 1870 and 1873.
 *Impartial Reporter*, Enniskillen, 1849 to 1890.
-*Irish Daily Independent*, 1896.
-*Isle of Man Examiner*, *Isle of Man Times*, *Isle of Man Weekly Times*, *Manx Sun* and *Mona’s Herald*, 1879 to 1892.
-*Isle of Wight County Press*, 1894 to 1911, and *Isle of Wight Observer*, 1894 to 1901.
+*Irish Daily Independent*, 1896, and *Irish Examiner*, 1887.
+*Isle of Man Examiner*, *Isle of Man Times* and *Mona’s Herald*, 1881 to 1892.
+*Isle of Wight County Press*, 1895 to 1911, and *Isle of Wight Observer*, 1894 to 1900.
 *Kent Times*, 1888.
 *Lancaster Gazette*, 1888.
 [*The Lifeboat*](https://lifeboatmagazinearchive.rnli.org/), the journal of the Royal National Lifeboat Institution, 1879 to 1923.
-*Liverpool Daily Post*, 1887 and 1890, and *Liverpool Mercury*, 1882 to 1888.
+*Liverpool Daily Post*, 1887 and 1890, and *Liverpool Mercury*, 1886 and 1888.
 *London Gazette*, 1863 and [1916](https://thegazette.co.uk/London/issue/29436/supplement/547/data.pdf).
-*Manchester Courier*, 1882 to 1891, *Manchester Guardian*, 1886 and 1915, and *Manchester Times*, 1887 and 1888.
-*Morning Post*, 1862 to 1900.
-*Munster Express*, 1888.
+*Manchester Courier*, 1886 and 1891, *Manchester Guardian*, 1886 to 1915, and *Manchester Times*, 1888.
+*Maryport Advertiser*, 1886, *West Cumberland Times*, 1884 and 1886, and *Whitehaven News*, 1884 and 1886.
+*Morning Post*, 1862 to 1888.
+*Munster Express*, *Waterford News* and *Waterford Standard*, 1887 and 1888.
 *Nature*, 18 July 1942.
 *New Zealand Mail*, 1888.
-*Northern Standard*, 1853.
-*Norwich Argus*, 1908 and 1911.
+[*North Wales Chronicle*](https://newspapers.library.wales/), 1886 and 1891.
+*Norwich Argus*, 1911.
 *Penny Illustrated Paper*, 1865.
-*Portsmouth Evening News*, 1880.
+*Portsmouth Evening News*, 1886.
 *Preston Chronicle*, 1887.
 *Sheffield Daily Telegraph*, 1912, as given by [Chris Hobbs](https://chrishobbs.com/sheffield4/kendrick1915.htm).
 *Southampton Times*, 1893.
 *Southport Guardian*, 1911, and *Southport Visiter*, 1886 to 1911.
-*Stamford Mercury*, 1870.
 *The Times*, 1862 to 1918, in part from [extracts at pdavis.nl](https://pdavis.nl/Times.php?id=515).
-*Waterford News* and *Waterford Standard*, 1887 and 1888.
-*West Cumberland Times*, 1882 and 1886, and *Whitehaven News*, 1886.
-*Western Morning News*, 1879 and 1905, and *Western Times*, 1879.
-*Wexford Independent* and *Wexford People*, 1880.
+*Wearside Catholic News*, 1917.
+*Western Morning News*, 1879 and 1905.
+*Wexford People*, 1880.
 [*Windsor Magazine*, November 1917](https://archive.org/details/acd6136.0046.001.umich.edu/page/613/mode/1up).
 
 [sources Parliament]
-Hansard, Commons, [9 February](https://api.parliament.uk/historic-hansard/commons/1864/feb/09/kagosima-japan-bombardment-of-kagosima) and [14 March 1864](https://api.parliament.uk/historic-hansard/commons/1864/mar/14/observations), and 15 March 1906.
+Hansard, Commons, [9 February](https://api.parliament.uk/historic-hansard/commons/1864/feb/09/kagosima-japan-bombardment-of-kagosima) and [14 March 1864](https://api.parliament.uk/historic-hansard/commons/1864/mar/14/observations), [21 December 1893](https://api.parliament.uk/historic-hansard/commons/1893/dec/21/the-dunmore-lifeboat) and 15 March 1906.
 *Report from the Select Committee on the Royal National Lifeboat Institution* (1897), with the minutes of evidence. Read in extracts.
 
 [sources Books and websites]
-W. A. Abram, *A History of Blackburn* (1877).
 R. H. Bacon, *The Dover Patrol*, [volume 1](https://archive.org/details/doverpatrol1915101baco) and [volume 2](https://archive.org/details/doverpatrol1915102baco).
-A. L. Bowley, [*Wages in the United Kingdom in the Nineteenth Century*](https://archive.org/details/wagesinunitedkin00bowl) (1900).
 David Carroll, [“The Alfred D. Snow Tragedy”](https://www.ourcolourfulpast.ie/tales-from-times-past/the-alfred-d-snow-tragedy).
 Michael Clarke, [“The Sailing History of Lough Erne”](https://www.jstor.org/stable/27699526), *Clogher Record* 18:3 (2005).
 W. L. Clowes, *The Royal Navy*, in the [extract on Japan at pdavis.nl](https://pdavis.nl/Japan.htm), and the [officers’ lives](https://pdavis.nl/) on the same site.
-A. Corbett-Smith, [*The Seafarers*](https://archive.org/details/seafarers00corb) (1919).
 [The Dreadnought Project](https://www.dreadnoughtproject.org/tfs/index.php/Henry_Thomas_Gartside-Tipping), on Henry’s service.
-Steve R. Dunn, *Securing the Narrow Sea*.
-E. R. G. R. Evans, [*Keeping the Seas*](https://archive.org/details/keepingseas00moun).
-D. Fairbairn, [*The Narrative of a Naval Nobody, 1907-1924*](https://archive.org/details/narrativenavalnobody) (1929).
 Uffa Fox, [*Sail and Power*](https://archive.org/details/bwb_T5-CRR-198/page/297/mode/1up).
-Nebiha Guiga, [“Between labour and moral duty”](https://doi.org/10.1080/0023656X.2023.2280048), *Labor History* 65:4 (2024).
 J. D. Howell, “Soldier’s Heart”, *Medical History*, Supplement 5 (1985).
 [Kagoshima City’s museum](https://www.kagoshima-yokanavi.jp/downloads/media/3651), on the bombardment.
-*Kelly’s Directory of the Isle of Wight*, 1906.
-Dixon Kemp, [*A Manual of Yacht and Boat Sailing*](https://archive.org/details/amanualyachtand02kempgoog) (1878).
 Richard Lewis, [*History of the Life-boat, and its Work*](https://archive.org/details/historylifeboat00lewigoog) (1874).
-[*East Suffolk Gazette* on Mary](https://livesofthefirstworldwar.iwm.org.uk/story/31057), at Lives of the First World War.
 Reginald Lucas, [*Colonel Saunderson, M.P.*](https://archive.org/details/colonelsaunderso00luca) (1908).
 Charles Macara, [*Recollections*](https://archive.org/details/recollections00macauoft) (1921).
 William May, [*The Life of a Sailor*](https://seaburnemay.ca/life-of-a-sailor/chapter-3/).
 J. Allen Miller, *The Great Lifeboat Disaster of 1886*, edited by Andrew Farthing (2001).
 [Morgan’s Web](https://www.morganfourman.com/articles/gartside-tipping/), on the family.
-Samuel Mossman, *General Gordon’s Private Diary of His Exploits in China* (1885).
 Naval Staff, [*Home Waters*, part 4](https://archive.org/details/navalstaffmonographshomewaters).
 William Osler, [*The Principles and Practice of Medicine*](https://archive.org/details/principlespracti00osle) (edition of 1909).
-Patrick Riley, *Memories of a Blue-jacket*.
-Mary Rogers, *Prospect of Erne* (1967).
 Ernest Satow, [*A Diplomat in Japan*](https://www.gutenberg.org/ebooks/43541) (1921).
-Joshua Slocum, *Sailing Alone Around the World* (1900).
 E. P. Statham, [*The Story of the “Britannia”*](https://www.gutenberg.org/ebooks/46788) (1904).
+Katherine Storr, *Excluded from the Record*.
 [Tides and Tales](https://tidesandtales.ie/), on the lifeboats at Dunmore East.
 Wikipedia, [the boats at Douglas](https://en.wikipedia.org/wiki/Douglas_Lifeboat_Station).
 WW1 Lives, on [Henry](https://ww1lives.com/lieutenant-commander-henry-thomas-gartside-tipping-67-killed-in-action/) and on [Mary](https://ww1lives.com/mary-jane-stuart-flynn-or-gartside-tipping-51-52-murdered/).
