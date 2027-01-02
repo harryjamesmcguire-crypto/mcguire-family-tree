@@ -104,11 +104,25 @@ He was back in July 1809. When the Indian Trader next sailed it was under anothe
 
 ## Five nieces
 
-In October 1809 William Smith, at Snab Green, made his will. He was about 72, a gentleman farmer with some money, and he filled eight sheets of paper. His widowed sister, Jane, was to have the house for her life and a hundred pounds a year. After her death everything was to be sold and divided equally among his nieces, whom he named: “Jane Cundale Dorothy Taylor Mary Addison Sarah Parker and Anna Skaife”. It is the only record found that names the five of them together. “Cundale” was the sister who had married John Cundell, since the clerks spelled the name both ways.
+In October 1809 William Smith, at Snab Green, made his will. He was about 72, a gentleman farmer with some money, and he filled eight sheets of paper. His widowed sister, Jane, was to have the house for her life and a hundred pounds a year, and while she lived any income that was left over could be shared among his five nieces, according to which of them needed it most. After her death everything was to be sold and divided equally among the five, and he named them: “Jane Cundale Dorothy Taylor Mary Addison Sarah Parker and Anna Skaife”. It is the only record found that names the five of them together. “Cundale” was the sister who had married John Cundell, since the clerks spelled the name both ways.
 
-Money that was left to a married woman became her husband’s, unless the will said otherwise, and the way round this was to have trustees keep it and pay her the income. William Smith made his four trustees do that for two of the five. Mary was to have the interest of her share for life, and her children the capital afterwards, and he left £100 to each of her two Redmayne girls. Sarah was not to have her share until her husband was dead, and until then she was to have the income for her own use, with no interference from him. On the shares of Jane, Dorothy and Ann there were no such conditions. So Ann’s fifth would come to her outright, which meant that in law it would come to David. In the meantime any income that was left over could be shared among the five according to which of them needed it most.
+[note]
+Will of William Smith of Snabgreen, 24 October 1809, register copy on FamilySearch, film 004011986, [pages 124 and 125](https://www.familysearch.org/ark:/61903/3:1:S3HT-XCQ9-KZL) and [126 and 127](https://www.familysearch.org/ark:/61903/3:1:S3HT-XCQ9-RRH), read on the page.
 
-For Ann’s father, who was well over eighty, there was to be thirty pounds a year, laid out on his food and clothes by “some trusty and proper person” and “not to be paid into his own hands”. Her mother is not mentioned, and had probably died. Neither are her three brothers, and what became of them has not been found.
+Money that was left to a married woman became her husband’s, unless the will said otherwise, and the way round this was to have trustees keep it and pay her the income. William Smith made his four trustees do that for two of the five. Mary was to have the interest of her share for life, and her children the capital afterwards, and he left £100 to each of her two Redmayne girls. Sarah was not to have her share until her husband was dead, and until then she was to have the income for her own use, with no interference from him. On the shares of Jane, Dorothy and Ann there were no such conditions, and so in law Ann’s fifth would have come to David.
+
+[note]
+The same will, [pages 126 and 127](https://www.familysearch.org/ark:/61903/3:1:S3HT-XCQ9-RRH), [128 and 129](https://www.familysearch.org/ark:/61903/3:1:S3HT-XCQ9-5X6) and [130 and 131](https://www.familysearch.org/ark:/61903/3:1:S3HT-XCQ9-VF9), read on the page.
+
+Five months later the old man changed his mind. On 29 March 1810 he added a page to the will. It took back anything that he had left to Ann which David could have used without her consent, and it put her share under the same rules as Sarah’s, to be hers alone for as long as David lived. He declared “that he the said David Skaife shall have no receipt of or power or controul over or intermedling with any part of my Property”. There was one exception. If Ann died first, he might have the income until their youngest child was 21. The page does not say what had made him distrust the captain.
+
+[note]
+Will of William Smith of Snabgreen, 24 October 1809, with a codicil of 29 March 1810, register copy on FamilySearch, film 004011986, [page 135](https://www.familysearch.org/ark:/61903/3:1:S3HT-XCQ9-KC9) and [page 136](https://www.familysearch.org/ark:/61903/3:1:S3HT-XCQ9-2M6), read on the page.
+
+For Ann’s father, who was well over eighty, there was to be thirty pounds a year, laid out on his food and clothes by “some trusty and proper Person” and “not to be paid into his own hands”. Her mother is not mentioned, and had probably died. Neither are her three brothers, and what became of them has not been found.
+
+[note]
+The same will, [pages 124 and 125](https://www.familysearch.org/ark:/61903/3:1:S3HT-XCQ9-KZL), read on the page.
 
 William Smith died on 14 January 1811. In the autumn of 1813 Ann lost her father and very probably the sister whose wedding she had witnessed. John Leaper was buried at Melling on 2 October, at 91 by the register, and on 5 November Mary, the wife of John Addison the cabinet maker, was buried at Warton, a few miles from Over Kellet. She was 54.
 
