@@ -1,13 +1,55 @@
 # 1905 Katherine Dunbar
 
-Katherine’s father wrote her into his will before she was born. Richard Dunbar of Derrygonnelly was “very sickly”, and his wife was expecting a child. He left his land to the child when it came of age, half at once and the other half after the mother’s death. He died on 6 January 1667, and the baby “happened to be a daughter, and was christened Catherine”. Her mother was Anna Catharina Grubbe, a Swedish colonel’s daughter who was married at least four times. Richard was the second.
+Katherine’s father wrote her into his will before she was born. Richard Dunbar of Derrygonnelly, in Fermanagh, was “very sickly” in the winter of 1666, and his wife was expecting a child. The child was to have half his land when it came of age, and his wife the other half for her life. He died on 6 January 1667, and the baby “happened to be a daughter, and was christened Catherine”.
 
-For about fifteen years nobody troubled them. Then a cousin, John Dunbar, claimed that only a boy could inherit. Commissioners sat at Belleek to look into it. Katherine’s stepfather took the will along and put it on a table, and according to her mother the commissioners for the other side picked it up and gave it to the cousin. In May 1688 her mother was still asking the court to make them answer for it. The cousin did not get the land.
+[note]
+Her mother’s case in Chancery in 1688, Somerville v. Dunbar, which is known only from a summary of it, whose words are quoted: the Earl of Belmore, “Monea Castle”, [*Ulster Journal of Archaeology*](https://archive.org/stream/ulsterjournalofa1189ulst/ulsterjournalofa1189ulst_djvu.txt), volume 1, 1895, pp. 265 and 266. The date of his death is on his gravestone.
+
+Her mother was Anna Catharina Grubbe, a Swedish colonel’s daughter, who had come to Ireland as the widow of a man named Hamilton, with three small children. Richard was her second husband. She soon married a third, who died too, and by the time Katherine was four she had a fourth, James Somerville, who lived at Tullykelter, a few miles from Derrygonnelly. Katherine very probably grew up in his house with her Hamilton half-brothers and a little half-sister, Sydney Somerville.
+
+[note]
+Belmore, as above, pp. 203 and 204. The Somerville marriage was made by May 1671. That she lived with her mother is likely and not recorded.
+
+For about fifteen years nobody troubled them over the land. Then a cousin of her father’s, John Dunbar, claimed it. He said that it could pass only to the men of the family, and if he was right Katherine had nothing. Commissioners sat at Belleek, in the same county, to take the evidence, and her stepfather carried the will there and left it on a table. According to her mother, two of the commissioners, who were on the cousin’s side, picked it up and gave it to him. In May 1688 Katherine was about 21, and should have had her half. Her stepfather was dead by then, and her mother asked the Court of Chancery to make those two commissioners answer for the will.
+
+[note]
+Belmore, as above, pp. 265 and 266. The cousin had begun five or six years before. The story of the table is as her mother told it.
+
+Before the end of the year Ireland was going to war. James II, a Catholic, was losing England to the Protestant William of Orange, but he still held most of Ireland. In December the Protestants of Enniskillen shut his soldiers out of the town, and they chose one of Katherine’s half-brothers, Gustavus Hamilton, to be its governor. Hugh Montgomery, a clergyman’s son from the same county, was a captain of horse on the same side. He was about sixteen years older than Katherine. She married him, probably at about this time. William’s side won. The cousin does not seem to have got the land, and Katherine and Hugh made their home on it.
+
+[note]
+Gustavus Hamilton and the war: Belmore, as above, and W. C. Trimble, [*The History of Enniskillen*](https://archive.org/details/historyofenniski02trim), volume 2. The year of the marriage is not recorded. They had several children by 1696. Hugh’s age is from his gravestone, and his own page is 1904. Belmore says that the cousin’s attempt “does not appear to have succeeded”. No judgment has been found.
+
+The old house at Derrygonnelly was a ruin, and they built a new one. In 1696 William Montgomery, an old gentleman from County Down who was writing the history of everybody with his surname, came and stayed three nights with them. He found a pretty garden and a plantation of fruit trees, and a river close to the house with two mills on it. Opposite the door was the little church that Katherine’s great-grandfather, Sir John Dunbar, had built. Katherine was 29, and he wrote that she was “beutifull”. Her children were good-looking too, and the family lived “in a good plentifull condition”, on more than £300 a year.
+
+[note]
+W. Montgomery, [*The Montgomery Manuscripts*](https://archive.org/details/montgomerymanusc00montuoft), edited by G. Hill, 1869, pp. 388 to 390. He calls her Sir John’s granddaughter. She was his great-granddaughter.
 
 [picture 1905arms]
 Kind: O
-Caption: The arms of Sir John Dunbar, Katherine’s great-grandfather, and of his wife, another Katherine. They are carved over the door of the church that he built at Derrygonnelly in 1627, across from the house she inherited.
+Caption: The arms of Sir John Dunbar, Katherine’s great-grandfather, and of his wife, another Katherine. They are carved over the door of the church that he built at Derrygonnelly in 1627, across from the house where she lived.
 Credit: Photograph of 1867, Journal of the Association for the Preservation of the Memorials of the Dead in Ireland. Out of copyright
 Source: https://archive.org/details/journalforyear33asso
 
-Katherine was 21 that year. She married Captain Hugh Montgomery, and a guest in 1696 called her his “beautiful” wife, and said that the children he saw in their new house were good-looking too. She had three sons and three daughters. The land that had been fought over was divided between the two elder boys, and the eldest, Nicholas, got a second estate by marrying an heiress like his mother.
+Her half-brother Gustavus had been ruined by the war. He had borrowed money to arm and fortify Enniskillen, he was never paid back, and after his death his creditors took his estate. By 1704 his eldest son was selling the Hamiltons’ land at Monea, next to Katherine’s. Hugh bought it with another man, and the deed by which they divided it, of March 1706, is in Katherine’s name as well as her husband’s.
+
+[note]
+Belmore, as above, pp. 263 to 265. The other buyer was Robert King, who had the castle. The deed is dated 11 March 1705, which is 1706 as years are counted now.
+
+Katherine had three sons and at least four daughters, one of them called Sidney, like her half-sister. The land that her cousin had claimed was divided between the two elder sons, and the eldest, Nicholas, got a second estate by marrying an heiress like his mother. Her daughter Margaret married a Protestant neighbour and then, as a widow, a Catholic: Hugh O’Donnell of Larkfield in County Leitrim. He came of the family that had ruled Donegal until the English took Ulster and gave out its land to settlers like Sir John Dunbar, and the country people still called him an earl.
+
+[note]
+The children: Trimble, as above, pp. 533 and 534, from Burke. Belmore gives only two sons, and says that the estates were divided between them (p. 266). Nicholas’s page is 1903. Margaret’s first husband was Henry Foulque of Monea, who died in 1725: H. B. Swanzy, *Notes and Queries*, [16 December 1922](https://archive.org/details/sim_notes-and-queries_1922-12-16_11_244). Hugh O’Donnell: J. O’Donovan, in his edition of the [*Annals of the Kingdom of Ireland*](https://archive.org/details/annalsofkingdomo06ocle), volume 6, 1856, pp. 2398 and 2399. Whether Katherine lived to see that marriage is not known.
+
+When and where Katherine died is not known. Her husband died in September 1722, aged 71, and was buried in the little church with her father.
+
+[note]
+The stone: [*Journal of the Association for the Preservation of the Memorials of the Dead in Ireland*](https://archive.org/details/journalforyear33asso), 1897, pp. 458 and 459.
+
+[sources Books and journals]
+The Earl of Belmore, “Monea Castle, Co. Fermanagh, and the Hamiltons”, *Ulster Journal of Archaeology*, volume 1, 1895.
+*Journal of the Association for the Preservation of the Memorials of the Dead in Ireland*, 1897.
+W. Montgomery, *The Montgomery Manuscripts*, edited by G. Hill, 1869.
+*Notes and Queries*, 16 December 1922.
+J. O’Donovan, *Annals of the Kingdom of Ireland*, volume 6, 1856.
+W. C. Trimble, *The History of Enniskillen*, volume 2.
