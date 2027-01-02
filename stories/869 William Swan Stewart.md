@@ -12,10 +12,10 @@ Robert gave his father’s name when he married at Renfrew in 1874. The entry sa
 [note]
 Statutory registers, marriages, Renfrew, 1874, 575/21, at [ScotlandsPeople](https://www.scotlandspeople.gov.uk/): “William Swan Stewart, Surgeon (Deceased)”, and “Grace Knox, formerly Stewart, M.S. Shearer”. Grace was unmarried in the census of 1851. W. Innes Addison, [*A Roll of the Graduates of the University of Glasgow*](https://archive.org/details/rollofgraduates00addi) (1898), 1727 to 1897: “Stuart, William Swan, C.M. 1825. Dumbarton; died 1st July, 1858, aged 58.” The British Medical Directory of 1853 has no other surgeon of the name. No record has been found that names William and Grace together except Robert’s marriage.
 
-He was born about 1800 at Lesmahagow, a country parish in Lanarkshire. His father, John Stuart, was a forester, and his mother was Helen Swan. In 1825 the university made him a Master of Surgery. He set up at Dumbarton within three years of that, and stayed there for the rest of his life.
+He was baptised on 14 April 1800 at Lesmahagow, a country parish in Lanarkshire. His father, John Stuart, was a forester, and his mother was Helen Swan. In 1825 the university made him a Master of Surgery. He set up at Dumbarton within three years of that, and stayed there for the rest of his life.
 
 [note]
-Census of Scotland, 1851, Dumbarton, High Street, from a transcription, which gives his birthplace. His parents are named in the [entry of his death](https://www.familysearch.org/ark:/61903/1:1:6TFL-Y2LZ). The registers of Lesmahagow have four children of a couple of those names, 1797 to 1814, by the FamilySearch index; his own baptism has not been found. The degree: Addison’s *Roll*.
+Census of Scotland, 1851, Dumbarton, High Street, from a transcription, which gives his birthplace. His parents are named in the [entry of his death](https://www.familysearch.org/ark:/61903/1:1:6TFL-Y2LZ). His baptism: old parish register of Lesmahagow, 649, 20/137, from the index at [ScotlandsPeople](https://www.scotlandspeople.gov.uk/); the page has not been seen. The degree: Addison’s *Roll*.
 
 He lived and worked in the High Street, which curved round the harbour and was nearly the whole of the town. In July 1831 he married Margaret McNicol there. By 1837 he was one of seven surgeons in the town and the villages round it.
 
