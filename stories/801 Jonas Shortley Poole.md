@@ -2,51 +2,121 @@
 
 Portrait: m-joe-qlander18
 
-At half past seven on the night of Saturday 1 March 1919 about 270 soldiers were landed from a troopship on the pier at Lytton, at the mouth of the Brisbane River. They carried their kits in the dark for about a mile, through mud, to a quarantine camp on a hill. They were Queenslanders on their way home from England. They had been on board for more than seven weeks, and for the last eighteen days the ship had gone from port to port round Australia without any of them being allowed ashore, because a port doctor at Fremantle had declared that there was influenza on her. Joe Poole was one of them. He was 43. His wife and their seven children lived at Wynnum, about two miles away, and he was kept in the camp until the Thursday.
+## Two miles from home, 1919
+
+On the night of Saturday 1 March 1919, Joe Poole came off a troopship from England at the mouth of the Brisbane River, and picked up his Army kit. The First World War had been over since November, and he had been out of Australia for a year. He was a private, a teamster and labourer of 43, tall and dark, with a heavy moustache. About 270 Queenslanders had been landed with him, some of them invalids, and they carried their kits for about a mile in the dark, through mud, to a quarantine camp at Lytton. Small white tents had been put up there in the long grass of a hillside, and round them was a wire fence that stood taller than the tents. Joe was shut in behind it for five days.
+
+[note]
+“Fairplay”, a soldier of the same ship, *Brisbane Courier*, [4 March 1919, p. 8](https://trove.nla.gov.au/newspaper/article/20244842): landed at 7.30, the mile, the mud and the invalids. Joe: National Archives of Australia, B2455, [item 8019408](https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=8019408); the moustache is in his portrait in the *Queenslander*, 2 March 1918, p. 26. He is a teamster in the school registers of 1911, 1913 and 1916, and a labourer in that of 1915 and on the electoral roll of 1917. The tents and the fence: a photograph taken in 1919, in a week that is not known, [State Library of Queensland, image 129895](https://commons.wikimedia.org/wiki/File:StateLibQld_1_129895_Tents_erected_at_the_Lytton_Quarantine_Camp,_Lytton,_Brisbane,_1919.jpg). Let out on Thursday 6 March: *Brisbane Courier*, [7 March 1919, p. 7](https://trove.nla.gov.au/newspaper/article/20276863).
 
 [picture p-lytton19]
 Kind: P
-Caption: Tents at the quarantine camp at Lytton in 1919. Joe was kept there from 1 to 6 March, about two miles from his home. It is not known which week this was taken.
+Caption: Tents behind the fence at the quarantine camp at Lytton in 1919. Joe was kept there from 1 to 6 March.
 Credit: State Library of Queensland, image 129895, Wikimedia Commons, public domain. Cropped
 Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_129895_Tents_erected_at_the_Lytton_Quarantine_Camp,_Lytton,_Brisbane,_1919.jpg
 
-Joe was a labourer nearly all his life. The electoral rolls have him as one from 1903, when he was 27, to 1954, when he was 78, except for a year or two at Wynnum when he drove a wagon and team. As a young man he also had a farm of his own, in the country around Kilcoy, north-west of Brisbane, and he very probably played football there, shared first place in the high jump and was secretary of the races. He and his wife brought up seven children and lost another as a baby. At 42 he joined the Army and went as far as Wiltshire. When he was 70 his wife died, and he went back to the district where he had been young and lived there for some years. He left no letters that anybody has found, and only a few words in his own hand, so what follows comes mostly from newspapers, electoral rolls, land records and his army file. The newspapers of the time often printed only an initial. The J. Poole of the sports, football and cricket reports from Kilcoy was very probably Joe, because his father was dead and his brother John lived somewhere else, but no report proves it.
+His wife, Alice, was two miles away. A rough track called Tingal Road ran from Lytton to Wynnum, a small town on the shore of Moreton Bay, and at the Wynnum end of it she had been keeping house without him since he joined the Army, fourteen months before. She was 38 and had seven children with her. Doris, John and Jim had left school. Gertrude, Lionel and Roy still went, along the same road. Colin, the youngest, had been three when Joe was last there, on two nights’ leave before he sailed, and in two months he would be five.
 
-The family tree has his name as Jonas, and the clerks who made the index to the Queensland registers put him down as Jones when he was born, when he married and when he died. He spelt it Joans himself, and that is how it is printed in the Government Gazette, in most of the electoral rolls and in the notice of his funeral. He was probably named after his mother’s eldest brother, who was baptised Jones, and the family may have written the name as they said it. His sister Charlotte very probably gave it to one of her sons, who was christened Joans Shortley Poole Milnes, and Joe gave it to his own third son, Lionel. Shortley was the maiden name of his grandmother in Warwickshire. He was known as Joe.
+[note]
+Norman Campbell, *Daily Mail* (Brisbane), [10 August 1917, p. 4](https://trove.nla.gov.au/newspaper/article/215255422), for the road, “the track that leads to Lytton, two miles away”. The children: Queensland births index; Wynnum North State School, admission register, Queensland State Archives, DR33294. That Doris, John and Jim, who were 18, 17 and 14, were all still at home is very probable and not recorded. The leave, 12 to 14 February 1918: his service file, as above.
 
-He was born on 16 October 1875 at Fernvale, on the Brisbane River above Ipswich. His parents, John and Ellen, had both come out from England in 1858, and he was the eighth of their ten children. A little girl had died before he was born, and the two boys who came after him died in the year they were born. By the registers he was the youngest of the seven who grew up, though his brother John’s obituary says that there were eight. The next to him was William, a year older. The family had grown cotton in the 1870s, and the parents who wanted a school at Fernvale held their first meeting in the Pooles’ cotton shed. By the time Joe was seven his father was the butcher, with a shop beside the new railway station, and was on the committee of the school, where Joe was very probably a pupil.
+Influenza had killed millions of people round the world in the last months of the war, and in the new year it broke out in Melbourne and Sydney. Joe’s ship, the Orsova, had had a few mild cases on board. So from 11 February, when she reached Fremantle, he was kept on her at every port round the coast, and at every port he had his temperature taken and was sent into a chamber of disinfecting vapour to breathe it in. At Sydney, in the rain, families rowed out to get a sight of their own men, and a police boat kept them off.
 
-In December 1882, when he was seven, his father was charged with stealing a bullock. He had bought ten of them on the Stanley River, some way to the north, and he and Joe’s brother John had driven them home. One of them, a red one, turned out to be a stray that belonged to a railway worker at Ipswich. John was sixteen, and he told the magistrate that they had bought the animal in good faith and that the owner had since been paid for it. The magistrate sent his father for trial all the same, on bail of £80. The family had to wait over Christmas and all through January before the Government’s lawyers read the evidence and dropped the case. It does not seem to have hurt him with his neighbours. In 1886 a public meeting made him a trustee of the cemetery, and he was treasurer of the school until 1893. When he gave that up he presented the children with a set of cricket and rounders gear.
+[note]
+“Fairplay”, as above. Captain Carmichael, an officer on board: *Daily Telegraph* (Sydney), [27 February 1919, p. 4](https://trove.nla.gov.au/newspaper/article/239586845), who says that every man’s temperature was taken, and every man put through the chamber, at each port, and that nobody had the deadly kind. Peter Hobbins, [Australian National Maritime Museum](https://www.sea.museum/2020/03/19/a-deadly-shipmate-surviving-spanish-flu-aboard-hmat-orsova), for the mild cases and the vapour, which was of zinc sulphate. Fremantle was on 11 February; the ports after it were Albany, Adelaide, Melbourne, Hobart and Sydney.
 
-Joe’s mother was in court herself when he was 15. A boy of five had torn her small granddaughter’s pinafore and knocked her down. Ellen, who was 53, went to the school, pulled the boy’s ear and slapped him. His father wanted £10 put in the bank for the boy before he would let the matter drop, so she went before the bench at Ipswich in May 1891. She said that she had slapped him twice with the flat of her hand, on the place which, in her words, nature intended to be smacked. The magistrate said that it should have been settled out of court. He fined her ten shillings, and there was at least £1 more to pay for the witnesses and the court. The next March she fainted at her housework, struck her head on a box and was taken to the hospital at Ipswich.
+Queensland had no influenza yet, and early in February its Government was asking the High Court to have the soldiers’ ships kept away from Brisbane. Joe’s own town was on its side. On 6 February a public meeting at Wynnum voted the Government its thanks, and on the same day a Brisbane newspaper printed the names of the men who were coming in the Orsova, with Joe’s among them.
 
-There was sport all through those years. Joe’s father refereed at the Fernvale sports, was a vice-president of the cricket club, and owned a chestnut horse called Larry that once ran third in a race for a bracelet. Joe took it up as well, and he turns up in the sporting news for years afterwards.
+[note]
+Patrick Hodgson, *Flu, Society and the State* (PhD thesis, James Cook University, 2017), [pp. 116 to 135](https://researchonline.jcu.edu.au/52042/1/52042-hodgson-2017-thesis.pdf). The State asked the High Court to stop the Commonwealth landing soldiers at Lytton, and was refused on 8 and 10 February, after the meeting at Wynnum. The meeting: a letter of 7 February in Queensland State Archives, series 8400, Item ID 18246, as Hodgson describes it. Whether anybody from Joe’s house was there is not known. The list: *Telegraph* (Brisbane), [6 February 1919](https://trove.nla.gov.au/newspaper/article/176310987), where his surname is hard to read and his battalion, the 41st, is clear.
 
-In October 1892 his father advertised the butcher’s business for sale or to let. Four months later the river came up. The flood of February 1893 was one of the two highest that have ever been measured at Brisbane, and at Fernvale it covered the Pooles’ paddock before it reached the main road. Not far away a Captain Vernor put his household of eight into a punt, a little before six in the evening, to wait beside a tree for the water to go down. The punt turned over against the branches, and they spent the night in the tree. The next day their neighbours answered their calls from the other bank but had no boat to reach them with, and it was three in the afternoon before two punts came down the river and took them off. Joe was 17, and his brothers were still keeping the shop, so he was probably there to see that flood.
+Joe could have walked to his own door in less than an hour. Four men from an earlier ship had got out of the camp on their first night to see their friends in Brisbane, in motor cars that came to fetch them. By the morning they were under arrest and the police were at their friends’ houses, where everybody they found was shut in. If Joe had gone home, Alice and the seven children would very likely have been shut up too.
+
+[note]
+*Telegraph* (Brisbane), [5 February 1919, p. 7](https://trove.nla.gov.au/newspaper/article/176310333) and [p. 2](https://trove.nla.gov.au/newspaper/article/176310323); the week, *Daily Mail* (Brisbane), [7 February 1919, p. 8](https://trove.nla.gov.au/newspaper/article/220551469). A guard of 300 soldiers was ordered to the camp for 8 February (Hodgson, as above); whether it was still as large on 1 March is not known.
+
+On the Sunday, Joe’s first day in the camp, one of the men who had been landed with him wrote a letter to the Brisbane Courier. “We are beginning to wonder,” he said, “whether we are welcome home or not.”
+
+[note]
+“Fairplay”, as above. The letter was written on Sunday 2 March. Whether Alice went to the fence is not known: no visitor to the camp in that week has been found in the newspapers.
+
+
+Joe had chosen to go. No man in Australia could be made to fight in that war. Twice the Government had asked the people for the power to make men go, and twice they had refused it, the second time on 20 December 1917. Joe was 42 then, and had seven children at home. On New Year’s Eve he went into Brisbane and joined the Army.
+
+[note]
+Joe: his service file, as above. The vote is told in the chapter “Eleven days”, with its sources.
+
+## By order of the police magistrate, 1887 to 1893
+
+Alice Pape was seven when she came to Australia. She landed at Sydney in the middle of July 1887 with her father and mother, John and Dora, two brothers and two sisters. Nine days later, in the coldest part of the year, the seven of them were taken into the immigration depot at Toowoomba, a town on the edge of the high country, eighty miles inland of Brisbane. The Government kept the depot for people whose passages it had helped to pay, to give them a roof until somebody hired them. The Papes had very probably paid their own way, and it took an order to get them in. The clerk wrote beside their names “By Order of Police Magistrate”, and he put Alice down as six.
+
+[note]
+Register of immigrants, Toowoomba, 1880 to 1888, Queensland State Archives: let in on Friday 22 July 1887. The Papes are not on the lists of immigrants whose passages the Government helped to pay, so they had very probably paid for themselves, and that is very probably why an order was needed. What they told the magistrate, and why they had gone to Toowoomba, is not recorded. Alice was born on 16 May 1880, by a [family tree at Ancestry](https://www.ancestry.com.au/family-tree/person/tree/70763464/person/38221612615/facts); the index of births agrees as to the quarter.
+
+Her parents were Germans, but she had been born in England, at Hull, in Yorkshire, where her father had worked for nearly twenty years. He was a brushmaker. He set hog bristles into wooden backs, either with wire or with hot pitch, and in 1881 the family lived in an alley off the High Street of the old town. It was a German ship, the Hohenzollern out of Bremen, that brought them to Sydney. At the depot there were only about a dozen other people. Alice’s brother Harry, who was about thirteen, was put with the single men. She was with her father and mother, her sister, who was called Dora like their mother and was about eleven, and Albert and Gertrude. After three days one of the Papes went out to a woman in the town, very probably to work for her. After eight nights they all left, for a house that her father had taken.
+
+[note]
+The census of 1881 has the family at 10 Post Office Entry, Hull. Brushes: “Brush”, [*American Cyclopaedia*](https://chestofbooks.com/reference/American-Cyclopaedia-1/Brush.html); which of the two ways was his is not known. The ship’s list, Sydney, 13 July 1887: [New South Wales inward passenger lists](https://www.ancestry.com.au/imageviewer/collections/1210/images/imaus1787_081112-0111?pId=7530826). Harry’s age is from the census, which makes him about seven in 1881. The depot: the same register, and counts of its inmates in the *Darling Downs Gazette*, [23 July 1887, p. 3](https://trove.nla.gov.au/newspaper/article/171023550), and the *Toowoomba Chronicle*, [28 July 1887](https://trove.nla.gov.au/newspaper/article/217736658).
+
+[picture o-hohenz87]
+Kind: O
+Caption: The passenger list of the Hohenzollern of Bremen, Sydney, July 1887. The seven Papes are Joachim, known as John, his wife Dora, and Harry, Dora, Albert, Alice and Gertrude. Alice was seven.
+Credit: New South Wales inward passenger lists, reel 480, Museums of History NSW. Seen at Ancestry. Two parts of the page joined and enlarged
+Source: https://www.ancestry.com.au/imageviewer/collections/1210/images/imaus1787_081112-0111?pId=7530826
+
+By 1891, when Alice was eleven, the family was living in Hope Street, on the south side of Brisbane, and had a lodger. When the woman fell behind with the money for her board, Alice’s father kept her box, with her things in it, until she paid. She took him to the police court, which was a little way along the same street, and the magistrates told her to pay him and told him to give the box back. In June he was in the same court again, for disorderly conduct in the street, and had to find five shillings or spend six hours in the cells.
+
+[note]
+*Brisbane Courier*, [29 May 1891, p. 2](https://trove.nla.gov.au/newspaper/article/3526670); *Telegraph* (Brisbane), [20 June 1891, p. 2](https://trove.nla.gov.au/newspaper/article/172681987). The lodger was named Margaret Ward. The papers do not give his trade or address, but he is the only John Pape found in Brisbane, and the post office directory of [1892](https://www.ancestry.com.au/imageviewer/collections/60845/images/44408_b219659-00150) has “Pape, John, brushmaker” in Hope Street.
+
+In September 1892 there was a baby. She was called Olive Pape, and the register has no name for her father. Her mother was very probably Alice’s sister Dora, who had been a child of eleven in the depot and was now about sixteen. Alice was twelve. With the baby there would have been at least seven of them in the house.
+
+[note]
+Queensland births index, 1892/B/51287: Olive Pape, born 16 September 1892, mother Dorathea Pape. Alice’s mother was called Dora too, but she was past fifty, was married, and is Sophia Dorothea in the registers. That they were all living in Hope Street is an inference: the father and mother, Dora, Olive, Albert, Alice and Gertrude. Harry may have been there as well. Two others, older than he was, had come to Queensland separately, and one of them, Emma, had married in 1890.
+
+Then, in February 1893, the Brisbane River came into the street. It rose on the night of Sunday the 5th higher than it had been for more than fifty years, and the south side of the town lay low. At one corner of the Papes’ part of Hope Street the roof of a house was carried against a butcher’s shop. At the other end the Montague Hotel was left looking ready to fall. What the water did to Alice’s own house is not recorded. The river came up twice more before the month was out. It had broken the bridge that joined South Brisbane to the city, and people had to cross by boat.
+
+[note]
+*The Week* (Brisbane), [10 February 1893, pp. 10 and 11](https://trove.nla.gov.au/newspaper/article/183111498); [1893 Brisbane flood](https://en.wikipedia.org/wiki/1893_Brisbane_flood) for the three floods; a wooden bridge was opened on [7 September 1893](https://commons.wikimedia.org/wiki/File:Construction_of_the_second_temporary_Victoria_Bridge,_Brisbane,_1893.jpg).
+
+Alice’s father died on Thursday 2 March, less than four weeks after the first flood. He was 51. They buried him the next day at Toowong, which is on the other side of the river, so that anybody who went from Hope Street to see him buried had to go over the water by boat.
+
+[note]
+Brisbane City Council, [cemetery records](https://brisbane.discovereverafter.com/search): Joachim Friedrich Johann Pape, buried 3 March 1893, Toowong, Mon 2 - 40/#/30. He was baptised at Muchow, Mecklenburg, in March 1841.
+
+Olive died in April. She was seven months old, and was buried on their own side of the river, in the cemetery at Dutton Park. Dora, who was very probably her mother, lived until the end of the year. She died on 21 December, when she was about seventeen, and was buried at Toowong. The papers that we have do not say what any of the three died of.
+
+[note]
+The same records: Olive Pape, buried 11 April 1893, South Brisbane Cemetery, Mon 4B/#/27; Dora Pape, buried 23 December 1893, Toowong, Mon 2A - 15/#/25. The deaths index gives Olive’s death as 29 April. The certificates, which would give the causes, have not been bought.
+
+Alice’s mother was past fifty. She stayed on in Hope Street, and was still keeping a house there two years later, very probably with Alice, Albert and Gertrude. Alice was thirteen when Dora died. Nothing is known of what she did between then and her wedding, six years later.
+
+[note]
+Queensland post office directories, [1894](https://www.ancestry.com.au/imageviewer/collections/60845/images/44408_b219547-00166) and [1896](https://www.ancestry.com.au/imageviewer/collections/60845/images/44408_b219549-00901), for “Pape Mrs. D” in Hope Street. A Henry Pape, who is probably Harry, married in December 1895; where he was living in 1893 is not known. That the three younger ones were with her is an inference from their ages. Her later addresses, in Stanley Street, are on the electoral rolls of 1908 to 1921. She died in September 1929.
+
+[picture m-alice-girl]
+Kind: L
+Caption: Alice Pape as a young woman, probably in the 1890s. The print has been retouched by hand.
+Credit: Studio photograph on a member’s public tree at Ancestry. Photographer unknown, out of copyright by age. Cropped
+Source: https://www.ancestry.com.au/family-tree/person/tree/70763464/person/38221612615/gallery
+
+Joe Poole, whom she was to marry, was 17 in the year of the flood, and was probably living higher up the same river, at Fernvale, a village above Ipswich, where his father was the butcher. His father had come out from England alone at 21, as a labourer, and had grown cotton beside the river before he had the shop. Joe was the youngest of his seven children who lived. In about 1894 the father gave up the shop and opened a store at Hopetoun, a township in the hills seventy miles north-west of Brisbane, and his three younger sons, David, William and Joe, went there with him.
+
+[note]
+Joe’s birth, 16 October 1875: Queensland index and his Army file. The Vernors, in the picture, were rescued near Fernvale. John Poole’s cotton, his shop and his store are on his own page, with his voyage in the Ascendant in 1858. The store: [250132788](https://trove.nla.gov.au/newspaper/article/250132788). On the roll of 1896 he is a storekeeper of 59 at Hopetoun, and William a drover.
 
 [picture p-vernor93]
 Kind: P
-Caption: The rescue of the Vernor family, near Fernvale, in the flood of February 1893, as an artist drew it for the newspapers. Joe was 17 and was probably living at Fernvale.
+Caption: The rescue of the Vernor family, near Fernvale, in the flood of February 1893, as an artist drew it for the newspapers. Joe was 17 and was probably living in the village.
 Credit: Newspaper engraving, 1893. State Library of Queensland, image 124815, Wikimedia Commons, public domain. Cropped
 Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_124815_Engraving_of_the_Vernor_family_rescued_during_the_February_flood_near_Fernvale,_1893.jpg
 
-In August 1894 a newspaper counted three stores in a new township about thirty-five miles north of Fernvale, and one of them was Poole’s. Joe’s father had been trying to sell the butcher’s shop since before the flood, and now, at about 58, he was starting again. The place was called Hopetown or Hopetoun, and it is now Kilcoy. It was a bad time to open a store, because many of the banks had shut their doors in 1893 and people had very little money to spend, and there was not much of a town to sell to. It had a post office, a school, a butcher, a cricket ground and a few houses, on a rise near the place where four creeks come together. Joe, who was 18, went there as well, and so did his brothers William and David.
+## The creek, 1900 to 1907
 
-It was very probably the land that drew them. All round the township lay Kilcoy station, a cattle run which was being cut up a piece at a time, and the Government, which wanted the country settled, was offering the pieces to people who had hardly any money. A man could choose a block of up to 160 acres, or more where the land was poor, and if he lived there and improved it for five years it became his for two shillings and sixpence an acre. There were twenty shillings in a pound, so the price of the full 160 acres was £20. A labourer who was paid by the day earned about six shillings, and he could buy a farm for less than three months’ wages and take years to pay for it. Joe’s grandfather had been a farm labourer in Warwickshire, and his father had come to this country at 21 as a labourer. To a family like that it was a great deal to be offered.
+Joe Poole and Alice Pape were married in Brisbane on 10 January 1900, when he was 24 and she was 19. In their photograph he is sitting down, with a flower in his coat and a thick moustache, and she stands beside him in a long white dress with a great bunch of flowers in her hand. Joe was still living at Hopetoun, which is now called Kilcoy. We do not know how he had met a girl from South Brisbane. After the wedding she went up to Hopetoun with him.
 
-The weak point in the plan had been seen long before. In 1884, when Parliament was debating an earlier law of the same kind, the Minister for Lands, Charles Dutton, said that 160 acres would suit a carrier, or a man who went shearing for part of the year and took contracts for fencing, because he could make a home there and keep a few cows and working horses. To think of making a living out of the land itself was, he said, “an absurdity”, unless it was close to some large centre of population. The back country that he was speaking of was a good deal further out than Kilcoy, but Kilcoy was still thirty miles by road from the railway at Caboolture, and a man might own his farm there outright and yet have to go out and work for other people.
-
-[picture p-dinnercamp06]
-Kind: P
-Caption: A carrier who has stopped to cook his dinner on the road from Caboolture to Hopetoun, in 1906, and has let his horses out to graze. The load looks like roofing iron. Until the railway came everything that the township bought had to be brought in like this. Joe drove a wagon himself a few years later, at Wynnum.
-Credit: State Library of Queensland, image 157513, Wikimedia Commons, public domain. Cropped
-Source: https://commons.wikimedia.org/wiki/File:StateLibQld_2_157513_Dinner_camp_on_the_Caboolture_-_Hopetoun_Road,_Queensland_1906.jpg
-
-William was sixteen months older than Joe and the next to him in the family, and it was he who chose the land. He took up a block in 1896, when so many people were after the Kilcoy country that a newspaper called it a rush, and two more on 31 May 1898, when he was 23. The law let a man count the time that he lived on one block towards another, if they were not more than fifteen miles apart, and he may have meant to manage all three in that way. Joe had been renting farm land since he was about 20, but as far as the records show he did not choose any for himself. In September 1898 their father died at Hopetoun, and the store is not heard of after that. John Poole was 62, and in the forty years since he landed he had been a labourer, a cotton grower, a butcher and a storekeeper. He left a widow, Ellen, who was 61.
-
-On the Queen’s birthday in May 1899 there were sports at Sheep Station Creek, a few miles out of the township. One of the men who took part was J. Poole, who was very probably Joe. He won the hop, step and jump, and came second in the maiden race, which was for runners who had never won one. In the high jump he and a man named Duncan both cleared five feet four, and as nobody could separate them they shared the prize. A Miss Baldwin won the tilting, in which the riders galloped at a hanging ring and tried to carry it off on a lance, and she took five rings out of six. That night there was a ball, and about thirty couples danced until it was light.
-
-On 10 January 1900 Joe married Alice Pape. He was 24 and she was 19. Her parents were Germans who had settled at Hull in Yorkshire, where her father made brushes, and when she was seven they brought the family out to Queensland. They spent a week in the immigration depot at Toowoomba, until they found a house, and later they moved to Brisbane. There, in March of the year that Alice was twelve, her father died. Four days before Christmas in the same year her sister Dora died too, when she was about 17. The wedding was registered in Brisbane, where Alice was very probably still living, and how she had met a man from the bush above Kilcoy nobody now can say. In the photograph Joe is sitting, with a flower in his coat and a thick moustache, and Alice is standing beside him in a long white dress with a great bunch of flowers. The print has faded, and she is now so pale that it takes a moment to find her face.
+[note]
+Queensland marriages index, 1900/B/27, where he is “Jones Shortley Poole”. Alice’s mother was in South Brisbane on every list that has been found. It is an inference that Alice went up to Hopetoun after the wedding; by September 1901 Joe was enrolled there as a voter.
 
 [picture m-poolepape-1900]
 Kind: L
@@ -54,13 +124,16 @@ Caption: The wedding of Joe Poole and Alice Pape, January 1900. The bride has fa
 Credit: Wedding photograph on a member’s public tree at Ancestry. Photographer unknown, out of copyright by age. Cropped
 Source: https://www.ancestry.com.au/family-tree/person/tree/70763464/person/38221612487/gallery
 
-[picture p-football00]
-Kind: P
-Caption: A football team from the Kilcoy district in about 1900. The library does not give their names, so it is not known whether Joe is one of them. The V may stand for Villeneuve.
-Credit: State Library of Queensland, image 87432, Wikimedia Commons, public domain
-Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_87432_Football_team_from_the_Kilcoy_district,_ca._1900.jpg
+Alice had lived in Hull, in Toowoomba and in Brisbane, and never out of a town. They would have taken the train as far as Caboolture, and then the coach, which cost three shillings and was about seven hours on the road. For the first half of the way, that year, the timber wagons had cut the surface to pieces, and a coach lurched from side to side in the ruts. At the end of the road were about half a dozen buildings, on a rise where four creeks met.
 
-If she came up from Brisbane as a bride, which seems likely, she did the last thirty miles by coach from Caboolture. It cost three shillings and took about seven hours. A journalist named Lees made the same journey that April, and for the first half of the way the timber wagons had cut the road up so badly that the coach lurched from side to side in the ruts. People who were ill had to go down to the train by the same road, and he passed a covered wagon with a sick person in it which had been hours on the way, because the driver was easing it through every gully. Joe and Alice lived at first, it seems, near Sheep Station Creek, because in March J. Poole gave five shillings to a collection there. There is no description of their house. Joe’s parents had begun on the Brisbane River in a hut of rough timber, with a floor of beaten earth from ant hills and a roof of grass, and the first house on a selection was still very often a hut with walls of split slabs.
+[note]
+E. J. T. Lees, “The Woodford and Hopetoun Districts”, *Queensland Country Life*, 28 April 1900, pp. 17 to 21, [101452426](https://trove.nla.gov.au/newspaper/article/101452426). He made the journey that month. The half a dozen buildings are from his second visit: 1 July 1905, pp. 16 and 17, [97516973](https://trove.nla.gov.au/newspaper/article/97516973).
+
+[picture p-dinnercamp06]
+Kind: P
+Caption: A carrier who has stopped to cook his dinner on the road from Caboolture to Hopetoun, in 1906, and has let his horses out to graze. The load looks like roofing iron. Until the railway came everything that the township bought had to be brought in like this. Joe drove a wagon himself a few years later, at Wynnum.
+Credit: State Library of Queensland, image 157513, Wikimedia Commons, public domain. Cropped
+Source: https://commons.wikimedia.org/wiki/File:StateLibQld_2_157513_Dinner_camp_on_the_Caboolture_-_Hopetoun_Road,_Queensland_1906.jpg
 
 [picture p-coach06]
 Kind: P
@@ -68,7 +141,20 @@ Caption: The coaches that ran between Caboolture and Hopetoun, photographed in 1
 Credit: State Library of Queensland, image 157501, Wikimedia Commons, public domain. Cropped
 Source: https://commons.wikimedia.org/wiki/File:StateLibQld_2_157501_Caboolture_to_Hopetoun_(Kilcoy)_Coaches,_1906.jpg
 
-The collection was for the soldiers in South Africa, where a war had begun the October before, and William was about to go to it. In February he and two other young men of the district had gone to join the Bushmen, a mounted force of men who could already ride and shoot, and the Courier had called them “smart young fellows”. His photograph was in the Queenslander on 19 May, the day after he sailed from Brisbane. He is wearing a slouch hat with a tuft of feathers in it and a belt of cartridges across his chest, his moustache is drawn out to points, and somebody has written his number, 284, across the corner. The voyage to Cape Town took five weeks. In July and August his contingent was riding with a British column in the country round Pretoria, and some time that winter he caught typhoid, a fever that comes mostly from dirty water and that killed thousands of the soldiers in that war.
+Joe’s name was Joans, which his parents may have meant for Jones, and everybody called him Joe. By the time he married he had been at Hopetoun for about six years. His father had died there in 1898, and his mother, Ellen, had stayed on in the township. She worked as a nurse, which in such a place usually meant delivering the babies.
+
+[note]
+Queensland births index, and his Army file, for the name. Ellen is a nurse on the rolls of 1903, 1908, 1909 and 1911. John Poole’s death: his own page.
+
+William, a year older than Joe, was the one who went after land. All round Hopetoun lay a big cattle run, Kilcoy station, and the Government was cutting pieces off it and letting poor men have them for half a crown an acre. A man chose his block and took out a lease. If he lived on it for five years, and fenced it or did other work to the same value, he was given the deed. In 1898, when he was 23, William chose a hundred and fifty-five acres on Kilcoy Creek, four miles above the township. He had been holding it for less than two years when he went to the war in South Africa.
+
+[note]
+*Queensland Official Year Book*, 1901, [pp. 136 and 137](https://www.ausstats.abs.gov.au/ausstats/free.nsf/0/FF512621F00D0E7CCA257AFE00147194/$File/13013%20-Qld%20YrBook%20-%201901.pdf). The file on the farm, Queensland State Archives, no. 3286, begins on 31 May 1898, and has not been opened. William took up two other blocks as well, in 1896 and 1898, and what became of them is not known.
+
+He left to join the Queensland Bushmen in February 1900, when Joe and Alice had been married for six weeks, and sailed on 18 May. Alice’s first child was born on 16 August, seven months after the wedding, and very likely it was Ellen who delivered her. They called her Doris Ellen. Two weeks later William died of typhoid at Pretoria. He was 26. The news came by cable and was in the Courier on 3 September. At the end of the next year Alice had a boy, and they called him John William, which were the names of Joe’s father and of the brother who had died.
+
+[note]
+*Brisbane Courier*, 23 February 1900, [19044125](https://trove.nla.gov.au/newspaper/article/19044125), and 3 September 1900, p. 5, [19083378](https://trove.nla.gov.au/newspaper/article/19083378). William’s service: [Virtual War Memorial Australia](https://vwma.org.au/explore/people/654001). The births: Queensland index, 1900/C/1537 and 1902/C/1136. John was born on 28 December 1901. That Ellen was the midwife is a guess from her work.
 
 [picture n-william1900]
 Kind: N
@@ -76,19 +162,31 @@ Caption: William Poole, Joe’s brother, in the uniform of the Queensland Bushme
 Credit: The Queenslander, 19 May 1900, page 940. State Library of Queensland, image 172495, Wikimedia Commons, public domain
 Source: https://commons.wikimedia.org/wiki/File:StateLibQld_2_172495_William_Shortley_Poole,_1900.jpg
 
-Joe and Alice’s first child was born in August, seven months after the wedding. She was a girl, and they called her Doris Ellen. Dora, or Doris, was what Alice’s mother was called in the family, and Dora was the sister who had died. Ellen was Joe’s mother, and she may have delivered the baby herself, because the electoral roll of 1903 has her as a nurse, and in a place like that the nurse was often the midwife. On 30 August William died at Pretoria. He was 26. A letter took weeks to reach South Africa, so he can hardly have known that Doris was born. The news of his own death came back by cable, and when the Courier printed it on Monday 3 September she was less than five weeks old. In 1901 Alice had a boy, and they called him John William. Those were the names of the father and the brother whom Joe had lost within two years.
+William had made no will. Joe went to the Supreme Court to settle his affairs, and by 1902 the lease of the block on the creek was in Joe’s name.
 
-In June 1901, when Fernvale gave a welcome to the soldiers who had come home, the people there drank in silence to the memory of William and two others. On 30 August 1902, two years after he died, his mother and his sister Annie put a notice in a Brisbane paper for “our dear son and brother”. He had made no will, and it was Joe who asked the Supreme Court to let him settle his brother’s affairs. Apart from the land William had left £147, which was a great deal for a man of his age, and how he came by it has not been found. The law shared it equally, when the debts were paid, between his mother and his six brothers and sisters. Joe’s part would have been about £20, and that was as much as the whole price of a farm. The land was harder to share. Two of William’s three blocks drop out of sight, but by 1902 the other, which was one of those that he had taken up on 31 May 1898, was in Joe’s name.
+[note]
+*Telegraph* (Brisbane), 9 April 1901, [174976688](https://trove.nla.gov.au/newspaper/article/174976688): apart from land William left £147 7s. Joe’s application to the court: Queensland Government Gazette, 5 January 1901, p. 34. The money was by law shared between his mother and his brothers and sisters. Queensland Government Gazette, rent list of 1902, seen at Ancestry.
 
-It lay four miles north of the township, in the hills. The flats along the rivers and the bigger creeks had been taken up about thirty years before, and by 1900 the only Government land left was in steep country full of timber. Joe’s block was a strip of 155 acres, less than a mile long and between five and six hundred yards wide. Kilcoy Creek wound along the bottom of it, and the top of Mount Kilcoy was at the other end. The half beside the creek was fairly level. The other half went up the mountain, and climbed about seven hundred feet in less than half a mile. The surveyor who mapped the opposite bank wrote “good gum flat” beside the water and “extremely rugged” on the hills behind it, and Joe’s side was probably much the same.
+It was a narrow strip, and steep. The bottom of it, along the creek, was fairly level, and the top was the summit of Mount Kilcoy, seven hundred feet up. It was a small farm for the creek. Two brothers named Smith, on the same side, had more than two thousand acres, and seventy cows. What the Government had left to give away by then was mostly on the sides of the hills, and under timber.
+
+[note]
+Portion 108v, parish of Kilcoy, now lot 480 on plan C311640. The distances are measured from the State’s boundary of the lot, and the heights are from a satellite model. The Crown land left to choose: *Queensland Country Life*, 28 April 1900, as above. The smallest farm in the sale of October 1902 was 263 acres. The Smiths: *Queensland Country Life*, 1 July 1905, pp. 17 and 18, [97516971](https://trove.nla.gov.au/newspaper/article/97516971).
 
 [picture o-farm108v]
 Kind: O
-Caption: Joe’s farm on a map of the parish of Kilcoy. It is the block marked 108v, of 155 acres. Kilcoy Creek is on the right and the top of Mount Kilcoy is on the left. North is at the top. The red and purple marks were made later, in the office.
+Caption: Joe’s farm on a map of the parish of Kilcoy. It is the block marked 108v, of 155 acres. Kilcoy Creek is on the right and the top of Mount Kilcoy is on the left. North is at the top.
 Credit: Queensland Government, parish of Kilcoy, 40 chain map, sheet 1, 1960. Historical maps, Creative Commons. Cropped
 Source: https://apps.information.qld.gov.au/data/v2/HistoricalMaps/StaticMap/cadastral/cad-map-40chain-parish-kilcoy-sh1-1960/original
 
-The whole valley was the country of the Dungidau, one of the four groups of the Jinibara people. Jini was their word for the lawyer cane, a climbing plant covered with hooks, and a patch of it grew at the head of that same creek. In February 1842, when Kilcoy was a new sheep station, a large party of Aboriginal people came up the creek on their way home from one of the great gatherings that were held when the bunya nuts were ripe. They were given food with poison in it, and about sixty of them died. A record of such killings that is kept by the University of Newcastle says that it was given to them by two of the station’s shepherds. Runaway convicts who had been living with Aboriginal people told of it afterwards. The Jinibara put the place near the station homestead, which was about three miles down the creek from Joe’s farm, and the University’s map puts it within a few hundred yards of the farm itself. Joe may well have known the story. A boy named John Ferris, who was born in 1901 and grew up on a selection some fifteen miles away, near Woodford, certainly did, because he was still telling it when he was 85.
+The whole valley had been taken from the Dungidau, one of the four groups of the Jinibara people. In February 1842, when Kilcoy was a new sheep station, a large party of Aboriginal people came up the creek on their way home from one of the great gatherings that were held when the bunya pines were in nut. They were given food with poison in it, and about sixty of them died. The Jinibara say that it was done by a lagoon near the homestead, about three miles down the creek from Joe’s farm. The story was still being told in the district in the 1980s.
+
+[note]
+Jinibara People Aboriginal Corporation, [Traditional Inputs for the Sunshine Coast Heritage Study](https://hdp-au-prod-app-suncst-haveyoursay-files.s3.ap-southeast-2.amazonaws.com/4016/2321/1315/2021-06-09_14-01_978.pdf), 2017, pp. 10 and 11. University of Newcastle, [Colonial Frontier Massacres](https://c21ch.newcastle.edu.au/colonialmassacres/detail.php?r=586), whose map puts it within half a mile of Joe’s boundary, though its points are approximate. One record says that two of the station’s shepherds gave out the food. The Jinibara and their name: [Somerset region history](https://somerset.recollect.net.au/nodes/view/911). It was still told by John Ferris, who was born in 1901 and brought up between Woodford and Peachester: [interview, 1987](https://sunshinecoast.recollect.net.au/nodes/view/838), p. 41.
+
+To get the deed Joe had to live on the place, and he had nearly two miles of fence to put up, without counting the side where the creek was. William may have done some of it. The posts and rails were split by hand out of the trees. He could not borrow to buy wire or cows, because the law would not let him mortgage the land until the deed was his. He had registered a brand for cattle and horses in the year that he was married, but he had to work for other people as well, for wages, and on the first roll of voters for the new Commonwealth, in 1903, he is at Mount Kilcoy and his occupation is labourer. Alice was very probably at the farm with the children while he was out. By the end of 1901 she had two of them under two, and by June 1904, when Jim was born, three under four.
+
+[note]
+Commonwealth electoral roll, 1903. The rules: *Year Book*, as above. Alice is on a roll of that year too, at Hopetoun, while Joe is at Mount Kilcoy, and the difference is not explained. That poor men began in this way: Department of External Affairs, [*Australia: The Dairy Country*](https://www.gutenberg.org/files/25527/25527-h/25527-h.htm), 1915, p. 34. Joe registered a brand for horses and cattle in August 1900: Queensland Government Gazette, [1 August 1900, p. 278](https://www.ancestry.com.au/imageviewer/collections/62934/images/i3196058-02047). How many cows they had is not known.
 
 [picture p-mtkilcoy02]
 Kind: P
@@ -96,69 +194,16 @@ Caption: The poster for the sale of the land around Joe’s farm in October 1902
 Credit: Queensland Government, Durundur Repurchased Estate, Mount Kilcoy, selected portions, 1902. Historical maps, Creative Commons. Cropped
 Source: https://apps.information.qld.gov.au/data/v2/HistoricalMaps/StaticMap/cadastral/cad-map-govt-land-sales-durundur-repurchased-estate-mount-kilcoy-selected-portions-1902/original
 
-There were still Aboriginal people at Kilcoy when the Pooles came. One family lived at the station until about 1897 or 1898, when Archibald Meston, who carried out such removals for the Government, had them taken away to a settlement. The manager’s son was about five, and seventy years later he remembered that it was “much to their grief”. Near Woodford there was a reserve called Durundur, where more than two hundred people were kept, some of them brought from hundreds of miles away. Men were sent out from it to clear land and put up fences for the settlers, and whether Joe ever worked beside any of them is not known. A reporter who went there in 1904 met a woman named Harriet, the mother of eight children. She had come south because she had been told that she would see her son, and she had been kept there for eight months, while her husband was working on a cattle station in central Queensland. The reporter did not say whether she had seen the boy. The next year the Government closed the place and moved everybody to Barambah, which is now Cherbourg. Most of them went by train, and sixty-one were made to walk.
-
-On a new farm in the hills round Kilcoy the first thing to be dealt with was the trees. As a rule there were too many to cut down, so they were ringbarked, which means that a band of bark was cut away all the way round the trunk. The tree died standing, and when the leaves had fallen the sun got to the ground and the grass came up. The dead trees dropped their branches for years afterwards without any warning, and the men who worked in the timber round Woodford called a falling branch a widow-maker. The straighter trunks were sawn through and split with a heavy hammer and wedges, into slabs for a hut and into posts and rails. On Joe’s farm there were nearly two miles to fence, without counting the side where the creek was, though William may have done some of it before he went away. A Government handbook of 1915 allowed £40 for a wire fence of that length. In 1900 a labourer would have worked for five months to earn as much.
-
-The same handbook thought that a man with at least £150 could make a good start at dairying on 160 acres. There is no sign that Joe had anything like that, and he could not borrow it on the farm, because until he had the deed the law did not let him mortgage it. That kept poor men from losing their land to a lender, and it also kept them from getting any money on it. The handbook’s advice to a man without money was to put up the fence himself, and to work for his neighbours until he could buy cows a few at a time, and that is very probably what Joe did. He had registered a brand for his horses and cattle in August 1900, so he had some by then, or expected to.
-
 [picture o-joebrand00]
 Kind: O
-Caption: Joe’s brand for his horses and cattle, P 1 L, in the Government Gazette of 1 August 1900. His is the lower line. The near side of an animal is its left and the off side is its right. The heading and the two lines are from the same page, and the lines between them have been left out.
-Credit: Queensland Government Gazette, 1 August 1900, page 278, read at Ancestry. Cropped
+Caption: Joe’s brand for his horses and cattle, P 1 L, in the Government Gazette of 1 August 1900. Joe’s is the lower of the two lines.
+Credit: Queensland Government Gazette, 1 August 1900, page 278, read at Ancestry. Cropped, with the lines between left out
 Source: https://www.ancestry.com.au/imageviewer/collections/62934/images/i3196058-02047
 
-Nearly everybody round them kept cows, because milk was the one thing that a small farm could turn into money every month, and when Joe was away at work it was probably Alice who looked after any that they had. Cows were brought in before daylight and milked by hand, the milk had to go to the creamery, everything that it had touched had to be scoured, and in the evening the cows had to be milked again. There was no day in the year when they could be left, and by 1901 she had two babies. John Ferris’s wife, Mary, who was born in 1902 at the Glass House Mountains, about twenty miles to the east, knew how her own mother had managed. Mary used to be taken down to the cow yard in a high chair, and she sat there while her mother did the milking. One day, when she was about a year old, she grew restless and fell out on to the rocks, and they had to take her all the way to Brisbane to find a doctor. It left her with headaches for the rest of her life, and she told the story when she was 84.
+She had grown up among carpenters, dressmakers and corner shops, and now there were very probably cows to milk, before daylight and again in the evening, every day of the year. The milk was put through a separator that was turned by hand, and then the separator, the buckets and the cans had all to be scoured.
 
-The milk did not bring in much. In 1900 the 52 farmers of the district who sent it to the creameries were paid about £325 a month between them, a little over £6 each, and most of them very probably had more land than Joe. As far as the sizes are known his was the smallest farm on the creek. In 1902, when the Government opened a large part of the valley to settlers, the smallest farm that it offered was 263 acres. Mr Lees came back in 1905 and was driven up the creek, and he was taken to see the place of two brothers named Smith, on the same side as Joe’s. They had more than two thousand acres, seventy cows, and cement floors in the sheds and the pigpens. Their house had a bay window, and he thought it “somewhat of a revelation”.
-
-[picture p-wynulla05]
-Kind: P
-Caption: Wynulla, the house of the Smith brothers, in 1905. Their farm was on the same side of Kilcoy Creek as Joe’s, and more than fourteen times as big.
-Credit: Queensland Country Life, 1 July 1905. State Library of Queensland, image 291191, Wikimedia Commons, public domain. Cropped
-Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_291191_Wynulla_at_Kilcoy_Creek_in_1905.jpg
-
-By the winter of 1903 Joe was ready to ask for his deed, and on Monday 3 August his case came before the Land Commissioner’s Court with five others from the country round Kilcoy. Two of them, one of which was the postmaster’s, were put off because not enough had been done on the land. Three more were put off as well, and Joe’s was the only one that was granted that day. It was five years and two months since William had chosen the block. The law wanted the man who had chosen it to live there himself for five years, and William had held it for less than two when he went to the war. The court seems to have let Joe’s years count with his.
-
-When he had paid what was left of the price the farm was his. The last date on the Government’s file is 13 October, three days before he turned 28. His grandfather had worked on other men’s farms in Warwickshire, and his father had been about 33 when he took up his first land on the Brisbane River. Joe, at 27, owned a hundred and fifty-five acres, with a creek at the bottom and a mountain at the top. If William had come home it would have been William’s. It was worth something, too, because even wild land in the district was said to fetch from thirty to seventy shillings an acre, and he was free now to borrow on it, or to sell it. The electoral roll of that year has him and Alice at Mount Kilcoy. It gives his occupation as labourer, which was very likely true, because a farm of that size could hardly keep a family by itself. Their third child, Jim, was born the next June, and they then had three children under four.
-
-Hopetoun, as Kilcoy was still called, was growing all this time. By 1905 it had two hotels, two halls and a school with about seventy children, and the builder had put up a house there for a Mrs Poole, who was probably Joe’s mother. There was still no bank and no telegraph, but there were plenty of young men in the township and on the farms round it, and that June some of them met to get their football club going again.
-
-On the evening of Saturday 3 June 1905 Mr Lees was back in the township from his drive up Kilcoy Creek, and he had just finished his tea when he was hustled into Donnelly’s hall and put in the chair. In front of him were “twenty-five of the male denomination”, as he called them, who had come about the football club. He told his readers that he had thought of bolting, but he stayed and saw them through it. They chose green and gold jerseys and white knickerbockers, fixed the subscription at half a crown, and elected a committee of five. One of the five was J. Poole. The newspapers seldom give more of the name than that. Joe had a brother John with the same initials, but John was a butcher at Fernvale, about thirty-five miles away, so J. Poole of Hopetoun was very probably Joe, and he is called Joe in what follows. Another of the five was Robert Seib, a son of Joe’s sister Sarah, whose husband, the elder Robert, had a farm at Woolmar and a very large family. Young Robert was 23 and Joe was 29.
-
-[picture p-hopetoun02]
-Kind: P
-Caption: The township of Hopetoun, now Kilcoy, in 1902, when Joe was working his farm four miles away.
-Credit: State Library of Queensland, image 52712, Wikimedia Commons, public domain. Cropped
-Source: https://commons.wikimedia.org/wiki/File:StateLibQld_2_52712_Main_street_of_Hopetoun,_a_former_name_for_Kilcoy,_1902.jpg
-
-In a photograph of the next year the street in Hopetoun where the shops were is a wide stretch of bare earth with wheel tracks running across it. There is a store with a verandah, and a horse standing at the rail, and behind the last roofs the trees begin again. Joe had known the place since he was 18. His home that winter was probably still the farm, four miles up the creek, with half of its hundred and fifty-five acres on the side of the mountain.
-
-A farm like that could not keep a family until there were cows on it, and a man who had no money for cows worked for other people and bought them a few at a time. The electoral rolls of those years call Joe a labourer, so he was probably away a good deal, and when he was, Alice had the place to run alone. She was 25. Doris was four, John was three and Jim turned one that June, and there was another child on the way. If they had cows by then she would have been the one who milked them, before daylight and again in the evening, and got the cream ready in its can for the wagon that went round from farm to farm. The carter weighed it and took a little out to be tested, because the price depended on how rich it was. She probably baked the bread as well, as the women out in the country did. The women of Queensland had been given the vote for their own Parliament that January. The same law kept Aboriginal people off the roll, men and women alike, and that was not changed until 1965. In the middle of July Alice sent in her claim to be put on it.
-
-On Friday 7 July the football club held sports on the station’s land, and Joe was one of the three handicappers. Another was Mr Kennedy, who ran the coaches, sat on the shire council and was president of the club. In a handicap the runners do not start level. The fastest man stands on the line and the others are put so many yards in front of him, and if they have all been judged rightly they reach the tape together. To do it well a man had to know how fast everybody in the district could run, and to be trusted not to favour his friends. Joe had been judged in the same way himself, at the New Year sports of 1904, when he was given a start of 16 yards in a hundred. This time the finishes were close, and the Ipswich paper said that the handicappers were to be complimented on the starts that they had given. There was a ball at night, and the next afternoon the team beat Woodford by 28 to 3. In the spring the same men started the cricket club again, and Joe was put on that committee too.
-
-In January 1906 Alice had her baby, a girl, and they called her Gertrude. Joe’s mother, Ellen, who had been a widow for seven years, was a nurse, and by May, when she sent in her own claim to vote and gave nursing as her work, she was living in the township. In a place like that the nurse was usually the midwife. Hopetoun had no doctor until about 1908, and when a woman’s time came somebody saddled a horse and went for whoever was nearest. No list has been found of the babies that Ellen delivered, and whether Alice’s were among them nobody now can say.
-
-On Saturday 14 July the men of Harlin came over the hills from the next valley to play. The game was rugby union, and a good many of the visitors would have been timber-getters, who were the backbone of the teams in that valley. It had been a dry winter, the roads were dusty, and a large crowd had turned out to watch. Young Robert Seib was the Hopetoun captain. The match was “stubbornly contested, though in a friendly manner”, wrote the man who sent the news to the Ipswich paper, and Hopetoun won by 15 to 6. They got the ball over the line five times and never once kicked a goal. Joe, who was 30, scored two of the tries, and Robert scored two more. Then they all went to the hotel, where Mr Donnelly had laid out a spread, and the Harlin captain thanked them for the food and the welcome and hoped that it would not be long before they played again. Robert made a speech in reply, and they finished with cheers for the visitors and for Mr Donnelly.
-
-The farm did not keep them. It had come to Joe through his brother William’s death, and he had the deed to it, but it was steep and small, and there was probably very little money. Doris was old enough for school by the end of that winter, and there was no school up the creek until 1909. A Doris and a John Poole began school in 1907, so that was probably the year when the family moved down into the township, and by 1908 the roll has them there. A little more land would hardly have been enough. Young Robert Seib had nearly three times as much, higher up the creek, and the rolls call him a labourer too. Whether Joe sold the hundred and fifty-five acres, or let them to somebody who had cows, is not known. A directory still had him down in 1912 as a selector, which is a man who has taken up land from the Government, but it may only have been out of date.
-
-A labourer worked for whoever wanted him, on the roads or on other men’s farms or in the timber, and it is seldom possible to say what Joe was doing. One job is recorded. In May 1907 the chairman of the shire council, on his way up to Hopetoun by the Woodford road, found dangerous holes in the bridges at Neurum and at Sandy Creek, and he arranged with J. Poole and a Mr McCauley to mend them. At Sandy Creek the planks were worn so thin that holes often broke through them, and the mending can only have been a patch, because the council went on to ask for tenders to lay the deck again.
-
-The council meeting that heard about the bridges had also to choose a new ganger, the foreman of the men who kept the roads round Kilcoy, and young Robert Seib had applied. Nobody had written in support of him, and he said himself that he had never worked on a road. His father was one of the councillors, and stood aside, saying that his son was a married man and not under his control at all. Three of the others, the chairman among them, wanted a man who had good references. But Mr Kennedy, who knew him from the football, spoke up strongly for him, and Robert was given the job by five votes to three.
-
-At the end of that month there was land to be had again. The Government had bought what was left of Kilcoy station and cut it up into sixty-four farms, with good flats along the creeks, and on Wednesday 29 May a crowd came to Donnelly’s hall to try for them. There were 182 applications for the first forty, which were drawn by lot. Joe’s 155 acres had cost £19 7s 6d. One of these farms, of 170 acres, was £540, and even the roughest of them were more than three times as dear by the acre as his had been. The buyer had only to put down a tenth, and could take more than twenty years over the rest, but a tenth of £540 was £54, and a labourer would have had to work for about half a year, and spend nothing, to get it. The Ipswich paper printed the names of the winners, and there is no Poole among them. The rest of the farms went the next day, and the Queenslander said that most of the land had gone to men who had some in the district already. The Lands Department has a file for a second farm in Joe’s name, dated that October, but nothing more is heard of it.
-
-[picture n-kilcoysale07]
-Kind: N
-Caption: The Government’s advertisement for the farms on Kilcoy station in May 1907. A farm of 170 acres, a little bigger than Joe’s, was £540. His had cost £19 7s 6d.
-Credit: Gympie Times, 18 May 1907, page 1, read at Newspapers.com. Out of copyright by age. Cropped
-Source: https://www.newspapers.com/image/1003011102/
-
-In 1907 Hopetoun got a new school building and a bank, and by the end of 1908 it had become Kilcoy, like the station. Joe’s brother David sold his house there and went with his wife to Villeneuve, a few miles away. There was a boarding house in the township kept by a Mrs Poole, who was probably Ellen, though she may have been Alice. The people who stayed in such houses were mostly working men and travellers, and somebody had to cook for them three times a day and do their washing, but three or four of them might bring in as much as a labourer earned, before the food was paid for. On 13 December 1907 Alice had another child, a boy, and they called him Lionel.
-
-Lionel was seven weeks old when his father’s name appeared at the foot of an advertisement in the Ipswich paper. The Glenfern Race Club was to meet on St Patrick’s Day, a few miles out of the township, and “J. S. Poole, Secretary” was the man to write to. According to a history of racing at Kilcoy, he had done the same work for the Hopetoun Race Club in 1906. The advertisement shows what he had to see to. There were six races, with a luncheon after the third, and about thirty pounds in prizes. For four of the races the owner had to let him have the horse’s age, its breeding, its form at the last three meetings, the colours that its rider would wear, and the fee, by eight o’clock on the night of 29 February. Then the handicapper could decide how much weight each horse was to carry, so that the good ones were held back and the others had a chance.
+[note]
+James’s birth: 1904/C/1262. That they kept cows is very probable: nearly everybody on the creek did, and Joe had a brand. The milking: *Queensland Country Life*, 1 July 1905, pp. 17 to 20, [97516971](https://trove.nla.gov.au/newspaper/article/97516971) and [97516970](https://trove.nla.gov.au/newspaper/article/97516970).
 
 [picture p-kilcoycreek06]
 Kind: P
@@ -166,23 +211,73 @@ Caption: The left arm of Kilcoy Creek in 1906. Joe’s farm was on the main cree
 Credit: State Library of Queensland, image 157597, Wikimedia Commons, public domain. Cropped
 Source: https://commons.wikimedia.org/wiki/File:StateLibQld_2_157597_Left_arm_of_Kilcoy_Creek,_1906.jpg
 
+In August 1903 six farms round Kilcoy came up in the Land Commissioner’s court, to see whether the men who held them had earned their deeds. Five were put off. The holders of two of those, one of them the postmaster, were told that they had not done enough work on the land. Joe got his deed. The price of the farm was £19 7s 6d, less than three months of a labourer’s wages, and very probably the last of it was settled that October, in the week when he turned 28. He could sell the land now or borrow on it. But he went on working for wages.
+
+[note]
+*Brisbane Courier*, 4 August 1903, [19233761](https://trove.nla.gov.au/newspaper/article/19233761). The file on the farm ends on 13 October 1903. The five years seem to have been counted from 1898, when William chose it, and some of the price may have been paid by him. A labourer earned about six shillings a day: *Year Book*, 1901, p. 120. He is a labourer on the roll of 1908 too. The Minister who brought in the Act of 1884 had said that a block of 160 acres would suit a man who went away to work for part of the year, and that to think of getting a living from the land itself, unless it was near a town, was “an absurdity”: Charles Dutton, Legislative Assembly, [30 October 1884](https://documents.parliament.qld.gov.au/events/han/1884/1884_10_30_A.PDF), p. 1218.
+
+[picture p-wynulla05]
+Kind: P
+Caption: Wynulla, the house of the Smith brothers, in 1905. Their farm was on the same side of Kilcoy Creek as Joe’s, and more than fourteen times as big.
+Credit: Queensland Country Life, 1 July 1905. State Library of Queensland, image 291191, Wikimedia Commons, public domain. Cropped
+Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_291191_Wynulla_at_Kilcoy_Creek_in_1905.jpg
+
+In July 1905, when they had owned the farm for nearly two years, Alice sent in a claim of her own. She could already vote for the Parliament of Australia. Now the women of Queensland had been given the vote for their own Parliament as well, and each of them had to ask in writing to be put on the roll. Alice was 25, and was expecting her fourth child in January. Her claim reached the registrar on 14 July.
+
+[note]
+State electoral roll, Moreton, Woodford, [1911](https://www.ancestry.com.au/imageviewer/collections/1207/images/i3196248-04238), which prints the day on which each claim was received. The vote for the State was won in January 1905; women had been able to vote for the Commonwealth since 1903. The law kept Aboriginal people off the Queensland roll until 1965. Ellen’s claim was received on 26 May 1906.
+
+There was no school up the creek, and by 1907 Joe and Alice had two children who were old enough for one. On Wednesday 29 May Doris, who was six, and John, who was five, started at the school in Hopetoun. From the farm it would have been about four miles down the creek every morning, and four miles back. By early in the next year the whole family had moved down to the township, with everything that they had in the house and the two younger ones, Jim and Gertrude, who were too small to walk so far. Joe had got the deed to the farm by five years’ work, his brother’s and his own. We have not found what he did with it, or what he was given for it.
+
+[note]
+Hopetoun State School, admission register, Queensland State Archives, DR66381. *Queensland Times*, 6 June 1907, [p. 12](https://www.newspapers.com/image/1012996331/). That they were in the township by 1908 is from the electoral roll and from Joe’s work for the race club; the day is not recorded. A file on another farm in Joe’s name, no. 5824, is dated October 1907, and has not been opened. The school up the creek opened in 1909.
+
+[picture n-kilcoysale07]
+Kind: N
+Caption: The Government’s advertisement for the farms on Kilcoy station in May 1907. A farm of 170 acres, a little bigger than Joe’s, was £540. His had cost £19 7s 6d.
+Credit: Gympie Times, 18 May 1907, page 1, read at Newspapers.com. Out of copyright by age. Cropped
+Source: https://www.newspapers.com/image/1003011102/
+
+## Hopetoun, 1907 to 1911
+
+In the township Joe went on working for other people. In May 1907, the month when Doris and John started at the school, the chairman of the shire council was driving up from Woodford and found dangerous holes in two of the bridges on the road, at Neurum and at Sandy Creek. On one of them the planks had worn so thin that they kept breaking through. He got two men to mend them, and one of the two was very probably Joe. A day’s labour was worth six shillings or so, when somebody wanted it done, and it had to keep Alice and, by the end of that year, five children. Lionel was born two weeks before Christmas.
+
+[note]
+*Nambour Chronicle*, 18 May 1907, [p. 3](https://www.newspapers.com/image/1000637202/): “Messrs. McCauley and J. Poole”, who is not certain to be Joe, and the overseer on the Sandy Creek bridge, “worn very thin; holes often break through, and it is dangerous”. Gertrude was born on 15 January 1906 and Lionel on 13 December 1907: Queensland index, 1906/C/1181 and 1908/C/1326. The wage is that of 1900: *Year Book*, 1901, p. 120.
+
+[picture p-hopetoun02]
+Kind: P
+Caption: The township of Hopetoun, now Kilcoy, in 1902, when Joe was working his farm four miles away.
+Credit: State Library of Queensland, image 52712, Wikimedia Commons, public domain. Cropped
+Source: https://commons.wikimedia.org/wiki/File:StateLibQld_2_52712_Main_street_of_Hopetoun,_a_former_name_for_Kilcoy,_1902.jpg
+
 [picture p-william06]
 Kind: P
 Caption: William Street, the main street of Hopetoun, in 1906. The store on the right was W. Bradley’s.
 Credit: State Library of Queensland, image 157733, Wikimedia Commons, public domain. Cropped
 Source: https://commons.wikimedia.org/wiki/File:StateLibQld_2_157733_William_Street,_Hopetoun,_later_renamed_Kilcoy,_1906.jpg
 
-When St Patrick’s Day came there had been rain without a break, and floods, and fewer people turned out than usual, but they raced all the same, on a very heavy course. David was clerk of the scales, and weighed the riders. In the richest race of the day, once round the course for ten pounds, Mr Kennedy’s horse slipped and fell at the last bend, and the horse that was leading cantered home, though the paper said that there had been no accidents. In the evening there was a ball, and a great many came to that. “Mr. J. S. Poole, secretary of the club, worked energetically throughout to make everything a success”, wrote the paper’s correspondent.
+He did a good deal for the township besides his work. He had played football for it until he was 30, and in the winter of 1906 he scored two of its five tries against the men of Harlin, in the next valley. Now he was secretary of the Glenfern Race Club, one of two in the district. On 1 February 1908 his advertisement for the next meeting was in the Ipswich paper, with six races in it and his name at the bottom. Anybody who wanted to run a horse had to write to him before the end of the month and send the fee, so the letters and the money all came to Joe, who earned his living with his hands, and he had to have the whole day ready by St Patrick’s Day.
+
+[note]
+*Queensland Times*, 1 February 1908, [p. 5](https://www.newspapers.com/image/1013471711/). The football: *Queensland Times*, 19 July 1906, [p. 12](https://www.newspapers.com/image/1012861410/), which calls him J. Poole; that it is Joe is very probable. He had been on the club’s committee since June 1905: [10 June 1905, p. 14](https://www.newspapers.com/image/1012792701/).
+
+[picture p-football00]
+Kind: P
+Caption: A football team from the Kilcoy district in about 1900. The library does not give the names of the players. Joe was 24 in that year, and was playing for the township a few years later.
+Credit: State Library of Queensland, image 87432, Wikimedia Commons, public domain
+Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_87432_Football_team_from_the_Kilcoy_district,_ca._1900.jpg
 
 [picture n-glenfern08]
 Kind: N
-Caption: The top and the bottom of Joe’s advertisement for the Glenfern races of 17 March 1908. His brother David is down as clerk of the scales. The list of the races came between, and has been left out.
-Credit: Queensland Times, 1 February 1908, page 5, read at Newspapers.com. Out of copyright by age. Cropped
+Caption: The top and the bottom of Joe’s advertisement for the Glenfern races of 17 March 1908. His brother David is down as clerk of the scales.
+Credit: Queensland Times, 1 February 1908, page 5, read at Newspapers.com. Out of copyright by age. Cropped, with the list of races left out
 Source: https://www.newspapers.com/image/1013471711/
 
-That October Joe’s sister Sarah lost a son. This was Frederick, who was ten, and the youngest but one of her twelve children. How he died has not been found.
+The meeting was on 17 March. It had rained until there were floods, and the course was so heavy that not many people came. Joe’s brother David weighed the riders. In the evening there was a ball, and a good crowd came to that. The man who wrote it up for the Ipswich paper had a whole day’s racing to describe, and he put in a sentence about the secretary. “Mr. J. S. Poole, secretary of the club,” he wrote, “worked energetically throughout to make everything a success.”
 
-Alice’s sixth child, a boy named Roy, was born on 28 November 1909, when his grandmother Ellen was 72. There was a doctor by then, but babies were still brought into the world by the midwives, and people at Kilcoy still remember one of them, Granny Hansen. In 1912 the Government began to keep a register of midwives, and a woman who had never been trained might be put on it if she had been doing the work for three years. Granny Hansen is on the first list. Ellen is not, and the electoral roll of 1912, after years of calling her a nurse, gives her work as home duties.
+[note]
+*Queensland Times*, 26 March 1908, [p. 7](https://www.newspapers.com/image/1013474155/). It is the only time that anybody who had watched Joe do something has been found to describe him at it.
 
 [picture p-kilcoy09]
 Kind: P
@@ -190,33 +285,107 @@ Caption: Kilcoy in 1909, when Joe and Alice were living there and their sixth ch
 Credit: The Queenslander, 10 April 1909, page 25. State Library of Queensland, image 81767, Wikimedia Commons, public domain. The corners are cropped
 Source: https://commons.wikimedia.org/wiki/File:StateLibQld_2_81767_Township_of_Kilcoy,_1909.jpg
 
-By 1911 the railway had come as far as Woodford, but for the last fifteen miles to Kilcoy people still went by coach, or rode. That June was so dry that some of the people at Kilcoy were carting water for their houses. Thursday the 22nd was a holiday for the coronation of King George V, and that night the dead grass was burnt off a hill just outside the township, and it made a great bonfire.
+By 1911 there were six children, and the township was called Kilcoy, after the station. On Saturday 24 June of that year Joe had been at Woodford, where the railway ended, and was riding the fifteen miles home. Somewhere on the road the horse threw him. His foot caught in the stirrup as he fell, and the horse went on, and he was dragged behind it for what the Courier called “a considerable distance”. His wounds were severe. Dr Row, who had been in the township for about three years, dressed them, and he was taken home to Alice. She had him to nurse, in the middle of winter, and six children to feed without his wages.
 
-On the Saturday, which was the day before Jim turned seven, Joe was at Woodford, and he rode home at night. The sun had set soon after five and there was no moon. It was the road with the two bridges on it, and somewhere along it the horse threw him. As he fell his foot caught in the stirrup, and the horse went on, and he was dragged for what the paper called a considerable distance. Nothing says how he got free, or whether anybody came upon him in the dark. He was badly cut and grazed. Dr Row attended to him, and he was taken home, where there were six children, from Doris, who was ten, to Roy, who was not yet two.
+[note]
+*Brisbane Courier*, 27 June 1911, [p. 2](https://www.newspapers.com/image/1014563977/): “severe wounds and abrasions”. How long he was laid up is not recorded, or who found him. Dr Row came in about 1908: [Kilcoy District Historical Society](https://kilcoydistricthistoricalsociety.com/history-timeline). Roy was born on 28 November 1909: Queensland index, 1910/C/1533. The railway reached Woodford on 6 December 1909.
 
-How long he was laid up the papers do not say, and a man who was paid by the day earned nothing while he was in bed. The fall may have been one of the reasons why they left Kilcoy, but no record gives any. Ellen stayed in the district, and so did David, at Villeneuve, and Sarah and her family. Joe had come there at 18, when it had three stores and a cricket ground, and he was about 36 when he left it. The railway was about to be brought on from Woodford, but the first train did not come in until the end of 1913, so he very probably went out by the road on which he had been hurt. Alice may have gone first with the children, because his name is on the Kilcoy roll of 1912 and hers is not. By the end of April that year she was in Brisbane, where Harry, her seventh child, was born on the 30th.
+## Harry, 1911 to 1916
 
-They were very probably at Wynnum, on Moreton Bay, by the end of that year, because a J. Poole who was very probably one of their boys was winning prizes at the Wynnum North school. Harry died on 19 April 1913, eleven days before his first birthday. Colin was born in May 1914, and in the same month Joe’s mother died at Villeneuve, aged 76. She was buried with his father at Kilcoy.
+Before that year was out Joe and Alice had left Kilcoy, and nobody wrote down why. They took John out of the school in July and the other three in August, and they went to Wynnum, on Moreton Bay, ten miles east of Brisbane. If they travelled as other people did, Alice got up into the coach with the smallest of the children and was driven to Woodford, where the railway began, over the road on which the horse had thrown Joe. Lionel was three and Roy was not yet two. She was expecting another, or soon would be. They had everything in the house to shift as well, the beds and the pots and the children’s clothes, down fifteen miles of road and then on to the railway.
 
-Wynnum had been a seaside village and was filling up with working people, because the railway could take them into the city. The rolls of 1913 and 1914 have Joe and Alice in Tingal Road. The printer made him James Shortley, and he is down as a teamster, which means that he drove a wagon and a team of horses and carted whatever people needed to have moved. In 1916 he was at Cannon Hill, on the same railway line and closer to town, and was labouring again. By 1917 they were back in Tingal Road, and every roll that has been found has him there until 1943. A man who lived near by complained to the Courier in June 1916 that the roads at Wynnum North were “simply bush tracks”. There were no street lamps, and at night people carried lanterns.
+[note]
+Hopetoun (Kilcoy) State School, admission register, Queensland State Archives, DR66381. The coach: Wise’s Queensland directory, 1911. The railway had been open to Woodford since December 1909. The day when they left is not known, or where they were until November. Joe is on the roll at Kilcoy in 1912, without Alice, so he may have followed later, or the entry may be an old one.
 
-[picture p-tingalamb26]
-Kind: P
-Caption: The opening of the ambulance station in Tingal Road, Wynnum, on 19 November 1927. Joe and Alice lived in the same road. It is not known whether they were in the crowd.
-Credit: John Oxley Library, State Library of Queensland, Wikimedia Commons, public domain. The library’s title gives the year as 1926. Cropped
-Source: https://commons.wikimedia.org/wiki/File:Opening_day_at_the_Wynnum_Ambulance_Centre_in_Tingal_Road_1926.tiff
+On Wednesday 8 November the four eldest, Doris, John, Jim and Gertrude, walked into the school in Tingal Road at Wynnum, and the teacher wrote down that their father was a teamster, a man who drives a team of horses. In the school’s book at Kilcoy he had been a labourer. It was less than five months since a horse had dragged him along the Woodford road. Alice had her own mother near her again. They had been seventy miles apart since the wedding, and now she could go and see her in South Brisbane by the train.
 
-By the end of 1917 the war was in its fourth year. On 20 December the country voted for the second time on whether men should be made to go, and for the second time the answer was no. It had been a bitter campaign, and Queensland’s own Premier had led the case against. Eleven days later, on New Year’s Eve, Joe went to the drill shed in Adelaide Street in the city and offered himself. Eighteen men did so that day, and nine were passed as fit. He was 42. The limit was 45, and the Army was getting far fewer men than it needed.
+[note]
+Wynnum North State School, admission register, Queensland State Archives, DR33294, nos 759 to 762. Whether the horses and the wagon were Joe’s own is not known. Alice’s mother was in Stanley Street, South Brisbane, on the rolls of 1908 to 1921.
 
-No record says why he went. He may have been thinking of William, or of the pay, which was regular. Nothing says what Alice thought of it. Her parents were both German, and nine years earlier her mother had been refused the old age pension because she could not prove that she had been naturalised. Joe signed a promise that at least three-fifths of his pay should go to his wife and children, which was the rule for a married man with a family. The form says that he had five children. In fact he had seven, but only five of them were under 16, which is probably what the Army wanted to know. His signature is at the bottom, “Joans Shortley Poole”, in a clear, careful hand. The doctor found him five feet ten and eleven stone six, with blue eyes, dark brown hair and good sight.
+Harry was born on 30 April 1912. He had the name of one of Alice’s brothers. He was her seventh child, and the other six had all lived. In the third week of April 1913, when he was eleven months old, Harry died. What he died of is not in any record that we have. He was buried on Saturday the 19th in the cemetery at Hemmant, a few miles inland. Alice was 32, and she had the six others at home, from Doris, who was twelve, to Roy, who was three.
+
+[note]
+Queensland births index, 1912/B/28615, and deaths index, 1913/B/17460, which gives the 19th as the day he died; a family tree at Ancestry gives Thursday the 17th. The cause is on the registration, which has not been bought. Brisbane City Council, [cemetery record of Harry Poole](https://brisbane.discovereverafter.com/profile/31909100), Hemmant, plot Mon A 6/#/1, which does not mention a stone.
+
+Her last child, Colin, was born thirteen months later, in May 1914. That month, on the 19th, Joe’s mother died near Kilcoy. Ellen Poole was 76. She had gone up there with her husband and her three youngest sons, had buried him there, had lost William in South Africa, and was still down as a nurse when she was past seventy. When Joe left she stayed, near his brother David, and it was David who was named in her will to see to her affairs.
+
+[note]
+Colin’s birth is from a family tree at Ancestry, and fits his age in the school register. Joe and Alice are in Tingal Road on the Commonwealth electoral rolls of 1913 and 1914. Ellen Poole died on 19 May: *Brisbane Courier*, [26 May 1914](https://trove.nla.gov.au/newspaper/article/19962769). Her will: Queensland Government Gazette, 30 May 1914, p. 1424. She is a nurse on the rolls of 1903 to 1911.
+
+In 1915 Joe and Alice moved again, a few stations up the line towards the city, to Cannon Hill. They took Gertrude and Lionel out of the school at Wynnum in February. Cannon Hill’s own school was so new that its first register was opened that August, and the two of them were in it on the first day. Joe was a labourer again there. Then the whole house had to be packed up once more. In May 1916 they went back to Tingal Road, and Joe went back to being a teamster. Roy, who was six, had just had his first four months of school at Cannon Hill, and had to begin again at Wynnum. It was at least the third time in five years that Alice had shifted the whole house, and every time she had had a baby or a small child with her.
+
+[note]
+Cannon Hill State School, admission register, Queensland State Archives, DR28710. The address in the register is “Kitchen Rd”, very probably Kitchener Road. Where the family was between February and August 1915 is not known. The register at Wynnum for 22 May 1916, no. 1202, has Joe as a teamster again. Alice is in Tingal Road on every roll from 1917 on. Joe is at Cannon Hill on the Commonwealth electoral roll of 1916 too.
+
+## Eleven days, 1917
+
+In October 1917 Joe turned 42. He was a labourer, and he and Alice had seven children in the house in Tingal Road. The war had been going on for three years. The Army had a camp at Lytton, where the road ended, and its wagons drove up and down it all day. Many of the houses in Wynnum were let to soldiers’ wives. That month a married man of 43, a fisherman, had joined the Army from the same road.
+
+[note]
+Norman Campbell, *Daily Mail* (Brisbane), [10 August 1917, p. 4](https://trove.nla.gov.au/newspaper/article/215255422). Joe: Commonwealth electoral roll, Oxley, [Wynnum, 1917, p. 36](https://www.ancestry.com.au/imageviewer/collections/1207/images/31242_100607__0070-00424). The fisherman, named Wilson, joined on 1 October: [AIF Project](https://aif.adfa.edu.au/index.html), University of New South Wales.
+
+Four days before Joe’s birthday three young men from Tingal Road were killed on one day in Belgium, in the mud below Passchendaele, and a fourth was killed in the same week. The lists reached Australia at the end of the month. Three of the families were told that their sons were dead. The fourth, the Fensoms, were told only that William was missing.
+
+[note]
+Henry Marsh, who worked on the railway, William Fensom, a clerk, and John Carr-Boyd, a cadet surveyor, all of the 47th Battalion, were killed on 12 October, and Arthur Hansen, an electrician, of the 52nd, on the 18th: National Archives of Australia, B2455, items 8039128, 3552244, 3209461 and 4255908. A court of inquiry found in 1918 that Fensom had died on the 12th. That his mother had heard no more by Christmas is an inference from the dates in his file. Which houses in the road were theirs is not known, and nothing shows that the Pooles knew any of the families.
+
+All four had volunteered, because in Australia a man could not be made to go to the war. The Prime Minister, Billy Hughes, had asked the people for the power to make him in 1916, and had been refused. In November 1917 he announced that he would ask them again, on Thursday 20 December. This time nobody was to have a vote whose father had been born in an enemy country.
+
+[note]
+War Precautions (Military Service Referendum) Regulations 1917, [Statutory Rules 1917, no. 290](https://www.legislation.gov.au/C1917L00290/asmade/1917-11-10/text/original/pdf), regulation 22. The first vote was in October 1916.
+
+This took away Alice’s vote. Her father had come from Mecklenburg, in the north of Germany. He had been dead since she was twelve, but the rule went by where a father was born, and her brothers lost their votes by it too. Alice was a British subject, born in Yorkshire, and had lived in Queensland since she was seven. She had been on the Commonwealth’s roll of voters since 1903, and at the general election that May she had been as free to vote as Joe was.
+
+[note]
+She was first on the roll in 1903, and on that of 1917 her name is two lines above Joe’s; the election was on 5 May 1917. There was an exception for a parent who had given enough sons to the Army, but the eldest of her five sons was fifteen: the same regulations, 22(4). Her brothers Albert and Ameal are on the rolls of 1917 for Brisbane South and Toowong.
+
+Her neighbours went to vote at the Town Hall, and the Town Hall of Wynnum was in Tingal Road. She could have gone with them, and the officer at the table might have handed Mrs Poole a paper without asking. But he had been given the words in which to ask: “Was your father born in an enemy country?” If she said yes, or would not say, he had to turn her away. If she said no, and it was found out, she could go to prison for six months, or pay a hundred pounds, or both. The warning had been in the Brisbane Telegraph a fortnight before. The country voted no again, by more than the first time.
+
+[note]
+The question: the same regulations, 25, where it ends “within the meaning of” the regulations. The warning of Mr Oldham, chief electoral officer: *Telegraph* (Brisbane), [6 December 1917, p. 5](https://trove.nla.gov.au/newspaper/article/175579076). The booths: *Daily Standard* (Brisbane), [20 December 1917, p. 5](https://trove.nla.gov.au/newspaper/article/179434845). The Town Hall in Tingal Road: *Brisbane Courier*, 18 August and 3 November 1914. Nothing shows whether Alice tried to vote, or whether Joe voted, or which way.
+
+Christmas was on the Tuesday. John, the eldest boy, turned sixteen on the Friday. On the Monday, which was New Year’s Eve, eleven days after the vote, Joe went up to the city, to the Army’s drill shed in Adelaide Street, and offered to go. Even the people who wanted to force men into the Army had advertised that the married ones would be left at home.
+
+[note]
+Joe: National Archives of Australia, B2455, [item 8019408](https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=8019408). “Married men are exempt”: advertisement in the *Brisbane Courier*, [14 December 1917, p. 8](https://trove.nla.gov.au/newspaper/article/20202602).
+
+Eighteen men came to the shed that day, and Joe was one of the nine who were passed. A doctor measured him, five feet ten inches and eleven stone six, and could find nothing wrong with him. Then he stood in front of a captain and was asked the fourteen questions on the form, while somebody typed the answers. He was a labourer. He was married. He had not been a soldier before. Was he a British subject? He was British born. Who was his next of kin? His wife, Mrs Alice Poole, Tingal Road, Wynnum.
+
+[note]
+The same file, pp. 1 to 8. The questions and answers are on p. 5, and the certificate of the captain, P. Adsett, on p. 6. The eighteen and the nine: *Daily Standard*, 1 January 1918.
+
+Once he had sailed he would be paid six shillings a day, wet or fine, and he promised that at least three-fifths of his pay would go to Alice and the children. Then he took the oath. He swore to serve the King until the end of the war and for four months after it, and that “I will resist His Majesty’s enemies and cause His Majesty’s peace to be kept and maintained”. The typist had put him down as Joans Stanley Poole. He signed it with his right name, Joans Shortley Poole.
+
+[note]
+The same file, pp. 5 and 6. The pay, of which a shilling a day was held back until discharge: War Financial Regulations, Statutory Rules 1917, no. 49. Nothing says that the pay was his reason, or what was.
 
 [picture o-joehand17]
 Kind: O
-Caption: Joe’s signature on his army papers, 31 December 1917, with his promise that at least three-fifths of his pay would go to his wife and children. He signed himself Joans.
+Caption: Joe’s signature on his army papers, 31 December 1917, under his promise that at least three-fifths of his pay would go to his wife and children. He signed himself Joans.
 Credit: National Archives of Australia, B2455, item 8019408, page 5. Cropped
 Source: https://recordsearch.naa.gov.au/SearchNRetrieve/NAAMedia/ShowImage.aspx?B=8019408&T=P&S=5
 
-He went into camp at Enoggera, on the other side of Brisbane, on 14 January. He was vaccinated, had his teeth seen to, and in the middle of February was given two nights at home. Then he was put in a draft of about 150 men, most of them Queenslanders, who were to be sent to the 41st Battalion to replace the ones it had lost. The 41st was a Queensland battalion that had fought at Messines and Passchendaele. There was another man from Wynnum in the draft, and there were two brothers named Spackman, farmers from Palmwoods, who were 18 and 19 and had their parents’ permission. They left camp on the first of March and sailed from Sydney the next day in a big new liner, the Ormonde. That same day the Queenslander printed Joe’s photograph, among the portraits of soldiers that it published every week.
+Why he joined is not in his papers, and if he told Alice nobody wrote it down. He would be paid every day of the week. The news of the four sons of his own road, three dead and one missing, was two months old. His brother William had gone to the war in South Africa at 25, and it was Joe who had settled what he left. On the other side there were seven children, the youngest of them three, and Alice would have to manage them alone.
+
+[note]
+These are things that were true of him that day, from the chapters before. No record gives any of them as his reason.
+
+He was at home with them for two more weeks. On Monday 14 January 1918 he went into the camp at Enoggera, on the other side of Brisbane.
+
+[note]
+The same file.
+
+## Private 3592, 1918
+
+Joe was given the number 3592 and put into a draft of about 150 men who were to fill gaps in the 41st Battalion, which had lost heavily at Passchendaele. He was twice the age of many of them. Two brothers in the draft named Spackman, who had been farming, were 18 and 19. The Army vaccinated him, had his teeth seen to, and had him make his will, and in the middle of February it let him go home to Tingal Road for two nights. The draft went down to Sydney by train, and on Saturday 2 March it sailed.
+
+[note]
+Joe’s service file, National Archives of Australia, B2455, [item 8019408](https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=8019408). His leave was from 12 to 14 February 1918. The will is not in the file, only a slip that says it was handed in.
+
+That same day his portrait was in the Queenslander, on the page that the paper gave every week to soldiers. In 1900, when William sailed, it had printed his. There is another photograph of Joe as a soldier, taken in a studio, and in it he is dressed as a light horseman. He belonged to the infantry, and his infantry number is on the label of the photograph, but he is in a slouch hat thick with emu plumes, with a leather belt of cartridges slung across his chest. Those were worn by the mounted regiments, and William, who was in one, had worn them for his own photograph eighteen years before.
+
+[note]
+*The Queenslander*, 2 March 1918, p. 26. The two studio photographs are on a family tree at Ancestry; Joe’s is not dated, and his file has nothing about the light horse. Nothing says whose the hat and belt were, or that the likeness was meant.
 
 [picture m-joe-qlander18]
 Kind: L
@@ -224,19 +393,21 @@ Caption: Joe Poole in the Queenslander on 2 March 1918, the day that he sailed f
 Credit: The Queenslander, 2 March 1918, page 26. State Library of Queensland, image 197271, Wikimedia Commons, public domain
 Source: https://commons.wikimedia.org/wiki/File:StateLibQld_2_197271_J._S._Poole,_1918.jpg
 
-In that one he is in a soldier’s cap, with a heavy moustache and his eyes a little narrowed. There is another photograph of him, on a family tree at Ancestry, that has not been explained. In it he is dressed as a light horseman, with emu plumes in his hat and a leather belt of ammunition across his chest, and it is plainly the same man. But he was an infantryman from the first day to the last, and nothing in his file connects him with the light horse. He may have borrowed the things for the photograph.
-
 [picture m-joe-ww1]
 Kind: L
-Caption: Joe Poole dressed as a light horseman, with emu plumes in his hat and a leather belt of ammunition across his chest. The label on the Ancestry tree calls him Private 3592, First World War. His army file has nothing about the light horse, and the uniform has not been explained.
+Caption: Joe Poole dressed as a light horseman, with emu plumes in his hat and a leather belt of ammunition across his chest. He was in the infantry, and the hat and belt were not its uniform.
 Credit: Studio photograph on a member’s public tree at Ancestry. Photographer unknown, out of copyright by age. The typed label is cropped off
 Source: https://www.ancestry.com.au/family-tree/person/tree/70763464/person/38221612487/gallery
 
-While they were at sea the Germans broke through on the Somme, and the 41st was one of the battalions that were hurried south to stop them. The Ormonde put her men off at Suez on 4 April. They spent nearly four weeks in the Australian camp there, and at the end of the month went on in another ship, the Ellenga, through the Mediterranean, where German submarines were still sinking ships. They landed at Southampton on 15 May, ten and a half weeks after leaving Sydney. The same day Joe was at Fovant in Wiltshire, a village with a huge camp round it, where new men were drilled until they were ready for France.
+It took Joe ten weeks to reach England, by way of Suez and a Mediterranean that had German submarines in it. He was landed at Southampton on 15 May, and that night he was in camp at Fovant, in Wiltshire, where new men were drilled until they were thought ready for France.
 
-He had done about eight weeks when he fell ill. He had piles, or haemorrhoids, and they were bleeding badly. He went into the military hospital at Fovant on 13 July and was operated on. The surgeon wrote that it was “a bad case from which there must have been considerable bleeding”, and that he had not been able to take everything away for fear of doing more harm. Joe had probably been putting up with it for some time, and it cannot have been easy to manage on a long march with a pack. He was in hospital for 34 days.
+[note]
+The ships and dates: his service file, as above. He went in the Ormonde to Suez and the Ellenga from there. The submarines: the Omrah, another troopship, was sunk on 12 May on her way back, by the diary of J. E. Morrison, a ship’s officer, [State Library of New South Wales, MLMSS 2889/1](https://acms.sl.nsw.gov.au/_transcript/2012/D15068/a3671.htm). Nothing has been found about the Ellenga’s own voyage.
 
-After that he went the rounds of the command depots, which were the camps where men who had been ill or wounded were built up again and sorted into those who could go to the front and those who could not. The first was at Hurdcott, two miles along the road from Fovant. The Australians who were there the year before had cut a map of their own country into the side of the hill above the camp, about 200 feet across, down to the white chalk, with the name written on it. The doctors there noted that he said he was still bleeding, though not every time. The camp was being closed that summer, and on 9 September he was moved to Weymouth, on the coast. The doctor who saw him there wrote “Doubtful if ever fit for service”.
+He drilled for eight weeks. On 13 July he was taken into the camp hospital, bleeding badly from piles, and was operated on. The surgeon wrote that it was “a bad case”, and that he had not been able to take everything away. Joe lay there for 34 days. While he was in bed men whom he had sailed with went to France. On 8 August the two Spackmans went up to the battalion, on the first day of the great attack in front of Amiens, and three weeks later the younger one was wounded in the hip. Joe was moved from one camp to another with other men who had been sick, for the doctors to decide what could be done with him. He told them that he still bled. In September, at Weymouth, one of them wrote on his papers that it was doubtful if he would ever be fit for service.
+
+[note]
+His service file, as above. He was in hospital at Fovant, and then in the command depots at Hurdcott, Weymouth and Sutton Veny. The Spackmans: [AIF Project](https://aif.adfa.edu.au/index.html), University of New South Wales. Gordon, the younger, was wounded on 1 September.
 
 [picture p-hurdcottmap]
 Kind: P
@@ -244,95 +415,47 @@ Caption: The map of Australia that Australian soldiers cut in the chalk above Hu
 Credit: Australian War Memorial, H16007, public domain. Cropped
 Source: https://www.awm.gov.au/collection/C378199
 
-Meanwhile the men he had come with had gone to France. The Spackmans joined the battalion on 8 August, the first day of the great attack in front of Amiens. Gordon, the younger one, was hit in the hip on 1 September. James Thompson, a labourer of 24 from Darwin, was killed on the 7th. At the end of September the 41st fought its last battle, at the Hindenburg Line, and it came out with fewer than 250 men where there should have been a thousand.
+In October the Army passed him fit after all. The 41st needed men, for it had come out of its last battle with fewer than 250 where there should have been a thousand. On the 22nd Joe was in the last camp before France, at Longbridge Deverill, with his fighting kit, among others who were waiting to go over. Nine days later he was taken into hospital at Sutton Veny, the next village, with influenza. It killed more than a hundred Australians there. Joe had turned 43, and it left him after ten days. He came out of hospital on Saturday 9 November, and the war ended on the Monday.
 
-On 4 October Joe was moved again, to Sutton Veny, near Warminster, and there they decided that he was fit after all. On the 21st, the day that a dentist passed his teeth, he was sent to the Overseas Training Brigade, a mile or two off at Longbridge Deverill. That was the last camp before France, where men who had been in hospital were hardened up for the trenches. By then the Australian infantry had been taken out of the line to rest, but nobody knew that they would not be needed again.
+[note]
+His service file, as above, with the list of his kit. The strength of the 41st after the fighting near Bony: [the battalion association’s history](https://boddylines.com.au/02%20Family%20History/BYRNES%20section/Individual%20web%20pages/DANCE%20-%20Edwin%20Evan/Notes%20on%20Edwin%20Dance/1917%2041st%20battalion%20history.html), as copied on a family’s website. Sutton Veny: [Hidden Wiltshire](https://www.hiddenwiltshire.com/post/sutton-veny-st-john-s-church-and-the-spanish-flu), which counts the deaths to the end of 1919.
 
-Ten days later he had influenza. It was the deadly wave of that autumn, which was hardest on strong young adults and could kill them in a few days by filling their lungs. More than a hundred Australians, nurses among them, are buried in the churchyard at Sutton Veny, most of them because of it. An Australian matron was buried there on 30 October, and Joe was taken into the hospital on the 31st. He was out again on 9 November, and two days after that the war ended.
+A doctor looked him over on Christmas Eve, and on 8 January 1919, after eight months in England, he was put on the Orsova for home.
 
-On Christmas Eve a doctor passed him as having no disability, and on 8 January 1919 he was put on the Orsova for home. Gordon Spackman left England on the same day, so he was very probably on board too. Joe had been away for ten months and had not been sent to France. Most of the Queenslanders on that ship had been in hospital when the war stopped.
+[note]
+His service file, as above, which does not show him ever sent to France. He was given the British War Medal, but not the Victory Medal, which was for those who had served in a theatre of war.
 
-They reached Fremantle on 11 February. Ships were being kept in quarantine to stop the influenza getting into Australia, and the doctor there declared the Orsova infected. At Albany the officials came out in masks, and when the soldiers were asked to load the coal themselves they refused. At Melbourne they lay for two days and were not allowed ashore, and it was the same at Hobart. They got to Sydney on the 25th, in the rain. Relatives rowed out to see the men on board, and a police boat kept them off. The New South Wales men were landed at the quarantine station, where about eighty of them tried to march out. The Queenslanders were kept on board, because there was influenza in Sydney and none yet in Queensland. One of the Queenslanders wrote to the Courier about it when it was over, and signed himself Fairplay. “We are beginning to wonder whether we are welcome home or not,” he said.
+## Tingal Road, 1918 to 1919
 
-The Queensland Government had shut its border at the end of January, and had gone to court to try to stop soldiers being landed at Lytton at all. When Joe and the others did get there they had five more days of waiting, in tents behind a fence. The Courier said that they were “contented with their lot”. Lytton is on the same shore as Wynnum, and Joe probably knew the hill. Whether Alice and the children were told that he was there, or could come to the fence to see him, is not recorded.
+Alice was 37 when Joe went into the Army, and she had the seven children with her in Tingal Road. Doris and John had left school, and so, very probably, had Jim, who was 13. Gertrude, Lionel and Roy walked along the road every morning to the school, which had a class in a room that had only one wall, with canvas blinds to let down on the other sides when it rained. Colin, at three, was at home with his mother. She drew what the Army paid her at the post office, as a good many of the women in Wynnum did. By the scale it was about two pounds four shillings a week, made up of half of Joe’s pay and an allowance for her and each of the children under sixteen. It was a good deal less than a man could earn in a full week’s work, but it came whether it rained or not, and a labourer’s wages did not.
 
-On Thursday 6 March they were let out, 271 of them, and taken up the river in a steamer called the Beaver to the military hospital at Kangaroo Point. A big crowd was waiting, and there were coo-ees. The Red Cross had refreshments ready, and a band played “See, the Conquering Hero Comes” and “Home, Sweet Home”. A general and the Minister for Mines were there to welcome them. After that the Army’s doctors had to look at every man before he could be given leave to go home. The form that Joe signed says that he had no wound and no disability and “feels OK”. He had last seen Colin as a boy of three, and Colin was nearly five.
+[note]
+Queensland births index; Wynnum North State School, admission register, DR33294, and [the council’s history of the school](https://heritage.brisbane.qld.gov.au/heritage-places/1914). The Army’s pay is worked out from the War Financial Regulations, [Statutory Rules 1917, no. 49](https://www.legislation.gov.au/C1917L00049/asmade/1914-08-01/text/original/pdf), for five children under sixteen: 3s a day from his pay and 3s 3½d in allowances. No record of what she was paid has been found. The post office paid out something like £1,500 a month in soldiers’ allotments and in pensions: Norman Campbell, who lived there, in the *Daily Mail* (Brisbane), [10 August 1917, p. 4](https://trove.nla.gov.au/newspaper/article/215255422). The wage is the average for a grown man in Queensland at the end of 1919, 78s 7d: Commonwealth *Year Book*. What work Doris, John and Jim found is not known.
 
-He was discharged on 21 March. In nearly fifteen months no offence had been written down against him. He had one medal, the British War Medal. The other one that most soldiers were given, the Victory Medal, was only for men who had served where there was fighting.
+There was no water laid on at Wynnum. She washed and cooked for the eight of them with the rain that ran off the roof into a tank. In a dry winter, as the one before had been, the tanks gave out. Then the women bought water by the cartload, or sent their boys with buckets and billies to a pump beside the Brisbane road, where it was hardly fit to use. Lionel, at ten, and Roy, at eight, were of an age to be sent.
 
-On the night of Friday 2 May 1919, six weeks after Joe came out of the Army, Wynnum gave a welcome to its soldiers in a hall hung with flags and greenery. A big choir sang “The Minstrel Boy” and “Men of Harlech”, and the men who had come home were each given a certificate in a frame. There were certificates as well for the families of some fifteen men who had not come home. The Daily Mail printed the names of the men. There is a Private Poole among them who is very probably Joe, although one of his initials is wrong, and if so he had his certificate in the same hall as the families of the dead.
+[note]
+Campbell, as above. He says that it was the same for every house in the town. He wrote to amuse, and may have made it worse than it was.
 
-On the Monday after that there were seventy people in hospital in Brisbane with influenza, and from the Tuesday the theatres and most other places of amusement were shut, in the city and in the towns round it, Wynnum among them. In March Joe had been held for five days at Lytton, two miles from his own door, to keep that sickness out. By the end of May three people from Wynnum had died of it after they had been taken to the isolation hospital in Brisbane.
+The post came to Tingal Road once a day, with a man on a bicycle who blew a whistle. Alice had a husband in the Army in England, and in other houses in the road the post had already brought the worst news. Two Fensom boys had started at the school in 1911, in the same spring as her own children, and were very probably the younger brothers of William Fensom, who had been missing since October. The family had been told at last that he was dead, and in August 1918 his mother, Ruth, wrote to the Army to ask for anything of his. “I would be most grateful for anything whatsoever belonging to him,” she said, “as he was a good noble son”. He had been killed ten months before. The Army answered that nothing was likely to be found.
 
-Joe was 43 and Alice was 38. Seven of their eight children were living. Doris was 18 and John was 17, then came Jim, Gertrude, Lionel and Roy, who were between fourteen and nine, and Colin, the last, was nearly five. Joe had no trade and, as far as anybody can tell, no land any more. What the family had to live on was the work of his hands, which other people hired, and the work of Alice’s at home, with whatever the older children could earn. They were already in Tingal Road, and they were to stay there for the rest of Alice’s life, which was nearly twenty-seven years. No letter from either of them has been found, and most of what is known of them in all that time comes from the lists of voters and a few lines in the newspapers. Three times, though, the newspapers do show them trying for something more than wages.
+[note]
+One delivery a day, by bicycle, with a whistle: Campbell, as above. National Archives of Australia, B2455, item 3552244: Ruth Fensom’s letter of 22 August 1918 and the answer of the 29th. Two Fensom boys, who are very probably William’s brothers, are in the admission register of the school for 18 September 1911, seven weeks before the Pooles. That Alice knew the family is likely, and is not recorded.
 
-On the rolls Joe is always a labourer. The word covered anything that could be done with a pick, a shovel, an axe or a barrow, and there was a great deal of that to be done at Wynnum. The town had more than three times as many people in 1921 as it had had ten years before, and streets had to be made for them. In 1921 there was a machine at the top of Tingal Hill, driven by a steam roller, that broke stone into gravel for the roads, and all that it made had then to be shovelled up, carted and spread. Tingal Road itself had no proper gutters or surface in 1923, when the council was trying to borrow the money to make them. A labourer’s wage was fixed by a court, which had to make it enough to keep a man, his wife and three children “in a fair and average standard of comfort”. In 1921 the court for Queensland thought that this could be done on £4 5s a week. But that was for a full week, and a labourer was often taken on for one job and paid off when it was finished, and then he had to go and look for the next.
+Alice was Joe’s next of kin, to whom the Army sent its news. What there was to tell her that year was that he was in hospital in July, for five weeks, and in hospital again in the last week of the war, with influenza.
 
-On the same rolls Alice’s work is called home duties. What she did all day has to be guessed from the memories of people who were children at Wynnum in the 1930s, in houses that were probably much like hers. The washing was boiled in a copper, a big metal bowl with a fire under it, and lifted out with a stick. Then it was wrung out and pegged on a line, which was held up in the wind by a long forked pole. One man remembered both the stick and the pole very well, because his mother used to chase him round the yard with them. In another house the heater for the bath burned newspaper, and the children were sent out to gather kindling. There was a mulberry tree there, and whatever the children did not eat on the spot was made into pies and jelly, because “you never wasted anything”. While all her own children were at home Alice had nine people to feed and wash for, and six of them were men and boys.
+[note]
+Joe’s service file, National Archives of Australia, B2455, item 8019408. There is no copy in it of any telegram or letter to her, and no letter between the two of them has been found.
 
-All this had to be done on what a labourer earned, and Alice had more children than the court had allowed for. In June 1920 a commission that was trying to settle what a family needed to live on asked some working men’s wives, at Parliament House in Brisbane, how they managed. One of them had three children, and a husband with a trade whose wage was £4 16s 10d a week, with something more for overtime and outside work, but who had lost eight weeks of it through influenza. She had made her own dress, she had cut down the milk, the butter and the sugar, and in one pair of the shoes that she had bought for her daughter you could see the cardboard. The Dental Hospital had taken out her teeth for nothing, but she could not pay for new ones. Her rent had been put up, and she doubted whether “a woman with children” could find another house. Alice had seven children living and a husband without a trade, though by then the eldest of them were probably earning.
+At the beginning of March 1919 Joe was in the camp at the other end of the road, and on Thursday the 6th all the men in it were let out at once. They were not allowed to walk home. They were put on a steamer and taken up the river to the military hospital in Brisbane, where a band was playing and a large crowd of relations had come down to the jetty. A general and a Minister made speeches. Then every man had to see the doctors before he could have his leave pass. Joe signed a form which said that he had no disability and “feels OK”, though the surgeon at Fovant had not been able to finish what he began. Then he was free to go home to Wynnum.
 
-The house began to empty in March 1924, when Doris married Charles Gleeson, and by the winter of 1927 Jim had gone to New South Wales. That July Joe bought the lease of a banana farm. He was 51, and it was about twenty years since he had given up his own farm at Kilcoy. This one was at Tuchekoi, in the hills near Pomona, about eighty miles north of Wynnum. There were 35 acres of it, when most growers had about six. The Courier, which reported the sale, does not say what he gave for it, and nothing explains how a labourer had come by the money. Bananas were doing well just then. A disease called bunchy top had ruined the plantations in the north of New South Wales, and before long nearly all the bananas that were eaten in Australia were coming from Queensland.
+[note]
+*Brisbane Courier*, [7 March 1919, p. 7](https://trove.nla.gov.au/newspaper/article/20276863); *Telegraph* (Brisbane), [same day, p. 6](https://trove.nla.gov.au/newspaper/article/185309342). The hospital was at Kangaroo Point, and 271 men went there. Whether Alice was at the jetty is not known. That he went straight home is taken for granted. He was discharged on 21 March: his service file, as above.
 
-Joe may have gone up there to work, leaving Alice with the house and the boys as he had in the war, or he may have sent one of the boys, or paid somebody. It was work of a kind that he knew. Rob Muirhead, who helped his father to plant bananas at Montville in 1923, about twenty miles to the south, described it when he was old. They felled the trees, left them to dry for three or four months and burned them, and then they dug rows of holes in the burnt hillside and put in suckers, the young shoots that come up round a grown plant. After that the whole slope had to be chipped over again and again to keep down the weeds. On Joe’s land some of this had already been done.
+Wynnum gave its soldiers a welcome on Friday 2 May, in a hall hung with flags. There was a choir, and the Mayor presented every man with a certificate in a frame. Joe was very probably there. The families of about sixteen men who had been killed were given certificates too. By then Joe was working as a teamster again. On the next Tuesday Colin, who was five, started at the school, and for the first time in nearly nineteen years Alice had no small child at home in the day.
 
-But other people at Tuchekoi were getting out. In October 1926 a man from the Courier had gone round the place and named three of the banana growers, and by the time Joe came two of the three had sold. One of them was a Mr Slaughter, and it was his farm that Joe took over. In January 1929 the man who managed the sale of the growers’ fruit told a meeting that there were too many bananas and that the price had “tumbled to a ridiculous figure”. When the growers of the district met at Cooran two weeks later they talked about a beetle that bored into the plants, and about farms that had simply been abandoned. In February the Government offered a lease of banana land at Tuchekoi itself, and nobody applied for it. In 1931 Joe is in Tingal Road, a labourer as before, and nothing more is heard of the bananas or of what he had put into them.
-
-[picture p-bananas25]
-Kind: P
-Caption: Eight hundred dozen bananas going to market in May 1925. The man is Walter Duhs, who had a farm near Caboolture. The one that Joe leased two years later was farther north, at Tuchekoi.
-Credit: State Library of Queensland, image 69431, Wikimedia Commons, public domain. Cropped
-Source: https://commons.wikimedia.org/wiki/File:StateLibQld_2_69431_Walter_Duhs_beside_a_truck_loaded_with_bananas,_1925.jpg
-
-[picture p-pinbarren31]
-Kind: P
-Caption: Bananas growing on cleared hillsides at Pinbarren in about 1931. The farm was the Bonney brothers’. Joe’s lease was at Tuchekoi, in the same part of the country.
-Credit: Queensland State Archives, digital image 283, Wikimedia Commons, copyright expired
-Source: https://commons.wikimedia.org/wiki/File:Queensland_State_Archives_283_Bonney_Brothers_Banana_Plantation_at_Pinbarren_Noosa_Shire_c_1931.png
-
-In those same years Alice lost her mother. Dora Pape was a German who had come to Queensland with her husband and children when Alice was seven, and she had been a widow since Alice was twelve. In 1908 she asked for the old age pension, and the Government refused it, because after more than twenty years in the country she could not prove that she had been made a British subject. She lived for another twenty-one years. At the end she was in the Diamantina Hospital on Ipswich Road, which took people who had been ill for a long time and were not likely to get well. When she died there, in September 1929, the family gave her age as 80, although the record of her marriage would make her nearer 88, and they put a few lines in the Courier to thank the nurses of her ward for their kindness.
-
-[picture p-diamantina25]
-Kind: P
-Caption: The Diamantina Hospital on Ipswich Road in about 1925. Alice’s mother died in this hospital in 1929. It was very probably here, after the hospital had been given a new name, that Alice was nursed at the end of her own life.
-Credit: State Library of Queensland, image 113960, Wikimedia Commons, public domain. Cropped
-Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_113960_On_the_verandah_at_the_Diamantina_Hospital,_ca._1925.jpg
-
-That November the school at Fernvale, where Joe had very probably been a pupil, kept its jubilee, and his brother John and his sister Ann were among the nineteen of its first children who came back to answer to their names. Ann was a nurse, and is said to have kept a small maternity hospital on the south side of Brisbane. She cut the cake, and told them that she would go home feeling twice as high and twice as young.
-
-By 1931 the Depression had come. In a single year a labourer’s wage was cut three times, from £4 5s to £3 14s, and that was for those who still had work to go to. Joe was 55, which is late in life to be asking for work with a shovel. Nothing shows that he was ever on relief. Gertrude was still at home in 1931, and was married to Eric Sparks in September 1933. Colin was probably at home as well. Jim could not find steady work. He had married in New South Wales and by 1931 had a baby daughter, and years later, on a form, he put down seven years of his life as “relief work and casual jobs”.
-
-Relief was work that the Government paid for, and a great many of the men at Wynnum were living on it. A man with no young children, as Joe was by then, would be given a day and a half a week, and paid not much more for it than the rent of a house. The work could be very hard. Men who were building a sea wall at Lytton complained that they were asked to carry stones of up to a hundred and fifty pounds off a punt, along a plank nine inches wide. One of a deputation that went to the Lord Mayor, who lived at Wynnum himself, told him that the relief workers there were so badly fed that they had to fish for their dinners. “Where do they get the fish?” said the Lord Mayor.
-
-[picture p-wynnumcreek27]
-Kind: P
-Caption: Wynnum Creek in about 1927, looking from the bridge towards the bay. The building on the left bank is the fish factory.
-Credit: State Library of Queensland, image 138876, Wikimedia Commons, public domain. Cropped
-Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_138876_Wynnum_Creek_as_seen_from_the_bridge,_ca._1927.jpg
-
-In October 1933 one of the relief gangs at Wynnum stopped work, because a man named Richards had been dismissed. He had stayed away for a day to speak for some other men, who were refusing a job in the railway yard, and on the next day he was a quarter of an hour late in coming back from his lunch. His friends said that his wife was at the hospital with a sick child, and that he had been getting a meal for their other children. The Minister said that he had been trying to keep other men from their work. Nine of the men who had stopped were kept on rations until the end of January before they were given work again.
-
-On Thursday 28 February 1935 the Golden Casket was drawn at the City Hall in Brisbane. This was a lottery that the Government of Queensland ran to pay for hospitals. A whole ticket cost 5s 6d, but the agents would divide one among six people, so anybody who could find a shilling could have a share. The numbers came out of a brass barrel, which was turned by a handle and tumbled the discs inside it, and the number that won the first prize, of £6,000, was 27060. It was on a ticket that had been sold by a tobacconist named Isaacs, in Melbourne Street, South Brisbane, close to the station for the Wynnum trains. There were six names on it, and the first two were Mrs J. Poole and Mrs C. Gleeson, who were Alice and Doris.
-
-[picture p-wynpool35]
-Kind: P
-Caption: Men mending the wall of the Wynnum wading pool in January 1935, a month before the Casket was drawn. Relief workers had built the pool in 1932. Joe is not known to be in this picture.
-Credit: Telegraph, Brisbane, 25 January 1935, page 9. Wikimedia Commons, public domain. Cropped
-Source: https://commons.wikimedia.org/wiki/File:Wynnum_Sea_Wall_under_construction.jpg
-
-[picture p-casketshop26]
-Kind: P
-Caption: A tobacconist and barber who sold tickets in the Golden Casket, at the door of his shop in Toowoomba in about 1926. Alice and Doris’s ticket came from a shop of the same kind in South Brisbane.
-Credit: State Library of Queensland, image 119132, Wikimedia Commons, public domain
-Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_119132_Golden_Casket_agent,_Rankin_Tobacconists_on_Ruthven_Street,_Toowoomba,_ca._1926.jpg
-
-The Courier-Mail spoke to some of the winners. There was Mrs Shaw, who was 76 and lived in one rented room with a son who was on relief work. There was Mrs Munro, a widow with two children, who had been out shopping with 1s 9d in her purse and had spent a shilling of it on her share. And there was Doris, up at Wynnum Heights. If the paper spoke to Alice as well it does not say so, and nothing that she said, on that day or on any other, has come down to us. Doris said that the money would help to pay off their home, by which she seems to have meant hers and Charles’s. Then she spoke of her parents. “I am more pleased that mother will have some money,” she said, “as my father has not been well since he lost his thumb in an accident.”
-
-No report of the accident has been found, and Doris did not say when it was, or how it happened. If it was at work, the law allowed him part of his wages while he was laid up, and then a sum of money for the thumb. A labourer spends his day with his hands closed round the handle of a shovel or an axe, and without a thumb he cannot grip it properly. Joe was 59 when the ticket won, and he had lived by his hands all his life.
-
-The Courier-Mail says that Alice and Doris held one share between them. But there were six names on the ticket, and the paper puts Mrs Munro’s part of the £6,000 at £1,000, so it is very probable that Alice had £1,000 as well, and Doris another. For a labourer that was more than five years’ wages. Only a few months before, a house at Wynnum with six rooms and an acre of ground, “just the thing for market garden or fowls”, had been offered for £350. What Alice did with the money is not recorded. They did not move, and the rolls go on calling Joe a labourer.
-
-The road that they lived in had changed a good deal since they came to it. By the beginning of 1934 it had been made over, with two roadways and a garden of rocks, trees and shrubs down the middle. On 16 October 1935 Joe turned 60, and the next day more than seven inches of rain fell on Wynnum in two and a half hours. The water took the railings off the bridge in Tingal Road and carried hundreds of tons of gravel down to the Esplanade, and there was all that work to be done again.
+[note]
+*Daily Mail* (Brisbane), [5 May 1919, p. 9](https://trove.nla.gov.au/newspaper/article/215136982), which has “Pte. L. S. Poole”, very probably a slip for J. S. Wynnum North State School, admission register, no. 1471, 6 May 1919. On the rolls of voters Joe is a labourer from that year until 1954.
 
 [picture p-wynesplanade19]
 Kind: P
@@ -340,9 +463,74 @@ Caption: A crowd on the Esplanade at Wynnum in about 1919, the year that Joe cam
 Credit: State Library of Queensland, image 68627, Wikimedia Commons, public domain
 Source: https://commons.wikimedia.org/wiki/File:StateLibQld_2_68627_Crowded_Esplande_at_Wynnum,_ca._1919.jpg
 
-In the next few years some of the family gathered round them again. By 1936 Jim had come back to Wynnum after nine years away, bringing his wife Eileen and two small children, and before the middle of 1940 the other four sons were married. Lionel’s wife, Barbara Coogan, was the daughter of neighbours in Tingal Road, and in 1939 Roy had a house in the same road. John, the eldest of the sons, was the last to marry, at 38.
+## Two gambles, 1925 to 1935
 
-There is a photograph of Alice that seems to belong to this time. Her face is broad and calm, with the hair brushed back from her forehead, and she looks straight at the camera and does not smile. She is wearing a dark dress with a pattern of pale petals, and a flower is pinned to it, as it might be for a wedding.
+By the time he was 49 Joe owned a piece of Tingal Road, two building lots side by side, and very probably the house where he and Alice were living stood on them. We do not know when he bought them or what he gave. In 1925 the council charged him £5 15s 6d in rates, which was more than a labourer earned in a week. Doris had left home by then. She had married Pat Gleeson in March 1924, and they had a house built in Boxgrove Avenue, at Wynnum Heights, near enough for her to come and see her mother.
+
+[note]
+Town of Wynnum, Valuation and Rating Book, 1925, Ward 1, no. 520, Queensland State Archives, DR135401. He was charged for having the rubbish and night-soil taken away, as he would not have been for empty ground. The basic wage was £4 5s a week. Doris married Charles Patrick Gleeson on 22 March 1924: Queensland marriages index, 1924/B/34328. Their house: Wynnum Town Council building approvals, [transcript](https://brisbane.recollectcms.com/nodes/view/37081).
+
+In July 1927, when he was 51, Joe tried again to get a living from land of his own, twenty years after he had left the farm on the creek. He bought the lease of thirty-five acres at Tuchekoi, in the hills near Pomona, eighty miles north of Wynnum, to grow bananas. A disease had ruined the banana farms in New South Wales, and Queensland had nearly the whole of the market. Some of Joe’s land had very probably been cleared and planted already. The rest would have to be felled, burned and planted, and then kept weeded for a year or more before there was a bunch to sell. Whether he went up there himself and left Alice at Wynnum, or sent one of his sons, is not recorded.
+
+[note]
+*Brisbane Courier*, [26 July 1927, p. 9](https://trove.nla.gov.au/newspaper/article/21865652), which gives no price; he is called Mr J. S. Poole of Wynnum, and the lease was sold as “improved”. The disease was bunchy top. In January 1929 Queensland was supplying 93 per cent of the bananas that Australia needed: *Nambour Chronicle*, as below.
+
+[picture p-tingalamb26]
+Kind: P
+Caption: The opening of the ambulance station in Tingal Road, Wynnum, on 19 November 1927. Joe and Alice lived in the same road.
+Credit: John Oxley Library, State Library of Queensland, Wikimedia Commons, public domain. The library’s title gives the year as 1926. Cropped
+Source: https://commons.wikimedia.org/wiki/File:Opening_day_at_the_Wynnum_Ambulance_Centre_in_Tingal_Road_1926.tiff
+
+[picture p-wynnumcreek27]
+Kind: P
+Caption: Wynnum in about 1927, when Joe and Alice had lived there for fifteen years. The creek runs out to Moreton Bay, and the building on the left bank is the fish factory.
+Credit: State Library of Queensland, image 138876, Wikimedia Commons, public domain. Cropped
+Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_138876_Wynnum_Creek_as_seen_from_the_bridge,_ca._1927.jpg
+
+[picture p-bananas25]
+Kind: P
+Caption: Eight hundred dozen bananas going to market in May 1925. The man is Walter Duhs, who had a farm near Caboolture. The one that Joe leased two years later was farther north, at Tuchekoi.
+Credit: State Library of Queensland, image 69431, Wikimedia Commons, public domain. Cropped
+Source: https://commons.wikimedia.org/wiki/File:StateLibQld_2_69431_Walter_Duhs_beside_a_truck_loaded_with_bananas,_1925.jpg
+
+He had bought at the wrong time. Too many other people had planted, and by January 1929 the price of bananas had “tumbled to a ridiculous figure”, as the growers’ own manager said. Other plantations in the district were abandoned. Nothing more has been found of Joe’s, and in 1931, in the worst years of the Depression, he was in Tingal Road and was a labourer.
+
+[note]
+*Nambour Chronicle*, [18 January 1929, p. 8](https://trove.nla.gov.au/newspaper/article/76870395); *Noosa Advocate*, [1 February 1929, p. 2](https://trove.nla.gov.au/newspaper/article/260647951). Commonwealth electoral roll, 1931.
+
+[picture p-pinbarren31]
+Kind: P
+Caption: Bananas growing on cleared hillsides at Pinbarren in about 1931. The farm was the Bonney brothers’. Joe’s lease was at Tuchekoi, in the same part of the country.
+Credit: Queensland State Archives, digital image 283, Wikimedia Commons, copyright expired
+Source: https://commons.wikimedia.org/wiki/File:Queensland_State_Archives_283_Bonney_Brothers_Banana_Plantation_at_Pinbarren_Noosa_Shire_c_1931.png
+
+In 1935 Alice and Doris each bought a share in a lottery ticket, which very probably cost them a shilling. The Queensland Government ran the lottery, the Golden Casket, to pay for its hospitals. A whole ticket was five shillings and sixpence, but an agent would divide one among six people, and Mr Isaacs, a tobacconist in Melbourne Street, South Brisbane, close to the station for the Wynnum trains, had divided number 27060. Two of the six names on it were theirs. Doris and Pat were still paying for their house.
+
+[note]
+*The Queenslander*, 7 March 1935, p. 46, [27506121](https://trove.nla.gov.au/newspaper/article/27506121), which has them as Mrs J. Poole and Mrs C. Gleeson. Isaacs’s prices, by which six shares came to sixpence more than a whole ticket: *Catholic Advocate*, [9 January 1936, p. 22](https://trove.nla.gov.au/newspaper/article/261876287).
+
+[picture p-casketshop26]
+Kind: P
+Caption: A tobacconist and barber who sold tickets in the Golden Casket, at the door of his shop in Toowoomba in about 1926. Alice and Doris’s ticket came from a shop of the same kind in South Brisbane.
+Credit: State Library of Queensland, image 119132, Wikimedia Commons, public domain
+Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_119132_Golden_Casket_agent,_Rankin_Tobacconists_on_Ruthven_Street,_Toowoomba,_ca._1926.jpg
+
+The draw was at the City Hall in Brisbane, on Thursday 28 February 1935. The machine was a brass barrel with five compartments in it, and in each compartment were ten numbered discs. For every prize the barrel was turned once, five discs fell into line, and somebody read the number out. When the first prize was drawn the five figures were 2, 7, 0, 6 and 0. It was worth six thousand pounds.
+
+[note]
+The machine, as it was when it was first used there: *Sports Referee*, [29 October 1932](https://trove.nla.gov.au/newspaper/article/285621546). The draw, no. 397: *Telegraph* (Brisbane), [28 February 1935, pp. 10 and 14](https://trove.nla.gov.au/newspaper/article/182009465).
+
+Divided by six it came to a thousand pounds a share. A labourer would have had to work for more than five years to earn that, and it would have bought two or three houses in their part of Wynnum. The Courier-Mail spoke to Doris the same day. She said that the money would help to pay off the house, and then she spoke about her parents. “I am more pleased that mother will have some money,” she said, “as my father has not been well since he lost his thumb in an accident.”
+
+[note]
+*Courier-Mail*, [1 March 1935, p. 15](https://trove.nla.gov.au/newspaper/article/35872110). It says that one share was “held between” Alice and Doris, which would be £500 each. The official list gives six names for six shares, so that they very probably had £1,000 each. Nothing else is known of the accident, which was before March 1935. The wage was £3 14s a week. In October 1934 a house of six rooms and about an acre on Tingal Hill was for sale at £350: *Daily Standard*, [6 October 1934, p. 9](https://trove.nla.gov.au/newspaper/article/186504961).
+
+## Always remembered, 1935 to 1962
+
+The lottery money did not take Joe and Alice away from Tingal Road. They stayed there, and the family grew up round them. By 1940 all seven of the children were married. Jim and his wife, Eileen, had taken a house in the road, and so had Roy and his wife, and Doris was at Wynnum Heights. A photograph was taken of Alice in those years, or a little earlier, with a white flower pinned to a dark dress. She has a broad, calm face, and looks straight at the camera without smiling. In 1941, when he was 66, Joe bought land again, two small blocks near Kilcoy. The next year, in the Second World War, two of his sons went from Wynnum as he had done, Lionel into the Army, which sent him to New Guinea, and Jim into the Air Force. Both of them were home again by the end of 1945.
+
+[note]
+Queensland marriages index, 1924 to 1940; Commonwealth electoral rolls, 1936 to 1943. The photograph is not dated. Lionel was in the Army from July 1942 to November 1945, and Jim in the Air Force from October 1942 to December 1945. The land, a little under four acres in all: *Brisbane Valley Advertiser*, [5 November 1941](https://trove.nla.gov.au/newspaper/article/286004858). Nothing shows that he ever lived on it.
 
 [picture m-alice-later]
 Kind: L
@@ -350,26 +538,90 @@ Caption: Alice Poole in later life, with a flower pinned to her dress. The date 
 Credit: Studio photograph on a member’s public tree at Ancestry. Photographer unknown, out of copyright by age. Cropped
 Source: https://www.ancestry.com.au/family-tree/person/tree/70763464/person/38221612615/gallery
 
-In November 1941 the local paper reported the business of the council at Kilcoy, and in it was a note that Joe had bought two small blocks of land there. He and Alice had stayed on at Kilcoy for some years after they gave up the farm, and it was nearly thirty years since they had left the district. The land that he had from the Government when he was young had not kept them, and nothing seems to have come of the bananas, and now, at 66 and with a thumb gone, he had land again. It was three and three-quarter acres, and the whole of it would have gone into one corner of the old farm. The money may have come out of the Casket. Whether he thought of building on it and going back there with Alice, or only wanted to have it, there is nothing to show.
+In her last years Alice had rheumatoid arthritis, which swells the joints and stiffens them, very often in the hands first, so that a woman who has it may not be able to wring out a sheet or lift a pot off the stove. The doctors had not much for it but aspirin, splints, rest in bed and injections of gold. She went into the Auxiliary Hospital, which was very probably the old Diamantina on Ipswich Road, where her mother had died in 1929. A woman whose two daughters were nurses wrote to the Telegraph in 1946 that most of the patients were helpless, and that girls who were still in training had to do the lifting. From there Alice was moved to the Brisbane General Hospital. She died on Friday 1 February 1946, of pneumonia and the arthritis, at the age of 65. She and Joe had been married for forty-six years. Her funeral left on the Monday from a chapel in Peel Street, South Brisbane, and she was cremated at Mount Thompson.
 
-A month later the Japanese came into the war. The bay in front of Wynnum is the way in to Brisbane, and at the beginning of 1942 nobody could say how far they would get. The schools along the coast were kept shut until trenches had been dug for the children. Colin had joined the Army in 1939 and been discharged after four months. In July 1942 Lionel joined it, and in October Jim joined the Air Force and was set to guard flying boats. For the next three years Eileen was in Tingal Road, close to Joe and Alice, with three children. In the first war Alice had waited more than a year for Joe. Now she had two sons to wait for, and one of them was sent to the fighting. Lionel’s battalion was in New Guinea from the end of 1944 until the Japanese gave in.
+[note]
+Queensland deaths index, 1946/B/5226, and an extract of the registration on a family tree at Ancestry. The family thanked the doctors and nurses of 1C Ward of the General Hospital and of 1C Ward of the Auxiliary Hospital: *Courier-Mail*, [14 February 1946, p. 10](https://trove.nla.gov.au/newspaper/article/50285140). The Diamantina became the South Brisbane Auxiliary Hospital in 1942 or 1943. That she was in it first is an inference. Dora Pape: *Brisbane Courier*, [1 October 1929, p. 14](https://trove.nla.gov.au/newspaper/article/21475816). The letter, which is signed “Mother of Two Nurses”: *Telegraph* (Brisbane), [26 March 1946, p. 2](https://trove.nla.gov.au/newspaper/article/188439143). The funeral: *Telegraph* (Brisbane), [2 February 1946, p. 4](https://trove.nla.gov.au/newspaper/article/188433078). When she fell ill is not known, or how badly her own hands were affected. The disease and the treatment in the 1940s: [The Rheumatologist](https://the-rheumatologist.org/?p=47982).
 
-In her last years Alice had rheumatoid arthritis. It is a disease of the joints, which swell and stiffen and may at last be pulled out of shape, and it very often takes the hands. The doctors could not do much for it in those days except to give aspirin and rest, and injections of gold. When it began with her, and which of her joints it was in, the records do not say. A woman who has it in her hands finds that she cannot wring out a sheet, and then that she cannot lift a pot off the stove, and in time somebody else has to cut up her food and do up her buttons. By the end Alice’s daughters and her sons’ wives were probably doing most of what she had always done for other people.
-
-At last she had to go into hospital, and she was nursed in two. One was the General Hospital, on the north side of the city. The family called the other one the Auxiliary Hospital, and this was very probably the one on Ipswich Road, the old Diamantina, which had been given a new name during the war. The mother of two nurses wrote to the Telegraph about it early in 1946. The buildings were dingy, she said, and the equipment was old. Most of the patients were helpless, and girls in their teens had to lift them, because there were not enough men to do it. If that was the place, then Alice lay ill in the hospital where her mother had died.
+[picture p-diamantina25]
+Kind: P
+Caption: The Diamantina Hospital on Ipswich Road in about 1925. Alice’s mother died in this hospital in 1929. It was very probably here, after the hospital had been given a new name, that Alice was nursed at the end of her own life.
+Credit: State Library of Queensland, image 113960, Wikimedia Commons, public domain. Cropped
+Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_113960_On_the_verandah_at_the_Diamantina_Hospital,_ca._1925.jpg
 
 [picture p-ward46]
 Kind: P
-Caption: A women’s ward at the Brisbane General Hospital in 1946, the year in which Alice died there. It is not known whether it was hers.
+Caption: A women’s ward at the Brisbane General Hospital in 1946, the year in which Alice died there.
 Credit: Queensland State Archives, digital image 2878, Wikimedia Commons, copyright expired. Cropped
 Source: https://commons.wikimedia.org/wiki/File:Queensland_State_Archives_2878_Brisbane_General_Hospital_and_Womens_Hospital_Womens_Ward_1946.png
 
-Lionel came out of the Army at the end of November 1945 and Jim came out of the Air Force early in December. Alice died in the General Hospital two months later, on Friday 1 February 1946. The doctor put down pneumonia and arthritis as the cause. She was 65, and she and Joe had been married for forty-six years. She had had eight children, lost one of them and brought up the other seven, and for about thirty years she had kept the house in Tingal Road. She was cremated at Mount Thompson on the Monday afternoon, and afterwards the family put a notice in the Courier-Mail to thank people for their flowers, letters and telegrams, and to thank the doctors and nurses of both the hospitals.
+On the first of February in the next year Joe, who was 71, put a notice in the Courier-Mail. It began “In loving memory of my dear Wife, Alice” and ended “Always remembered”. There were others for her in 1949, in 1952 and in 1954. By 1949 he had left Wynnum and gone back to the country round Kilcoy, where he had first taken her. His brother David was dead, and Joe was living with David’s widow, Annie, or near her, at Villeneuve, a few miles from the township. Later he was at Woodford, care of some people called Hughes, and in 1954, at 78, he was still on the roll there as a labourer.
 
-On 1 February 1947, a year to the day after she died, there were two notices for Alice in the Courier-Mail. One was from the family, for their mother and grandmother. The other had two names under it, Joe’s and Annie Poole’s. Annie was very probably Anna, the widow of his brother David, and she lived at Villeneuve, a few miles from Kilcoy. “In loving memory of my dear Wife, Alice”, the notice says, and at the end, “Always remembered”.
+[note]
+*Courier-Mail*, [1 February 1947](https://trove.nla.gov.au/newspaper/article/49348871), where there is a second name under his, Annie Poole, very probably Anna, the widow of his brother David, and another notice beside it from “her Family”. 1 February [1949](https://trove.nla.gov.au/newspaper/article/49907042), [1952](https://trove.nla.gov.au/newspaper/article/50298594) and [1954](https://trove.nla.gov.au/newspaper/article/50583081). Commonwealth electoral rolls, Fisher, Woodford, [1949](https://www.ancestry.com.au/imageviewer/collections/1207/images/31242_202836__034-00368) and 1954.
 
-Joe went to live at Villeneuve himself. In the roll of 1949 he is there, and so are Anna and one of her sons. He was 73. He was a few miles from the farm that he and William had had, and from the paddocks where he had played football. A dam was being built across the Stanley River below them, and the water was to cover a good deal of the low ground round about. By 1954 he had moved to Woodford, to a place that the roll calls Hughes’, which may have been a farm or a house that took lodgers. He was 78, and he is still down as a labourer. Jim and Eileen were living at the house in Tingal Road by that time, with Geoff, the youngest of their children, who was six. Geoff’s brother Stanley had died in May 1951, when he was 16.
+He came home to Tingal Road in about that year, to live with Jim and Eileen. They had lost a son of their own, Stanley, in 1951, when he was 16, and his name was put with Alice’s on a plaque at Mount Thompson. Gertrude, who had been living in the same road, died in June 1958, in her early fifties. Joe died on 7 February 1962, when he was 86. His funeral left from the chapel in Peel Street, and his name is on the plaque too. What he died of is not in any record that we have.
 
-It is not known when Joe went back to Wynnum, but he was there at the end. Gertrude died in June 1958, when she was in her early fifties, and he was named in the notice of her funeral.
+[note]
+Commonwealth electoral rolls, Wynnum, [1954](https://www.ancestry.com.au/imageviewer/collections/1207/images/31242_202862__082-0-00455) and [1958](https://www.ancestry.com.au/imageviewer/collections/1207/images/32397_178936__0006-00372), with a dash for his occupation. In 1954 he is on the Woodford roll as well. That he came in that year is probable. The plaque, at Mount Thompson Crematorium, has all three of their names. Gertrude’s funeral notice, which names her father: *Telegraph* (Brisbane), [26 June 1958, p. 24](https://trove.nla.gov.au/newspaper/article/297729485). Joe’s death and funeral: *Telegraph* (Brisbane), 8 February 1962.
 
-He died on 7 February 1962, when he was 86. The notice in the Telegraph called him Joans Shortley Poole and put “Joe” in brackets, and gave his address as 286 Tingal Road. It asked his friends, and the friends of Doris and his five sons and their wives and husband, to come to a chapel in Peel Street in South Brisbane. He was cremated at Mount Thompson, as Alice had been sixteen years before. There is a plaque there with both their names on it, and Stanley’s, and it says of Joe that he “joined her”. His sons John, Jim, Lionel and Roy had all died by the end of 1980, and Colin, the youngest, died in 1987.
+
+Joe took on land again and again, the last of it when he was 66, and went on being a labourer. He ran the races at Hopetoun on top of his day’s work, and he went to the war when he need not have gone. For most of that time he had Alice, who had been brought up in towns and went with him to the creek, moved house with him again and again, and kept seven children by herself for the fourteen months that he was away.
+
+[note]
+What is said here of the two of them is the writer’s judgement, from the chapters before.
+
+[sources Family papers]
+Photographs, dates and an extract of Alice’s death registration on [a member’s public tree at Ancestry](https://www.ancestry.com.au/family-tree/person/tree/70763464/person/38221612487/gallery).
+
+[sources Archives and registers]
+National Archives of Australia, series B2455: the Army files of Joans Shortley Poole, [item 8019408](https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=8019408), Henry Marsh, item 8039128, William Fensom, item 3552244, John Carr-Boyd, item 3209461, and Arthur Hansen, item 4255908; and the service records of Lionel and James Poole.
+Queensland State Archives, school admission registers: Hopetoun, afterwards Kilcoy, DR66381; Wynnum North, DR33294; Cannon Hill, DR28710.
+Queensland State Archives: Town of Wynnum, Valuation and Rating Book, 1925, Ward 1, DR135401; the register of immigrants at Toowoomba, 1880 to 1888; the letter from Wynnum of 7 February 1919, series 8400, Item ID 18246, as Hodgson describes it; and the files on farms 3286 and 5824, known from the catalogue only.
+Queensland registers of births, deaths and marriages: [the index](https://www.familyhistory.bdm.qld.gov.au/).
+Commonwealth electoral rolls, 1903 to 1958, and the State roll of 1911, seen at [Ancestry](https://www.ancestry.com.au/search/collections/1207/).
+Queensland post office directories, 1892 to 1896, seen at Ancestry, and Wise’s Queensland directory, 1911.
+Queensland Government Gazette, [1 August 1900](https://www.ancestry.com.au/imageviewer/collections/62934/images/i3196058-02047), 5 January 1901, 30 May 1914 and the rent list of 1902, seen at Ancestry.
+The passenger list of the Hohenzollern, Sydney, July 1887: [New South Wales inward passenger lists](https://www.ancestry.com.au/imageviewer/collections/1210/images/imaus1787_081112-0111?pId=7530826).
+The census of England, 1881, Hull.
+Brisbane City Council, [cemetery records](https://brisbane.discovereverafter.com/search), and the plaque at Mount Thompson Crematorium.
+Wynnum Town Council building approvals, [transcript](https://brisbane.recollectcms.com/nodes/view/37081).
+Queensland Government, parish of Kilcoy, [40 chain map, sheet 1](https://apps.information.qld.gov.au/data/v2/HistoricalMaps/StaticMap/cadastral/cad-map-40chain-parish-kilcoy-sh1-1960/original).
+The diary of J. E. Morrison, ship’s officer, 1918: [State Library of New South Wales, MLMSS 2889/1](https://acms.sl.nsw.gov.au/_transcript/2012/D15068/a3671.htm).
+
+[sources Newspapers and magazines]
+*Brisbane Courier*, 1891 to 1929, and *Courier-Mail*, 1935 to 1954.
+*Telegraph* (Brisbane), 1891 to 1962.
+*Daily Mail* (Brisbane), 1917 and 1919, above all Norman Campbell on Wynnum, [10 August 1917](https://trove.nla.gov.au/newspaper/article/215255422).
+*Daily Standard* (Brisbane), 1917, 1918 and 1934.
+*The Queenslander*, 1900, 1918 and 1935, and *The Week* (Brisbane), [10 February 1893](https://trove.nla.gov.au/newspaper/article/183111498).
+*Queensland Times* (Ipswich), 1905 to 1908.
+*Queensland Country Life*, 28 April 1900 and 1 July 1905: the two accounts of the district by E. J. T. Lees.
+*Nambour Chronicle*, 1907 and 1929, *Noosa Advocate*, 1929, and *Brisbane Valley Advertiser*, 1941.
+*Darling Downs Gazette* and *Toowoomba Chronicle*, July 1887.
+*Daily Telegraph* (Sydney), 27 February 1919.
+*Sports Referee*, 1932, and *Catholic Advocate*, 1936.
+
+[sources Parliament and the law]
+Queensland Legislative Assembly, [30 October 1884](https://documents.parliament.qld.gov.au/events/han/1884/1884_10_30_A.PDF).
+War Precautions (Military Service Referendum) Regulations 1917, [Statutory Rules 1917, no. 290](https://www.legislation.gov.au/C1917L00290/asmade/1917-11-10/text/original/pdf).
+War Financial Regulations, [Statutory Rules 1917, no. 49](https://www.legislation.gov.au/C1917L00049/asmade/1914-08-01/text/original/pdf).
+
+[sources Books and websites]
+*Queensland Official Year Book*, [1901](https://www.ausstats.abs.gov.au/ausstats/free.nsf/0/FF512621F00D0E7CCA257AFE00147194/$File/13013%20-Qld%20YrBook%20-%201901.pdf), and the Commonwealth *Year Book*, for wages in 1919.
+Department of External Affairs, [*Australia: The Dairy Country*](https://www.gutenberg.org/files/25527/25527-h/25527-h.htm) (1915).
+“Brush”, [*American Cyclopaedia*](https://chestofbooks.com/reference/American-Cyclopaedia-1/Brush.html).
+Patrick Hodgson, [*Flu, Society and the State*](https://researchonline.jcu.edu.au/52042/1/52042-hodgson-2017-thesis.pdf) (PhD thesis, James Cook University, 2017).
+The 41st Battalion’s history in 1917 and 1918, by its association, [as copied on a family’s website](https://boddylines.com.au/02%20Family%20History/BYRNES%20section/Individual%20web%20pages/DANCE%20-%20Edwin%20Evan/Notes%20on%20Edwin%20Dance/1917%2041st%20battalion%20history.html).
+Hidden Wiltshire, [on Sutton Veny and the influenza](https://www.hiddenwiltshire.com/post/sutton-veny-st-john-s-church-and-the-spanish-flu).
+Kilcoy District Historical Society, [a timeline of the town](https://kilcoydistricthistoricalsociety.com/history-timeline).
+Peter Hobbins, [on the Orsova](https://www.sea.museum/2020/03/19/a-deadly-shipmate-surviving-spanish-flu-aboard-hmat-orsova), Australian National Maritime Museum.
+Jinibara People Aboriginal Corporation, [*Traditional Inputs for the Sunshine Coast Heritage Study*](https://hdp-au-prod-app-suncst-haveyoursay-files.s3.ap-southeast-2.amazonaws.com/4016/2321/1315/2021-06-09_14-01_978.pdf) (2017).
+University of Newcastle, [Colonial Frontier Massacres](https://c21ch.newcastle.edu.au/colonialmassacres/detail.php?r=586).
+Somerset Regional Council, [the history of the region](https://somerset.recollect.net.au/nodes/view/911).
+Interview with [John Ferris](https://sunshinecoast.recollect.net.au/nodes/view/838), 1987, Sunshine Coast Council.
+University of New South Wales, [the AIF Project](https://aif.adfa.edu.au/index.html).
+Virtual War Memorial Australia, [William Shortley Poole](https://vwma.org.au/explore/people/654001).
+Brisbane City Council, [the history of Wynnum North State School](https://heritage.brisbane.qld.gov.au/heritage-places/1914).
+[1893 Brisbane flood](https://en.wikipedia.org/wiki/1893_Brisbane_flood), Wikipedia.
+[*The Rheumatologist*](https://the-rheumatologist.org/?p=47982), on the disease in the 1940s.
