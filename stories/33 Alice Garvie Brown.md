@@ -33,14 +33,14 @@ What she and the children lived on that year is not known. Margaret was the elde
 [note]
 Archibald at Granville, near Maryborough, and the roll of the school, 20 January 1890: *King’s Candlesticks*, page [884](https://www.thekingscandlesticks.com/webs/pedigrees/884.html). Charles and the school: [page 851](https://www.thekingscandlesticks.com/webs/pedigrees/851.html).
 
-Before the end of 1890 she had given up the house on the hill and crossed the river. Princhester Street is a short street in West End. Her neighbours there were a shoemaker, a letter carrier, a carpenter and a marine engineer, and a Mrs O’Connor who took in washing, and of the fourteen householders in her part of it six were women with no husband named. The directory gives the name of each and what he or she did for a living. Alice is there as “Julius, Mrs., boarding-house keeper”. She and the five children who were still at home shared the house with the boarders.
+Before the end of 1890 she had given up the house on the hill and crossed the river. Princhester Street is a short street in West End. Her neighbours there were a shoemaker, a letter carrier, a carpenter and a marine engineer, and a Mrs O’Connor who took in washing, and of the fourteen householders in her part of it six were women with no husband named. The directory gives a trade for most of them. Alice is there as “Julius, Mrs., boarding-house keeper”. She and the five children who were still at home shared the house with the boarders.
 
 [note]
 Queensland Post Office Directory for 1891, p. 153, Princhester Street, on Ancestry. That the children shared the house with the boarders follows from the directory, and is not described anywhere.
 
 [picture 33we]
 Kind: P
-Caption: Upper Roma Street, in the foreground, and West End across the river, in 1897. Alice moved from the one to the other in 1890.
+Caption: Upper Roma Street, in the foreground, and West End across the river, in 1897. Alice had moved from the one to the other by the end of 1890.
 Credit: State Library of Queensland, from Wikimedia Commons. Public domain. Cropped
 Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_235487_Looking_over_the_Brisbane_River_to_West_End,_Brisbane,_1897.jpg
 
@@ -67,17 +67,17 @@ When she could do it well enough she typed out some specimens, took them round t
 [note]
 *Women’s Weekly*, 24 June 1950, p. 22. French and German: [*Western Star*, 14 January 1888, p. 3](https://trove.nla.gov.au/newspaper/article/102550777).
 
-The Government offices turned out to be “a good hunting ground”, as the family put it when she was a hundred and three. One of them was the Colonial Secretary’s, which ran the police, the gaols and the hospitals. It had papers to be copied that were, they said, “too confidential for her to take home”. So they gave her a desk and a chair, and she went in and did them there.
+The Government offices turned out to be “a good hunting ground”, as the Australian Women’s Weekly put it when she was a hundred and three. One of them was the Colonial Secretary’s, which ran the police, the gaols and the hospitals. It had papers to be copied that were “too confidential for her to take home”. So they gave her a desk and a chair, and she went in and did them there.
 
 [note]
 *Women’s Weekly*, 24 June 1950, p. 22. What the office had charge of: [report of the Civil Service Board, 31 October 1890](https://fromthepage.com/queenslandstatearchives/colonial-secretary-s-inwards-correspondence-s5253/itm847390-colonial-secretary-s-inwards-correspondence-1891-no-5502-5848/guest/34825406), Queensland State Archives, item 847390.
 
 ## Too confidential to take home
 
-The desk was in the new Treasury Building, beside the river. Fifteen people worked in that office, all of them men and boys, and until then every letter that it sent had been copied out by hand. At first she was only somebody who came in to type. Thousands of shearers were on strike in the west that summer, and the office was sending the police and soldiers their orders. On Wednesday 1 April 1891, in the middle of it, she was appointed to the staff.
+The desk was in the new Treasury Building, beside the river. Six months before, fifteen people had worked there and in the Premier’s office, all of them men and boys, and every letter had been copied out by hand. At first she was only somebody who came in to type. Thousands of shearers were on strike in the west that summer, and the office was sending the police and soldiers their orders. On Wednesday 1 April 1891, in the middle of it, she was appointed to the staff.
 
 [note]
-The fifteen people: report of the Civil Service Board, 31 October 1890. The building: [Wikipedia, Treasury Building, Brisbane](https://en.wikipedia.org/wiki/Treasury_Building,_Brisbane), from the heritage register. Her appointment: “List of female typists employed in the public service”, *Queensland Government Gazette*, 17 February 1905, p. 531, on Ancestry. That every letter was copied by hand until then is taken from there being no typist in the report. The strike: [Woodley](https://press-files.anu.edu.au/downloads/press/n11954/pdf/07_woodley.pdf), ANU Press, pp. 138 to 147. Nothing shows that Alice typed any message about it.
+The fifteen people: report of the Civil Service Board on the offices of the Chief Secretary and the Colonial Secretary, 31 October 1890. The building: [Wikipedia, Treasury Building, Brisbane](https://en.wikipedia.org/wiki/Treasury_Building,_Brisbane), from the heritage register. Her appointment: “List of female typists employed in the public service”, *Queensland Government Gazette*, 17 February 1905, p. 531, on Ancestry. That every letter was copied by hand until then is taken from there being no typist in the report. The strike: [Woodley](https://press-files.anu.edu.au/downloads/press/n11954/pdf/07_woodley.pdf), ANU Press, pp. 138 to 147. Nothing shows that Alice typed any message about it.
 
 [picture 33t]
 Kind: P
@@ -85,22 +85,22 @@ Caption: The Treasury Building in Brisbane in about 1896. Alice worked here.
 Credit: State Library of Queensland, negative 123222, from Wikimedia Commons. Public domain. Trimmed
 Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_123222_Treasury_Building,_Brisbane,_ca._1896.jpg
 
-Fourteen years later the Government printed a list of all its women typists, with the day on which each of them had begun. There were thirty-three by then. Alice’s date is the earliest of them all, by more than two years. So unless there was an earlier one who had left by then, she was the first woman typist that the Queensland Government had.
+Fourteen years later the Government printed a list of its women typists, with the day on which each of them had begun. There were thirty-three by then. Alice’s date is the earliest of them all, by more than two years. So unless there was an earlier one who had left by then, she was the first woman typist that the Queensland Government had.
 
 [note]
-*Queensland Government Gazette*, 17 February 1905, p. 531. The next is Miss Towell, of Public Works, on 6 September 1893. The list names only those who were still at work in 1905.
+*Queensland Government Gazette*, 17 February 1905, p. 531. Its title is “List of female typists employed in the public service, but not classified in accordance with the provisions of the Public Service Acts”. The next is Miss Towell, of Public Works, on 6 September 1893. The list names only those who were still at work in 1905.
 
-There is no sign that she ever applied for the post, but the head of the office had known her for years. He was William Parry-Okeden, and he had been the police magistrate at Gayndah, a small town where Arthur was the rector before they went to Roma, and one of Arthur’s churchwardens. He may well have helped her to it.
+There is no sign that she ever applied for the post, but the head of the office must have known her for years. He was William Parry-Okeden, and he had been the police magistrate at Gayndah, a small town where Arthur was the rector before they went to Roma, and one of Arthur’s churchwardens. He may well have helped her to it.
 
 [note]
-The registers of the Colonial Secretary’s letters, Queensland State Archives, items 6933 and 6934, read from January 1890 to 8 June 1891. Parry-Okeden at Gayndah and in the office: [*Australian Dictionary of Biography*](https://adb.anu.edu.au/biography/parryokeden-william-edward-7965). Churchwarden at Easter 1883: [a report in the *Queensland Guardian*](https://trove.nla.gov.au/newspaper/article/288851651). That he knew her is as good as certain in so small a place. That he got her the post is not recorded.
+The applications, and the letters under J, in the registers of the Colonial Secretary’s letters, Queensland State Archives, items 6933 and 6934, read from January 1890 to 8 June 1891. Parry-Okeden at Gayndah and in the office: [*Australian Dictionary of Biography*](https://adb.anu.edu.au/biography/parryokeden-william-edward-7965). Churchwarden at Easter 1883: [a report in the *Queensland Guardian*](https://trove.nla.gov.au/newspaper/article/288851651). That he knew her is as good as certain in so small a place. That he got her the post is not recorded.
 
 At first she worked in a room in the basement, and later she had a desk in one of the long passages, which was so draughty that Madge, as an old woman, still talked of the colds her mother used to catch. Alice kept a mat there to put under her feet.
 
 [note]
 The basement: [*Courier-Mail*, 9 May 1950, p. 3](https://trove.nla.gov.au/newspaper/article/49732628). The passage, the colds and the mat: *Women’s Weekly*, 24 June 1950, p. 22.
 
-It was a steady wage, but for at least four years she went on keeping the boarding house as well. She had the boarders and the children to see to in Princhester Street before she crossed the river to the Treasury Building, and again when she came home. In February 1893 the river rose higher than anybody living had seen it. It took hundreds of houses out of West End, and before it was light on the Monday morning it took the northern half of Victoria Bridge. Princhester Street stood above the water. But nobody could walk to the city any more, and until a wooden bridge was opened in September Alice had to go to work by boat.
+It was a steady wage, but for at least three years she went on keeping the boarding house as well. She had the boarders and the children to see to in Princhester Street before she crossed the river to the Treasury Building, and again when she came home. In February 1893 the river rose higher than anybody living had seen it. It took hundreds of houses out of West End, and before it was light on the Monday morning it took the northern half of Victoria Bridge. Princhester Street stood above the water. But nobody could walk to the city any more, and until a wooden bridge was opened in September Alice had to go to work by boat.
 
 [note]
 The boarding house: Post Office Directories for 1891, 1892 and 1895. West End: [*Telegraph*, 9 February 1893, p. 2](https://trove.nla.gov.au/newspaper/article/173507288). The bridge fell on Monday 6 February: [*Brisbane Courier*, 8 February 1893, p. 2](https://trove.nla.gov.au/newspaper/article/3555463). The ferries: the same, [23 February 1893, p. 6](https://trove.nla.gov.au/newspaper/article/3556057). The wooden bridge, 7 September 1893: [State Library of Queensland, negative 185169](https://commons.wikimedia.org/wiki/File:Construction_of_the_second_temporary_Victoria_Bridge,_Brisbane,_1893.jpg). That Princhester Street stayed dry is worked out from the height of the ground. That Alice went by boat is an inference, since no other way is known.
@@ -120,7 +120,7 @@ Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_197259_Victoria_Br
 On New Year’s Day 1894 Madge became a typist for the Government too. She was not quite seventeen, and by the lists that survive she was the third woman to be taken on, after her mother and one other. In July Constance, who was eleven, was sent to her uncle’s school near Maryborough, where Archibald had gone before her.
 
 [note]
-Madge’s appointment: *Queensland Government Gazette*, 19 March 1906, p. 1113. Constance at Granville, 24 July 1894: the roll of the school, in *King’s Candlesticks*, page 892. Why she was sent is not recorded. The boarders: Post Office Directory for 1895.
+Madge’s appointment: *Queensland Government Gazette*, 19 March 1906, p. 1113. The list of 1905 has 1 December 1902 for her, which is probably the day on which she went to another office. Constance at Granville, 24 July 1894: the roll of the school, in *King’s Candlesticks*, page 892. Why she was sent is not recorded. The boarders: Post Office Directory for 1895.
 
 ## In Arthur’s place
 
@@ -146,7 +146,7 @@ In the directory for 1895 Alice was still keeping boarders in West End. In the o
 [note]
 Post Office Directories for 1895 and for 1898, p. 135, Windermere Road, on Ancestry. Percy’s name: *King’s Candlesticks*, page [898](https://www.thekingscandlesticks.com/webs/pedigrees/898.html). That the house was named after him, or was paid for with the money that he held, is a guess from his name. The auction is told below.
 
-Hamilton was where people went to live in Brisbane when they had done well. Across the road was a great house that an ironfounder had built. Hers stood by itself on half an acre, with a street on three sides of it and a tennis court, and from the verandas you could see down the river to Moreton Bay and the islands. It had three bedrooms and a room for a servant, and as far as is known she took no more boarders. She was still a typist, on three pounds a week, and every morning she had to go down the hill and into the city to her desk.
+Hamilton was where people went to live in Brisbane when they had done well. Across the road was a great house that belonged to an ironfounder. Hers stood by itself on half an acre, with a street on three sides of it and a tennis court, and from the verandas you could see down the river to Moreton Bay and the islands. It had three bedrooms and a room for a servant, and as far as is known she took no more boarders. She was still a typist, on three pounds a week, and every morning she had to go down the hill and into the city to her desk.
 
 [note]
 The grounds and the view: *Telegraph*, [5 July 1911, p. 12](https://trove.nla.gov.au/newspaper/article/176099603), and [18 July 1911](https://trove.nla.gov.au/newspaper/article/176109731), and [Detail Plan 262](https://brisbane.recollectcms.com/nodes/view/31896), Brisbane City Archives, accurate to 1928. The rooms: [*Brisbane Courier*, 9 March 1901, p. 10](https://trove.nla.gov.au/newspaper/article/19095549), and the notices of 1911. The great house was Mayfield: [Brisbane City Council, heritage places](https://heritage.brisbane.qld.gov.au/heritage-places/853). Her pay: *Queensland Government Gazette*, 19 March 1906, p. 1113, which has it for 1904. It is very probable for the years before.
@@ -163,7 +163,7 @@ Caption: Windermere, one of the big houses near Alice’s, in about 1890.
 Credit: State Library of Queensland, from Wikimedia Commons. Public domain
 Source: https://commons.wikimedia.org/wiki/File:StateLibQld_1_116920_Entrance_to_the_residence,_Windermere_in_the_Brisbane_suburb_of_Hamilton,_ca._1890.jpg
 
-Madge lived there with her. Constance was home again, and by the time she was eighteen she was very probably a Government typist too. Jack went from there to the Grammar School, and Arthur’s nephew Reginald came to live with them. In July 1900 there was an advertisement for a servant, who was to apply to Mrs Julius in the afternoon. Margaret and Nell were away nursing, and Archibald was at the copper mines in the north.
+Madge lived there with her. Constance was home again, and by the time she was eighteen she was very probably a Government typist too. Jack went from there to the Grammar School, and Arthur’s nephew Reginald came to live with them. In July 1900 there was an advertisement for a servant, who was to apply to Mrs Julius in the afternoon. Margaret and Nell became nurses, and Archibald went to the copper mines in the north.
 
 [note]
 Madge and Reginald: electoral roll, 1903, Hamilton, on Ancestry, and *King’s Candlesticks*, page [854](https://www.thekingscandlesticks.com/webs/pedigrees/854.html). That she is the “Julius, I.” appointed a typist in February 1900, in *Queensland Government Gazette*, 17 February 1905, p. 531, is an inference from her second name, Isabel. Jack: *The Golden Book* of the Brisbane Grammar School, vol. 2. The servant: [*Telegraph*, 12 July 1900, p. 7](https://trove.nla.gov.au/newspaper/article/174137317). Archibald: his son’s memoir of 1993, [page 884](https://www.thekingscandlesticks.com/webs/pedigrees/884.html).
@@ -191,10 +191,10 @@ In 1904 the Queensland Government was short of money, and it appointed a board o
 [note]
 [*Queenslander*, 28 May 1904, p. 38](https://trove.nla.gov.au/newspaper/article/22264806). “Most of the women” means most of those in the list as it was printed.
 
-They were the two best paid of all the women who typed for the Government, and the only two in that list who were called Mrs. The list gave no reason. In Parliament a member complained that he could not understand on what principle the typists had been cut. “They have been graded,” said the Premier. On 1 July, after thirteen years at the work, Alice had her pay cut from £156 a year to £100.
+As far as is known they were the two best paid of all the women who typed for the Government, and the only two in that list who were called Mrs. The list gave no reason. In Parliament a member complained that he could not understand on what principle the typists had been cut. “They have been graded,” said the Premier. On 1 July, after thirteen years at the work, Alice had her pay cut from £156 a year to £100.
 
 [note]
-[Queensland Parliamentary Debates, 31 May 1904](https://documents.parliament.qld.gov.au/events/han/1904/1904_05_31_A.pdf), pp. 154 to 157. The Premier was answering about the typists in general, and not about Alice by name. The cut: *Queensland Government Gazette*, 19 March 1906, p. 1113. The messenger: [Queensland Blue Book for 1904](https://archive.org/details/QueenslandBlueBookForTheYear1904/page/n48/mode/1up), p. 31.
+[Queensland Parliamentary Debates, 31 May 1904](https://documents.parliament.qld.gov.au/events/han/1904/1904_05_31_A.pdf), pp. 154 to 157. The Premier was answering about the typists in general, and not about Alice by name. The cut: *Queensland Government Gazette*, 19 March 1906, p. 1113; her new pay is also in the [Queensland Blue Book for 1904](https://archive.org/details/QueenslandBlueBookForTheYear1904/page/n48/mode/1up), p. 31. The debate was read in a transcription made by a machine.
 
 [picture 33bb]
 Kind: O
@@ -202,7 +202,7 @@ Caption: Alice’s office in the Queensland Blue Book for 1904. “Julius, A. (M
 Credit: Queensland Blue Book for the year 1904, page 31, from the Internet Archive. Cropped
 Source: https://archive.org/details/QueenslandBlueBookForTheYear1904/page/n48/mode/1up
 
-She was fifty-seven, and she went on working there. In the next list, for 1905, there are thirty-three women, and three of them are called Julius. Madge was at the Income Tax office on £80, and the one who was very probably Constance was on £70, so that the household still had £250 a year coming in. In 1906 almost every typist on the list was given a rise of ten pounds. By the time that list was printed Alice had left, after fifteen years.
+She was fifty-seven, and she went on working there. In the next list, for 1905, there are thirty-three women, and three of them are called Julius. Madge was at the Income Tax office on £80, and the one who was very probably Constance was on £70, so that the household still had £250 a year coming in. In 1906 almost every typist on the list was given a rise of ten pounds. By the time that the list for 1907 was printed Alice had left, after fifteen years.
 
 [note]
 *Queensland Government Gazette*, 17 February 1905, p. 531, for the three named Julius and their pay, and the list of 1907, p. 1058, for the rise of ten pounds and for Alice’s absence. She is on the list of 19 March 1906. She left two or three months before 8 November 1906, by what was said in Parliament that day (next note). Whether the rise was offered to her is not known.
@@ -228,19 +228,19 @@ Source: https://www.thekingscandlesticks.com/webs/pedigrees/23843.html
 When she left the office she was fifty-nine, and she had Stanford to keep up and no wage. In February 1907 an agent advertised Stanford again, “the residence of Mrs. Julius, fully furnished”, for six months, with the gas and the telephone and the tennis lawn. Madge and Constance took a little cottage at Sandgate, on the bay. Alice went up the coast to Jack. He was twenty, and he had a square mile of bush near a railway stop called Bororen, and was trying to make a farm of it, and they called the place Kiaora.
 
 [note]
-[*Telegraph*, 14 February 1907, p. 8](https://trove.nla.gov.au/newspaper/article/178249130). The cottage at Sandgate and the farm: her letter of 26 May 1907, *King’s Candlesticks*, page [878](https://www.thekingscandlesticks.com/webs/pedigrees/878.html). Jack’s land: *Queensland Government Gazette*, 1906 and 1907, selection 641, Gladstone.
+[*Telegraph*, 14 February 1907, p. 8](https://trove.nla.gov.au/newspaper/article/178249130). The cottage at Sandgate and the farm: her letter of 26 May 1907, *King’s Candlesticks*, page [878](https://www.thekingscandlesticks.com/webs/pedigrees/878.html). The letter says only “the girls”, and that they were Madge and Constance is an inference. Jack’s land: *Queensland Government Gazette*, 1906 and 1907, selection 641, Gladstone.
 
-She turned sixty there on 8 May. A week later Archibald, the elder of her two sons, was married to Clara Evans at Orange in New South Wales, where he was working at the mines. Alice was not at the wedding. Somebody sent her the newspaper with an account of it. On the last Sunday of the month, when the two of them were due home from their honeymoon in Sydney, she sat down and wrote to them.
+She turned sixty there on 8 May. A week later Archibald, the elder of her two sons, was married to Clara Evans at Orange in New South Wales. He was working at a copper mine farther west. Alice was not at the wedding. Somebody sent her the newspaper with an account of it. On the last Sunday of the month, when the two of them were due home from their honeymoon in Sydney, she sat down and wrote to them.
 
 [note]
 The wedding, 15 May 1907: *King’s Candlesticks*, pages [884](https://www.thekingscandlesticks.com/webs/pedigrees/884.html) and [885](https://www.thekingscandlesticks.com/webs/pedigrees/885.html). The newspaper, and when the two of them were due home: her letter of 26 May 1907, [page 878](https://www.thekingscandlesticks.com/webs/pedigrees/878.html).
 
-It is one of only two letters of hers that are known to have been kept. She hoped that they had not worn themselves out with looking at Sydney. “I always think sightseeing is more tiring then a day’s work,” she wrote, “but you know I am an old woman now and very fond of home, and I seemed to have come to the days when all my house birds are scattered.”
+It is one of only two letters of hers that are known to have been kept. She hoped that they had not worn themselves out with looking at Sydney. “I always think sightseeing is more tiring then a day’s work,” she wrote, “but you know I am an old woman now and very fond of home - and I seemed to have come to the days when all my house birds are scattered.”
 
 [note]
-Alice to Archibald and Clara, 26 May 1907, given in type in *King’s Candlesticks*, page [878](https://www.thekingscandlesticks.com/webs/pedigrees/878.html). The original has not been seen. “Then” for “than” is in the copy, which has a dash after “scattered”.
+Alice to Archibald and Clara, 26 May 1907, given in type in *King’s Candlesticks*, page [878](https://www.thekingscandlesticks.com/webs/pedigrees/878.html). The original has not been seen. “Then” for “than” is in the copy, which has dashes after “home” and “scattered”.
 
-She gave them the news of the others. Margaret, who was nursing in Brisbane, had been at Kiaora for twelve days and had left the day before. “I shall miss her very much.” Madge and Constance had their dinner at a boarding house in Sandgate, and in the morning they “get their own breakfast and carry lunch to town”. Nell had started at a new hospital, and had written “a tremendous letter” about it.
+She gave them the news of the others. Margaret, who was nursing in Brisbane, had been at Kiaora for eleven days and had left the day before. “I shall miss her very much.” Madge and Constance had their dinner at a boarding house in Sandgate, and in the morning they “get their own breakfast and carry lunch to town”. Nell had started at a new hospital, and had written “a tremendous letter” about it.
 
 [note]
 The same letter. Margaret is “Daisy” in it.
@@ -273,7 +273,7 @@ She may not have found a buyer that day. Jack had started again the year before,
 [note]
 A Mr Hewitt’s furniture was sold at the house, still called Stanford, in November 1916: [*Daily Mail*, 8 November 1916, p. 10](https://trove.nla.gov.au/newspaper/article/215505333). So it may not have been sold in 1911. Kingsthorpe: [*Queensland Times*, 17 June 1912, p. 4](https://trove.nla.gov.au/newspaper/article/113078434). The land: [selection 6341, Toowoomba](https://www.archivessearch.qld.gov.au/items/ITM3652177), in the names of John Henry Jones and Alice Julius, 1907 to 1921, Queensland State Archives. Only the catalogue has been seen, and that it was this farm is an inference.
 
-The war began in August 1914, and Jack enlisted before the first month was out. Alice was sixty-seven. She found somebody to rent the land, and then she sold what was on it. The Army was buying horses. On the first Wednesday of November she sent hers in to the yards at Toowoomba, and she got twenty-three pounds ten for a young one and nine pounds ten for an old one that had gone in light harness. On the Saturday morning there was an auction at “Mrs. Julius’ farm”. The drays and the mower and the harrow were to go first, and after them the things out of the house, down to an armchair, a linen cupboard and an iron bedstead. Then she and Madge went back to Brisbane.
+The war began in August 1914, and Jack enlisted before the first month was out. Alice was sixty-seven. She found somebody to rent the land, and then she sold what was on it. The Army was buying horses. On the first Wednesday of November she sent hers in to the yards at Toowoomba, and she got twenty-three pounds ten for a young one and nine pounds ten for an old one that had gone in light harness. On the Saturday morning there was an auction at “Mrs. Julius’ farm”. The drays and the mower and the harrow were to go first, and after them the things out of the house, down to an armchair, a linen cupboard and an iron bedstead.
 
 [note]
 The horses: [*Toowoomba Chronicle*, 5 November 1914](https://trove.nla.gov.au/newspaper/article/285864349). The lease and the sale: *Darling Downs Gazette*, 3 November 1914, p. 8. No report of the sale itself has been found, and the order of the things sold is that of the notice. Jack: [*Darling Downs Gazette*, 1 September 1914](https://trove.nla.gov.au/newspaper/article/186003433).
@@ -284,10 +284,10 @@ Caption: The notice of the sale at Alice’s farm in November 1914.
 Credit: Darling Downs Gazette, 3 November 1914, page 8. Out of copyright. Cropped
 Source: https://www.newspapers.com/image/1002889839/
 
-They had no house now, and in October 1916 they were in rooms in Queen Street, in the middle of the city. Jack had been sent to Egypt and then to France, and that month the newspapers printed his name in a list of soldiers who were ill.
+By October 1916 she and Madge were in Brisbane, in rooms in Queen Street, in the middle of the city. Jack had been sent to Egypt and then to France, and that month the newspapers printed his name in a list of soldiers who were ill.
 
 [note]
-Madge to the Army, 26 October 1916, in Jack’s service file, National Archives of Australia, B2455, [item 7369982](https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=7369982). Jack’s life on this website tells his side of it.
+Miss M. Julius, very probably Madge, to the Army, 26 October 1916, in Jack’s service file, National Archives of Australia, B2455, [item 7369982](https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=7369982). Jack’s life on this website tells his side of it.
 
 By the time that he came home, in September 1917, she had a house again. She was seventy, and she was to live in it for nearly thirty years. It was in Kennedy Terrace, at Red Hill, and was called Stanford like the last one. The street runs along the top of one of the ridges behind the city. The other houses in the row stood up to the street. Hers was the smallest, and it was by itself a long way down the block, with a slope of open ground in front of it and the land falling away behind, so that it had the view.
 
@@ -351,7 +351,7 @@ Caption: Alice, on the right with the flowers, at the Ithaca Ladies’ Bowling C
 Credit: The Telegraph, Brisbane, 13 July 1934, page 9. National Library of Australia, Trove. Enlarged from the page scan
 Source: https://trove.nla.gov.au/newspaper/article/179929271
 
-In May 1936, when she was eighty-nine, a hundred and forty women turned out to see her portrait unveiled on the wall of the clubhouse. “It is thought that Mrs. Julius is the oldest lady player in Australia,” said the Courier-Mail. The next month the Telegraph put a photograph of her on its front page. She is on the mat in a pale hat and a long pale dress, bent nearly double, with one arm stretched out in front of her. For her ninetieth birthday she gave a party, out on the green, and presented silver cups for the others to play for, and she was still playing every Thursday.
+In May 1936, when she was eighty-nine, a hundred and forty women turned out to see her portrait unveiled. “It is thought that Mrs. Julius is the oldest lady player in Australia,” said the Courier-Mail. The next month the Telegraph put a photograph of her on its front page. She is on the mat in a pale hat and a long pale dress, bent nearly double, with one arm stretched out in front of her. For her ninetieth birthday she gave a party, out on the green, and presented silver cups for the others to play for, and she was still playing every Thursday.
 
 [note]
 *Courier-Mail*, [8 May 1936, p. 22](https://trove.nla.gov.au/newspaper/article/38470840), and [9 May 1936, p. 24](https://trove.nla.gov.au/newspaper/article/38485070). The party, on 29 April 1937: [*Telegraph*, 30 April 1937, p. 7](https://trove.nla.gov.au/newspaper/article/184067102), and, for the cups, [a report of the same week](https://trove.nla.gov.au/newspaper/article/36891853). Thursdays: [*Courier-Mail*, 1 October 1937, p. 22](https://trove.nla.gov.au/newspaper/article/37894182). The photograph: [*Telegraph*, 5 June 1936, p. 1](https://trove.nla.gov.au/newspaper/article/182961799).
@@ -369,7 +369,7 @@ Seven of Alice’s grandsons went overseas in the Second World War, and each of 
 [note]
 *Women’s Weekly*, 24 June 1950, p. 22. Other members of the family called her Garvie: *King’s Candlesticks*, page [878](https://www.thekingscandlesticks.com/webs/pedigrees/878.html).
 
-In 1942 Alice was photographed with one of them. This was John, Jack’s son, who was twenty and had just been called up into the Air Force. They are standing side by side in a garden, in front of a water tank, he in his uniform and his cap and she, hardly up to his shoulder, in a cardigan.
+Very probably in 1942, Alice was photographed with one of them. This was John, Jack’s son, who was twenty and had just been called up into the Air Force. They are standing side by side in a garden, in front of a water tank, he in his uniform and his cap and she, hardly up to his chin, in a cardigan.
 
 [note]
 The photograph: *King’s Candlesticks*, page [897](https://www.thekingscandlesticks.com/webs/pedigrees/897.html). John’s life on this website dates it between April and December 1942. Whether the garden is hers is not known.
@@ -380,7 +380,7 @@ Caption: Alice with her grandson John, Jack’s son, in his Air Force uniform, v
 Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/897.html
 
-The eldest of the seven was Ralph, who was thirty. He was Archibald’s son, and his parents lived in the bush in northern New South Wales. He had been at Singapore when it fell to the Japanese, on 15 February of that year, and nearly fifteen thousand Australians were captured there. For months hardly any letters came, and all that the Army could tell his family was that he was missing.
+Another of them was Ralph, who had been born in 1911. He was Archibald’s son, and his parents lived in the bush in northern New South Wales. He had been at Singapore when it fell to the Japanese, on 15 February of that year, and nearly fifteen thousand Australians were captured there. For months hardly any letters came from them, and in August he was still listed as missing.
 
 [note]
 Ralph: *King’s Candlesticks*, page [887](https://www.thekingscandlesticks.com/webs/pedigrees/887.html). That he was one of the seven, whom the *Women’s Weekly* does not name, is an inference. The number captured: [Australian War Memorial](https://www.awm.gov.au/encyclopedia/pow/ww2_japanese). The letters that did not come: [Department of Veterans’ Affairs](https://anzacportal.dva.gov.au/stories/australians-wartime/those-home-also-suffered-lack-news), from other families.
@@ -390,7 +390,7 @@ Alice, who was ninety-five, asked for news of him in the newspaper. On Thursday 
 [note]
 [*Courier-Mail*, 6 August 1942, p. 5](https://trove.nla.gov.au/newspaper/article/50137357). That this Mrs Julius was Alice is taken from the address, which was hers, and from Ralph’s having no wife then and his mother’s living in New South Wales: *King’s Candlesticks*, page [887](https://www.thekingscandlesticks.com/webs/pedigrees/887.html). Somebody may have sent the notice in for her.
 
-Alice waited three years to know what had happened to him. He had worked for the Japanese on the Burma Railway. He was to have been sent on to Japan, but he was too ill to be put into the ship, and it was sunk. They left him behind in the camp and gave him up for dead. He said afterwards that he “wouldn’t die to please the bastards”. In 1945 he came home to Brisbane, where Alice, at ninety-eight, was living with Madge and Mr Ford.
+It was three years before he came home. He had worked for the Japanese on the Burma Railway. He was to have been sent on to Japan, but he was too ill to be put into the ship, and it was sunk. They left him behind in the camp and gave him up for dead. He said afterwards that he “wouldn’t die to please the bastards”. When he reached Brisbane, in 1945, Alice was ninety-eight, and was living with Madge and Mr Ford.
 
 [note]
 *King’s Candlesticks*, page [887](https://www.thekingscandlesticks.com/webs/pedigrees/887.html). That he saw Alice when he came to Brisbane is not recorded.
@@ -424,7 +424,7 @@ Caption: Alice with Archibald and Clara, on the right, and one of their sons.
 Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/878.html
 
-Alice was always the first person up in that house. For the party she wore a straw hat with flowers in it, and a cardigan, and she had a stick. There was a message from three old men who remembered her in the Colonial Secretary’s office. One of them was Charles Chuter. In 1904, when her pay was cut to £100, he was a clerk in the same office on £110, and he had ended up as the head of the whole department. She told the Courier-Mail that it was one of the most wonderful days of her hundred years.
+Alice was always the first person up in that house. For the party she wore a straw hat with flowers in it, and a cardigan, and she had a stick. There was a message from three men who remembered her in the Colonial Secretary’s office. One of them was Charles Chuter. In 1904, when her pay was cut to £100, he was a clerk in the same office on £110, and he had ended up as the head of the whole department. She told the Courier-Mail that it was one of the most wonderful days of her hundred years.
 
 [note]
 [*Courier-Mail*, 9 May 1947, p. 3](https://trove.nla.gov.au/newspaper/article/49333649), and [*Truth*, 11 May 1947, p. 23](https://trove.nla.gov.au/newspaper/article/203126035). The *Courier-Mail* reports what she told it, and does not say that it is quoting her. Chuter’s pay: [Queensland Blue Book for 1904](https://archive.org/details/QueenslandBlueBookForTheYear1904/page/n48/mode/1up), p. 31. Her hat, her cardigan and the stick are described from the photographs.
@@ -444,7 +444,7 @@ Source: https://www.thekingscandlesticks.com/webs/pedigrees/878.html
 Somebody got them all into one photograph, in the garden. Alice is in the front in her hat, between Constance and Madge. Jack and Archibald, white-haired, in their suits, stand one at each end of the row behind, with Nell and Margaret between them. A tame kangaroo has walked into the front of the picture. None of the six is under sixty. The Telegraph said that the family had come together “for the first time for many years”. As far as is known they had not all been with their mother at one time since January 1890, when Archibald was sent away to school.
 
 [note]
-The photograph, and the names of the people in it: *King’s Candlesticks*, page [878](https://www.thekingscandlesticks.com/webs/pedigrees/878.html). “For the first time for many years”: *Telegraph*, 8 May 1947. That no earlier day is known is not proof that there was none.
+The photograph, and the names of the people in it: *King’s Candlesticks*, page [878](https://www.thekingscandlesticks.com/webs/pedigrees/878.html). It has no date. That it was taken on the birthday is very probable, because everybody is in the clothes that they wear in the picture of the party. “For the first time for many years”: *Telegraph*, 8 May 1947. That no earlier day is known is not proof that there was none.
 
 [picture 33d]
 Kind: L
@@ -458,10 +458,10 @@ Caption: Alice and the kangaroo.
 Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/878.html
 
-She lived for four years more, with Constance, Madge and, until he died in 1948, Mr Ford. In 1950, when she was a hundred and three, the Courier-Mail came to photograph her with a cup of tea, because she had six a day, and reported that on her birthday she had also had a glass of wine, “to the astonishment of her friends”. She was keen, it said, to get to a hundred and four.
+She lived for four years more at Scott’s Point. Mr Ford died in 1948, and by 1950 she was living with Madge. That year, when she was a hundred and three, the Courier-Mail came to photograph her with a cup of tea, because she had six a day, and reported that on her birthday she had also had a glass of wine, “to the astonishment of her friends”. She was keen, it said, to get to a hundred and four.
 
 [note]
-[*Courier-Mail*, 9 May 1950, p. 3](https://trove.nla.gov.au/newspaper/article/49732628). Frank Ford’s death, in September 1948: *King’s Candlesticks*, page [880](https://www.thekingscandlesticks.com/webs/pedigrees/880.html).
+[*Courier-Mail*, 9 May 1950, p. 3](https://trove.nla.gov.au/newspaper/article/49732628). Frank Ford’s death, in September 1948: *King’s Candlesticks*, page [880](https://www.thekingscandlesticks.com/webs/pedigrees/880.html). That she was living with Madge: *Women’s Weekly*, 24 June 1950, p. 22.
 
 [picture 33te]
 Kind: N
@@ -469,10 +469,10 @@ Caption: Alice on her 103rd birthday, 8 May 1950, with a cup of tea.
 Credit: The Courier-Mail, Brisbane, 9 May 1950, page 3. National Library of Australia, Trove. Enlarged from the page scan
 Source: https://trove.nla.gov.au/newspaper/article/49732628
 
-She turned a hundred and four on 8 May 1951, and died at home at Scott’s Point on Saturday 4 August, with all six of her children still living. She was cremated. The Brisbane Telegraph reported her death under the heading “Centenarian first typist”, and told its readers that she had sent for a typewriter and gone to the Government offices to look for work.
+She turned a hundred and four on 8 May 1951, and died at home at Scott’s Point on Saturday 4 August, with all six of her children still living. The Brisbane Telegraph reported her death under the heading “Centenarian first typist”, and told its readers that she had sent for a typewriter and gone to the Government offices to look for work.
 
 [note]
-The notice of her death: [*Courier-Mail*, 10 August 1951](https://trove.nla.gov.au/newspaper/article/50233917). It names a crematorium, and does not say which. The report: [*Brisbane Telegraph*, 10 August 1951, p. 36](https://trove.nla.gov.au/newspaper/article/212197043). Both have been seen only in search extracts. The later deaths of her children: *King’s Candlesticks*, pages [879](https://www.thekingscandlesticks.com/webs/pedigrees/879.html), [880](https://www.thekingscandlesticks.com/webs/pedigrees/880.html), [882](https://www.thekingscandlesticks.com/webs/pedigrees/882.html), [884](https://www.thekingscandlesticks.com/webs/pedigrees/884.html), 892 and [894](https://www.thekingscandlesticks.com/webs/pedigrees/894.html).
+The notice of her death: [*Courier-Mail*, 10 August 1951](https://trove.nla.gov.au/newspaper/article/50233917). The report: [*Brisbane Telegraph*, 10 August 1951, p. 36](https://trove.nla.gov.au/newspaper/article/212197043). Both have been seen only in search extracts. The later deaths of her children: *King’s Candlesticks*, pages [879](https://www.thekingscandlesticks.com/webs/pedigrees/879.html), [880](https://www.thekingscandlesticks.com/webs/pedigrees/880.html), [882](https://www.thekingscandlesticks.com/webs/pedigrees/882.html), [884](https://www.thekingscandlesticks.com/webs/pedigrees/884.html), 892 and [894](https://www.thekingscandlesticks.com/webs/pedigrees/894.html).
 
 [sources Family papers]
 *The King’s Candlesticks*, the history of the Julius family on the web: the pages of [Alice](https://www.thekingscandlesticks.com/webs/pedigrees/878.html), [Arthur](https://www.thekingscandlesticks.com/webs/pedigrees/877.html), [his father](https://www.thekingscandlesticks.com/webs/pedigrees/847.html) and his brothers [Charles](https://www.thekingscandlesticks.com/webs/pedigrees/851.html) and [Percy](https://www.thekingscandlesticks.com/webs/pedigrees/898.html), and the [letter from the lawyer, Hull](https://www.thekingscandlesticks.com/webs/pedigrees/935.html); of her children [Margaret](https://www.thekingscandlesticks.com/webs/pedigrees/879.html), [Madge](https://www.thekingscandlesticks.com/webs/pedigrees/880.html), [Nell](https://www.thekingscandlesticks.com/webs/pedigrees/882.html), [Archibald](https://www.thekingscandlesticks.com/webs/pedigrees/884.html), Constance and [Jack](https://www.thekingscandlesticks.com/webs/pedigrees/894.html); of Archibald’s wife [Clara](https://www.thekingscandlesticks.com/webs/pedigrees/885.html), Arthur’s nephew [Reginald](https://www.thekingscandlesticks.com/webs/pedigrees/854.html), and her grandsons [Ralph](https://www.thekingscandlesticks.com/webs/pedigrees/887.html) and [John](https://www.thekingscandlesticks.com/webs/pedigrees/897.html); and of [the house in Kennedy Terrace](https://www.thekingscandlesticks.com/webs/pedigrees/896.html). It prints Alice’s two letters, of 26 May 1907 and 17 January 1909. The originals have not been seen.
