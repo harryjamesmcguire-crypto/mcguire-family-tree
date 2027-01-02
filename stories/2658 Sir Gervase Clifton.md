@@ -1,11 +1,14 @@
 # 2658 Sir Gervase Clifton
 
-The Cliftons were at Clifton, by Nottingham, for hundreds of years, and a great many of them were Sir Gervase. This one had a licence on 7 November 1456 to marry Alice Neville, a widow, from Rolleston. He married again in 1483, and died in London on 12 May 1491. They took him home to Clifton.
+The Cliftons were at Clifton, by Nottingham, for hundreds of years, and a great many of them were Sir Gervase. This one was in Henry VI’s time. He married Alice Neville, from Rolleston, and their daughter Catherine was the second wife of Sir Thomas Blount. With so many of the same name, nobody can be quite sure that they have got hold of the right one.
+
+[picture p-clifton]
+Kind: P
+Caption: St Mary’s, Clifton, by Nottingham, the church of the Cliftons.
+Credit: Alan Murray-Rust, Wikimedia Commons, licensed CC BY-SA 2.0
+Source: https://commons.wikimedia.org/wiki/File:St_Mary's,_Clifton,_Nottingham_(geograph_1336733).jpg
+
+There is something wrong in this part of the pedigree. The Gervase who married Alice Neville had his licence for it in November 1456. Catherine’s husband died in 1468, and she had a son by then. So she was too old to be their daughter. She may have belonged to the Gervase who died in 1453, and nobody has shown it yet.
 
 [note]
-[“The Clifton Family”, *ocotilloroad.com*](https://ocotilloroad.com/geneal/clifton1.html), from Thoroton’s *Nottinghamshire* and the wills in *Testamenta Eboracensia*. Published, and not checked against the records.
-
-Two of his daughters are in this tree. Adelina married Sir Edward Stanhope. Catherine was the second wife of Sir Thomas Blount, and with so many of the same name nobody can be quite sure that she was this Gervase’s.
-
-[note]
-For Adelina, [“The Clifton Family”, *ocotilloroad.com*](https://ocotilloroad.com/geneal/clifton1.html), from Thoroton’s *Nottinghamshire* and the wills in *Testamenta Eboracensia*. The Clifton pedigree does not name Catherine. She is placed here because her mother is said to have been Alice Neville of Rolleston. Published, and not checked against the records.
+For the licence, [“The Clifton Family”, *ocotilloroad.com*](https://ocotilloroad.com/geneal/clifton1.html), from Thoroton’s *Nottinghamshire* and the wills in *Testamenta Eboracensia*. For 1468, the page of Catherine Clifton in this tree. The rest is worked out from the two dates. Not yet proven.

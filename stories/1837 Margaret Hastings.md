@@ -1,5 +1,6 @@
 # 1837 Margaret Hastings
 
-Margaret had two husbands, and she seems to have married the children to each other. She was a Hastings. The first was Sir John Wingfield, of Letheringham, in Suffolk. The second was Sir John Russell, and Elizabeth was theirs, and she was given to Sir Robert Wingfield, who had Letheringham. If Sir Robert was Margaret’s own son then that cannot be right, because Elizabeth would have been his sister. So he may have been a nephew, or a son of Sir John’s by somebody else.
+Margaret was a daughter of Sir Hugh Hastings, of Elsing in Norfolk, and she had two husbands. The first was Sir John Wingfield, of Letheringham, in Suffolk. The second, some time after 1389, was Sir John Russell, who looked after the King’s horses. He had children of his own already. After she died, in 1397, he married his daughter Elizabeth to the Wingfield heir.
 
-She died in 1397.
+[note]
+[“Russell, Sir John”, *The History of Parliament, 1386 to 1421*](https://www.historyofparliamentonline.org/volume/1386-1421/member/russell-sir-john-1405). Probable.
