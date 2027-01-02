@@ -1,6 +1,6 @@
 # 6368 Katherine Fitton
 
-Katherine Fitton was the wife of John Mere, and had a daughter Mary, when the heralds came round in 1580. Mary was not married then. It is very likely that she is the Mary who married William Domvile, but nothing that has been found says so.
+Katherine was one of the children of Sir Edward Fitton, of Gawsworth, and she married John Mere. Her daughter Mary married William Domvile, of Lymm.
 
 [note]
-[*The Visitation of Cheshire, 1580*](https://archive.org/details/visitationofches00glov), Mere of Mere. [Ormerod’s *History of Cheshire*, volume 1, page 436](https://archive.org/details/historyofcountyp00orme/page/436/mode/1up). Not yet proven.
+[George Ormerod, *The History of the County Palatine and City of Chester*, 1819, volume 1](https://archive.org/details/historyofcountyp00orme), page 363, Mere of Mere; [George Ormerod, *The History of the County Palatine and City of Chester*, 1819, volume 3](https://archive.org/details/historyofcountyp03orme), pages 290 to 293, Fitton of Gawsworth. Published, and not checked against the records.
