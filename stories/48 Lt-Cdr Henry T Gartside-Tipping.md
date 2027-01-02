@@ -610,7 +610,13 @@ The same source as for the paragraph after this one.
 
 “No, he was not nervous.”
 
+[note]
+The same source as for the lines on either side of this one.
+
 “Did he appear to understand what he was about?”
+
+[note]
+The same source as for the lines on either side of this one.
 
 “Well, we thought so,” said Robinson. “We did not want to go broadside on to the sea.”
 
@@ -791,6 +797,9 @@ The secretary of the lifeboat was a clergyman, Mr Gillmor. He found Cherry on th
 The same. On the quay it was disputed whether the flag was a signal of distress.
 
 “Won’t you launch the lifeboat?” said Mr Gillmor.
+
+[note]
+The same source as for the lines on either side of this one.
 
 “No, I must think of myself,” said Cherry, and walked away. Later that morning he gave another reason. “The boat would live,” he said, “but the men would be washed out.”
 
