@@ -25,10 +25,15 @@ That summer Edward voted for William Gladstone, the future Prime Minister, who w
 [note]
 [*A Collection of Fifteen Poll Books for the Borough of Newark*, 1826 to 1847](https://www.google.com.au/books/edition/A_Collection_of_fifteen_Poll_Books_for_t/dgZ52wytpFQC), 1841, p. 8: “Duckworth Edward, James’ Row”, for Gladstone and Lord John Manners. The visits: Brown, [*A History of Newark-on-Trent*](https://archive.org/details/cu31924091777478), volume 2, p. 248, who says that the candidates went into every house, whether or not there was a voter in it, and reckons that Gladstone, who was elected there five times, made ten thousand visits. He had stood in 1832, 1835 and 1837. Edward could vote because at Newark any man could who kept a house and paid the rates.
 
-Mary was about 70 when John was sent away. He had probably been in prison once before, for stealing some rope at Newark in 1835, when he was 19, and had then joined the army. In August 1842 he was very probably the soldier who was sentenced to seven years’ transportation for hitting a corporal, and a year later he was landed in Tasmania. Another of her sons was very probably the James Duckworth, a bricklayer’s labourer, who was convicted at Newark in January 1842 of stealing from a brewery.
+Mary was about 70 when John was sent away. He had probably been in prison once before, for stealing some rope at Newark in 1835, when he was 19, and had then joined the army. In August 1842 he was very probably the soldier who was sentenced to seven years’ transportation for hitting a corporal, and a year later he was landed in Tasmania.
 
 [note]
-John: the Newark sessions of [18 July 1835](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSNM-RYBS), image at FamilySearch, which gives no age or parent, and his own page for the rest. James: *Nottingham Review*, 7 January 1842, p. 5, seen as an extract, and the Newark sessions at FamilySearch, where a James Duckworth was convicted again in 1844, very probably for an assault (*Review*, 1 March 1844, p. 4), and an Edward in 1843. We have not read what Edward had done, or whether he was the son Mary lived with.
+John: the Newark sessions of [18 July 1835](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSNM-RYBS), image at FamilySearch, which gives no age or parent, and his own page for the rest.
+
+Two more of her sons were very probably in prison in those years. James, a bricklayer’s labourer, was found guilty in January 1842 of stealing iron staples, fifty nails and a few other things from a brewery at Newark, and was given two months. In the spring of 1845 it was Edward, with whom Mary had been living in 1841. He pleaded guilty to stealing fourteen pounds of soap, seven pounds of sugar and five pounds of nutmegs, and was sent to the house of correction at Southwell for four months with hard labour. The nutmegs were the dearest, and were said to be worth a pound. They and the rest belonged to Joseph Branston, very probably the man who was mayor of Newark that year, and to another Branston.
+
+[note]
+Both are in the minutes of the Newark sessions, images at FamilySearch: [James](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSNM-RKXC), for a theft on 19 November 1841 from Abraham Howe and others, where the edge of the page is lost and with it the names of two of the things, and [Edward](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSNM-RRQS), “laborer”, for a theft on 26 February 1845. The indictments give no ages or parents. That these were Mary’s sons is from the names, the town and, for Edward, the trade that he has in the census of 1841. James’s trade and the brewery are in the *Nottingham Review*, 7 January 1842, p. 5, seen as an extract. A James Duckworth was also convicted on 18 April 1844, [under the Poor Law Act](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSNM-RKJY); what he had done is not said. Joseph Branston was elected mayor in 1844, by the list in Brown’s *Annals of Newark*.
 
 In the spring of 1851 Mary was living with another son, Richard, a farm labourer, in Mount Pleasant, with his wife Ann and a daughter of eleven who was at school. By the autumn of 1853 her home was in James’s Row again, where she had lived with Edward. She died on Saturday 8 October.
 
@@ -39,7 +44,7 @@ Census of 1851, as above; the boatman next door, Thomas Donald, had a wife named
 - Registers of St Mary Magdalene, Newark, 1798 to 1815, transcribed on [FreeREG](https://www.freereg.org.uk).
 - Censuses of Newark, 1841 and 1851, seen on Ancestry.
 - *Nottinghamshire Guardian*, 13 October 1853; *Nottingham Review*, 1827 to 1844, and *Nottingham Journal*, 1853, seen as extracts on the British Newspaper Archive.
-- Newark sessions, 1835 to 1844, images at FamilySearch.
+- Newark sessions, 1835 to 1845, images at FamilySearch.
 
 [sources Newark]
 - Cornelius Brown, [*The Annals of Newark-upon-Trent*](https://archive.org/details/annalsofnewarkup00browuoft), 1879, and [*A History of Newark-on-Trent*](https://archive.org/details/cu31924091777478), volume 2, 1907.
