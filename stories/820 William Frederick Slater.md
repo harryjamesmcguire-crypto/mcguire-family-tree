@@ -18,8 +18,8 @@ William married Fannie Postle in Sydney in 1880, and they had a daughter, Fanny.
 Indexes of New South Wales: marriages 1069/1880 and 1546/1897, and birth 4859/1881. His first wife: [*Sydney Morning Herald*, 7 July 1893](https://trove.nla.gov.au/newspaper/article/13933060). Cecil’s baptism at Bulli, 15 April 1900, and Fanny’s marriage to Thomas Edward Weeks, St Michael’s, Wollongong, June 1900: Anglican parish registers of Sydney, on Ancestry. Both call the father William Frederick Slater, brickmaker. The marriage register writes Fanny’s mother as Fanny Purcell and not Postle, which is not explained.
 
 [picture 820a]
-Kind: P
-Caption: The signatures in the marriage register of St Michael’s, Wollongong, for the wedding of William’s daughter Fanny in June 1900. The one at the top right is very probably William’s own, as a witness. No photograph of him has been found.
+Kind: O
+Caption: The signatures of the witnesses in the marriage register of St Michael’s, Wollongong, at the wedding of William’s daughter Fanny in June 1900. The one at the top is very probably William’s own. No photograph of him has been found.
 Credit: Marriage register of St Michael’s, Wollongong, 1876 to 1900, Anglican Church Diocese of Sydney, on Ancestry. Cropped
 Source: https://www.ancestry.com.au/imageviewer/collections/61177/images/45578_wol%5Ema18761900-00049?pId=900445252
 

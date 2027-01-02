@@ -48,7 +48,7 @@ Elizabeth died in Brisbane on 19 March 1966, aged 87. There is a plaque to her a
 Index of deaths, Queensland, 1966/B/79657. The plaque: Find a Grave, as above.
 
 [picture 821a]
-Kind: P
+Kind: T
 Caption: Elizabeth’s plaque at the Mount Thompson crematorium in Brisbane.
 Credit: Find a Grave, memorial 259979494, photographer not named in the index on Ancestry
 Source: https://www.findagrave.com/memorial/259979494/elizabeth-matilda-slater
