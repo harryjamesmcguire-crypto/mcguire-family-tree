@@ -3,10 +3,10 @@ const $=i=>document.getElementById(i),el=(t,x,o={})=>Object.assign(document.crea
 const plain=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘]/g,"'");
 const SOLO=!!window.ONE,VER=window.V||{},EXT=['webp','jpeg','jpg','png'];
 // ---- data comes in small files, each asked for when it is needed; in the single-file copy they are all inside the page
-const waiting={};window.T=(n,d)=>{waiting[n]?.(d);delete waiting[n]};
+window.T=(n,d)=>document.currentScript.ok?.(d);
 const ready=new Promise(r=>document.readyState==='loading'?addEventListener('DOMContentLoaded',r,{once:true}):r());
 const bytes=t=>{const b=atob(t),a=new Uint8Array(b.length);for(let i=0;i<b.length;i++)a[i]=b.charCodeAt(i);return a};
-const kept={},get=n=>kept[n]??=(SOLO?ready.then(()=>{const e=$('d-'+n);return new Response(new Blob([bytes(e.textContent)]).stream().pipeThrough(new DecompressionStream('gzip'))).json().then(d=>{e.remove();return d})}):new Promise((ok,no)=>{const s=el('script');waiting[n]=ok;s.src=`d/${n}.js?v=${VER[n]||''}`;s.onload=()=>s.remove();s.onerror=()=>{s.remove();no(Error(n))};document.head.append(s)})).catch(e=>{delete kept[n];throw e});
+let past='';const kept={},get=n=>kept[n]??=(SOLO?ready.then(()=>{const e=$('d-'+n);return new Response(new Blob([bytes(e.textContent)]).stream().pipeThrough(new DecompressionStream('gzip'))).json().then(d=>{e.remove();return d})}):new Promise((ok,no)=>{const s=el('script');s.ok=ok;s.src=`d/${n}.js?v=${VER[n]||''}${past}`;s.onload=()=>s.remove();s.onerror=()=>{s.remove();no(Error(n))};document.head.append(s)})).catch(e=>{delete kept[n];throw e});
 const pic=(k,small)=>SOLO?`data:image/avif;base64,${$('i-'+k[0])?.textContent||''}`:small?`t/${k[0]}.webp`:`p/${k[0]}.${EXT[k[7]]}`;
 const SURE={d:'Documented',p:'Probable',b:'Published, not yet checked',u:'Not yet proven',l:''};
 const CLS=s=>s==='u'?'u_':s;
@@ -16,8 +16,13 @@ const P=new Map(),REC={};let META,LIFE=[],sel=null,focus=null,view='family',LINK
 const lazy=new IntersectionObserver(a=>a.forEach(e=>{if(e.isIntersecting){lazy.unobserve(e.target);e.target.src=pic(e.target.k)}}),{rootMargin:'900px'});
 const src=(im,k,small)=>{im.decoding='async';if(!SOLO)im.src=pic(k,small);else if(im.loading==='lazy'){im.k=k;lazy.observe(im)}else im.src=pic(k);return im};
 // a person's story and the words under their pictures
-const load=p=>p.b0?Promise.resolve(p):!p.w&&!p.pics.length?(p.b0=[],Promise.resolve(p)):get('s'+p.sh).then(o=>{const d=o[p.id];if(p.b0)return p;d.p.forEach((q,i)=>{p.pics[i][2]=q[0];p.pics[i][3]=q[1];p.pics[i][4]=q[2]});p.b0=d.b;p.notes=new Map(d.n||[]);p.refs=d.r||[];p.t=d.b.filter(b=>typeof b==='string').join('\n');p.q=plain(p.t);return p});
-let every=null,all4=false;const loadAll=()=>every??=Promise.all([...P.values()].filter(p=>p.w||p.pics.length).map(load)).then(()=>{all4=true}).catch(e=>{every=null;throw e});
+const take=p=>get('s'+p.sh).then(o=>{const d=o[p.id];if(p.b0)return p;if(d?.p.length!==p.pics.length||d.p.some((q,i)=>q[3]!==p.pics[i][0]))throw Error('s'+p.sh);d.p.forEach((q,i)=>{p.pics[i][2]=q[0];p.pics[i][3]=q[1];p.pics[i][4]=q[2]});p.b0=d.b;p.notes=new Map(d.n||[]);p.refs=d.r||[];p.t=d.b.filter(b=>typeof b==='string').join('\n');p.q=plain(p.t);return p});
+// each publishing can move a story to another file, and a page opened before it still has the old list. So when a story is not where it should be, the list is fetched afresh, past the browser's store, and the story is asked for once more
+let lists=0,asking=null;const relist=n=>n!==lists?Promise.resolve():asking??=fetch(location.pathname+'?'+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('list');return r.text()}).then(t=>{const v=JSON.parse(/var V=(\{[^}]*\})/.exec(t)[1]),same=v.tree===VER.tree;past='&t='+Date.now();for(const k in v)if(k==='tree'||/^s\d/.test(k))VER[k]=v[k];for(const k in kept)if(/^s\d/.test(k)||k==='tree'&&!same)delete kept[k];return same?null:get('tree')}).then(m=>{
+ // only people whose story has not been read yet; a picture already on the page stays the same object. Somebody who no longer has a story is marked -1, so that a search can pass over them
+ if(m)P.forEach(p=>{if(!p.b0)p.sh=-1});m?.st.forEach(([i,sh,w,sn,pk,pics,life])=>{const p=P.get(i);if(!p||p.b0)return;const old=p.pics;Object.assign(p,{sh,w,sn,pk});if(p.life&&life)p.life=life;p.pics=pics.map(k=>Object.assign(old.find(o=>o[0]===k[0])||[,,'','',''],{0:k[0],1:k[1],5:k[2],6:k[3],7:k[4]}))});lists++}).finally(()=>{asking=null});
+const load=p=>{if(p.b0)return Promise.resolve(p);if(!p.w&&!p.pics.length){p.b0=[];return Promise.resolve(p)}const n=lists;return take(p).catch(e=>{if(SOLO)throw e;return relist(n).then(()=>take(p))})};
+let every=null,all4=false;const loadAll=()=>every??=Promise.all([...P.values()].filter(p=>p.w||p.pics.length).map(p=>load(p).catch(e=>{if(p.sh>=0)throw e}))).then(()=>{all4=true}).catch(e=>{every=null;throw e});
 const col=p=>p.b==null?'var(--b9)':`var(--b${p.b})`;
 const line=p=>{const a=[];for(;p;p=P.get(p.c))a.push(p);return a};
 const rel=p=>{const k=p.d,f=p.g==='F',c=p.g==='C';if(!k)return'Where the tree starts';if(k===1)return p.n;const g=c?'grandparents':f?'grandmother':'grandfather';return k===2?`Harry’s ${g}`:k===3?`Harry’s great-${g}`:`Harry’s ${k-2}x great-${g}`};
