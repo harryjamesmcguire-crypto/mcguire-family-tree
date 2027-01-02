@@ -26,7 +26,10 @@ Then they moved about for Jim’s work. In 1930 they were at a sawmill at Cawong
 
 Florrie had married Sandy O’Brien, and they had a small child. In August 1935 he was carting stone for a relief road at Cawongla. On the morning of the 12th he had gone to the fire to get hot water for his tea when a blast in the quarry threw a rock that struck him in the chest and killed him. He was 33. Mr Foley, who had married Jim and Eileen, took the funeral. The men on the job worked a shift and gave the wages to Florrie. She sued, and the next March a jury awarded her and the child £1,226.
 
-By 1936 Jim and Eileen had come to Wynnum, on Moreton Bay, on the edge of Brisbane, where Jim’s parents lived, and another son was born the next year. Her mother was probably still in the Lismore district. Jim’s family were close by. His sister Doris was at Wynnum Heights, and in 1937 his brother Lionel married a girl whose parents lived in Tingal Road, the same road as his own.
+By 1936 Jim and Eileen had come to Wynnum, on Moreton Bay, on the edge of Brisbane, where Jim’s parents lived, and another son was born the next year. Her mother followed them, and in 1937 she was living in the same street as they were. Jim’s family were close by. His sister Doris was at Wynnum Heights, and in 1937 his brother Lionel married a girl whose parents lived in Tingal Road, the same road as his own.
+
+[note]
+Australian electoral rolls, Wynnum, 1937, on Ancestry, read on the images: Elizabeth Slater, Eileen and Jim are all in Allen Street.
 
 The Mrs J. Poole who helped at Wynnum North State School in those years was very probably Eileen. She was on the refreshments at the school fete in June 1939, and that October she and Jim helped to run the fancy dress ball for 120 children, where a Stanley Poole won one of the prizes. At the next fete, in June 1940, she was on the jumble stall while Jim ran the coconut shy. France was falling to the Germans that month. The children had made sixty “hussifs” in a week, which were little sewing kits for the soldiers to mend their clothes with. In April 1941 she was selling sweets at a garden party for the Comforts Fund, which sent the troops things like socks and tobacco.
 
@@ -34,6 +37,9 @@ Early in 1942, with the Japanese coming south, the state schools along the coast
 
 Stanley died on 27 May 1951, at 16. Nothing has been found to say how. In June she and Jim put a notice in the Telegraph to thank their relatives and friends, and Mr Nommensen, the clergyman at Wynnum, for their telegrams, letters and flowers “in the sad loss of our beloved Son & Brother, Stanley”. Stanley’s name is on the plaque at Mount Thompson crematorium that he shares with Jim’s parents.
 
-In April 1954 the Courier-Mail had the notice of her silver wedding. She and Jim named the church at Dunoon in it, and Mr Foley, who had died since. By then they were at 286 Tingal Road, which was also his father’s address when he died in 1962. Jim’s father was 78 and a widower, so a good part of looking after him probably fell to her, until he died in 1962. They were still there in 1963. Her mother lived to 87 and died in Brisbane in 1966.
+In April 1954 the Courier-Mail had the notice of her silver wedding. She and Jim named the church at Dunoon in it, and Mr Foley, who had died since. By then they were at 286 Tingal Road, which was also his father’s address when he died in 1962. Jim’s father was 78 and a widower, so a good part of looking after him probably fell to her, until he died in 1962. They were still there in 1963, and by then Eileen’s mother was living with them, at about 85. She died in Brisbane in 1966, aged 87.
+
+[note]
+Australian electoral roll, Wynnum, 1963, on Ancestry, read on the image: Elizabeth Slater is at the same number as Eileen and Jim. Her mother’s death: index of deaths, Queensland, 1966/B/79657.
 
 Jim died in March 1978. Eileen was on the electoral roll at Moreton Avenue, Wynnum Heights, in 1980, still with “home duties” beside her name, as it had been fifty years before. She died on 5 June 1983, aged 79. No letter of hers has been found, so there is nothing yet in her own words except the notices that she and Jim put in the paper together.

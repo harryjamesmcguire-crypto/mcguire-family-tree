@@ -10,7 +10,7 @@ He was very quick. He was having dinner with Henry II at Shrewsbury, and made a 
 [note]
 [*Dictionary of National Biography*, 1908 edition, volume 14](https://archive.org/details/b33778516_0014), Owain Cyveiliog.
 
-He had been on every side there was, as his son and his grandson were after him. When he was old he founded an abbey, Strata Marcella, by the Severn near Welshpool, and he went into it as a monk, and died there.
+He had fought for the English and against them, as his son and his grandson were after him. When he was old he founded an abbey, Strata Marcella, by the Severn near Welshpool, and he went into it as a monk, and died there.
 
 [note]
 [*Dictionary of National Biography*, 1908 edition, volume 14](https://archive.org/details/b33778516_0014), Owain Cyveiliog. Probable. Some scholars now think that the poem was written for him and not by him. What it says is from the poem, “Hirlas Owain”.

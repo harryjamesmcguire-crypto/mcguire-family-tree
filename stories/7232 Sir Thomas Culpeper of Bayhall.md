@@ -1,6 +1,6 @@
 # 7232 Sir Thomas Culpeper of Bayhall
 
-Thomas lived to be very old. He made his will in French in October 1427, and his tomb was already carved and waiting for him in Bayham Abbey.
+Thomas lived to be very old. He made his will in French in October 1428, and his tomb was already carved and waiting for him in Bayham Abbey.
 
 [note]
 [W. D. Attree and J. H. L. Booker, “The Sussex Colepepers”, *Sussex Archaeological Collections*, volume 47](https://archive.org/details/sussexarchaeolog47suss), pages 54 to 56.

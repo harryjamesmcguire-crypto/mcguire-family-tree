@@ -1,6 +1,6 @@
 # 6865 Robert Leycester, the first of Toft
 
-When he was young Robert and his friend John Legh of Booths got into Sir Geoffrey Massy’s deer park at Tatton one night. They beat up Sir Geoffrey’s man, Dennis Holland, and chased and killed the deer. It went to arbitration in about 1442, and they were ordered to pay £20 each.
+Robert and John Legh of Booths of Booths got into Sir Geoffrey Massy’s deer park at Tatton one night. They beat up Sir Geoffrey’s man, Dennis Holland, and chased and killed the deer. It went to arbitration in about 1442, and they were ordered to pay £20 each.
 
 [note]
 [George Ormerod, *The History of the County Palatine and City of Chester*, 1819, volume 1](https://archive.org/details/historyofcountyp00orme), pages 384 to 387, Leycester of Toft.

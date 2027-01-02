@@ -10,7 +10,7 @@ In June 1420 he was one of three men given the job of taking the Duke of Bourbon
 [note]
 [*Sussex Archaeological Collections*, volume 8, 1856](https://archive.org/details/sussexarchaeolog08suss), pages 104 to 122, the family of Hoo.
 
-Eleanor Felton, his wife, was a widow. The tree comes down from both of her marriages, so she is on it twice.
+His wife Eleanor Felton, who is Helen on this tree, was the widow of Sir Robert de Ufford. The tree comes down from both of her marriages, so she is on it twice.
 
 [note]
-[*Sussex Archaeological Collections*, volume 8, 1856](https://archive.org/details/sussexarchaeolog08suss), pages 104 to 122, the family of Hoo. Probable.
+[*Sussex Archaeological Collections*, volume 8, 1856](https://archive.org/details/sussexarchaeolog08suss), pages 104 to 122, the family of Hoo. Probable. Her first husband is from [*The Complete Peerage*, second edition, volume 6](https://archive.org/details/completepeerageo06coka_0), page 562.
