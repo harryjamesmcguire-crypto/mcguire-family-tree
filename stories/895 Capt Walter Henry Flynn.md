@@ -120,7 +120,10 @@ They buried him on the Saturday, with full military honours. The Royal Artillery
 
 People stood along both sides of Lord Street to watch. Three volleys were fired over the grave. The Blackburn Standard wrote of “the huge coffin of this late stalwart soldier”, but there were two coffins, one inside the other, so it may say little about his size. It ended by calling him “a brave, kind, and considerate officer”.
 
-He left his wife about £2,000. That October the men at Southport held their yearly prize shooting, and one of the things they shot for was the silver cup given by “the late Adjutant Flynn”. In 1876 his widow married a young doctor named George Coombe, who became Sir George Pilkington. Annie Louisa died in 1880, when she was 12, and what became of Ethel is not known. Mary, the eldest, used her father’s third name as she grew up, spelt Stuart, and by the time she was 25 the papers knew her as Miss Stuart Pilkington. She married Henry Gartside-Tipping. In 1917 she was working in a canteen for the French army, close to the front, when a French soldier shot her dead, and she was given a military funeral too.
+He left his wife about £2,000. That October the men at Southport held their yearly prize shooting, and one of the things they shot for was the silver cup given by “the late Adjutant Flynn”. In 1876 his widow married a young doctor named George Coombe, who became Sir George Pilkington. Annie Louisa died in 1880, when she was 12. Ethel was married in London in 1891 to Charles Medcalf, and outlived her mother. Mary, the eldest, used her father’s third name as she grew up, spelt Stuart, and by the time she was 25 the papers knew her as Miss Stuart Pilkington. She married Henry Gartside-Tipping. In 1917 she was working in a canteen for the French army, close to the front, when a French soldier shot her dead, and she was given a military funeral too.
+
+[note]
+For Ethel only: marriage index, Hackney, April to June 1891, 1b 835; *Southport Guardian*, 19 March 1921, p. 8 (an extract), where her mother’s will names “her daughter, Mrs. Medcalf”.
 
 [picture 895fu]
 Kind: N
