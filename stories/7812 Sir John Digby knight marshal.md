@@ -1,5 +1,10 @@
 # 7812 Sir John Digby, knight marshal
 
+John was the third son of Sir Everard Digby of Tilton and Jacquetta Ellis, by the family’s pedigree of 1618 or 1619. Some later books say that this Everard was killed in battle, at Towton in 1461 or at Barnet in 1471. They seem to have mixed him up with his own father, who was killed at Towton.
+
+[note]
+[*The Visitation of the County of Rutland in the Year 1618 to 1619*](https://archive.org/details/visitationofcoun00camd), the pedigree of Digby; [Stirnet, the pedigree of Digby](https://stirnet.com/genie/data/british/dd/digby01.php), for what the later books say. That they have mixed up the father and the son is a guess made for this tree. Published, and not checked against the records.
+
 John was knighted for what he did at the battle of Bosworth, in 1485, where Henry VII won the crown. Afterwards he was Knight Marshal, and kept order in the King’s household. He was sheriff of Rutland three times and of Warwickshire once.
 
 [note]
