@@ -221,10 +221,10 @@ Caption: Dr John Bowring in 1826. James proposed him at Blackburn in 1832, and n
 Credit: John King, National Portrait Gallery, London, public domain
 Source: https://commons.wikimedia.org/wiki/File:Sir_John_Bowring_by_John_King.jpg
 
-James’s father, who was called James too, had started as somebody else’s bookkeeper. By the time his sons joined him he had a warehouse of his own, where he bought cloth from the families who wove it in their cottages, and sold it. In November 1837 he died suddenly, and it was left to the two of them.
+James’s father, who was called James too, had started as somebody else’s bookkeeper. By the time his sons joined him he had a warehouse of his own, and sold raw cotton and yarn to the spinners and weavers of the town. In November 1837 he died suddenly, and it was left to the two of them.
 
 [note]
-The bookkeeper: Lewis, p. 347, from a speech by John Baynes in 1857. The father died on 29 November 1837: *Manchester Courier*, 9 December 1837, p. 3, seen in a search extract; G. C. Miller has the 30th.
+The bookkeeper: Lewis, p. 347, from a speech by John Baynes in 1857. The father died on 29 November 1837: *Manchester Courier*, 9 December 1837, p. 3, seen in a search extract; G. C. Miller has the 30th. The cotton and the yarn: Miller, *Blackburn: The Evolution of a Cotton Town* (1951), p. 382, from a directory of 1824, and the father’s life (898). Until January 2027 this page had him buying cloth from cottage weavers, which no record bears out.
 
 They could have gone on buying and selling. But in January 1843 two cotton mills came up for sale together at Park Place, beside the canal on the edge of Blackburn. One of them had made its owner bankrupt, and the two men who rented it from him had gone bankrupt after him. The owner of the other had died the spring before, at 48. A merchant who could not sell his cloth could stop buying it. The owner of a mill had to find hundreds of people their wages every week, whether the cloth was sold or not. James and William had never run a mill, and they bought both.
 
