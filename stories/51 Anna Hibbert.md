@@ -39,14 +39,14 @@ By the middle of September the visitors had gone, and there were only Anna, her 
 [note]
 The same diary, 17 and 24 September 1809, [*Nembhard of Jamaica*](https://archive.org/details/nembhardofjamaic00nemb), p. 16. It names the five who were there: “Mrs” and “Mr”, “Anna & Letitia” and “poor Charlotte”. There would have been servants as well. Charlotte died on Monday 25 September and was buried on the 30th.
 
-Fifteen weeks later, on another Saturday, Anna was married in the same church. It was 13 January 1810. Her husband, Thomas Tipping, was 35, and lived on the rents of land in Manchester and Bolton that his family had bought with the profits of trade. They took Fulshaw Hall, an old brick house at Wilmslow, a few miles from her parents, and by the time that Anna was 34 she had six children: Gartside, Maria, Vernon, Edmund, Alfred and Francis. Nothing has been found about her in the fifteen years after that.
+Fifteen weeks later, on another Saturday, Anna was married in the same church. It was 13 January 1810. Her husband, Thomas Tipping, was 35. He had been a merchant in Manchester, as his father was, and had moved out to Fulshaw, near Wilmslow, a few miles from her parents. Very probably they lived in the old brick Hall there, as tenants. By the time that Anna was 34 she had six children: Gartside, Maria, Vernon, Edmund, Alfred and Francis. By 1822 they had moved to Grove House in Knutsford, and by 1824 to Davenport Hall, a long, low, rambling house above the River Dane, near Congleton, which they rented.
 
 [note]
-The marriage is in the [Prestbury register](https://www.familysearch.org/ark:/61903/1:1:F78B-N3J). The printed pedigrees have 14 March 1810, which was Thomas’s birthday, and this page used to say so. The children were born from December 1810 to November 1820: [*Nembhard of Jamaica*](https://archive.org/details/nembhardofjamaic00nemb), p. 13, and [the Hibbert family books](https://www.jamaicanfamilysearch.com/Members/bcarib28.htm). Thomas is told on his own page (50).
+The marriage is in the [Prestbury register](https://www.familysearch.org/ark:/61903/1:1:F78B-N3J). The printed pedigrees have 14 March 1810, which was Thomas’s birthday, and this page used to say so. The children were born from December 1810 to November 1820: [*Nembhard of Jamaica*](https://archive.org/details/nembhardofjamaic00nemb), p. 13, and [the Hibbert family books](https://www.jamaicanfamilysearch.com/Members/bcarib28.htm). Fulshaw, Knutsford and the year of the move to Davenport Hall: Thomas’s own page (50), with the sources. This page used to say that they had moved there by 1839.
 
 [picture 50f]
 Kind: H
-Caption: Fulshaw Hall, near Wilmslow, where Thomas and Anna brought up their children. This is a postcard that was posted in 1913.
+Caption: Fulshaw Hall, near Wilmslow, where Thomas and Anna very probably began their married life. This is a postcard that was posted in 1913.
 Credit: Photographer unknown, postcard, public domain. Cropped
 Source: https://commons.wikimedia.org/wiki/File:Fulshaw_Hall_(2).jpg
 
@@ -55,10 +55,10 @@ Her father died early in 1835. He left money to Anna, and two sugar estates in J
 [note]
 The will of Robert Hibbert, 1830, proved in 1835: [National Archives](https://discovery.nationalarchives.gov.uk/details/r/D265153). How much Anna had is not known to us. The numbers, and the £15,500 that the government paid his executors for them, are in Legacies of British Slavery, [Albion](https://www.ucl.ac.uk/lbs/claim/view/12878) and [Great Valley](https://www.ucl.ac.uk/lbs/claim/view/16013), and are told on his page (52).
 
-By 1839, and perhaps some years sooner, Anna and Thomas had moved across Cheshire to Davenport Hall, a long, low, rambling house above the River Dane, which they rented. Thomas died there on 27 March 1846. They had been married for 36 years. The church at Swettenham, the next village, was being restored, and Anna had a new aisle built along the south side of it, in rough stone with narrow windows, and a vault made where the family could lie.
+Thomas died at Davenport Hall on 27 March 1846. They had been married for 36 years. The church at Swettenham, the next village, was being restored, and Anna had a new aisle built along the south side of it, in rough stone with narrow windows, and a vault made where the family could lie.
 
 [note]
-The lease of 1839, the aisle and the vault: Cheshire East Council’s [history of Davenport Hall](https://oc2.cheshireeast.gov.uk/download/attachment/267). The restoration and the stone: [Historic England](https://historicengland.org.uk/listing/the-list/list-entry/1231569). Thomas died on 27 March 1846: [the Hibbert family books](https://www.jamaicanfamilysearch.com/Members/bcarib28.htm). A letter that Thomas wrote from Davenport Hall in 1836 has been offered for sale, so they were perhaps there before the lease. Who was buried in the vault has not been looked for.
+The aisle and the vault: Cheshire East Council’s [history of Davenport Hall](https://oc2.cheshireeast.gov.uk/download/attachment/267). The restoration and the stone: [Historic England](https://historicengland.org.uk/listing/the-list/list-entry/1231569). Thomas died on 27 March 1846: [the Hibbert family books](https://www.jamaicanfamilysearch.com/Members/bcarib28.htm). Who was buried in the vault has not been looked for.
 
 The next winter she had her eldest son, Gartside, in the house with his wife and children. He had settled in Ireland, beside a lake in Fermanagh, and at the turn of the year, when people there were dying of hunger and fever, he brought them over to her. There were two little girls. One was not quite two, and the other was six months old.
 
