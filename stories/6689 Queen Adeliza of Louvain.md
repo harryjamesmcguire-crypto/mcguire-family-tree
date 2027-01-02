@@ -13,4 +13,4 @@ He died in 1135. Three years afterwards she married William d’Aubigny, and had
 Henry I is an ancestor too, but not by her.
 
 [note]
-[*The Complete Peerage*, second edition, volume 1](https://archive.org/details/completepeerageo01coka), page 235, Arundel. Probable. Her age is the peerage’s “about 48” in 1151.
+[*The Complete Peerage*, second edition, volume 1](https://archive.org/details/completepeerageo01coka), page 235, Arundel. Probable. Her age is the peerage’s “about 48” in 1151. The marriage to Henry I, the White Ship and the number of her children are general history, and are not on these pages.

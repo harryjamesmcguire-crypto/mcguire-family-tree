@@ -1,6 +1,6 @@
 # 7394 Baldwin IX, Count of Flanders
 
-Baldwin set out on the Fourth Crusade to fight for Jerusalem. He never got there. The crusaders owed the Venetians money for their ships, and they ended by sacking Constantinople, which was the greatest Christian city in the world. Then they made Baldwin its Emperor, in May 1204.
+Baldwin set out on the Fourth Crusade to fight for Jerusalem. He never got there. The leaders were desperate for money, and the Venetians, who had built their ships, persuaded them to go to Constantinople. It was the most strongly defended city in the world, and they ended by sacking it. Then they made Baldwin its Emperor, in May 1204.
 
 [note]
 [“Baldwin I, Latin Emperor”, Wikipedia](https://en.wikipedia.org/wiki/Baldwin_I,_Latin_Emperor).

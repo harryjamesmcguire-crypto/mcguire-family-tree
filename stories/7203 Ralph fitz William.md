@@ -1,6 +1,6 @@
 # 7203 Ralph fitz William
 
-Ralph fought in Wales and at Falkirk, and was at the siege of Caerlaverock in 1300. In 1315, when he was about sixty, he was put in charge of Newcastle and then of Carlisle, against the Scots.
+Ralph was called up for the wars in Wales, fought at Falkirk, and was at the siege of Caerlaverock in 1300. In 1315, when he was about sixty, he was put in charge of Newcastle and then of Carlisle, against the Scots.
 
 [note]
 [*The Complete Peerage*, second edition, volume 5](https://archive.org/details/completepeerageo51coka), pages 750 to 752, FitzWilliam.

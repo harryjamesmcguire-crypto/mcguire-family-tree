@@ -1,6 +1,6 @@
 # 7606 Simon de Montfort the crusader
 
-This Simon went on the Fourth Crusade, and left it when the others attacked a Christian town. He would have nothing to do with it.
+This Simon went on the Fourth Crusade. He would take no part when the others attacked Zara, a Christian town, and he left them when they turned towards Constantinople.
 
 [note]
 [“Simon de Montfort, 5th Earl of Leicester”, Wikipedia](https://en.wikipedia.org/wiki/Simon_de_Montfort,_5th_Earl_of_Leicester).

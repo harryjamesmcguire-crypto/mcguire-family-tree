@@ -1,6 +1,6 @@
 # 7594 Bertoldo Orsini
 
-Bertoldo’s uncle was Pope Nicholas III, who made him governor of the Romagna in 1278. Dante put that Pope in Hell, for giving so much to his relations.
+Bertoldo’s uncle was Pope Nicholas III. Dante put that Pope in Hell, for buying and selling offices in the Church.
 
 [note]
-[Marco Vendittelli, “Romano Orsini”, *Dizionario Biografico degli Italiani*](https://art.torvergata.it/bitstream/2108/110575/1/Vendittelli%20M.%2c%20Romano%20Orsini%2c%20estratto.pdf); [“Anastasia de Montfort”, Wikipedia](https://en.wikipedia.org/wiki/Anastasia_de_Montfort). Probable.
+[Orsini pedigree, *olypen.com*](https://olypen.com/zob/genealogy/Europe-tree/Orsini/Orsini.html); [“Pope Nicholas III”, Wikipedia](https://en.wikipedia.org/wiki/Pope_Nicholas_III). Probable.

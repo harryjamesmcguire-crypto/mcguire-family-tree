@@ -1,6 +1,6 @@
 # 7573 Donna Bella
 
-Bella had been nurse to Constance, who was married to the King of Aragon. When the French took the south of Italy she and her son Roger fled to her, to Barcelona.
+Bella had been nurse to Constance, who was married to Peter of Aragon, afterwards King. After the French had taken the south of Italy, she and her son Roger took refuge at Barcelona.
 
 [note]
-[“Roger of Lauria”, Wikipedia](https://en.wikipedia.org/wiki/Roger_of_Lauria). Probable.
+[“Roger of Lauria”, Wikipedia](https://en.wikipedia.org/wiki/Roger_of_Lauria). Published, and not checked against the records.
