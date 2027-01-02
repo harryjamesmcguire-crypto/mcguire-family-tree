@@ -92,13 +92,13 @@ In September 1936 the Mercury, in Hobart, printed an old photograph of the Parat
 His death: [*Mercury*, 22 September 1936, p. 1](https://trove.nla.gov.au/newspaper/article/30112371), and [*West Australian*, the same day](https://trove.nla.gov.au/newspaper/article/40961097), which has the hospital, in the suburb of Subiaco. The team: [*Mercury*, 7 September 1936, p. 8](https://trove.nla.gov.au/newspaper/article/30109517). The caption says “50 years ago” and gives only the initial. William had been captain in 1884, and no other W. Rennie of that age has been found at Parattah.
 
 [picture p-team86]
-Kind: P
+Kind: L
 Caption: The Parattah football team in about 1886, as the Mercury printed it fifty years later. W. Rennie, very probably William, is the fourth from the left in the front row.
 Credit: The Mercury, Hobart, 7 September 1936, page 8. Photographer unknown. National Library of Australia, Trove
 Source: https://trove.nla.gov.au/newspaper/article/30109517
 
 [picture p-rennie86]
-Kind: P
+Kind: L
 Caption: W. Rennie of the Parattah football team, in about 1886, very probably William at 29. Enlarged from the newspaper photograph.
 Credit: The Mercury, Hobart, 7 September 1936, page 8. Photographer unknown. National Library of Australia, Trove. Cropped and enlarged
 Source: https://trove.nla.gov.au/newspaper/article/30109517
