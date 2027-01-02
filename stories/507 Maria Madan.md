@@ -76,7 +76,7 @@ Maria could carry a sermon home in her head. In November 1765 she went to hear J
 [note]
 *The Madan Family*, pp. 103 and 270. The hymn is in the edition of 1763.
 
-The Major died in August 1769, at 47. Frances, the youngest, was five. We have no word of Maria’s about it, only what the poet said to her. “How blessed and happy is your lot, my dear friend, beyond the common lot of the greater part of mankind,” he wrote, the day after he heard. He meant that she knew “what it is to draw near to God in prayer”.
+The Major died in August 1769, at 47. Frances, the youngest girl, was five. We have no word of Maria’s about it, only what the poet said to her. “How blessed and happy is your lot, my dear friend, beyond the common lot of the greater part of mankind,” he wrote, the day after he heard. He meant that she knew “what it is to draw near to God in prayer”.
 
 [note]
 Letter of 31 August 1769: *Correspondence*, vol. 1, p. 110.
