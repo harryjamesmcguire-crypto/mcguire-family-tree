@@ -128,7 +128,8 @@ let linking=null;const linked=()=>linking??=get('links').then(c=>{LINKS=new Map(
 // The chart is made from the tree itself: everybody with a full life, and the people who join them, down to the first person they all lead to.
 const kin=(()=>{
  const T=/^(Rev\.?|Dr|Sir|Lady|Dame|Hon\.|Capt\.?|Captain|Lt-Cdr|Major|Col\.|Lt-Col\.) /,bare=p=>p.n.replace(/ MP$/,'').replace(/, born .*$/,''),nick=p=>/\((\w+)\)/.exec(p.n)?.[1];
- const given=p=>nick(p)||bare(p).replace(T,'').replace(/^Mildreda /,'').split(' ')[0],sur=p=>{const w=bare(p).replace(/ \(.*?\)/g,'').replace(T,'').split(' ');return w.length>1?w.at(-1):''};
+ // Harry's mother and father are on the tree only as “Maternal side” and “Paternal side”
+ const side=p=>/^(Mat|Pat)ernal side$/.test(p.n)?`Harry’s ${p.g==='F'?'mother':'father'}`:'',given=p=>side(p)||nick(p)||bare(p).replace(T,'').replace(/^Mildreda /,'').split(' ')[0],sur=p=>{if(side(p))return'';const w=bare(p).replace(/ \(.*?\)/g,'').replace(T,'').split(' ');return w.length>1?w.at(-1):''};
  const full=p=>({'Major ':'Major ','Col. ':'Colonel ','Lt-Col. ':'Colonel '}[T.exec(bare(p))?.[0]]||'')+`${given(p)} ${sur(p)}`.trim();
  const need=new Set();let root=null,order=[];
  const ups=p=>p.up.filter(q=>need.has(q)),born=p=>{const m=/\d{4}/.exec(p.x||'');return m&&!/^(died|married|buried)/.test(p.x)?+m[0]:null},died=p=>{const m=/(?:to |died )(?:c\.|about )?(\d{4})/.exec(p.x||'');return m?+m[1]:null};
@@ -143,9 +144,9 @@ const kin=(()=>{
   const w=pair(p);if(w?.life)o.push([F?'wife of ':'husband of ',w]);else if(w){const[u,n]=up1(w)[0]||[];if(u)o.push([`${F?'wife':'husband'} of ${given(w)}, who was the ${gen(n,w.g==='F'?'daughter':'son')} of `,u])}
   let q=P.get(p.c),n=1;for(;q&&need.has(q)&&!q.life;q=P.get(q.c),n++){const m=pair(q);if(m?.life){o.push([`${gen(n,F?'mother':'father')} of ${given(q)}, who married `,m]);q=null;break}}
   if(q?.life)o.push([gen(n,F?'mother':'father')+' of ',q]);return o};
- return{lay,ups,said,given,sur,full,born,died,get root(){return root},get order(){return order}}})();
+ return{lay,ups,side,said,given,sur,full,born,died,get root(){return root},get order(){return order}}})();
 function lives(){const s=$('liv');if(s.childNodes.length)return;const lanes=kin.lay(),root=kin.root,order=kin.order,d=el('div',null,{className:'shelf'}),calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';s.append(d);
- const num=['No','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Eleven','Twelve','Thirteen','Fourteen','Fifteen','Sixteen','Seventeen','Eighteen','Nineteen','Twenty'][LIFE.length]||LIFE.length,who=root.d?`${kin.given(root)}, ${rel(root)}`:'Harry';
+ const num=['No','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Eleven','Twelve','Thirteen','Fourteen','Fifteen','Sixteen','Seventeen','Eighteen','Nineteen','Twenty'][LIFE.length]||LIFE.length,who=root.d?kin.side(root)||`${kin.given(root)}, ${rel(root)}`:'Harry';
  const top=el('div',null,{className:'top'}),map=el('nav',null,{className:'rivers',ariaLabel:'How they are related'}),list=el('div',null,{className:'vols'});
  top.append(el('h2','Full lives'),el('p',`${num} ${LIFE.length===1?'person has':'people have'} had their whole life written. All of them are ancestors of ${who}. The earliest are at the top, and each line runs down from parent to child. Choose a face to go to that person.`,{className:'lead'}));
  d.append(top,map,list);const arts=new Map(),to=p=>arts.get(p).scrollIntoView({block:'start',behavior:calm()});let on=null,draw=()=>{};
@@ -163,8 +164,12 @@ function lives(){const s=$('liv');if(s.childNodes.length)return;const lanes=kin.
  const sv=(t,o)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',t);for(const k in o)e.setAttribute(k,o[k]);return e},g=sv('svg',{'aria-hidden':'true'}),nodes=new Map(),edges=[];map.append(g);
  all.forEach(p=>{const k=p.life&&pick0(p),b=el('button',null,{className:p.life?'who':p===root?'end':'dot'});b.style.setProperty('--c',p===root?'var(--ink)':col(p));
   if(p.life){const f=el('i');if(k)f.append(src(el('img',null,{alt:''}),k,1));else f.textContent=init(p);b.append(f);b.onclick=()=>to(p)}else{b.append(el('i'));b.onclick=()=>open(p)}
-  const t=el('span',kin.given(p));t.append(el('small',p===root?rel(p):kin.sur(p)));b.append(t);b.ariaLabel=p.life?`${kin.full(p)}, ${p.x}. Go to this life`:`${kin.full(p)}. Open in the family view`;map.append(b);nodes.set(p,b)});
- draw=()=>{const W=map.clientWidth;if(!W)return;const side=matchMedia('(min-width:1180px)').matches,H=side?Math.max(480,s.clientHeight-28):Math.round((last-first)*3.1+190),ax=38,lw=(W-ax)/lanes,wide=lw>=96,fz=wide?Math.min(60,Math.max(42,H/13)):Math.min(54,lw-10),y0=fz/2+6,y1=H-(wide?84:120),Y=y=>y0+(y-first)*(y1-y0)/(last-first),X=p=>ax+(p.lx+(wide?0:.5))*lw+(wide?fz/2+4:0),yy=p=>p===root?H-24:Y(p.yb);
+  const t=el('span',kin.given(p));t.append(el('small',p===root&&!kin.side(p)?rel(p):kin.sur(p)));b.append(t);b.ariaLabel=p.life?`${kin.full(p)}, ${p.x}. Go to this life`:`${kin.full(p)}. Open in the family view`;map.append(b);nodes.set(p,b)});
+ // with the names beside the faces: how far each line of the family must stand from the one before it, so that no name runs into a face
+ const room=(f,H)=>{map.classList.add('wide');map.style.setProperty('--f',f+'px');const px=(H-90-f/2)/(last-first),lane=Array.from({length:lanes},()=>[]);all.forEach(p=>{if(p!==root&&Number.isInteger(p.lx)&&kin.ups(p).length<2)lane[p.lx].push(p)});
+  const half=p=>p.life?f/2:7,wd=p=>half(p)+6+nodes.get(p).lastChild.offsetWidth,g=[f/2];for(let i=1;i<lanes;i++)g.push(Math.max(f+22,...lane[i-1].flatMap(p=>lane[i].filter(q=>Math.abs(p.yb-q.yb)*px<half(p)+half(q)).map(q=>wd(p)+half(q)+4))));
+  g.push(Math.max(...lane[lanes-1].map(wd)));return g};
+ draw=()=>{const W=map.clientWidth;if(!W)return;const side=matchMedia('(min-width:1180px)').matches,H=side?Math.max(480,s.clientHeight-28):Math.round((last-first)*3.1+190),ax=38,lw=(W-ax)/lanes,tot=a=>a.reduce((x,y)=>x+y,0);let fw=Math.min(60,Math.max(42,H/13)),gaps=room(fw,H);while(fw>36&&tot(gaps)>W-ax-4)gaps=room(fw=Math.max(36,fw-3),H);const sum=tot(gaps),wide=sum<=(W-ax-4)*1.2,fz=wide?fw:Math.min(54,lw-10),y0=fz/2+6,y1=H-(wide?84:120),Y=y=>y0+(y-first)*(y1-y0)/(last-first),spare=(W-ax-4-sum)/lanes,at0=i=>wide?ax+4+gaps.slice(0,i+1).reduce((a,b)=>a+b,0)+spare*i:ax+(i+.5)*lw,X=p=>{const u=kin.ups(p);return u.length?u.reduce((s,q)=>s+X(q),0)/u.length:at0(p.lx)},yy=p=>p===root?H-24:Y(p.yb);
   map.style.height=H+'px';map.style.setProperty('--f',fz+'px');map.classList.toggle('wide',wide);g.replaceChildren();g.setAttribute('viewBox',`0 0 ${W} ${H}`);edges.length=0;
   const mine=new Set(on?line(on):[]),b0=on&&kin.born(on),b9=on&&kin.died(on);
   for(let y=Math.ceil(first/50)*50;y<=last+8;y+=50){g.append(sv('line',{x1:ax-4,x2:W,y1:Y(y),y2:Y(y),class:'yr'}));if([b0,b9].some(v=>v&&Math.abs(Y(v)-Y(y))<17))continue;const t=sv('text',{x:0,y:Y(y)+5});t.textContent=y;g.append(t)}
