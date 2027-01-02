@@ -4,48 +4,39 @@ Full life: yes
 Portrait: rb1780
 Summary: John was an only child, and the heir to land at Rossfad, beside Lower Lough Erne in County Fermanagh. His family had owned it jointly with their cousins for so long that he had a share of nearly every field, and he was 62 before a court divided it and told him which were his. He was a captain in the militia during the rebellion of 1798. He married Angel Archdall, from five miles down the lake, and she died of typhus ten years later, when their son was eight. For more than twenty years he put his name to the campaign to keep Catholics out of Parliament.
 
-## The only son, 1768 to 1789
+## The tenants from Boho, August 1830
 
-When John Richardson was eight he drew a map, and his mother sent it to the Governor of Quebec. The Governor was her cousin, Sir Guy Carleton, and he had a war on his hands. He had held Quebec for the King all through one winter with an American army camped outside it. The map left Ireland in February 1777, and in October he sat down to thank her for it. He looked on it, he said, “as of no small consequence. I myself have three little fellows, that I think great Geographers, and after yours, the best of their age.”
-
-[note]
-Sir Guy Carleton to Jane Richardson, Quebec, 24 October 1777, printed in *Richardson of Rossfad*, p. 98. The map is known only from this letter.
-
-The map is lost. The land that John was going to inherit could not have been shown on one. It lay along the eastern shore of Lower Lough Erne, in County Fermanagh, with some islands in the lake, a stretch of mountain on the far side of Enniskillen and a few farms over the border in Tyrone. His mother’s father, who was a Guy Carleton too, had left it to his three daughters in equal shares, and had not said which of them was to have which part. Each sister owned a third of every field, and none of them had a field of her own.
+In August 1830 John Richardson was asked to help some families who had lost nearly all their food. They had small farms at Boho, in the hills of County Fermanagh, in the north of Ireland, and he was one of their landlords. A flood had destroyed their crops. They had a petition drawn up, asking for “indulgence in their rents”, and some of them brought it to him. John was a widower of 62, and rents were what he lived on.
 
 [note]
-*Richardson of Rossfad*, p. 51, and the deed that divided the land, 7 June 1833 ([Registry of Deeds, 1833, no. 125](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK3-975R-W)). The family history says that the grandfather left a will, and the deed says that he did not. They agree about the three shares.
+*Enniskillen Chronicle*, [26 August 1830, p. 3](https://www.newspapers.com/image/1390278400/). The newspaper does not name Boho. It speaks of “the tenants on the joint property of Major Richardson, Arthur B. Cooper, Esq. and Colonel Perceval”. Boho was the only land that the three still held together, and a list of 1831 names the people of Boho to be compensated by their landlords: PRONI, Coopershill Papers, D4031/C/20, quoted from the archive’s catalogue. John was born on 4 May 1768: *Richardson of Rossfad*, the family history typed by Guy Carleton Richardson in 1920, p. 83.
 
-Mary, the eldest, had married Philip Percival, and Sarah had married Arthur Cooper. John’s mother, Jane, was the youngest. She was at least 36 when he was born, and his father was an old soldier. Colonel Henry Richardson, a younger son from Rich Hill in County Armagh, had carried his regiment’s standard at the battle of Dettingen, in 1743, and had fought his way back with it through the French cavalry with thirty-seven cuts and bullet holes in his body and his clothes. He was a widower without children when he married Jane, in June 1766. Three weeks later he took a house in Clare Street in Dublin, between Merrion Square and Trinity College, with a yard and stables behind it. John was born in the city on 4 May 1768, very probably in that house. They had no other child.
-
-[note]
-Dettingen: *The Black Horse Gazette*, October 1908, quoted in *Richardson of Rossfad*, pp. 79 to 81. The marriage and John’s date of birth: the same, p. 83. Jane’s age is reckoned from her father’s death, about 1732. The house in Clare Street: [Registry of Deeds](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-Q9S8-G). That John was born in Dublin is in the college register, *Alumni Dublinenses*, p. 702. That it was in Clare Street is an inference.
-
-The Carletons had been at Rossfad since 1613, and Jane’s father had lived there in a house that stood down near the water. The Colonel meant to build a better one higher up, and in 1767, the year after the wedding, he paid some men £2 16s 10½d to pull the old one down. Then the work stopped. The sisters and their husbands were joint owners of the ground it stood on, and Jane could not get a lease from the others that was safe to build on. In January 1772 she wrote from Rossfad to Arthur Cooper, and told him that the land would have to be divided. She asked him to show the letter to Philip Percival, because “I know Phill does not love writing nor receiving letters of business”. Until it was done, she said, “we suspend all thoughts of building”. She signed off with the family news. “The Col. and Johnny both very well.”
+The people at Boho lived on potatoes that they grew themselves, and the rent had to come out of the same land. Early August was a hungry time in any year, because the last of the old potatoes had been eaten and the new ones were not ready to dig. In 1830 the poor of those parts were in “extreme distress” even before the flood, according to the newspaper in Enniskillen, the county town. On the night of 4 August, after days of rain, there was a storm over Belmore Mountain, which stands above the farms. Water broke out through the sides of the mountain in many places, as if there had been a reservoir inside it. It left stones and sand all over the land near by, and along the river below it carried off the potatoes together with the soil they were growing in. Houses were swept away as well, and five people in the country round about were reported dead. Nobody was obliged by law to feed those who were left with nothing, and if they could not pay their rent they could be turned out of their farms.
 
 [note]
-*Richardson of Rossfad*, p. 48 (1613), p. 59 (the payment of 1767) and p. 51 (the lease). Jane Richardson to Arthur Cooper, 19 January 1772: the same, pp. 104 to 105.
+*Enniskillen Chronicle*, [5 August 1830, p. 3](https://www.newspapers.com/image/1390278313/), for the storm, and [12 August 1830, p. 2](https://www.newspapers.com/image/1390278346/), for the mountain and the losses. The river is the Sillees. That the old potatoes ran out before the new were ready is general history. Ireland had no poor law until 1838.
 
-Johnny was three. For the next eight years he grew up between Dublin and a place that had a farm, a garden and no proper house. The family believed afterwards that they had made do with some of the old farm buildings. It was a good garden. A lady at Castle Coole wrote to beg a slip or two of Jane’s double violets and her double primroses, and hoped that “Master” was well. When John was five the Colonel paid a Mr George Tom two pounds to teach him to read and write, and put down next to it in his accounts another 2s 8½d, “to release his hat near Enniskillen”. It looks as if the tutor had left his hat with somebody as security for a debt. The Colonel wrote everything down. In May 1779, when John was eleven, he bought five cows at the fairs at Lisnarick and Lowtherstown, one of them a “red cow, and white back, sprickled face”. He sold them all at Enniskillen, and made £1 9s 6d.
-
-[note]
-The farm buildings are the family’s belief, set down in 1920: *Richardson of Rossfad*, p. 61. The flowers: Mrs Armar of Castle Coole to Mrs Richardson, undated, p. 104. The tutor and the cows: Colonel Richardson’s accounts for 28 October 1773 and May 1779, pp. 118 to 119.
-
-The land was not divided, but by 1780 something had been settled in the family that let the Colonel build. On 25 April 1780 he noted that John Mulkernon had “joined his work at ye new House of Rossfad”. It was going up three hundred yards from the site of the old one, on the higher ground, and the stones of the old one had been carted up and were being used in it. Two days later he paid £7 19s 3d for “my new seat in Trory Church”, a plain building two miles off along the lake, which was itself only two years old. John was about to turn twelve.
+The newspaper, which was on John’s side in politics, reported that he had “treated the persons kindly who waited on him”. He promised them help, and as for the rent, he granted the indulgence “as far as he was concerned”. He could not grant the whole of it, because he held the land at Boho together with two cousins, Arthur Cooper and Alexander Perceval, who lived in County Sligo, farther to the west. They had never divided it into three, so each of them was owed a third of the rent of every farm, and John could speak only for his own third. The newspaper did not say whether he let the tenants off it or gave them longer to pay. What his cousins did about the rest is not recorded.
 
 [note]
-Colonel Richardson’s diary and accounts, 25 and 27 April 1780, in *Richardson of Rossfad*, pp. 59 and 119. The old stones: p. 60. The church: [Samuel Lewis, *A Topographical Dictionary of Ireland* (1837), “Trory”](https://www.melocki.org.uk/lewis/Ireland/i03796.txt).
+*Enniskillen Chronicle*, [26 August 1830, p. 3](https://www.newspapers.com/image/1390278400/). The side it took shows in its reports of the county’s Protestant meetings, where it had praised John before. The three shares at Boho: PRONI, Coopershill Papers, D4031/C/19 to 22, from the archive’s catalogue. Cooper lived at Coopershill and Perceval at Temple House.
 
-[picture rb1780]
-Kind: H
-Caption: Rossfad on Lough Erne, photographed in or before 1920. The square white house among the trees is the one that John’s father was building in April 1780. The low block at the right may be the addition that was made in 1898.
-Credit: “Richardson of Rossfad and Rich Hill”, the family history typed by Guy Carleton Richardson in 1920. Photographed from the family’s copy in December 2026. Cropped
-Source: 
-
-He was sent to school near Dublin, to Dr Darby at Ballygall, by Finglas, and on 9 October 1784, when he was 16, he went from there to Trinity College with another of Darby’s boys. He went as a fellow commoner, one of the richer students, who paid more than the rest and dined with the fellows. Clare Street was a few minutes’ walk from the college gate, and the family kept the house for themselves until the summer of 1786, when his father let it to a tenant. In November 1785 the Colonel came up to Dublin from Rossfad, and his servant John Kane made a list of what he had packed. For the Colonel there were nine shirts, two of them to sleep in, and two nightcaps. There were also “8 shirts of John R.”
+John’s own home was at Rossfad, a dozen miles away beside Lough Erne, and the farms round it were to go after his death to Henry, his only child. But only half of that land was his. The other half was Alexander Perceval’s, and in all the time that it had been in the family nobody had marked out which half was whose. Perceval was in debt. If he had to sell, John could have a stranger for a partner, and after him so could Henry, and they would not be able to let a farm there unless the stranger agreed to it. In 1825 John went to court to have the land divided. By August 1830 he had been at law for five years, and he still did not know which of the fields were his.
 
 [note]
-*Alumni Dublinenses*, p. 702. Where the school was: D. O’Donoghue, *Where the Irish Spoke of Chemistry* (2012), p. 33. The letting of the house: [Registry of Deeds](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-Q9S8-G). John Kane’s list, 21 November 1785: *Richardson of Rossfad*, p. 119.
+The deed of 7 June 1833, which tells the history of the land and of the suit, begun on 21 April 1825: [Registry of Deeds, 1833, no. 125](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK3-975R-W). It recites John’s marriage articles of 1807, by which the land was to go to his sons, and the trust that Perceval made in June 1825 to pay his debts. That both owners had to agree to a letting follows from their owning it together.
+
+## The only son, 1768 to 1794
+
+In December 1790, when he was 22, John wanted to go to France, and he would not go unless his mother agreed to it. He was living in London, and she was at home in Ireland. On the 14th he wrote to her. “Time hangs heavy enough here,” he told her, “no acquaintances but a few of my own countrymen that are as unknown here as myself.”
+
+[note]
+John to his mother, London, 14 December 1790, printed in *Richardson of Rossfad*, the family history typed by Guy Carleton Richardson in 1920, pp. 107 to 108. He was born on 4 May 1768: the same, p. 83.
+
+She was Jane Richardson, and he was the only child that she had. She was at least 36 when he was born. His father, Colonel Henry Richardson, was an old soldier, who had come through the battle of Dettingen, in Germany, with thirty-seven cuts and bullet holes in his body and his clothes. The Colonel had built the house at Rossfad when John was eleven or twelve, but the land was Jane’s family’s, and it was through her that John would have his share of it. His parents had given him a tutor, and then a school near Dublin, and then nearly five years at Trinity College there. Now he was to be a barrister.
+
+[note]
+Jane’s age is reckoned from her father’s death, about 1732, for which see the deed of 7 June 1833, [Registry of Deeds, 1833, no. 125](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK3-975R-W). Dettingen: *The Black Horse Gazette*, October 1908, quoted in *Richardson of Rossfad*, pp. 79 to 81. The house was being built in April 1780, just before John was 12: pp. 59 and 119. Her father’s land: p. 51. The tutor: p. 118. The school was Dr Darby’s: *Alumni Dublinenses*, [p. 702](https://archive.org/details/alumnidublinense0002trin), and for where it was, D. O’Donoghue, *Where the Irish Spoke of Chemistry* (2012), p. 33. He was at Trinity from October 1784 to the spring of 1789.
 
 [picture 39tcd]
 Kind: P
@@ -53,32 +44,21 @@ Caption: The front of Trinity College, Dublin, in 1793, four years after John to
 Credit: Print by James Malton, 1793. Public domain, from Wikimedia Commons
 Source: https://commons.wikimedia.org/wiki/File:Trinity_College,_Dublin_front.jpg
 
-A young officer who had been like another son to his mother sailed for Canada with his regiment in the summer of 1787, and wrote to her from Quebec to ask for all the news of the neighbours. He would be much pleased, he said, “if John would favour me with an epistle, give him a broad hint of that”.
+[picture rb1780]
+Kind: H
+Caption: Rossfad on Lough Erne, photographed in or before 1920. The square white house among the trees is the one that John’s father was building in April 1780. The low block at the right may be the addition that was made in 1898.
+Credit: “Richardson of Rossfad and Rich Hill”, the family history typed by Guy Carleton Richardson in 1920. Photographed from the family’s copy in December 2026. Cropped
+Source: 
+
+An Irishman who meant to practise in the Dublin courts had first to belong for some years to one of the Inns of Court, the old lawyers’ societies in London. John had joined the Middle Temple in January. He had to be in London for the law terms, and eat a certain number of dinners in the hall of his Inn, and hardly anything else was asked of him.
 
 [note]
-Unsigned letter to Mrs Richardson, Quebec, 16 August 1787, printed in *Richardson of Rossfad*, pp. 102 to 103. It begins “my dear maternal Friend”.
+*Register of Admissions to the Middle Temple*, p. 406, 21 January 1790. What was asked of an Irish student: [*The Autobiography of Theobald Wolfe Tone*, ed. R. Barry O’Brien (1893), vol. 1, pp. 15 to 18](https://archive.org/details/autobiographyoft01tone), who was at the same Inn three years earlier.
 
-John took his degree in the spring of 1789, a little before he was 21. That winter he went to London to read for the bar.
-
-[note]
-*Alumni Dublinenses*, p. 702, and the *Register of Admissions to the Middle Temple*, p. 406.
-
-## In no hurry, 1790 to 1794
-
-John joined the Middle Temple on 21 January 1790, when he was 21. An Irishman who wanted to be a barrister in Dublin had first to belong for some years to one of the Inns of Court in London, but very little was asked of him while he was there. He had to be in town for the law terms and eat a certain number of dinners in the hall of his Inn. Wolfe Tone had come over from Dublin to the same Inn three years earlier, and found that he was “amenable to nobody for my conduct; and, in consequence, after the first month I never opened a law book”.
+His first summer had been a good deal livelier. On the evening of 2 June he crossed the river to Vauxhall Gardens, where for a shilling people walked about under trees hung with lamps and ate their suppers in open boxes while an orchestra played to them. “There were very few people there,” he wrote to his mother the next day, “the place pleased me very much.” He had also been to hear Handel’s music in Westminster Abbey, with “not less than a thousand performers, vocal and instrumental”, by his reckoning. What it was like when they all kept time together was “easier felt than described. I should have wished you transported there for a few hours.” He had seen Miss Farren, the great comic actress of the day, and “she merits every praise that can be given to her”. There was only one thing that he had to own up to, and it was another pleasure garden. “You will be surprised no doubt at my not having been at Ranelagh yet. I intend going there next Monday, when there will be great fireworks.”
 
 [note]
-*Register of Admissions to the Middle Temple*, p. 406. [*The Autobiography of Theobald Wolfe Tone*, ed. R. Barry O’Brien (1893), vol. 1, pp. 15 to 18](https://archive.org/details/autobiographyoft01tone).
-
-John set about seeing London. On Monday 3 May he was at Deptford, down the river, when the Navy launched the Windsor Castle, a ship of 98 guns, and it was “one of the grandest sights imaginable”. He went to the play until the weather grew too hot for it. His mother wrote to him twice, and he got her second letter before her first, because she had sent the first to the Grecian Coffee House, just outside the Temple. It was where the Irish law students went, and he had never been in it.
-
-[note]
-John to his mother, 3 June 1790, printed in *Richardson of Rossfad*, pp. 105 to 107. He does not give the day of the launch or say where the coffee house was. Those are from Wikipedia, under [HMS Windsor Castle](https://en.wikipedia.org/wiki/HMS_Windsor_Castle_(1790)) and [Grecian Coffee House](https://en.wikipedia.org/wiki/Grecian_Coffee_House).
-
-He answered her on 3 June. The evening before, he had crossed the river to Vauxhall Gardens, where for a shilling people walked under trees hung with lamps, and ate their suppers in open boxes while an orchestra played above them. He told her that “there were very few people there, the place pleased me very much. The disposition of the Boxes, the orchestra and the illumination of the whole have a very striking effect.” He had been to Westminster Abbey for one of the great concerts of Handel’s music, and thought that there were “not less than a thousand performers, vocal and instrumental. The effect produced by such a band keeping the most regular time is easier felt than described. I should have wished you transported there for a few hours.” He had seen Elizabeth Farren, who played ladies of fashion at Drury Lane, and she was “far superior in genteel comedy to anyone I ever saw”. There was one other great garden, and he had to own that he had missed it. “You will be surprised no doubt at my not having been at Ranelagh yet. I intend going there next Monday, when there will be great fireworks.”
-
-[note]
-The same letter. That the music was Handel’s: Wikipedia, [Handel Commemoration](https://en.wikipedia.org/wiki/Handel_Commemoration).
+John to his mother, London, 3 June 1790, in *Richardson of Rossfad*, pp. 105 to 107. He does not say whose music it was: Wikipedia, [Handel Commemoration](https://en.wikipedia.org/wiki/Handel_Commemoration).
 
 [picture 39va]
 Kind: O
@@ -92,86 +72,77 @@ Caption: Elizabeth Farren, the actress, painted by Thomas Lawrence. The picture 
 Credit: Metropolitan Museum of Art, New York. Public domain, from Wikimedia Commons
 Source: https://commons.wikimedia.org/wiki/File:Elizabeth_Farren_(born_about_1759,_died_1829),_Later_Countess_of_Derby_MET_DP169218.jpg
 
-The news from his mother was of money and elections. Besides the new house at Rossfad, his parents had a villa by the sea that was not finished, and an auction had just brought them £500. That was “a good sum of money if the Colonel applys it properly”, John wrote, but “it will take some of it to finish the sea villa. I wish some purchaser could be found for it as it must be very useless to us in our present situation.” All Ireland was voting that summer, and he followed it from London. One of the Irvines, who were landowners on the lake themselves, had given up the contest for Fermanagh, and had sold the votes that he had been promised. That, John thought, “must deprive him of the support of every independant man and man of principle in the County”.
+She had sent him the news from home, and the same letter is full of his opinions on it. His parents had raised £500 at an auction. That was “a good sum of money if the Colonel applys it properly”, John told her, but some of it would have to go on the villa that they had begun to build by the sea, and he wished that somebody would buy the place from them, “as it must be very useless to us in our present situation”. Then there was the general election. Votes were given out loud in those days, and most of the voters in an Irish county were small tenants, who voted as their landlord wished. A man who wanted to be a member of Parliament went to the landlords, and each of them promised him so many dozen. One of the men standing for Fermanagh, a Mr Irvine, had now given up. He had sold the votes that another landlord, Major Brooke, could have brought him. That, John wrote, must have lost him “the support of every independant man and man of principle in the County”, if he should ever “be so absurd as to set up for it” again.
 
 [note]
-The same letter, pp. 105 to 106.
+The same letter, pp. 105 to 106. John writes that Irvine’s “selling Major Brooke’s interest must deprive him of the support of every independant man”. He does not explain the sale any further. “Interest” was the word for the votes that a landlord could command.
 
-He went home that summer, and came back for the winter, when the gardens were shut. On 14 December he wrote to his mother again. “Time hangs heavy enough here, no acquaintances but a few of my own countrymen that are as unknown here as myself.”
-
-[note]
-John to his mother, 14 December 1790, printed in *Richardson of Rossfad*, pp. 107 to 108. The quotations in the next two paragraphs are from the same letter.
-
-One of the few had called on him. Lord Cole was the same age as John, and was heir to Florence Court, the great house on the other side of Enniskillen. He “did me the honor of paying me a visit here, he looks extremely well”. Cole had gone on to Bath, and in a few days John was going there too, because a Mr L’Estrange had asked him. He told her that “it is not so much the desire of seeing Bath that takes me there as that of meeting people to whom I esteem myself much obliged”. After Bath Cole meant to go abroad, “which leads me”, John wrote, “to a point which I should not act on without your advice, or contrary to your inclination”.
-
-He wanted to go to France. “My friend Saunders intends after the next January term going to France and wishes very much my going with him.” His French would be the better for it. He would miss the Easter term, but that was “not very material as it is not my object to be called to the Bar in a hurry”. He left the difficulty until last. A crowd had marched the King of France from Versailles to Paris fourteen months before, and had not let him go back. The new rulers were selling off the lands of the Church. In London people were quarrelling over a book by Edmund Burke, six weeks old, which said that it would all end with a soldier as master of the country. “How far the present situation of the Country may be an objection to my going,” John wrote, “we may consider between this and that time.” He was 22. “You may be assured I shall not take any steps contrary to your inclination.” He ended by wishing her and the Colonel a happy Christmas, eleven days early, and just before that he wrote, “For godsake write often to me.”
-
-What she answered has not come down, and nothing that has been found says whether he went. Nor was he ever called to the bar. For a time he was at Rossfad, and by 1793 he was living in Dublin.
+He expected to be back in Ireland in three weeks at the most, and by December he was in London again for the winter. Lord Cole had called on him. Cole was his own age, and was the heir to Florence Court, one of the great houses of Fermanagh, and John passed it on to his mother that he “did me the honor of paying me a visit here, he looks extremely well”. Cole was going to the Continent before long. “Which leads me”, John went on, “to a point which I should not act on without your advice, or contrary to your inclination.”
 
 [note]
-He is not in the *King’s Inns Admission Papers, 1607 to 1867*, which every man going to the Irish bar had to enter, and the Middle Temple’s register does not mark him as called. The lease of 1793 describes him as “late of Rossfad, but now of the City of Dublin”: *Richardson of Rossfad*, p. 52.
+The going home: the letter of 3 June, p. 107. That he had been away and come back is taken from the letter of 14 December, p. 108, which speaks of a servant who “came here a few days after me”. The rest is from the letter of December. Cole was John Willoughby Cole, later the second Earl of Enniskillen, born in March 1768.
 
-In the summer of 1790 he had been counting on his cousin Phil, old Philip Percival’s son. Phil had promised something about a lease, and he had been sure that it would be “settled to our perfect satisfaction”. It was very probably this that was settled in 1793, when the Percivals made over to John, for ever and at a small rent, their third of Rossfad itself: the ground that the new house stood on, the farm round it and an island in the lake. They kept their share of everything else.
-
-[note]
-John to his mother, 3 June 1790, in *Richardson of Rossfad*, p. 106, and the lease of 1793, pp. 51 to 52. That the letter and the lease are about the same business is an inference.
-
-His father died early in the next year, half a century after he had fought his way out of Dettingen. John was 25, and was his only child. The Colonel had put down in his books the price of every cow, and what it cost to get the tutor’s hat back, but he had not made a will, and it was May before the family had leave to settle his affairs. The standard that the Colonel had brought out of the battle came to John, and the family had it still more than a hundred years later. The land had come from Jane’s side of the family, and was still hers. She had once told her brother-in-law Arthur Cooper that it would “dishonour my ashes in the grave” if her husband’s right to her third of it were ever in dispute. Now that he was dead she gave up the whole of her third to John. He owned two thirds of Rossfad, and a third of every other field that his grandfather had left.
+A friend of his named Saunders was going to France in the new year, “and wishes very much my going with him”. It would improve his French, John told her, and the good of that was “as obvious to you as it is to me”. He would have to miss the law term at Easter, but he did not think that mattered much, “as it is not my object to be called to the Bar in a hurry”.
 
 [note]
-*Richardson of Rossfad*, pp. 80 to 81 (the standard) and p. 83 (the Colonel’s death and Jane’s gift). Her words are from her letter of 19 January 1772, p. 105.
+The same letter, p. 108.
 
-There was a debt on Rossfad that was nearly as old as he was. The place was held for ever at a rent of £3 15s a year, which was due to the Irvines, and nobody had paid it since 1772, when he was four. John went through what was owing, for Rossfad and for the land that went with it, and settled it with Major Irvine, who was collecting for his father. Then he wrote to Cooper too. On 29 November 1794 he told him, from Dublin, that all twenty-two years of it were paid.
-
-[note]
-John to Arthur Cooper, Dublin, 29 November 1794: PRONI, Coopershill Papers, D4031/C/10, known here only from the archive’s summary. The rent: a mortgage deed of 1859, [Registry of Deeds](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK3-9SSZ-F).
-
-## The captain, 1795 to 1802
-
-In January 1795 a friend began to write letters about John. Colonel Montgomery Moore, who lived near Aughnacloy in Tyrone, ran the Royal Tyrone Militia for the Marquess of Abercorn, and he wanted him made a captain in it. Abercorn stayed in London, but he chose every officer himself. He had no vacancy to give until a Captain Moutray resigned, “after receiving one year’s pay for about two months’ duty, and another year’s pay for not one hour’s duty”. On 23 February 1795 he wrote to Moore that “a vacancy is made for your friend, Mr Richardson”. John was 26, and had never been a soldier. He was put in command of some sixty men.
+The trouble was France itself. It had been in revolution for a year and a half. In October of the year before, a crowd had fetched the King out of his palace at Versailles and made him live in Paris, and the new rulers had since done away with the titles of the nobility and were selling off the lands of the Church. There was no war yet, and English people were still going over to look at it all, but nobody could say what would happen next. “How far the present situation of the Country may be an objection to my going,” John wrote, “we may consider between this and that time. I should wish to have a full opinion from you on the subject in your answer to this. You may be assured I shall not take any steps contrary to your inclination.”
 
 [note]
-PRONI, Abercorn Papers: Moore to Abercorn, 29 January and 18 February 1795, D623/A/147/2 and 7; Abercorn to Moore, 23 February 1795, D623/A/79/60. They are quoted from the archive’s catalogue. That Abercorn chose every officer himself: Core, *Historical Record*, p. 12. The size of a company: McAnally, *The Irish Militia*.
+The same letter. The state of France in December 1790 is general history.
 
-Ireland was defended by regiments like this one. Each county had raised its own when the war with France began, so that the regular army could be sent abroad, and it was the rule that none of them was stationed at home. The Tyrone men were in Galway. In June their companies were moved out one by one, a morning apart, each starting at three o’clock, and John led his to Westport. By the winter they were in Dublin, in the Royal Barracks, in Abbey Street and at the Custom House, and he and the other officers had been told from London how to dress. “They must always wear white breeches, with regimental boots, and never any other waistcoat than the uniform. Their black stock must be always close and tight about their necks, and no bow or tie in sight.” The rule held off parade as well as on it.
-
-[note]
-Core, *Historical Record*, pp. 12 to 13.
-
-In the last days of 1796 the French came. A fleet with nearly fifteen thousand soldiers in it lay in Bantry Bay, in the far south-west, and on 26 December the whole regiment, which was in its winter quarters in Meath and Cavan, was ordered to start for Cork at once. John and his men were still on the road, in Tipperary, when they were stopped. A gale had blown the ships back out to sea, and the army that they carried had not landed.
+She had written her last letter to him with a cold, and hemmed in, it seems, between the Colonel and the neighbours, and he felt for her “not a little”. He hoped for a much better account of the cold in her next. In a few days he was going to Bath, to see some people who had been kind to him. It was too early to wish her and the Colonel a happy Christmas, but he did it all the same. “For godsake”, he begged her, “write often to me.”
 
 [note]
-Core, *Historical Record*, p. 14.
+The same letter. “I feel not a little for the situation you were in when you wrote, not only as to your cold but also your being placed between the Col. and neighbours. Graydon is one of the worst writing situations I suppose in the world.” That they were sitting on each side of her is how this reads.
 
-The regiment was kept in the south in case the French tried again, and spent the spring at Limerick. There the generals were no longer sure of their own men. The United Irishmen, who wanted a republic and were counting on the French to help them to it, had been swearing in soldiers as well as farmers. In June 1797 Abercorn had silver medals made for the hundred best men in the regiment, and John had to choose fifteen from his company who had never been flogged or locked up, or who had lived it down, so that ten of them could be given one. On the 13th the whole garrison was marched out to Adare and drawn up in a half circle, and John was very probably there at the head of his company. What they had been brought to see was two privates of the Louth Militia, who had taken the United Irishmen’s oath, and who were led along the front by their own regiment. They prayed for more than an hour with two priests, and warned the soldiers round them to keep their oath to the King. Then sixteen men of their own company shot them. Part of the Tyrone regiment marched away from the place straight afterwards, to take over the Louth’s quarters in Kerry.
-
-[note]
-The medals: Core, *Historical Record*, p. 16. The two men shot at Adare: *Freeman’s Journal*, 19 June 1797, p. 4. It names the Tyrone regiment among the troops, and not John.
-
-John was sent to Tarbert, where a battery on an island guarded the Shannon, and he was there for eleven months. His own country was in no better a state. John Steel, who collected the rents on the land that he shared with his cousins, had written from Enniskillen three days before the men were shot, to say why there was so little to send. “This country, heretofore so quiet, has turned out as bad as any in the kingdom. The gaol is full of United men, and the barracks, and we are daily getting in more. There is not a shilling to be got for any article to be sold.” Steel had hardly any time for rents. He was out with the cavalry almost every day.
+Her answer is lost, and so we do not know whether he went to France. He was never called to the bar. In 1793 he was living in Dublin. Early in the next year, when he was 25, his father died without leaving a will.
 
 [note]
-Core, *Historical Record*, pp. 16 to 18. John Steel, Enniskillen, 10 June 1797: PRONI, Coopershill Papers, D4031/C/18, quoted from the archive’s catalogue.
+He is not in the *King’s Inns Admission Papers, 1607 to 1867*, which every man going to the Irish bar had to enter, and the Middle Temple’s register does not mark him as called. A lease of 1793 has him as “late of Rossfad, but now of the City of Dublin”: *Richardson of Rossfad*, p. 52. The Colonel’s death in 1794: the same, p. 83. Leave to settle his affairs was granted on 31 May 1794: the life of Colonel Henry Richardson.
 
-On 10 April 1798 an order was given out at Tarbert for 150 men, who “will march this night, on a particular duty, with their knapsacks and blankets”. They were to parade in the barrack yard in three divisions. A party of yeomen from the neighbourhood was to join each of them, and each had one bugler. John commanded one of the three. “No party was to be detached without an officer”, and the divisions were to move so that “they might mutually assist each other”. The duty was very probably a search for arms. All over the south that spring soldiers were going from house to house for guns and pikes, and a few weeks later, in the west of County Cork, a general set them to live off the farms, so as to “excite terror, and by that means obtain our end speedily”. Nobody put down what John’s men did that night, or what they found.
-
-[note]
-Core, *Historical Record*, p. 18, which quotes the order. That it was a search for arms is an inference. West Cork: [*The Irish Times*, 2 May 1998](https://www.irishtimes.com/news/military-steps-up-efforts-to-find-arms-1.147960).
-
-The rebellion broke out six weeks later, round Dublin. John had been ordered to Cork a few days before it began, and the fighting was done without him. Four men of his regiment, whose company had been sent to Kildare, were killed in the houses where they were quartered, on the first night. In August the French did land, but it was in Mayo, at the other end of the country, and they were beaten within three weeks. John stayed at Cork for a year and a half, in the Bridge Barrack until it was condemned and then in Jamieson’s Barrack, and waited for them there.
+Jane gave John all that she had from her own father. It was a third of the family’s land, because she had been one of three sisters, and it had come to all of them together when their father died. One of the others had married a Cooper and the other a Perceval. The Arthur Cooper and the Alexander Perceval who still shared Boho with John in 1830 were the heirs of those marriages. There was a debt on it that was nearly as old as he was. Rossfad was theirs for ever, but there was a small rent of £3 15s a year to be paid for it to a family called Irvine, and nobody had paid it since he was four. John paid all twenty-two years of it, with what was owing on some other farms. On 29 November he wrote from Dublin to tell his uncle, who was an Arthur Cooper too and had a share in the same land, that it was done.
 
 [note]
-Core, *Historical Record*, pp. 18 to 30.
+Jane’s gift: *Richardson of Rossfad*, p. 83. The three sisters: pp. 45 to 51, and the deed of 7 June 1833. John to Arthur Cooper, 29 November 1794: PRONI, Coopershill Papers, D4031/C/10, known only from the archive’s summary, which says that the rents on Rossfad and the rest had been owing since 1772. The £3 15s is from a mortgage deed of 1859, [Registry of Deeds](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK3-9SSZ-F), and a rent of this kind did not change.
 
-On Christmas Day 1799 there was no evening parade. The men dined at three o’clock, and John and the other officers had to go round the barracks “to see that the men sit down comfortably to it”. He had had his company for nearly five years, and five weeks later he began to lose half of it. The regular army was short of soldiers, and on 31 January 1800 the militia were asked for volunteers. A company was a hundred men by then. Thirty-eight of John’s put their names down that day, which was more than from any of the others, and fourteen more went in February and March. Nobody wrote down why it was so many of his. What the colonel said was that the good soldiers had gone.
+## A company and a promise, 1795 to 1807
 
-[note]
-Core, *Historical Record*, pp. 33 to 35.
-
-He was called Major for the rest of his life, and it was Lord Belmore who made him one. Belmore had the regiment after Abercorn, who had thrown up the command in 1798, in a fury at an order from the general over him. He was a great landowner in Fermanagh, with a new house at Castle Coole, and afterwards John was counted among the men who followed him. The rank came very probably in May 1801, when the regiment was in Dublin and the war was nearly over. John was 33, or a few days short of it.
+In February 1795 John was given the command of some sixty soldiers. He was 26, and he had never been a soldier. Britain was at war with France and wanted its regular army abroad, so every county in Ireland had been made to raise a regiment called the militia, to guard the country in the meantime. The officers were landowners and their sons, and many of them knew as little about it as John did. A friend of his, Colonel Moore, had the running of the Tyrone regiment for the Marquess of Abercorn, who commanded it and lived in London. Twice that winter Moore wrote to ask if John could be a captain in it. There was no place for him until a Captain Moutray resigned, “after receiving”, as Abercorn put it, “one year’s pay for about two months’ duty, and another year’s pay for not one hour’s duty”. Then Abercorn wrote to Moore that “a vacancy is made for your friend, Mr Richardson”.
 
 [note]
-Sir John Stewart to Lord Abercorn, 19 November 1806 and 26 April 1807, and Abercorn on giving up the command, 12 March 1798: PRONI, Abercorn Papers, D623/A/143/16 and 21 and D623/A/80/90, known here from the archive’s catalogue. May 1801 is inferred from Core, *Historical Record*, pp. 39 to 42. That book never says “of Rossfad”. He is known in it as the only Captain John Richardson who became a major, and the notices of his death say that he was a major in this regiment.
+PRONI, Abercorn Papers: Moore to Abercorn, 29 January and 18 February 1795, D623/A/147/2 and 7; Abercorn to Moore, 23 February 1795, D623/A/79/60. Quoted from the archive’s catalogue. What the officers knew: Ivan F. Nelson, *The Irish Militia, 1793 to 1802* (2007), pp. 96 to 101. The size of a company: Sir Henry McAnally, [*The Irish Militia, 1793 to 1816*](https://archive.org/details/irishmilitia) (1949).
+
+John was in the militia for seven years. The regiment was in Galway when he joined it, and by the winter it was in Dublin, in barracks in different parts of the city, where Lord Abercorn wrote from London to tell John and the other officers how to dress. “They must always wear white breeches, with regimental boots,” he said, and keep their black stocks “always close and tight about their necks, and no bow or tie in sight”. The men were harder to keep in order. One evening in May 1796 three of them, drunk, badly wounded two women and a man with their bayonets, and when an alderman went into the barracks to find them, a newspaper said, there was no officer there to help him.
+
+[note]
+Core, *Historical Record* (below), pp. 11 to 14, for where the regiment was and for Abercorn’s orders, which were read to the officers on 19 January 1796. The bayonets, on 5 May: *Northern Star*, Belfast, [the number dated 5 May 1796, p. 3](https://www.newspapers.com/image/61258418/), which was the paper of the United Irishmen, and no friend to the militia. It does not name John.
+
+At the end of that year a French fleet lay off the south-west coast with nearly fifteen thousand soldiers in it, and only a gale stopped them from landing. The regiment was hurried south, and John was there for the next three years, in case they came again. There were Irishmen who hoped that they would. They had a secret society, the United Irishmen, which meant to rise against the King and set up a republic, and by 1797 it was swearing in soldiers. That June, at Limerick, Lord Abercorn had silver medals made for the best men in the regiment, and John had to name fifteen of his own who had never been flogged or locked up, or who had lived it down since. That same month, on the 13th, all the troops at Limerick were marched out to a village called Adare and drawn up in a half circle to see two men shot. John was very probably there at the head of his company. The men were privates of the Louth Militia, James O’Neil and Peter Murneen, and they had taken the United Irishmen’s oath. They prayed with two priests for more than an hour, while everybody waited, and they warned the soldiers round them to keep their oath to the King. Then sixteen men of their own company shot them. The Louth regiment was moved away, and John’s company was one of those that took its place, at Tarbert on the Shannon.
+
+[note]
+John Core, [*Historical Record of the 2nd (now 80th), or Royal Tyrone Fusilier Regiment of Militia*](https://archive.org/details/royaltyronfusilierregmilitia) (1872), pp. 14 to 16, for the regiment and the medals, which were ordered on 3 June 1797. Adare, and the move to Tarbert: *Freeman’s Journal*, [20 June 1797, p. 4](https://www.newspapers.com/image/1050080712/). It names the Tyrone regiment among the troops and does not name John. The French fleet is general history.
+
+He was there for most of a year. Kerry was quiet, though a sentry of the regiment was murdered at Tralee that December by somebody dressed as a woman, who had just asked him the time. In Fermanagh it was worse. John Steel, who collected the rents on the land that John shared with his cousins, had written in June to explain why there was so little to send. “This country, heretofore so quiet, has turned out as bad as any in the kingdom. The gaol is full of United men, and the barracks, and we are daily getting in more. There is not a shilling to be got for any article to be sold.”
+
+[note]
+John Steel, Enniskillen, 10 June 1797: PRONI, Coopershill Papers, D4031/C/18, quoted from the archive’s catalogue. The sentry, William Currans, was shot in the early morning of 21 December 1797: Core, *Historical Record*, pp. 99 to 102, copied from *Chute’s Western Herald*, Tralee, of the next day, which also says that the county was quiet.
+
+By the next spring a rising was expected at any time. On 10 April 1798 a hundred and fifty of the men at Tarbert were ordered to march that night “on a particular duty, with their knapsacks and blankets”. They were to go in three parties, each with a bugler, and Captain Richardson was to command one of them. Nobody wrote down what the duty was. It was probably to search the farms for guns and pikes, as soldiers were doing all over the south. In some counties they had been told to live in the people’s houses, and eat what they had, until the weapons were given up. The rising, when it came in May, was in the east and the north, and by then the regiment had been ordered to Cork. In seven years as a soldier he was never, as far as is known, in a battle.
+
+[note]
+Core, *Historical Record*, pp. 16 to 21; the order of 10 April is on p. 18. That the duty was a search for arms is an inference. The counties where soldiers were quartered on the people that March were Kildare, King’s County, Queen’s County and parts of Cork, and not the country round Tarbert: Nelson, *The Irish Militia*, p. 179. The regiment was ordered to Cork on 18 May, and the rising began on the night of the 23rd.
+
+It was the regular army that broke up his company. By the winter of 1799 it was so short of soldiers that it was allowed to recruit from the militia. A militiaman had a shilling a day, and a man who would join the army for life was offered twelve guineas, which was eight months’ pay. John had about a hundred men by then. On Christmas Day he and the other officers were under orders to go round the barracks at three o’clock and see that their men sat down comfortably to their dinner. Five weeks later, on 31 January 1800, the regiment was asked for volunteers, and thirty-eight of John’s men put their names down in the one day, more than from any other company. Another fourteen had gone by the end of March.
+
+[note]
+Core, *Historical Record*, pp. 33 to 35. The bounty and the pay: Nelson, *The Irish Militia*, pp. 143, 146 and 238. The twelve guineas were for life, and there were eight for a man who joined for the length of the war. Why so many of John’s men went is not recorded.
+
+Lord Abercorn had given up the regiment by then, and the new commander was a neighbour of John’s, Lord Corry, who was soon to be Lord Belmore and have the great new house at Castle Coole. He made John a major, probably in May 1801. The regiment was in Dublin again by then, and it was a dangerous place for soldiers. That September two men came up in the night behind one of its sentries, John Clark, at a canal bridge, and one held him face down while the other cut the sinews at the back of his leg. In February 1802, with peace on the way, Major Richardson marched the last three companies home to Tyrone.
+
+[note]
+Abercorn on giving up the command, 12 March 1798, D623/A/80/90, and Sir John Stewart to Abercorn, 19 November 1806, D623/A/143/16: PRONI, Abercorn Papers, from the archive’s catalogue. Stewart calls him Lord Belmore, which he became in 1802. May 1801 is inferred from Core, *Historical Record*, pp. 37 to 42; the march home is on p. 42. John Clark, on 21 September 1801: *The Times*, [15 October 1801, p. 3](https://www.newspapers.com/image/32790568/).
 
 [picture 39ess]
 Kind: P
@@ -179,62 +150,21 @@ Caption: Essex Bridge, Dublin, seen from the end of Capel Street, in a print of 
 Credit: Print by James Malton, 1797, Library of Congress. Public domain, from Wikimedia Commons
 Source: https://commons.wikimedia.org/wiki/File:View_from_Capel-Street,_looking_over_Essex-Bridge_Dublin_LCCN2003671653.jpg
 
-On 19 February 1802 Major Richardson marched out of Dublin with the last three companies, and brought them home to Tyrone. The regiment paraded at Omagh in new clothes on St Patrick’s Day, eight years to the day since it had left the county, and in May the men handed in their muskets and were sent home. John had been a soldier for seven years. The regiment’s own history has him in command on one night march, and does not put him in any battle.
+[picture 39coo]
+Kind: P
+Caption: Castle Coole, outside Enniskillen, in a print of 1829. It was the home of Lord Belmore, who made John a major.
+Credit: Drawn by J. P. Neale and engraved by T. Barber, 1829, British Library. Public domain, from Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Neale(1829)_p5.248_-_Castle_Coole,_Fermanagh.jpg
+
+When the war began again the next year John seems to have stayed at home, but people called him Major Richardson for the rest of his life. He had more land to look after than when he went away. The family’s land had belonged in thirds to him, to the Coopers, and to his cousin Phil Perceval. While John was a soldier the Coopers’ third had been put up to auction, all but their share of Boho and of some houses in Enniskillen, and John and Phil had bought it between them. So each of them now owned half of the rest. Phil’s half would go to his son Alexander, whom John afterwards took to court. In 1805 John was High Sheriff of Fermanagh, and for that year he had to summon the juries and answer for the county gaol. His mother died in the same year, when she was well over seventy. John had not married, and he had Rossfad to himself.
 
 [note]
-Core, *Historical Record*, pp. 42 to 43.
+The auction was under an Act of 1796 and the purchase was finished on 2 August 1802. John is not among the officers of the regiment named in April 1803, but the list is not complete: Core, *Historical Record*, p. 50. The land: the deed of 7 June 1833, [Registry of Deeds, 1833, no. 125](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK3-975R-W). High Sheriff: *Richardson of Rossfad*, p. 83. His mother’s death: p. 32.
 
-The war began again in the next year, and the regiment was called out for it. Nothing says why John did not go back. He was one of two owners of the land by then, and he had it all to look after, and he stayed at home.
-
-[note]
-Core, *Historical Record*, p. 50, where he is missing from the officers of April 1803.
-
-## Sixty votes, 1802 to 1807
-
-When John came home from the militia there was a purchase waiting to be finished. His uncle Arthur Cooper’s third of the family land had been put up to auction in 1796, and John and his cousin Phil Percival had bought it between them. The lawyers took six years over it. The deed was signed at last on 2 August 1802, by the last of the trustees for the sale, who was one of the Archdalls of Castle Archdall. There were now two owners in place of three. John had half of nearly everything, and the Percivals, who lived in County Sligo, had the other half. Nobody had ever marked out which half was which, so he looked after the whole.
+In the autumn of 1806 there was a general election, and it was probably then that John stood up before the voters of Fermanagh and proposed General Mervyn Archdall. The General was the eldest son at Castle Archdall, a big white house farther down the lake, with the ruins of the old castle below it. He had lost his right arm in Egypt, fighting the French, and he had already been the county’s member for four years. John gave his own word for him. If they sent the General back to Parliament, he told them, he “would not betray the trust they should repose in him”, and the General was elected again.
 
 [note]
-The deed of 7 June 1833, which tells the history of the land: [Registry of Deeds, 1833, no. 125](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK3-975R-W). Also *Richardson of Rossfad*, p. 51.
-
-That made him one of the men who ran the county. In July 1803 he was made a deputy governor of Fermanagh, and in 1805, the year in which he sold the house in Clare Street, he was High Sheriff. He summoned the juries, answered for the gaol, and had to be waiting at the county boundary when the judges came to hold their courts, and ride into Enniskillen with them. Two years before, a judge had looked out for the sheriff in vain and had fined him £100.
-
-[note]
-*Richardson of Rossfad*, p. 83. The sale of the house, 16 February 1805: [Registry of Deeds](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-Q9S8-G). The fine of 1803: [Francis Plowden, *The History of Ireland from its Union*, vol. 3, pp. 161 to 175](https://archive.org/details/historyirelandf03plowgoog).
-
-The courts that spring sat in the courthouse in East Bridge Street, which is still there behind a later front, and twenty-three landowners were called in to be the grand jury. Twice a year a grand jury said which of the prisoners should be tried, and voted the county’s money for its roads and its gaol. This one wanted to do something about the Catholic petition as well. The Catholics of Ireland had been able to vote since 1793, and they had just asked Parliament to let them sit in it and hold the high offices, which was what people meant by Catholic emancipation. So John and his grand jury wrote to the two members for the county. They had seen “with deep regret that the Public Mind is again agitated”, they said, and having “in our recollection the occurrences of the last Ten Years”, they asked for “the most decided and strenuous Opposition”. John had spent seven of those ten years in uniform, in a regiment with Catholics enough in it to march to Mass in a body. When the letter was printed in Dublin it had his name at the foot, “JOHN RICHARDSON, Sheriff”. A revenue officer who had signed it with him was dismissed from his place for doing so.
-
-[note]
-The address: *Dublin Journal*, 2 May 1805, p. 4. The man who was dismissed: *Hampshire Telegraph*, 13 May 1805. The soldiers at Mass, in February 1795: *Connaught Journal*, 26 February 1795, p. 3. The building: Wikipedia, [Enniskillen Courthouse](https://en.wikipedia.org/wiki/Enniskillen_Courthouse).
-
-His mother died in the year that he was sheriff. Jane had been a widow for eleven years, and was well over seventy, and he was the only child that she had had. Where she and the Colonel are buried has not been found. The letters that he had begged her for from London have not been kept, but the ones that she was sent herself came to him with her other papers. Her cousin Guy Carleton had gone on writing to her until he was 73, and called himself “a very lazy penman”. One of his was from Quebec, and thanked her for a map. She had kept it for nearly thirty years.
-
-[note]
-Guy Carleton’s letters of 24 October 1777 and June 1798, printed in *Richardson of Rossfad*, pp. 98 to 100. That her letters came to John is an inference: they were with the family’s papers in 1920.
-
-John had Rossfad to himself after that. In the autumn of 1806 there was a general election, and it was very probably then that it fell to him to stand up before the voters at Enniskillen and propose General Mervyn Archdall, the eldest son at Castle Archdall. The General was already one of the two members for Fermanagh. He had been a cavalry officer, and had lost his right arm in Egypt in 1801. John gave the voters his word that if they sent him back he “would not betray the trust they should repose in him”.
-
-[note]
-John’s own speech at the election of 1831, in the *Enniskillen Chronicle*, 19 May 1831, p. 2. He said that it was “25 or 26 years” before, and the election of 1806 is the one that fits. The General: [Nick Kingsley, *Landed Families of Britain and Ireland*, no. 164](https://landedfamilies.blogspot.com/2015/04/164-archdale-of-castle-archdale-and.html).
-
-He was wanted in Tyrone as well, where some of the family’s land lay. A vote in those days was given out loud, in front of everybody, and most of the voters were small tenants, who gave it as their landlord wished. So a candidate did not go round the cabins. He went to the landlords, and counted up what each of them had promised him. Both of John’s old colonels were in it, on opposite sides. Lord Abercorn, who had made him a captain, was behind Sir John Stewart, and Lord Belmore, who had made him a major, was behind Stewart’s rival. John had always been one of Belmore’s followers. But in November Stewart was adding up his promises, and he told Abercorn that “Mr Richardson that Lord Belmore made major on the Tyrone regiment gave me 60 votes”. It was very probably John, although sixty votes is a great many for the land that he had in Tyrone.
-
-[note]
-Sir John Stewart to Lord Abercorn, 19 November 1806: PRONI, Abercorn Papers, D623/A/143/16, quoted from the archive’s catalogue. This is the one witness to the sixty votes, and he does not say which Mr Richardson it was beyond his rank and regiment.
-
-They were not enough. Stewart saw that the numbers were against him, and gave up before the poll. There was another election the next spring, and he tried again. In April he had “Mr Richardson” down among the men who had promised him, and who until then had been Belmore’s “constant followers”. This time Lord Belmore did not leave the asking to anybody else. He “wrote himself to every creature he thought he could influence”, Stewart told Abercorn afterwards. Stewart had seen several of the letters. They were to men who had always supported Belmore and had now left him, and he named three, of whom one was Major Richardson. So a lord had very probably written to John with his own hand to ask for his votes back, and had not got them. It did Stewart no good, for he had to give up a second time, and the sixty votes were never cast.
-
-[note]
-Stewart to Abercorn, 26 April and 19 June 1807: PRONI, D623/A/143/21 and 35, quoted from the archive’s catalogue. That neither election went to a poll: [*The History of Parliament, 1790 to 1820*, “Stewart, John I”](http://www.historyofparliamentonline.org/volume/1790-1820/member/stewart-john-i-1758-1825).
-
-Angel Archdall was the General’s sister. She was 41 that spring, a little older than John, and had not married. Castle Archdall was across the bays from Rossfad, and each house could be seen from the other, but how it came about between her and John was never put on paper. She was the third of twelve children, eight of them girls, and had been called after the grandmother who had brought Castle Archdall into the family. Another of the eight, Mary, had been Sir John Stewart’s wife. She had died in 1795, and left him with three children, so the man to whom the sixty votes were promised was almost one of the Archdalls himself.
-
-[note]
-[Kingsley, *Landed Families*, no. 164](https://landedfamilies.blogspot.com/2015/04/164-archdale-of-castle-archdale-and.html). That the houses were in sight of each other: [Wakefield, *An Account of Ireland*, vol. 1, p. 24](https://archive.org/details/accountofireland01wake).
-
-What Angel had done with herself until then is not recorded. Her mother was a Dawson, from the Queen’s County, a hundred miles to the south, and in 1778, when Angel was 12, the wife of one of her Dawson uncles was writing in her letters about cards and dancing till four in the morning, and about dining at “Mr. Archdale’s” close by, and his hounds. He was very probably her father, and she may have been there with him.
-
-[note]
-[*Gleanings from an Old Portfolio*, vol. 1, pp. 25 and 87](https://archive.org/details/gleaningsfromold01claruoft). The letters do not name Angel.
+John’s own account, in his speech at the election of 1831: *Enniskillen Chronicle*, [19 May 1831, p. 2](https://www.newspapers.com/image/1390279532/). He said that it was “25 or 26 years” before, and the election of 1806 is the one that fits. The General, who was a member for Fermanagh from 1802 to 1834: [Nick Kingsley, *Landed Families of Britain and Ireland*, no. 164](https://landedfamilies.blogspot.com/2015/04/164-archdale-of-castle-archdale-and.html).
 
 [picture 310fish]
 Kind: H
@@ -242,10 +172,10 @@ Caption: Lough Erne and Castle Archdall in 1795. The Archdalls’ house is the w
 Credit: Aquatint by Jonathan Fisher, 1795, National Library of Ireland. Out of copyright
 Source: https://landedfamilies.blogspot.com/2015/04/164-archdale-of-castle-archdale-and.html
 
-They were married on 5 September 1807. Where it was is not known, but the articles were signed on the same day. John promised that he would settle his half of the land on himself for his life, and after him on their sons. Her father, old Colonel Archdall, who was over eighty, was a party to it, with the General and two of her other brothers. The General had had to learn to sign his name with his left hand.
+There was an election in Tyrone too, and there the two lords he had served under were on opposite sides. That November Lord Abercorn’s candidate, Sir John Stewart, was adding up his promises. “Mr Richardson that Lord Belmore made major on the Tyrone regiment gave me 60 votes,” he told Abercorn. This was very probably John, though sixty is a great many for the few farms that he had there, and if so he had gone against Belmore, whom by Stewart’s account he had always followed until then. Stewart had too few in the end, and gave up before the voting began. When he tried again the next spring, Belmore “wrote himself to every creature he thought he could influence”, and one of the men he wrote to was Major Richardson, who kept to his promise to Stewart all the same. Stewart had to give up a second time, and none of the sixty tenants ever voted. The Archdalls had been for Stewart too. Stewart had been married to one of the General’s sisters, who had died, and that September, a few months after the election, John married another of them, whose name was Angel.
 
 [note]
-*Richardson of Rossfad*, pp. 83 to 84. The articles of 5 September 1807 are described in the deed of 7 June 1833, [Registry of Deeds, 1833, no. 125](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK3-975R-W). That the General signed with his left hand is an inference: he had lost the other.
+Sir John Stewart to Lord Abercorn, 19 November 1806, 26 April and 19 June 1807: PRONI, Abercorn Papers, D623/A/143/16, 21 and 35, quoted from the archive’s catalogue. Stewart gives no first name. What points to John is the rank, the regiment, Belmore, and the neighbours of his who are named with him. Colonel Archdall, the General’s father, was on Stewart’s side by the same letters. That neither election went to a poll: [*The History of Parliament, 1790 to 1820*, “Stewart, John I”](http://www.historyofparliamentonline.org/volume/1790-1820/member/stewart-john-i-1758-1825). Stewart married Mary Archdall in 1789, and she died in 1795: Kingsley, as above.
 
 ## Angel, 1807 to 1817
 
@@ -362,37 +292,17 @@ Within a few days the notice had been copied in Dublin and in Belfast. If John w
 [note]
 *Saunders’s News-Letter*, 30 August 1817, p. 1; *Belfast Commercial Chronicle*, 1 September 1817, p. 4; *English Chronicle*, 6 September 1817, p. 3. These three were seen only as extracts in the British Newspaper Archive’s search.
 
-## The house without her, 1817 to 1829
+## Brother Protestants, 1817 to 1832
 
-John did not marry again. Among the things that Angel left was the letter in which he had asked why she did not write to him. She had kept it, and now he did.
-
-[note]
-The letter was among the family’s papers in 1920: *Richardson of Rossfad*, pp. 109 to 110.
-
-He had a boy of eight to bring up, and the servants ran the house. The gardener was Henry Beggs, who had come to Rossfad at about the time that Angel did. In the summer of 1821, when a man came round with a book to count the people of Ireland, Beggs was 32, and he was one of five servants in the house. Margaret Sinclair, who was about sixty, was “Housekeeper to Major Richardson”. Under her were a housemaid of 52, a kitchen maid, and a boy of 17 for the rough work, and an old woman who lived next door looked after the hens. The man wrote down that the house was of four storeys, so he must have counted the cellars, and that every other on the townland was of one. There was nobody of the family in it. John and Henry were away.
+John did not marry again. He was left at Rossfad with Henry, who was eight, and a house run by servants. When a man came round in the summer of 1821 to take the census, the head of it was Margaret Sinclair, who was about sixty, and who was “Housekeeper to Major Richardson”. Under her were a housemaid of 52, a kitchen maid and a boy of 17. Henry Beggs, the gardener, lived in the house too. He had come there as a young man at about the time that Angel did, and he was there for nearly forty-four years. John and Henry were away from home.
 
 [note]
-[Census of Ireland, 1821, parish of Derryvullan, townland no. 89](https://www.familysearch.org/ark:/61903/3:1:3QS7-894X-YR5F). When Beggs came is reckoned from the notice of his death, which gives him nearly forty-four years at Rossfad: *Impartial Reporter*, 25 September 1851.
+[Census of Ireland, 1821, parish of Derryvullan, townland no. 89](https://www.familysearch.org/ark:/61903/3:1:3QS7-894X-YR5F). When Beggs came is reckoned from the notice of his death: *Impartial Reporter*, [25 September 1851, p. 2](https://www.newspapers.com/image/1370492516/).
 
-The land was in the hands of Richard Crozier, the steward, who was 65, and who had very probably been one of the labourers at Rossfad when John was at college. He died in 1824. It was very probably Beggs who had the running of the land after him, and he kept it for as long as John lived.
-
-[note]
-[Census of Ireland, 1821, townland no. 88](https://www.familysearch.org/ark:/61903/3:1:3QS7-994X-YYPR). The labourers of 1787: *Richardson of Rossfad*, p. 120. Crozier’s burial: register of Magheracross, 14 April 1824. Beggs: *Impartial Reporter*, 25 September 1851, which says that he had been steward under the Major.
-
-When Henry was old enough for school John sent him to their own rector. Dr George Miller held the parish of Derryvullan, which Rossfad was in, but he left it to a curate, because he was also the headmaster of the Royal School at Armagh, fifty miles away. In September 1823, when Henry was 14, John gave him his travelling money and sent him back at the end of the holidays. Within the week there was a letter from Dr Miller.
+He sent the boy to the Royal School at Armagh, fifty miles off, where the headmaster was Dr Miller, who was also the rector of their own parish. One Sunday in September 1823, a few days after Henry had gone back from his holidays, Dr Miller sat down and wrote John a very long letter. “With very sincere regret,” it began, “I have now to acquaint you with the gross misconduct of Henry.” On the night that he got back, twenty-eight of the boys had shut themselves up in the biggest dormitory, and they had held it against the masters for two days, until thirst drove them out. They had four or five pistols, and had broken holes in the floor so as to fire them into the rooms below. “Several of my family and friends were struck with shot,” the Doctor wrote. One of them, a Dr Kidd, was sure that it was Henry who had fired. He had looked up and seen Henry’s face at the hole, and next a hand with a pistol in it, in a sleeve like Henry’s. The other boys declared that it was not Henry. But he had certainly hung an orange flag out of the window, and sung party songs at the people going by in the road. Orange was the colour of the Orange Order, a brotherhood sworn to defend the power of the Protestants in Ireland, and the songs were about their old victories. Henry’s uncle the General had been the head of it until the year before. Dr Miller had flogged Henry, and now he wanted John to let the boy know how displeased he was. “This is a consideration”, he wrote, “beyond all comparison more important to you than to me.”
 
 [note]
-[J. B. Leslie, *Clogher Clergy and Parishes*, under Derryvullan](https://archive.org/details/MN5034ucmf_0). Dr Miller to John, 14 September 1823, printed in *Richardson of Rossfad*, pp. 112 to 114.
-
-“With very sincere regret I have now to acquaint you with the gross misconduct of Henry.” On the very night that he got back, 28 of the boys had shut themselves into the largest dormitory and held it against the masters. It was two days before thirst drove them out. They had four or five pistols, and broke holes in the floor so as to fire them into the rooms below. “Several of my family and friends were struck with shot,” the Doctor wrote. One of the friends was a Dr Kidd, and he “was persuaded that Henry had fired the shot”, because he had seen Henry’s face at the hole, and next a hand with a pistol in it, in a sleeve like Henry’s. Dr Miller had sent up a paper to warn them that Henry could be charged with it on oath. “The boys however declared Henry innocent.”
-
-[note]
-The same letter. William Steuart Trench, who was one of the boys, told it from their side in [*Realities of Irish Life*](https://archive.org/details/realitiesirishl00trengoog) (1868), pp. 11 to 35. It is in the life of Henry Mervyn Richardson.
-
-As for what Henry had certainly done, “he hung from the windows an orange-Flag, and insulted those who passed along the road by singing or repeating party songs.” The songs were about the old Protestant victories over the Catholics. Henry’s uncle the General had been Grand Master of the Orange Order until the year before, and in 1819 his father’s name had been the first on the call for a Protestant meeting.
-
-[note]
-The same letter. The call for the meeting of 1819: *Kilkenny Moderator*, 2 March 1819, p. 4. The General as Grand Master: Wikipedia, under his name.
+Dr George Miller to John, Armagh, 14 September 1823, printed in *Richardson of Rossfad*, pp. 112 to 114. The whole affair is told in the life of Henry Mervyn Richardson. Miller as rector of Derryvullan: [J. B. Leslie, *Clogher Clergy and Parishes*](https://archive.org/details/MN5034ucmf_0). General Archdall was Grand Master of the Order from 1818: Hereward Senior, *Orangeism in Ireland and Britain, 1795 to 1836* (1966), p. 198. The year he gave it up, 1822, is from Wikipedia, under his name.
 
 [picture 38sc]
 Kind: P
@@ -400,64 +310,50 @@ Caption: The Royal School, Armagh, in recent years. Henry and twenty-seven other
 Credit: Eric Jones, geograph.org.uk, CC BY-SA 2.0, from Wikimedia Commons
 Source: https://commons.wikimedia.org/wiki/File:The_Royal_School,_Armagh_(geograph_4999015).jpg
 
-Henry had been flogged for it. “But it remains for parents to complete the work by expressing their private displeasure,” Dr Miller finished. “This is a consideration beyond all comparison more important to you than to me.”
+John wrote to Henry at once. His letter has been lost, but Henry, who was 14, had it by the Thursday and answered it the same day. It sounds as if John had told him to stay where he was. “I hope you will get another school for me before Spring,” Henry began. He did not say that he was sorry for anything. “How can you expect me to wish to stay here”, he asked, “when none of the family speak to me or any of the boys? They pass me by, and other boys also, without taking any notice of them. How can you suppose that to be pleasant treatment for a boy at school?” He told John not to forget to ask the General about getting his horse broken in, and signed himself “Yours very affectionately”. Then he thought of something else. He had been flogged again on the Saturday, for laughing at a boy who walked in his sleep. “I cannot even see any harm in it,” he wrote. “Such treatment I cannot nor will not bear.”
 
 [note]
-The same letter.
+Henry to John, Armagh, 18 September 1823, in *Richardson of Rossfad*, pp. 114 to 115. That Traveller, which “Armstrong” was to come and break, was a horse is how the letter reads. The family who would not speak to him were probably Dr Miller’s.
 
-The letter was written on a Sunday, and by the Thursday Henry had one from his father. It has not been kept, but the answer has. Henry did not say that he was sorry. “I hope you will get another school for me before Spring,” he began. He still had a pound note out of the travelling money, but the Doctor had broken open his desk, and putting it right would take five or six shillings. He wanted a cap for the holidays. “Do not forget to ask the General when he comes home about letting Armstrong come to break ‘Traveller’.” It sounds as if John had told him to stay where he was and make the best of it. “How can you expect me to wish to stay here”, Henry asked him, “when none of the family speak to me or any of the boys?” They walked straight past him. “How can you suppose that to be pleasant treatment for a boy at school?” He signed it “Yours very affectionately”, and then he thought of something else. On the Saturday he had been flogged again, for laughing at a boy who was walking in his sleep. “I cannot even see any harm in it. Such treatment I cannot nor will not bear.”
-
-[note]
-Henry to his father, Armagh, 18 September 1823, printed in *Richardson of Rossfad*, pp. 114 to 115. What John had written is known only from this answer.
-
-In the end John took him away from Armagh, and sent him to a tutor who had pupils in his house near Badger, in Shropshire.
+In the end John took him away from Armagh, and sent him to a tutor in England, and after that to Cambridge, which he left in the summer of 1829 without a degree. The bill for his last quarter there came to John, and it was £76 11s 11d. The tailor had £28 11s 7d of it, and the bookseller 1s 9d.
 
 [note]
-*Richardson of Rossfad*, p. 84.
+*Richardson of Rossfad*, pp. 84 and 121. [John Peile, *Biographical Register of Christ’s College*, vol. 2, pp. 430 to 431](https://archive.org/details/biographicalregi02peiluoft).
 
-In these years John began to have the gout. One November his cousin Arthur Cooper, old Arthur’s son, was glad to hear that he was “relieved from that cruel enemy”. He wanted to know why John did not try “some of those waters that all the world runs to for that complaint? Though I have often heard patience and flannel are the only remedies for it.”
-
-[note]
-Arthur Brooke Cooper to John, 12 November, no year, printed in *Richardson of Rossfad*, pp. 115 to 116.
-
-In April 1828 Henry, who was 19, was entered at Christ’s College, Cambridge. John left home that same week, perhaps to take him there. Henry was there for four terms, and left in the summer of 1829 without a degree. The bill for his last quarter came to £76 11s 11d. The tailor had £28 11s 7d of it, and the bookseller 1s 9d.
+On the question of the Catholics John and his son were of one mind. Most of the people of Ireland were Catholics. They had been able to vote since 1793, but they could not sit in Parliament or hold the high offices of the country, and John was against letting them. He had been saying so since before he was married. When he was sheriff, in 1805, he and the grand jury, the landowners who met twice a year to manage the county’s business, wrote to their two members of Parliament to ask for “the most decided and strenuous Opposition” to a petition from the Catholics. They had in mind, they said, “the occurrences of the last Ten Years”, and John had been in uniform for seven of those. Nearly all the land in Fermanagh, and nearly every office in it, was in Protestant hands, and had been since the King took the county from its Irish lords two hundred years before and planted it with settlers. John’s mother’s family had been some of them. The Irish had mostly stayed, on the poorer land, as tenants. In John’s own parish there were nearly as many Catholics as Protestants, and at Boho four people in every five were Catholics.
 
 [note]
-[John Peile, *Biographical Register of Christ’s College*, vol. 2, pp. 430 to 431](https://archive.org/details/biographicalregi02peiluoft). John’s leaving home: *Warder*, 19 April 1828, p. 2, seen only as an extract in the British Newspaper Archive’s search. The bill: *Richardson of Rossfad*, p. 121.
+Who had the land and who worked it is general history. The address: *Dublin Journal*, 2 May 1805, p. 4. John’s name stands first, as sheriff. The Carletons had Rossfad from 1613: *Richardson of Rossfad*, p. 48. That there was “no Roman Catholic gentleman” fit for the grand jury: Edward Wakefield, *An Account of Ireland* (1812), vol. 2, p. 608. The parishes of Derryvullan and Boho in 1834: First Report of the Commissioners of Public Instruction, Ireland, 1835, [pp. 10a and 6a](https://www.dippam.ac.uk/eppi/documents/10933), which are partly a count and partly an estimate.
 
-## The Protestant cause, 1825 to 1832
-
-John had put his name to a paper against Catholic emancipation when he was sheriff in 1805. In 1819 his was the first name on the call for a meeting against it, and in October 1826, when he was 58, he signed the call for another. The Catholics of Ireland had the vote already. What they wanted was to sit in Parliament and to hold the high offices, and he thought that it ought not to be allowed. The paper of 1805 had called to mind “the occurrences of the last Ten Years”, which were the years of the rebellion, and he had been in uniform for seven of them. He was also a landlord on Lough Erne, where the land had been taken from its Irish owners two hundred years before.
+In March 1811 John was on a grand jury that had to choose a priest, who would be paid to visit the Catholics in the county gaol. Father Edward Kernan, the parish priest of Enniskillen, had been doing it for nothing. The summer before, somebody had broken into his chapel in the night, taken his vestments, and thrown them in a drain. A man named John Hall had told the mayor of the town that he had done it and was sorry. He was tried, and called no witnesses, and the jury let him off. A Catholic lawyer remembered that Hall had stood in the dock with an orange ribbon in his breast, and that the judge had thanked God that it was the jury’s verdict and not his. Now the same judge asked John and the rest of the grand jury if any of them knew of anything against Father Kernan, and not one of them did. How John voted was not reported, but the jury passed Father Kernan over, and gave the place to a priest who lived ten miles away. When Kernan came to the gaol that September to say mass, he was stopped at the door, on the orders of one of the jurors.
 
 [note]
-*Dublin Journal*, 2 May 1805, p. 4; *Kilkenny Moderator*, 2 March 1819, p. 4; *Freeman’s Journal*, 25 October 1826, p. 3. The calls of 1819 and 1826 have “John Richardson” without the name of his house.
+The trial of Hall: *Freeman’s Journal*, [22 August 1810, p. 2](https://www.newspapers.com/image/1050117486/), which has the jury out for about half an hour; Randall Kernan to the House of Commons committee on Orange lodges, 27 July 1835, in its [third report](https://archive.org/stream/op1245185-1001/op1245185-1001_djvu.txt), questions 7216 to 7219. John is not named in either. The grand jury: [*The Irish Magazine*, 1811, pp. 178 to 180](https://books.google.com.au/books?id=sXoEAAAAQAAJ&pg=PA178), a paper on the Catholic side, which names John among the jury; *Freeman’s Journal*, 13 May 1811, p. 2, and, for the gaol door, 19 March 1812, p. 2.
 
-John had come across the Catholics’ bishop before. In March 1811 Edward Kernan was only the parish priest of Enniskillen, and was going in to the Catholics in the county gaol for nothing. A new Act let the county pay a priest to do it, and John was on the grand jury that had to choose one. Most of the people of Fermanagh were Catholics, and nobody on the jury was. The judge asked whether any of them knew anything against Father Kernan’s character, and “not one of them could adduce a single instance”, a magazine on the Catholic side reported. They appointed somebody else, who lived ten miles off and by the rules of his own church could not act in Kernan’s parish. How John voted was not reported. When Kernan came to the gaol in September to say mass he was stopped at the door, on the orders of one of the jurors, and it took another judge to get him in.
-
-[note]
-[*The Irish Magazine*, 1811, pp. 178 to 180](https://books.google.com.au/books?id=sXoEAAAAQAAJ&pg=PA178), which was bitterly on the Catholic side and is the source for the judge’s question and for who was on the jury. What followed: *Freeman’s Journal*, 13 May 1811, p. 2, and 19 March 1812, p. 2.
-
-He had been a bishop since 1818. In November 1825 he called the Catholics of the county together in his chapel at Enniskillen, to ask Parliament for emancipation once more. The Protestants met in the autumn after.
+In March 1819 John was at a meeting in Enniskillen against letting the Catholics into Parliament, and in April 1828 he was one of the leaders of another. Edward Archdall, Angel’s brother, proposed the resolution, “with extreme reluctance”, as he told them, for he esteemed the Catholics “individually as friends”. “We are a British colony,” he said, “planted in this country.” John seconded him, and helped to write the petition that they sent. Three months later there was an election in County Clare, and the small tenants walked to the poll behind their priests. They voted against their landlords, and put in Daniel O’Connell, the leader of the Catholics, whom the law would not allow to take his seat.
 
 [note]
-*Freeman’s Journal*, 17 April 1818, p. 4, and 25 October 1825, p. 2.
+*Kilkenny Moderator*, 9 March 1819, p. 4. *Enniskillen Chronicle*, [10 April 1828, p. 3](https://www.newspapers.com/image/1391696771/); *Belfast News-Letter*, 15 April 1828, p. 2. The petition went up “apparently with 18,000 signatures”: [*The History of Parliament, 1820 to 1832*, County Fermanagh](https://www.historyofparliamentonline.org/volume/1820-1832/constituencies/co-fermanagh). Clare is general history.
 
-In April 1828 the Protestants met in the courthouse. Edward Archdall, who was Angel’s brother, moved the first resolution, and John seconded it. “We are a British colony, planted in this country,” Archdall told them. John’s mother’s people had been planted at Rossfad in 1613. Archdall said that he spoke “with extreme reluctance”, and that he esteemed the Catholics “individually as friends”. Then John sat down with seven other men to write the petition. It begged the House of Commons to “guard with vigilance the noble inheritance of freedom, civil and religious, which you have received from your fathers”.
-
-[note]
-*Enniskillen Chronicle*, 10 April 1828, p. 3; *Patriot* (Dublin), 11 April 1828, p. 3; *Belfast News-Letter*, 15 April 1828, p. 2, which has the petition whole.
-
-That July there was an election in County Clare. A landlord had always been able to count on his tenants’ votes. But the tenants in Clare went to the poll behind their priests. They voted against their landlords, and put in Daniel O’Connell, the leader of the Catholics, who by law could not take his seat.
-
-That autumn the Protestants set up clubs against emancipation, which were called Brunswick Clubs after the royal family. Fermanagh’s was founded in October. John could not be there, and wrote to say that he was sorry and to ask to be enrolled. Sir Henry Brooke read his letter out to the meeting, as one from “a very old friend and staunch supporter of the Constitution”.
+On Monday 5 January 1829 the Protestants of Fermanagh marched into Enniskillen from every side with flags and drums and fifes, while the church bells rang. A platform had been put up in the street in front of the gaol. John was to move the third resolution, against the priests, and it was so late in the day when his turn came that he promised not to detain them long. All the same “he could not avoid saying”, the newspaper reported, that what the Catholic clergy had done at the elections was “calculated to excite great consternation and alarm”. They cheered him for it. But that April, twenty-four years after the first paper that he is known to have signed against it, he lost. The Duke of Wellington, who was Prime Minister, was afraid of a civil war if the Catholics were refused again, and Parliament let them in. In the same week it took the vote away from the smallest tenants, who were the men who had put O’Connell in.
 
 [note]
-*Enniskillen Chronicle*, 9 October 1828, p. 2.
+*Enniskillen Chronicle*, 8 January 1829, [p. 2](https://www.newspapers.com/image/1391699623/) and [p. 3](https://www.newspapers.com/image/1391699640/). Wellington: his speech in the House of Lords, 2 April 1829. The tenants who lost the vote were those whose farms were worth forty shillings a year, and that is general history.
 
-In the new year they met again. They came into Enniskillen from every side on Monday 5 January 1829, with drums and fifes and bugles, wearing orange, and the church bells rang all the morning. No courthouse would have held them. The platform was put up in front of the gaol. John was to move the third resolution, which was about the power that the priests had used over their people’s votes, and it was late in the day before it came to him. “As time was valuable, the day being far advanced,” the paper reported, “it was unnecessary for him to detain the meeting long”, but “he could not avoid saying, that he viewed the conduct of the Catholic Clergy, as exercised at the late elections, as calculated to excite great consternation and alarm”.
+There was blood shed over it that summer. On the evening of 13 July some Orangemen going home from a lodge dinner, about a dozen of them with guns, met a crowd of Catholics on a hill at Macken, six miles from Enniskillen. Each side swore that the other had begun it. Four Protestants were killed with pikes and pitchforks. John was very probably one of the grand jurors who sent the Catholics for trial. When the trial came on a hundred men were called for the jury, and a newspaper said that not one of them was a Catholic. Ignatius McManus was hanged at Enniskillen, and twenty others were sent to Australia for life.
 
 [note]
-*Enniskillen Chronicle*, 8 January 1829, pp. 2 and 3.
+*Belfast News-Letter*, 18 August 1829, p. 2; *Enniskillen Chronicle*, 18 March 1830, p. 2; *Chutes Western Herald*, 29 March 1830, p. 3; *Cork Constitution*, 15 April 1830, p. 3; *Freeman’s Journal*, 3 April 1830, p. 2; and the third report on Orange Lodges, 1835, [appendix G](https://archive.org/stream/op1245185-1001/op1245185-1001_djvu.txt). The lists of the grand juries have a John Richardson, who could be one of two men. The fight is told more fully in the life of Henry Mervyn Richardson.
+
+By 1831 the danger, as John saw it, was the Reform Bill, which was to abolish seats in Parliament that had been in a landowner’s gift, and give a great many more people the vote. In May he stood up before the voters once more to support General Archdall, who was going back to oppose it. It was “25 or 26 years”, he told them, since he had first pledged himself that the General would not betray their trust, and “he believed he might now say that the pledge had been amply redeemed”.
+
+[note]
+*Enniskillen Chronicle*, [19 May 1831, p. 2](https://www.newspapers.com/image/1390279532/). Strictly, he seconded the General, whom a clergyman had proposed.
+
+The Bill had still not been passed on Wednesday 25 January 1832, when the Protestants held the biggest of all their meetings at Enniskillen. There were orange flags on the church and the town hall and at nearly every window. The lodges began to march in at eleven with their bands, and Henry, who was 23, was at the head of one of the columns. The courthouse was much too small for them, and they moved out to the green where the fairs were held, opposite the gaol. A church magazine said that there were fifty thousand people, which is hard to believe. The Marquess of Ely, who had a lodge across the lake from Rossfad, moved the first resolution, and it was for John to second it. He was 63, and he “was hailed with loud cheers”.
+
+[note]
+*Cork Constitution*, 31 January 1832, p. 4, from the *Dublin Evening Mail*; *Belfast News-Letter*, 31 January 1832; [*The British Magazine*, March 1832](https://archive.org/details/sim_british-magazine-and-register-of-religious_1832-03-01_1), for Henry and the fifty thousand. The *Mail* had forty to fifty thousand.
 
 [picture 1048e]
 Kind: P
@@ -465,137 +361,52 @@ Caption: The castle at Enniskillen, from the water, in a print of 1830. John cam
 Credit: Robert O’Callaghan Newenham, “Picturesque Views of the Antiquities of Ireland”, 1830. Public domain, from Wikimedia Commons
 Source: https://commons.wikimedia.org/wiki/File:NEWENHAM(1830)_p137_FERMANAGH_-_CASTLE_OF_ENNISKILLEN.jpg
 
-He lost in April. The Duke of Wellington’s government, which was afraid of a civil war, carried Catholic emancipation through Parliament. John had been against it for twenty-four years. In the same week the vote was taken away from the forty-shilling tenants, who were the smallest that had it, and were the men who had put O’Connell in. They were also the men whose votes a landlord could promise, and John had very probably once had sixty of them to give. Nothing that he said about it has been found.
-
-Three months later, on the evening of 13 July, about forty Orangemen, some of them armed, were seeing two friends home from their lodge’s dinner. On the hill at Macken, about six miles from Enniskillen, they met some two hundred Catholics. Four of the Protestants were killed with pikes and pitchforks, and each side swore that the other had begun it. The magistrates printed their “deliberate conviction” that it had been “a premeditated attack” on “peaceable and unoffending Protestants”. John was not a magistrate, and did not sign. It is odd that a man who had been High Sheriff is not on any list of them, and nobody says why. But the prisoners had to come before the grand jury first, and when it was sworn in August the eighth name on it was a John Richardson, who was very probably this one. All that a grand jury had to say was whether there was a case to try, and it said that there was. The prisoners swore that they could not get a fair trial in the county, and it was put off until March.
+It was the duty of every Protestant, he told them, to say what he thought of what was happening, which was “so calculated to destroy every thing which Protestants enjoy for the protection of their civil and religious rights”. He was afraid that the Bill would pass. Cholera had reached England that winter, and nobody knew how to stop it, and John said that nothing but the House of Lords could save them from “that political Cholera morbus which is spreading so rapidly”. But they were not alone. “An appeal is to be made to our brother Protestants in England,” he said. “With their assistance we may defy the world in arms!” The reporter put down “tremendous cheering”.
 
 [note]
-*Cork Constitution*, 28 July 1829, p. 4; *Chutes Western Herald*, 6 August 1829, p. 4 (the magistrates); *Belfast News-Letter*, 18 August 1829, p. 2 (the grand jury); *Freeman’s Journal*, 21 August 1829, p. 4; and the evidence given at the trial in March 1830, in [Parliament’s third report on Orange Lodges, 1835](https://archive.org/stream/op1245185-1001/op1245185-1001_djvu.txt), appendix G, pp. 212 to 229, for the dinner and the four who died. The jury list does not say which John Richardson it was, and there was another at Summerhill. That John was never a magistrate rests on his absence from lists, among them the official one of 1 January 1839.
+The first sentence is from the report in the *Cork Constitution*, 31 January 1832, p. 4, and the rest from the one in the *Belfast News-Letter* of the same day. The two reporters took down quite different speeches, and John’s words are only as near as they got to them.
 
-He was very probably on the grand jury again in March, when he was the fifth name. The government had asked for the men to be tried by a jury that was “Protestant and Catholic, without religious distinction”, and the sheriff had told the Attorney General that they had better appoint another sheriff. A hundred men were called, and a newspaper said that not one of them was a Catholic. Four of the prisoners were to hang. Ignatius McManus was hanged at Enniskillen on Tuesday 23 March 1830, and a messenger got there from Dublin with a reprieve for the other three, who were to have followed him on the Thursday. Thirteen more pleaded guilty, and twenty men in all were sent to Australia for life. Two of the Protestants were tried as well, and they were let off. What John thought about any of it is not known.
-
-[note]
-*Enniskillen Chronicle*, 18 March 1830, p. 2; *Cork Constitution*, 15 April 1830, p. 3, and 29 April 1830, p. 1; *Chutes Western Herald*, 29 March 1830, p. 3; *Freeman’s Journal*, 3 April 1830, p. 2. The twenty: a letter of Edward Tierney, Crown Solicitor, 7 August 1834, in Parliament’s third report on Orange Lodges, 1835.
-
-A year later the question was Parliament itself. A new government had brought in the Reform Bill, which was to change the way that members were elected and to give a great many more people the vote. At the election of May 1831 John seconded General Archdall, who was going back to oppose it. It was “25 or 26 years”, he told the voters, since he had first promised them that the General would not betray their trust, and “he believed he might now say that the pledge had been amply redeemed”.
+Henry spoke later, and called them “brother Orangemen”. Another of the speakers was William D’Arcy, a landowner from John’s side of the county, and the secretary of the Orange lodges in Fermanagh. At a meeting in Dublin he had told the landlords to go home, look at their rent-rolls, and “reduce the rents of their Protestant tenants, instead of preferring Papists for the promise of a larger rent”, and at Enniskillen he was cheered when he said that they seemed determined to do it. John was one of the landlords who heard him. Nothing has been found to show that he did it, at Boho or anywhere else. In April he and Henry were elected to a Protestant society in Dublin, very probably from a list which the newspaper called “twenty-nine true Fermanagh Orangemen”.
 
 [note]
-*Enniskillen Chronicle*, 19 May 1831, pp. 2 and 3.
+*Enniskillen Chronicle*, [2 February 1832, p. 1](https://www.newspapers.com/image/1390280490/). The Protestant Conservative Society, and the list: the same paper, [26 April 1832, p. 4](https://www.newspapers.com/image/1390280766/). No record has been found of a lodge that John belonged to.
 
-The Reform Bill was still not beaten in January 1832, and the Protestants came in to Enniskillen again. There were orange flags on the church and the town hall and at nearly every window, and the bands played “Croppies Lie Down”, a song about the beaten rebels of 1798. Henry, who was 23, marched in at the head of one of the columns. The courthouse was much too small for them, and they all moved to the fair green opposite the gaol. The Marquess of Ely, whose lodge was across the lake from Rossfad, spoke first, and John, at 63, spoke second.
-
-[note]
-*Cork Constitution*, 31 January 1832, p. 4, from the *Dublin Evening Mail*; *Belfast News-Letter*, 31 January 1832; [*The British Magazine*, March 1832](https://archive.org/details/sim_british-magazine-and-register-of-religious_1832-03-01_1).
-
-He “was hailed with loud cheers”. He told them that the Bill would pass, unless the House of Lords threw it out, and that nothing else could save them from “that political Cholera morbus which is spreading so rapidly”. The real cholera had reached England that winter. “An appeal is to be made to our brother Protestants in England,” he said. “With their assistance we may defy the world in arms!” That is how one reporter had it. Another, who seems to have been at a different meeting altogether, heard him say that if the Bill passed “the sun of England’s glory is set for ever”, and that “I never derived greater pleasure in my life than in reading in The Dublin Evening Mail the proceedings of the various Protestant meetings”. He was the reporter from the Dublin Evening Mail.
+The Lords let the Reform Bill through in June, but the Orangemen went on marching. That August the government was hurrying a law through Parliament to stop them. The lodges of Fermanagh arranged to walk through Enniskillen on Monday the 13th, which was the Queen’s birthday, and in the week before it D’Arcy, who had called them together, was staying with Lord Ely on the lake, and John and Henry were guests in the same house. By the Monday the place had been changed, and the march was to John’s park.
 
 [note]
-The first report: *Belfast News-Letter*, 31 January 1832, from the *Dublin Evening Packet*. The second, which also has the “loud cheers”: *Cork Constitution*, 31 January 1832, p. 4, from the *Dublin Evening Mail*. They hardly share a word, so neither can be taken as exactly what he said.
+The meeting on 6 August: *Enniskillen Chronicle*, [9 August 1832, p. 3](https://www.newspapers.com/image/1390281080/). The guests at Ely Lodge: *Chutes Western Herald*, 14 August 1832, p. 3. No newspaper says why the place was changed, or who changed it. The Bill was before the Lords [on the 13th](https://api.parliament.uk/historic-hansard/lords/1832/aug/13/party-processions-ireland-bill) and was law by the [16th](https://api.parliament.uk/historic-hansard/lords/1832/aug/16/prorogation-of-parliament).
 
-In April he and Henry were elected to the Protestant Conservative Society in Dublin. Their names had been sent up on a list from Fermanagh, which the newspaper called the names of “twenty-nine true Fermanagh Orangemen”. That is the nearest thing to proof that John was in the Orange Order, and no office that he held in it has been found. In June the House of Lords let the Reform Bill through.
-
-[note]
-*Enniskillen Chronicle*, 26 April 1832, p. 4. The [*Report on Orange Lodges* of 1835](https://archive.org/details/op1245177-1001) prints the officers for Fermanagh, and John is not one of them.
-
-That summer the Orangemen came to Rossfad. On Monday 13 August 1832, which was the Queen’s birthday, the lodges of Enniskillen, Lisnarick, Ballinamallard and Pettigo met at Rockfield, which was the next house, and marched to his park. They came two deep, with bands and about fifty flags, in a line that was nearly two miles long. On the same day, in London, the House of Lords had a Bill before it to put a stop to processions of that kind, because, Lord Melbourne said, they were “calculated by a large display of physical force to cause alarm in the minds of peaceable men”. It was law by the Thursday.
+They came along the lake road two deep, with bands and about fifty flags, in a line nearly two miles long. Close to forty tents had been put up for them in “the demesne of Major Richardson, of Rosfad”, and there was a crowd of people there already to look on, most of them women in good clothes. For two hours they ate and drank. Then a drum was rolled and the men made a ring, and five gentlemen gave them speeches, and were lifted up in chairs and carried round the field. One of the five was a Richardson, and was more likely Henry than his father. The newspapers do not say whether John was there that afternoon, or whether it was he who had asked them.
 
 [note]
-*Belfast News-Letter*, 21 August 1832, p. 4. Lord Melbourne: [Hansard, Lords, 13 August 1832, cols 1337 to 1341](https://api.parliament.uk/historic-hansard/lords/1832/aug/13/party-processions-ireland-bill). That it was law by the Thursday is worked out from the [third reading on the 15th](https://api.parliament.uk/historic-hansard/lords/1832/aug/15/party-processions-ireland) and the [end of the session on the 16th](https://api.parliament.uk/historic-hansard/lords/1832/aug/16/prorogation-of-parliament).
+*Morning Post*, 21 August 1832, from the *Fermanagh Reporter*; *Belfast News-Letter*, 21 August 1832, p. 4.
 
-Close to forty tents had been put up in John’s park for them, and there was a crowd waiting, “the majority of whom were well-dressed respectable-looking females”. The newspapers called it “the demesne of Major Richardson, of Rosfad”, but they did not say whether he was in it, or whether he had given leave. They ate and drank for two hours. Then a drum was rolled, and they made a ring, and five gentlemen spoke, one of whom was a Richardson, more likely Henry than his father. When the speeches were over they were put into chairs and carried round the field, “amidst the deafening shouts of the multitude”.
+## Which land was his, 1825 to 1841
 
-[note]
-*Morning Post*, 21 August 1832, from the *Fermanagh Reporter*.
-
-## The land divided, 1825 to 1834
-
-In the spring of 1825 John was 56, and had been looking after the family’s land for more than twenty years, and he still could not have said which of it was his. He had half of nearly every field, and half of the rent. The other half had come to Phil Percival’s son Alexander, who lived at Temple House in County Sligo, and was called Alick in the family.
+When John was three, his mother wrote from Rossfad to one of her brothers-in-law to ask that the family’s land be divided, and told him that her “mind cannot be at ease till it be put in a way of being done”. John was 56 when he went to court for it, in April 1825, and the cousin whom he had to sue was a friend. This was Alexander Perceval, who was called Alick in the family and lived at Temple House in County Sligo. Alick owed a great deal of money. One of his sisters had already taken him to law for what their father had left her, and she was to be paid partly out of the land in Fermanagh and Tyrone. John owed none of it. But as long as the land was all in one, the people whom Alick owed could come upon fields that were half John’s. It was very probably this that decided him. Two months after John went to court, Alick handed over his whole half of the land to trustees, to pay his debts out of it.
 
 [note]
-The deed of 7 June 1833: [Registry of Deeds, 1833, no. 125](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK3-975R-W). “Alick” is from Arthur Brooke Cooper’s letter, *Richardson of Rossfad*, p. 115.
+Jane Richardson to Arthur Cooper, 19 January 1772: *Richardson of Rossfad*, pp. 104 to 105. The suit, which began on 21 April 1825, and the trustees: the deed of 7 June 1833, [Registry of Deeds, 1833, no. 125](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK3-975R-W). The sister’s suit: a deed of 8 March 1816, [Registry of Deeds](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-3Z4T). “Alick”: *Richardson of Rossfad*, p. 115. The house itself was not in danger, because Alick’s father had let John have his share of it for ever in 1793, and the two of them had bought the Coopers’ share in 1796: pp. 51 to 52. That the debts were John’s reason is an inference, and no paper says so.
 
-It was not safe to share a field with Alick. One of his sisters had gone to law with him for the money that their father had left her, and in 1812 the Court of Chancery in Dublin had ordered that she and another sister be paid, partly out of the land in Fermanagh and Tyrone. He had other debts besides, and in the summer of 1825 he handed his whole half over to trustees, so that his creditors could be paid out of it. None of it was owed by John. But as long as the land was all in one, every field that had to answer for Alick’s debts was a field that John half owned.
-
-[note]
-The sisters’ money: a deed of 8 March 1816, [Registry of Deeds](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-3Z4T). The trustees of 1825: the deed of 7 June 1833.
-
-It was very probably this that decided him. On 21 April 1825, two months before the trustees came in, he went to the same court and asked it to cut the land in two. The cousins had not quarrelled. Alick’s wife and children had claims on his half as well, and Henry had one on John’s, because of what John had promised when he married. A court could bind all of them at once, and a bargain between the two men could not. So Henry, at 16, went to law beside his father.
+The two of them could not settle it by shaking hands on a line through the middle. Alick’s wife and children had claims on his half, and so had the people he owed, and Henry was to have John’s after him. It took the Court of Chancery in Dublin to bind them all, and so Henry, at 16, went to law beside his father. In 1826 it was agreed that the land should be cut in two, and then for four years nobody came to do it.
 
 [note]
-The deed of 7 June 1833. No paper says why John went to law. The reason given here is an inference from his cousin’s debts.
+The deed of 7 June 1833, which gives the agreement or decree as 4 July 1826. Why it needed a court is reasoned from who the parties were.
 
-By July 1826 it was agreed that the land should be halved. Somebody had then to go over the ground and say where each half began, and for four years nobody went.
-
-[note]
-The deed of 7 June 1833.
-
-While he waited, John had a friend find out about a much bigger estate. This was Rich Hill, in County Armagh, which his father’s family came from. It had come down to three sisters, and none of them was married. The friend was called John Weir, and on 2 September 1829 he wrote that there was no doubt about it. The Misses Richardson had Rich Hill only for as long as they lived, and if they had no children it was to go to “you and your heirs. Those ladies, I am told, are ancient and not of a very marrying complexion.” He had some news of his own to finish with. “This morning my share of the world presented a fine man child to its papa.” None of the Misses Richardson was in fact much over 35, and one of them married three years later. John never had Rich Hill, though in the end Henry had two thirds of it.
+While he waited, John had a friend find out about a much bigger estate. This was Rich Hill, in County Armagh, which his father’s family came from, and which belonged for their lives to three sisters. The friend wrote to him in September 1829 that if they had no children it was to go to “you and your heirs. Those ladies, I am told, are ancient and not of a very marrying complexion.” None of them was in fact much over 35, one of them was married three years later, and John never had Rich Hill.
 
 [note]
 John Weir to John, 2 September 1829, printed in *Richardson of Rossfad*, pp. 116 to 117. The sisters, and what became of the estate: pp. 20 and 79.
 
-[picture rbrich]
-Kind: H
-Caption: Rich Hill in County Armagh, on an old postcard. In 1829 John was told that it would come to him if the three Misses Richardson had no children.
-Credit: “Richardson of Rossfad and Rich Hill”, the family history typed by Guy Carleton Richardson in 1920. Photographed from the family’s copy in December 2026
-Source: 
-
-In August 1830 the court named four men to divide the land. One was Edward Archdall, and another was Chaworth Lyster, who was very probably the Captain Lyster that Alick had for an agent. They took a surveyor with them and went over all of it, from the islands in the lake to the farms in Tyrone, and by 30 October they were done. John was to have the whole of Rossfad, ten other townlands in Fermanagh, and four farms at Drumskinny, over the border, which were held by Crozier, Smyth, Wiley and Cunningham. Altogether his half came to about 2,300 acres, and nearly a fifth of that was bog. On Rossfad itself eight other people are named as holding land a few years afterwards, and two of them were women, Biddy Curren and the Widow Morris. The small rent that John had been paying the Percivals for their share of the place came to an end.
+In August 1830, in the same month that the tenants came to him from Boho, the court at last named four men to go over the land and divide it. One was Angel’s brother Edward, and another was very probably Alick’s own agent. They took a surveyor, and went round the farms beside the lake, and the islands, and the hill farms in Tyrone, and by the end of October they had done. On 28 January 1831 the court made it final. John was to have all of Rossfad, with ten other pieces of land in Fermanagh and some islands, and four farms in Tyrone, where the tenants were called Crozier, Smyth, Wiley and Cunningham. It was about 2,300 acres, and nearly a fifth of that was bog. It was very probably worth many hundreds of pounds a year to him, in a place where a man who worked on the land might earn twelve.
 
 [note]
-The deed of 7 June 1833. The 2,300 acres are its 1,436 Irish acres turned into ours. Alick’s agent: *Richardson of Rossfad*, pp. 115 to 116. The small rent: the same, p. 52. The people on Rossfad: [tithe book of Derryvullan, about 1835, index](https://igp-web.com/IGPArchives/ire/fermanagh/land/derryvullan2.html).
+The deed of 7 June 1833. The acres are its 1,436 Irish acres turned into ours. Alick’s agent was a Captain Lyster, and one of the four was Chaworth Lyster: *Richardson of Rossfad*, pp. 115 to 116. John’s rents are not recorded. In 1876 his son’s 2,765 acres were valued at £1,734 a year: *Return of Owners of Land*. A labourer’s year, in 1835: the answers from Trory in the first report on the poor in Ireland, supplement to appendices D and E, p. 354.
 
-The court made it final on 28 January 1831. When John was three, his mother had written from Rossfad to Arthur Cooper’s father to ask for this, and had told him that “my mind cannot be at ease till it be put in a way of being done”. That was on 19 January 1772. It had taken fifty-nine years and nine days.
-
-[note]
-The deed of 7 June 1833, and Jane Richardson to Arthur Cooper, 19 January 1772, printed in *Richardson of Rossfad*, pp. 104 to 105.
-
-Only Boho had been left out. It was mountain land, on the far side of Enniskillen, and the family had it on a lease from the Church. The Coopers had never sold their third of it, so it still had three landlords, two of them in County Sligo, and the third was John. A traveller who described his property in those years said that there was “a large tract of mountain which has never been explored”. The good soil lay beside the water. At Clogher Beg, which was one of the townlands, it was a few acres along a stream. The people there lived on what they grew, and the rent had to come out of it too.
+Boho was left out of it, and John, Alick and Arthur Cooper went on sharing that as they had before. John had promised the tenants help after the flood. In 1831 a man named John Allen made a list of the people who were to be “compensated by their landlords” for what they had lost, but what they were given is not known. Arthur Cooper, who had the third share, needed money, and would have liked to see it settled. He and John wrote to each other about Boho for years, and the family kept one of his letters. “It seems somehow fated we are forever to lose by those lands,” he wrote, “would to God something could be done.” Then he turned to John’s gout, which had been bad and was better. “I am happy to hear you are my dear fellow relieved from that cruel enemy. Why do you not try some of those waters that all the world runs to for that complaint? Though I have often heard patience and flannel are the only remedies for it.” John did try the waters. The family remembered him as a constant visitor to Bath, and in 1833 and again in 1836 he went over to Harrogate, in Yorkshire.
 
 [note]
-*Richardson of Rossfad*, pp. 62 to 63. The traveller: [A. Atkinson, *Ireland in the Nineteenth Century* (1833), pp. 410 to 411](https://archive.org/details/irelandinninete00atkigoog). He does not name the mountain, and Boho is the one that fits.
-
-At the beginning of August 1830 it rained heavily for a day and a night. Boho lies on the slopes of Belmore Mountain, and the mountain, “as if an immense reservoir of water, burst its sides in numerous places”. The streams poured down over the farms below. Along the Sillees River, which runs through the parish, the potatoes were carried away “together with the soil on which they grew”, and near the mountain the ground was left covered with stones and sand. Five people in the county were reported dead. The poor had been hungry all that summer, and had been waiting for the new potatoes. At Boho nearly all the crops were gone.
-
-[note]
-*Enniskillen Chronicle*, 12 August 1830, p. 2. That report does not name Boho. The loss of the crops there is in the same paper, 26 August 1830, p. 3.
-
-John’s tenants there had a petition drawn up, asking for “indulgence in their rents”, and took it to him. It was a dozen miles or so from Boho to Rossfad, by way of Enniskillen. He “not only granted the indulgence as far as he was concerned”, the Enniskillen paper said, for he could only answer for a third of the rent, “but also treated the persons kindly who waited on him, and promised them assistance. This is an act well worthy of imitation.” The paper was on his side in politics. But it seems that the other two landlords were brought to do the same, because in the next year a list was made of the people at Boho who were to be compensated by “their landlords” for what they had lost.
-
-[note]
-*Enniskillen Chronicle*, 26 August 1830, p. 3, the one report of how John met them. The list of 1831: PRONI, Coopershill Papers, D4031/C/20, quoted from the archive’s catalogue.
-
-Arthur Cooper would have liked to see Boho divided as well, and he and John had been writing to each other about it for years. One of John’s letters took a month to reach him. “It seems somehow fated we are forever to lose by those lands,” Cooper answered, “would to God something could be done.” Alick trusted to Captain Lyster, who “has long been promising to go on the lands”, he went on, “and in my opinion if he was residing on them he is not a person capable of dividing or laying them out properly”. He thought of leaving it to the men who acted for the three of them, “as we can not ourselves be got together, and if we were together we should call on them, or part again without adjusting the business.” It was not arranged in John’s lifetime.
-
-[note]
-Arthur Brooke Cooper to John, 12 November, no year, printed in *Richardson of Rossfad*, pp. 115 to 116. John’s own letters to him, 1822 to 1832, are at PRONI, D4031/C/21, and have not been read for this life. The division of Boho, in 1857: *Richardson of Rossfad*, p. 63.
-
-For the rest there was still a deed to be written out, and John did not sign it until 7 June 1833, when he was 65. It began by saying who had gone to law. There was John, and there was Henry, and the clerk had put in “Angel his wife” as well. She had been dead for nearly eight years when they began.
-
-[note]
-The deed of 7 June 1833.
-
-He had his land to himself for a year and a half. Then Henry wanted to get married. He was just 26, and had chosen Mary Jane Johnston, a young widow who lived at Crocknacrieve, a few miles from Rossfad. She was the daughter of Charles Ovenden, the surgeon at Enniskillen, and she had more than £8,000. The wedding was to be in Dublin on Monday 22 December 1834, and on the Saturday John did what he had promised to do when he married Angel. Everything that he had went to trustees: the house and the farms, the islands, his share of Boho and his share of some houses in Enniskillen. He was to have the use of it for his life, and pay Henry so much a year. After him it would be Henry’s, and after Henry it would go to Henry’s sons. He could not sell a field of it now, or leave one to anybody in a will.
-
-[note]
-Settlement of 20 December 1834, [Registry of Deeds](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-HL86). The wedding: *Belfast News-Letter*, 23 December 1834, and *Richardson of Rossfad*, pp. 84 to 85.
-
-One of the trustees was Edward Archdall, who had gone over it with the surveyor. Two people put their names to the paper to show that they had seen John sign. The first was his attorney, and the second was “John McHugh Servant to the said John Richardson”.
-
-[note]
-Settlement of 20 December 1834, [Registry of Deeds, the last page](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-HL58).
-
-## He was there first, 1833 to 1841
-
-In July 1833 John was called to the grand jury by his own son. Henry was 24, and was High Sheriff of Fermanagh for the year, as John had been in 1805, and it was the sheriff who summoned the gentlemen who were to serve. He put “Major John Richardson” on his list. John was 65.
-
-[note]
-*Enniskillen Chronicle*, 18 July 1833, p. 2.
-
-At the end of that summer he took his gout to Harrogate, in Yorkshire, “for the benefit of the waters”, and stayed for some weeks. The family remembered it afterwards as Bath, but Harrogate is where the newspapers found him, then and again in 1836. The water at the Old Well was cold and salt and full of sulphur, and a row of old women behind a counter handed it out before breakfast in tumblers of nearly a pint. A doctor who tried it a few years later found that it came back on him “as when one has been eating half a dozen eggs boiled hard, or in a worse state”.
-
-[note]
-*Enniskillen Chronicle*, 3 October 1833, p. 2, and 11 August 1836, p. 2. Bath is the family’s account: *Richardson of Rossfad*, p. 83. The water: [A. B. Granville, *The Spas of England* (1841), vol. 1, pp. 40 to 54](https://archive.org/details/b33289529_0001).
+The list: PRONI, Coopershill Papers, D4031/C/20, quoted from the archive’s catalogue. Arthur Brooke Cooper to John, 12 November, no year: *Richardson of Rossfad*, pp. 115 to 116; that he was writing of Boho is taken from a farm that he names. Fifteen letters to him of 1822 to 1832, most of them John’s, are at PRONI, D4031/C/21. They have not been read for this life, and the money is from the archive’s summary of them. The gout and Bath: p. 83. Harrogate: *Enniskillen Chronicle*, [3 October 1833, p. 2](https://www.newspapers.com/image/1390221481/), and [11 August 1836, p. 2](https://www.newspapers.com/image/1390215717/).
 
 [picture 39tew]
 Kind: P
@@ -603,21 +414,20 @@ Caption: The dome that stood over the Old Well at Harrogate when John was there.
 Credit: Gordon Hatton, geograph.org.uk, CC BY-SA 2.0, from Wikimedia Commons
 Source: https://commons.wikimedia.org/wiki/File:Tewit_Well_-_geograph.org.uk_-_1010012.jpg
 
-He could still go about. That December he and Henry spent most of a week with his old colonel, Lord Belmore, at Castle Coole, and the next September, when he was 66, he went round Scotland for a month.
+It was June 1833 before John signed the deed for his own half. It gave the names of the people who had gone to law eight years before. They were John, and Henry, and “Angel his wife”, who had been dead for nearly eight years when they began. A clerk had very probably copied her name out of an older paper.
 
 [note]
-*Enniskillen Chronicle*, 19 December 1833, 4 September 1834 and 25 September 1834, all p. 2.
+The deed of 7 June 1833.
 
-[picture 39coo]
-Kind: P
-Caption: Castle Coole, Lord Belmore’s house outside Enniskillen, in a print of 1829. John and Henry stayed here in December 1833.
-Credit: Drawn by J. P. Neale and engraved by T. Barber, 1829, British Library. Public domain, from Wikimedia Commons
-Source: https://commons.wikimedia.org/wiki/File:Neale(1829)_p5.248_-_Castle_Coole,_Fermanagh.jpg
-
-After Henry’s wedding John had only the use of Rossfad, for as long as he lived, and in June 1835 Henry and Mary Jane came home from Paris to live there with him. She had had a house of her own, with a conservatory and a hundred acres of park. This one was not large. A valuer who came that December to measure it for the taxes made it forty-five and a half feet by fifty, and thirty feet high, with cellars underneath. He went round the yard as well, which he thought “not well arranged for convenience”, and put down two coach houses, and two kennels, which were for Henry’s hounds.
+John had the land to himself for a year and a half. Then Henry, who was just 26, wanted to marry Mary Jane Johnston, a young widow who lived a few miles from Rossfad and had more than eight thousand pounds. When John married Angel he had promised to settle the land on their sons. So on Saturday 20 December 1834 he signed away everything that he had in Fermanagh, the house and the farms and the islands, with his share of Boho and of some houses in Enniskillen. It went to trustees, Edward Archdall among them. John was to live at Rossfad and have the rents for the rest of his life, and pay Henry so much a year out of them. After that it would be Henry’s, and then it would go to Henry’s sons. John could no longer sell a field of it, or leave one to anybody. Most landed families did the same when an heir was married, so that no one man could sell the land or gamble it away. John’s servant, John McHugh, put his name at the end to say that he had seen his master sign.
 
 [note]
-The return from Paris: *Enniskillen Chronicle*, 25 June 1835, p. 2. Mary Jane’s house: the same, 16 March 1837, p. 3. The valuer: [house book of the Valuation Office, 17 December 1835](https://www.familysearch.org/ark:/61903/3:1:3QS7-L94N-TQ19).
+Settlement of 20 December 1834, Registry of Deeds, [first page](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-HL86) and [last](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJW-HL58). The farms in Tyrone do not seem to be in it. John’s promise, in the articles of 5 September 1807: the deed of 7 June 1833. The wedding, on 22 December: *Belfast News-Letter*, 23 December 1834.
+
+Henry and Mary Jane were married in Dublin on the Monday, and went to Paris, and in June 1835 they came back to live with him. It was nearly eighteen years since Angel had died, and now the house filled up. The first child, who was called John, was born in Dublin in January 1836. The next, a girl born at Rossfad, was called Jane Angel, which were the names of John’s mother and his wife, and the one after that was Angel Catherine Charlotte. By the end of 1840 there was a second boy, Charles, and there were four children in the house.
+
+[note]
+*Enniskillen Chronicle*, 25 June 1835, p. 2, 7 January 1836, p. 3, and [9 March 1837, p. 3](https://www.newspapers.com/image/1390216044/). The names and Charles’s birth, 2 December 1840: *Richardson of Rossfad*, p. 85.
 
 [picture 39map]
 Kind: P
@@ -625,60 +435,25 @@ Caption: Rossfad on the first Ordnance Survey map, about 1834, when John was liv
 Credit: Ordnance Survey of Northern Ireland, six-inch map, first edition. Open Government Licence, from OpenDataNI. Cropped
 Source: https://www.data.gov.uk/dataset/65e3606e-71e3-486d-8e76-36ee386b6686/
 
-The first grandchild was born in Mountjoy Square, in Dublin, on 3 January 1836, and was called John. A girl was born at Rossfad in March 1837, and was called Jane Angel, which were the names of John’s mother and of his wife. The next, in October 1838, was Angel Catherine Charlotte. A second boy, Charles, came at the end of 1840. John had been an only child, and so had Henry, and now there were four.
+It was not a large house for them. A Scottish traveller who came along the shore in those years called it “a small house”, and noticed that it was nearly opposite Lord Ely’s. “It is said that his lordship views Major Richardson’s place as an eyesore,” he wrote in his journal. “The major, however, has only to answer that he was there first and that his lordship has come to the nuisance, and that the nuisance has not been brought to him.” Nobody was at home that day. John went about a good deal still. He was 66 when he spent a month going round Scotland. At 69 he showed a heifer at the farming society’s show, and won the silver medal for the best three-year-old.
 
 [note]
-*Enniskillen Chronicle*, 7 January 1836, p. 3, and 9 March 1837, p. 3. The names, and Charles’s birth on 2 December 1840: *Richardson of Rossfad*, p. 85.
+*A Scottish Whig in Ireland, 1835 to 1838: The Irish Journals of Robert Graham of Redgorton*, ed. Henry J. Heaney (1999), p. 294, [read in Google’s extracts](https://books.google.com.au/books?id=RR0XAQAAIAAJ&q=Rossfad). *Enniskillen Chronicle*, [4](https://www.newspapers.com/image/1390222038/) and [25 September 1834](https://www.newspapers.com/image/1390222079/), p. 2, and [5 October 1837, p. 3](https://www.newspapers.com/image/1390216605/).
 
-By March 1838 the Richardson on the grand jury was Henry, who had been made a magistrate the year before. A guidebook for travellers came out in 1838, and it gave them the house as Henry’s too: “on the shores of the lake Rusfad, H. M. Richardson, Esq.”
-
-[note]
-*Freeman’s Journal*, 10 March 1838; *Belfast News-Letter*, 14 February 1837, p. 4; James Fraser, *Guide through Ireland* (1838).
-
-To another traveller, in the same years, it was still the Major’s. Robert Graham, a Scottish landowner who made several tours of Ireland between 1835 and 1838, came along the shore one day after a hot luncheon at Castle Archdall. People said that the view from Rossfad was one of the finest on the lake. It was “a small house”, he wrote, and it was “nearly opposite to Lord Ely’s and it is said that his lordship views Major Richardson’s place as an eyesore”. Lord Ely had built himself a grand new lodge across the water. “The major, however, has only to answer that he was there first and that his lordship has come to the nuisance, and that the nuisance has not been brought to him.” John had been a guest at the lodge himself, and had spoken after Lord Ely on the green at Enniskillen, so it was very probably a joke between neighbours. Graham did not get it from him. “The family were not at home.”
+General Archdall died in July 1839. The year before, when he was 75, he had built a church for people who were too old or too ill to walk to the one they had, and John and Henry had given him the ground for it. In his will he had named John before anybody else to carry it out, and so at 71 John had the affairs of Castle Archdall to settle. He had to find five hundred pounds a year for the widow, and legacies for a great many other people. He was used to being asked about such things. When the family went through the letters to him in 1920 they wrote that his opinion, on the running of land and the law of it, “seems to have been eagerly sought, and universally respected”.
 
 [note]
-*A Scottish Whig in Ireland, 1835 to 1838: The Irish Journals of Robert Graham of Redgorton*, ed. Henry J. Heaney (1999), p. 294, [read in Google’s extracts](https://books.google.com.au/books?id=RR0XAQAAIAAJ&q=Rossfad) and not in the whole book. That it was a joke between neighbours is an inference.
+His opinion: *Richardson of Rossfad*, p. 83. The church: *Enniskillen Chronicle*, [6 September 1838, p. 2](https://www.newspapers.com/image/1390217376/), where the General thanks “the worthy proprietor of Rosfad, and his son”. The will, 28 September 1829, proved 5 September 1839: Henry Blackwood Archdale, *Memoirs of the Archdales* (1925), [p. 88](https://combs-families.org/archdale/memoirs/088.htm). The General’s dates: [Kingsley, *Landed Families*, no. 164](https://landedfamilies.blogspot.com/2015/04/164-archdale-of-castle-archdale-and.html).
 
-In 1838 the General wanted a piece of ground from them. He was 75, and he meant to build a church for people who “from age and infirmity are unable to attend at a distant place of worship”. John let him have it, and Henry, who was to come after him, agreed. The church was built. In September ninety-seven heads of families, most of whom were not the General’s tenants, thanked him and his wife in the newspaper for it, and for the money that was to keep a minister there. He asked leave to thank in his turn “the worthy proprietor of Rosfad, and his son, Henry Mervyn Richardson, for their liberality in giving me the site I wished for”. It may have been the church at Killadeas, which is close by, but that is not settled.
-
-[note]
-*Enniskillen Chronicle*, 6 September 1838, p. 2. The General’s age: [Kingsley, *Landed Families*, no. 164](https://landedfamilies.blogspot.com/2015/04/164-archdale-of-castle-archdale-and.html).
-
-That is the last thing that he and John are known to have done together. The General died on 26 July 1839. John had married his sister, and at 63 had stood up before the voters to say that he had kept his word. In his will, which was ten years old, the General had named John first of his three trustees and first of his executors. So at 71 John had the settling of Castle Archdall. The estate was to go to a brother for his life, the widow was to have £500 a year, and there was money for a great many other people. The trust was still going when John died, and Henry had it after him.
+For nearly thirty years John had put his name to one paper after another against the Catholics. In 1841 he signed one of another kind. At the election that summer the sheriff of Fermanagh, whose duty it was to send the result up to London, closed the paper with a seal of his own, and a member of Parliament told the House of Commons what was on it: “The Pope in the pillory, the pillory in hell, and the devil pelting priests at him.” On 4 September the gentlemen of the county wrote to the Prime Minister to say that they had had no part in it, and that they valued “the kindly feelings” there had been in Fermanagh “between all classes”. John signed it, and Henry signed next to him.
 
 [note]
-The will, 28 September 1829, proved 5 September 1839: [*Memoirs of the Archdales*, p. 88](https://combs-families.org/archdale/memoirs/088.htm). The trust after John’s death: deeds of [1859](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-693B-4) and [1871](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-497C-S), Registry of Deeds.
+[Hansard, Commons, 27 August 1841, col. 367](https://api.parliament.uk/historic-hansard/commons/1841/aug/27/address-in-answer-to-the-speech). The protest and the names: [*The Spectator*, 18 September 1841](https://archive.org/details/sim_spectator-uk_1841-09-18_14_690), and *Morning Post*, 14 September 1841.
 
-There was a general election in the summer of 1841, and when the High Sheriff of Fermanagh sent the result up to London he closed the paper with a seal of his own. One of the O’Connells told the House of Commons what was on it: “The Pope in the pillory, the pillory in hell, and the devil pelting priests at him.” The gentlemen of the county met in the courthouse at Enniskillen on 4 September, and wrote to Sir Robert Peel, the new Prime Minister, so that nobody should think that they had had any part in it. They spoke of “the kindly feelings that up to the present period have so happily existed in Fermanagh between all classes”. John signed it, and Henry signed straight after him. John had been putting his name to papers about the Catholics since 1805, and this is the last that has been found.
-
-[note]
-[Hansard, Commons, 27 August 1841, col. 367](https://api.parliament.uk/historic-hansard/commons/1841/aug/27/address-in-answer-to-the-speech). Another member had described the seal a little differently two days before. The protest and the names: [*The Spectator*, 18 September 1841](https://archive.org/details/sim_spectator-uk_1841-09-18_14_690), and *Morning Post*, 14 September 1841.
-
-At the end of September the farming society’s branch at Lowtherstown drank Henry’s health at its dinner, and then John’s. “We are grieved to state that Major Richardson, Rossfad, has been recently ill,” one of the county papers said in the first days of December. “He is now, however, somewhat better, but is still confined to his room.” What the illness was is not known. The paper did not say, and the family wrote down only that he had been “a martyr” to his gout. He died at Rossfad on the morning of Friday 10 December 1841. He was 73. On the Sunday Mary Jane had a third girl, Emilie, very probably under the same roof.
+Mary Jane was expecting her fifth child that winter. In the first days of December a newspaper said that Major Richardson had been ill, and was somewhat better, but could not leave his room. He died at Rossfad on the morning of Friday 10 December 1841, at 73, and the house and the farms passed to Henry under the deed of seven years before. The baby, a girl, was born on the Sunday. Four of Angel’s nephews came to Castle Archdall for the funeral, twenty-four years after hers, and the Enniskillen paper wrote that there was not “a more high-minded, honorable, or benevolent man, or one milder in manners”. No picture of him has been found. John had a church of his own two miles away, where his father had bought the family a seat. But he was not buried there. On the Wednesday morning a great crowd went with the coffin ten miles north to the church at Ardess, and he was put in the Archdalls’ vault with Angel.
 
 [note]
-*Enniskillen Chronicle*, 30 September 1841, p. 2. The illness: *Dublin Evening Packet*, 4 December 1841, p. 3, from the *Fermanagh Reporter*, seen only as an extract in the British Newspaper Archive’s search. The gout: *Richardson of Rossfad*, p. 83. His death: *Enniskillen Chronicle*, 16 December 1841, p. 2. Emilie’s birth: the same, 23 December 1841, p. 3.
-
-No likeness of John or of Angel has been found, and the descriptions of him are a line or two long. The Enniskillen paper, which was on his side in politics, wrote that “there was not in society a more high-minded, honorable, or benevolent man, or one milder in manners or humane in disposition”, and such notices are written to be kind. The people who wrote to him were not writing for a newspaper. They asked him what he thought about the running of land and the law of it, and when the family went through the letters, eighty years later, they wrote that his opinion “seems to have been eagerly sought, and universally respected”. He and Arthur Cooper wrote to each other for years about land that they could not get settled, and in the one letter of Cooper’s that the family kept he calls John “my dear fellow” and signs himself “Yours ever affectionate”.
-
-[note]
-*Enniskillen Chronicle*, 16 December 1841, p. 2; *Richardson of Rossfad*, pp. 83 and 115 to 116.
-
-He was not mild on the green at Enniskillen. From 1805 he signed and seconded and spoke to keep power in Protestant hands, in a county where most of the people were Catholics, and in January 1832 he was reported as saying that with the help of their brother Protestants in England they might “defy the world in arms”. The lodges marched to his park that summer.
-
-[note]
-*Belfast News-Letter*, 31 January 1832. The papers and speeches before it are in the notes to “Sixty votes” and “The Protestant cause”.
-
-The family kept only three of his own letters home, two to his mother and one to Angel. He was 22 when he wrote the first of them, and over 40 when he wrote the last. In each he says whom he has met and what he has seen, and in each he asks for a letter back.
-
-[note]
-The letters of 3 June and 14 December 1790 and the one to Angel, printed in *Richardson of Rossfad*, pp. 105 to 110. The last is undated, and his age is reckoned from Henry’s.
-
-His own church was at Trory, two miles off, where his father had bought a seat when John was nearly twelve. He was not buried there. Four of Angel’s nephews, the sons of her sisters, came to stay at Castle Archdall on Tuesday 14 December, and the next morning a great crowd went with the coffin the other way, ten miles to the north, past Castle Archdall to Ardess, and he was put into the Archdalls’ vault, where Angel was.
-
-[note]
-*Richardson of Rossfad*, p. 119 (the seat at Trory). *Enniskillen Chronicle*, 23 December 1841, p. 2 (the nephews), and 16 December 1841, p. 2 (the funeral). [Burial register of Ardess, 15 December 1841](https://igp-web.com/IGPArchives/ire/fermanagh/churches/ardess-burials.html).
+The illness: *Dublin Evening Packet*, 4 December 1841, p. 3, from the *Fermanagh Reporter*, seen only as an extract. His death and the funeral: *Enniskillen Chronicle*, [16 December 1841, p. 2](https://www.newspapers.com/image/1390297187/). The nephews and the baby: the same, 23 December 1841, [p. 2](https://www.newspapers.com/image/1390297205/) and [p. 3](https://www.newspapers.com/image/1390297208/). His father’s seat was in Trory church: *Richardson of Rossfad*, p. 119. [Burial register of Ardess, 15 December 1841](https://igp-web.com/IGPArchives/ire/fermanagh/churches/ardess-burials.html).
 
 [sources Family papers]
 Guy Carleton Richardson, *Richardson of Rossfad and Rich Hill*, typescript, 1920. Called *Richardson of Rossfad* in the notes. It prints the letters to and from John, Angel and Henry, his mother’s letters and his father’s accounts. The originals of the letters have not been seen.
@@ -686,64 +461,57 @@ Guy Carleton Richardson, *Richardson of Rossfad and Rich Hill*, typescript, 1920
 [sources Archives and registers]
 Public Record Office of Northern Ireland (PRONI), Abercorn Papers, D623/A. Letters of 1795 to 1807, known from the archive’s online catalogue and not seen.
 PRONI, Coopershill Papers, D4031/C. Letters and papers of 1794 to 1832, known from the same catalogue and not seen.
-Registry of Deeds, Dublin. Deeds of 1805 to 1871 on [FamilySearch](https://www.familysearch.org), which is free with an account. Most were read in its machine transcripts.
+Registry of Deeds, Dublin. Deeds of 1809 to 1859 on [FamilySearch](https://www.familysearch.org), which is free with an account. Most were read in its machine transcripts.
 Census of Ireland, 1821, parish of Derryvullan, County Fermanagh, on [FamilySearch](https://www.familysearch.org/ark:/61903/3:1:3QS7-894X-YR5F).
-Valuation Office house book, Rossfad, 17 December 1835, on [FamilySearch](https://www.familysearch.org/ark:/61903/3:1:3QS7-L94N-TQ19).
-Registers of [Ardess](https://igp-web.com/IGPArchives/ire/fermanagh/churches/ardess-burials.html), [Derryvullan](https://igp-web.com/IGPArchives/ire/fermanagh/churches/derryvullan-birth.html) and Magheracross, transcribed from PRONI’s copies.
-[Tithe book of Derryvullan, about 1835, index](https://igp-web.com/IGPArchives/ire/fermanagh/land/derryvullan2.html).
+Registers of [Ardess](https://igp-web.com/IGPArchives/ire/fermanagh/churches/ardess-burials.html) and [Derryvullan](https://igp-web.com/IGPArchives/ire/fermanagh/churches/derryvullan-birth.html), transcribed from PRONI’s copies.
 *Register of Admissions to the Honourable Society of the Middle Temple*. [The Inn’s own copy](https://www.middletemple.org.uk/node/1849).
 *King’s Inns Admission Papers, 1607 to 1867* (Irish Manuscripts Commission).
-Official list of the magistrates of Ireland, 1 January 1839, p. 45. Dublin Castle Collection, on JSTOR.
 
 [sources Newspapers and magazines]
 *Enniskillen Chronicle and Erne Packet*, 1828 to 1841. Called the *Enniskillen Chronicle* in the notes. On Newspapers.com, by subscription.
 [*Erne Packet*, 28 August 1817](https://cunninghamsway.com/2016/11/27/the-erne-packet-enniskillen-august-28-1817/), transcribed by John B. Cunningham.
 *Belfast Commercial Chronicle*, 1817.
-*Belfast News-Letter*, 1828 to 1837.
+*Belfast News-Letter*, 1828 to 1834.
 [*The British Magazine*, March 1832](https://archive.org/details/sim_british-magazine-and-register-of-religious_1832-03-01_1).
-*Chutes Western Herald*, 1829 and 1830.
-*Connaught Journal*, 1795.
-*Cork Constitution*, 1829 to 1832.
+*Chutes Western Herald*, 1830.
+*Cork Constitution*, 1830 and 1832.
 *Dublin Evening Packet*, 1841.
 *Dublin Journal*, 1805.
 *English Chronicle*, 1817.
-*Freeman’s Journal*, 1797 to 1838.
-*Hampshire Telegraph*, 1805.
+*Freeman’s Journal*, 1797 to 1830.
 *Impartial Reporter*, Enniskillen, 1851.
 [*The Irish Magazine*, 1811](https://books.google.com.au/books?id=sXoEAAAAQAAJ&pg=PA178).
-[*The Irish Times*, 2 May 1998](https://www.irishtimes.com/news/military-steps-up-efforts-to-find-arms-1.147960).
 *Kilkenny Moderator*, 1819.
 *Morning Post*, 1832 and 1841.
-*Patriot*, Dublin, 1828.
+*Northern Star*, Belfast, 1796.
 *Saunders’s News-Letter*, 1817.
 [*The Spectator*, 18 September 1841](https://archive.org/details/sim_spectator-uk_1841-09-18_14_690).
-*Warder*, 1828.
+*The Times*, 1801.
 
 [sources Parliament]
-[Hansard, House of Lords, 13 to 16 August 1832](https://api.parliament.uk/historic-hansard/lords/1832/aug/13/party-processions-ireland-bill), and [House of Commons, 27 August 1841](https://api.parliament.uk/historic-hansard/commons/1841/aug/27/address-in-answer-to-the-speech).
-[*Report from the Select Committee on Orange Lodges*, 1835](https://archive.org/details/op1245177-1001), and [the third report](https://archive.org/stream/op1245185-1001/op1245185-1001_djvu.txt).
+[Hansard, House of Commons, 27 August 1841](https://api.parliament.uk/historic-hansard/commons/1841/aug/27/address-in-answer-to-the-speech).
+[Third report from the Select Committee on Orange Lodges, 1835](https://archive.org/stream/op1245185-1001/op1245185-1001_djvu.txt).
+[First Report of the Commissioners of Public Instruction, Ireland, 1835](https://www.dippam.ac.uk/eppi/documents/10933).
+First report of the commissioners on the poor in Ireland, 1835 and 1836, supplement to appendices D and E.
+*Return of Owners of Land* in Ireland, 1876.
 [*The History of Parliament: the House of Commons, 1790 to 1820*](http://www.historyofparliamentonline.org/volume/1790-1820/member/stewart-john-i-1758-1825).
+[*The History of Parliament: the House of Commons, 1820 to 1832*](https://www.historyofparliamentonline.org/volume/1820-1832/constituencies/co-fermanagh), County Fermanagh.
 
 [sources Books and websites]
 *Alumni Dublinenses*, the register of Trinity College, Dublin, [vol. 2](https://archive.org/details/alumnidublinense0002trin).
 Henry Blackwood Archdale, *Memoirs of the Archdales* (Enniskillen, 1925), [in part](https://combs-families.org/archdale/memoirs/).
-A. Atkinson, [*Ireland in the Nineteenth Century*](https://archive.org/details/irelandinninete00atkigoog) (1833).
 Francis Barker and John Cheyne, *An Account of the Rise, Progress, and Decline of the Fever Lately Epidemical in Ireland* (1821), [vol. 1](https://archive.org/details/b21305183_0001) and [vol. 2](https://archive.org/details/b21305183_0002).
 John Core, [*Historical Record of the 2nd (now 80th), or Royal Tyrone Fusilier Regiment of Militia*](https://archive.org/details/royaltyronfusilierregmilitia) (Omagh, 1872). Called *Historical Record* in the notes.
-James Fraser, *Guide through Ireland* (1838).
-[*Gleanings from an Old Portfolio*](https://archive.org/details/gleaningsfromold01claruoft), ed. Mrs Godfrey Clark, vol. 1.
 Robert Graham, *A Scottish Whig in Ireland, 1835 to 1838*, ed. Henry J. Heaney (Four Courts Press, 1999).
-A. B. Granville, [*The Spas of England*](https://archive.org/details/b33289529_0001), vol. 1 (1841).
 Nick Kingsley, [*Landed Families of Britain and Ireland*, no. 164, Archdale of Castle Archdale and Riversdale](https://landedfamilies.blogspot.com/2015/04/164-archdale-of-castle-archdale-and.html) (2015).
 J. B. Leslie, [*Clogher Clergy and Parishes*](https://archive.org/details/MN5034ucmf_0).
-Samuel Lewis, [*A Topographical Dictionary of Ireland*](https://www.melocki.org.uk/lewis/Ireland/i03796.txt) (1837).
 Sir Henry McAnally, [*The Irish Militia, 1793 to 1816*](https://archive.org/details/irishmilitia) (1949).
+Ivan F. Nelson, *The Irish Militia, 1793 to 1802* (Four Courts Press, 2007).
 D. O’Donoghue, *Where the Irish Spoke of Chemistry* (2012).
 John Peile, [*Biographical Register of Christ’s College*](https://archive.org/details/biographicalregi02peiluoft), vol. 2.
-Francis Plowden, [*The History of Ireland from its Union with Great Britain*](https://archive.org/details/historyirelandf03plowgoog), vol. 3.
 *The Post Chaise Companion through Ireland* (1815).
 Francis Rogan, [*Observations on the Condition of the Middle and Lower Classes in the North of Ireland*](https://archive.org/details/b29307132) (1819).
-William Steuart Trench, [*Realities of Irish Life*](https://archive.org/details/realitiesirishl00trengoog) (1868).
+Hereward Senior, *Orangeism in Ireland and Britain, 1795 to 1836* (1966).
 Wolfe Tone, [*Autobiography*](https://archive.org/details/autobiographyoft01tone), ed. R. Barry O’Brien, vol. 1 (1893).
-Edward Wakefield, [*An Account of Ireland, Statistical and Political*](https://archive.org/details/accountofireland01wake), vol. 1 (1812).
-Wikipedia, for the dates of a ship’s launch and a concert, two buildings, and the General’s office in the Orange Order.
+Edward Wakefield, [*An Account of Ireland, Statistical and Political*](https://archive.org/details/accountofireland01wake) (1812), vols 1 and 2.
+Wikipedia, for a concert, and for the year the General gave up his office in the Orange Order.
