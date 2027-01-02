@@ -2,7 +2,7 @@
 
 Full life: yes
 Portrait: 22por
-Summary: Arthur went to Queensland at sixteen, came home to Norfolk and was ordained, and then took his wife Alice and their children out to Tasmania and Queensland, where he was the clergyman of one country parish after another. In 1889 he left Alice in Brisbane with six children and went to live in Sydney with Marianne Davison, who was also married. In 1903 the police sent his photograph to every station in Queensland, because one of his brothers could not claim a legacy until Arthur had signed for it. He was living under the name of John Davidson, and he kept it until he died in 1918.
+Summary: Arthur went to Queensland at sixteen, came home to Norfolk and was ordained, and then took his wife Alice and their children out to Tasmania and Queensland, where he was the clergyman of one country parish after another. By 1889 he had left Alice in Brisbane with six children, and he went to live in Sydney with Marianne Davison, who was also married. In 1903 the police sent his photograph to every station in Queensland, because one of his brothers could not claim a legacy until Arthur had signed for it. He was living under the name of John Davidson, and he kept it until he died in 1918.
 
 ## The notice, June 1903
 
@@ -827,6 +827,11 @@ On the Saturday before Christmas the Ipswich newspaper announced a sermon by “
 [note]
 *Queensland Times*, [22 December 1888, p. 7](https://trove.nla.gov.au/newspaper/article/130803911). The lists of ministers: *Queensland Government Gazette*, January 1888, p. 283, and January 1889, on Ancestry. They do not say why a name was taken out.
 
+On Monday 21 January a notice to him was printed on the front page of the Sydney Morning Herald, with one letter of his name wrong. “Mr. Arthur Cooper Julius,” it said, “the undersigned wishes to see you on urgent business.” It was signed by Arthur Cubitt, of Post Office Chambers in Pitt Street, an inquiry agent who advertised for missing friends and next of kin. So by then somebody had lost touch with Arthur, and thought that he was in Sydney. Who had gone to Cubitt is not known. It may have been Alice, or one of his brothers, or somebody to whom he owed money.
+
+[note]
+[*Sydney Morning Herald*, 21 January 1889, p. 1](https://trove.nla.gov.au/newspaper/article/13711020). Cubitt’s business: his advertisement in the [*Queanbeyan Age*, 28 March 1888](https://trove.nla.gov.au/newspaper/article/30919184). That he was sent by somebody who had lost touch with Arthur is an inference from his trade, and the three who are named are guesses.
+
 The Bishop came back in February 1889, and in July he gave his Synod the year’s account of the clergy. He named fourteen men who had joined the diocese. He named five who had left it, and said what had become of each: one man’s health had failed, one had left the colony, one had gone south, one had taken a temporary post in another diocese and one had returned to his old one. Then he spoke of “another to whom for serious reasons further license had been refused”, and did not name him. It may have been Arthur, who had held a licence, had resigned without giving his reasons, and had then had a second parish for a few weeks. But four other clergymen of the diocese had also gone from the list of ministers that year, and the Bishop may have meant any of the five. At the same Synod the diocese at last set up a court to try its clergy.
 
 [note]
@@ -859,7 +864,7 @@ In 1890 she moved across the river to Princhester Street, in West End, and the d
 [note]
 *Queensland Post Office Directory* for 1891, p. 153, Princhester Street, on Ancestry. The typewriter and the price of her work: [*Australian Women’s Weekly*, 24 June 1950, p. 22](https://trove.nla.gov.au/newspaper/article/55188014), printed sixty years afterwards from her own memory or her daughter’s. The number of words to the pound is worked out from her price. The law: Married Women’s Property Act 1890, Queensland, 54 Vic. no. 9, read through a later law that was copied from it, and for the law before it Jessica Paten, [*“Coppertails and Silvertails”: Queensland Women and Their Struggle for the Political Franchise, 1889 to 1905*](https://scispace.com/pdf/coppertails-and-silvertails-queensland-women-and-their-361aaaw87k.pdf). No order of a court protecting her earnings has been found. Her appointment: [*Queensland Blue Book for the Year 1904*, p. 31](https://archive.org/details/QueenslandBlueBookForTheYear1904/page/n48/mode/1up).
 
-A magistrate could have ordered Arthur to pay her so much a week, as a husband who had deserted his wife, and could have had his goods sold if he had gone away. But an order made in Queensland could be enforced only there, and Arthur was in another colony under another name. Nothing shows that Alice ever tried to have him found.
+A magistrate could have ordered Arthur to pay her so much a week, as a husband who had deserted his wife, and could have had his goods sold if he had gone away. But an order made in Queensland could be enforced only there, and Arthur was in another colony under another name. Whether Alice was behind the notice of January 1889 is not known, and nothing else shows that she tried to have him found.
 
 [note]
 The Deserted Wives and Children Acts, 4 Vic. no. 5 (1840) and 22 Vic. no. 6 (1858), New South Wales Acts that were in force in Queensland, read through a later law that was copied from them. That an order made in Queensland could not reach him in New South Wales is the writer’s reading of them.
@@ -1211,13 +1216,14 @@ The Australian papers were read on [Trove](https://trove.nla.gov.au/), which is 
 *The Methodist*, Sydney, 1906.
 *Norfolk Chronicle* and *Norfolk News*, 1858.
 *Norwich Mercury*, 1858 to 1885.
+*Queanbeyan Age*, 1888.
 *Queensland Evangelical Standard*, 1885.
 *Queensland Figaro*, 1883.
 *Queensland Guardian*, 1883 and 1884.
 *Queensland Times*, Ipswich, 1888 and 1912.
 *Queenslander*, 1883 and 1884.
 *Suffolk Chronicle*, 1879 to 1881.
-*Sydney Morning Herald*, 1891 to 1918.
+*Sydney Morning Herald*, 1889 to 1918.
 *Tasmanian*, Launceston, 1884.
 *Telegraph*, Brisbane, 1886, 1887, 1898 and 1949.
 *Thetford and Watton Times*, 1895.
