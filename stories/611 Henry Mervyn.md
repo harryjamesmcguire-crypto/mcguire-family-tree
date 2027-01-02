@@ -51,10 +51,10 @@ King William won the war, and Henry sat for Tyrone in the next two Irish Parliam
 [note]
 Belmore, as above, pp. 213, 214, 241 and 243, and Drake, as above, p. 87 and appendix 5. Drake has 1699 for his death. Belmore had a deed that made him think Henry was dead by February 1698.
 
-Audley had four sons, but the last Mervyn man seems to have died in 1776. What was left of the land then went to Mervyn Archdall, the grandson of Henry’s daughter Elizabeth.
+Audley had four sons, and none of them had a child. The eldest sold a good deal of the land. He left the rest to a sister’s husband and daughter, and after them to Mervyn Archdall, the grandson of Henry’s daughter Elizabeth. The last Mervyn man seems to have died in 1776, in the other branch of the family, and his own land went to neither of them.
 
 [note]
-Elizabeth’s page, 610, and Drake, as above, p. 86.
+Elizabeth’s page, 610, and Drake, as above, pp. 86 to 89 and appendix 5.
 
 [sources Books]
 The Earl of Belmore, *Parliamentary Memoirs of Fermanagh and Tyrone*, 1887.
