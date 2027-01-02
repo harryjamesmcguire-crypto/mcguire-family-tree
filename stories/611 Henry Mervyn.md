@@ -1,19 +1,67 @@
 # 611 Henry Mervyn
 
-Henry wanted the land to stay “in the name, blood, and family of Mervyn”. He had it written into a deed in 1684, when his only son, Audley, had just married. It ran in the family. His great-great-grandfather had married a granddaughter to a cousin for the same reason.
+Henry wanted his land to stay “in the name, blood, and family of Mervyn”. He had that written into a deed in December 1684, when his only son, Audley, was newly married. If Audley’s sons failed, it was to go to Henry’s half-brothers and their sons. It ran in the family. His great-great-grandfather had married a granddaughter to a cousin for the same reason. The land was in County Tyrone. From his father he had the castle at Trillick, the whole town of Omagh, and a great deal of country round them. Within five years Omagh had been burnt, and King James’s Parliament in Dublin had named him as a traitor.
 
-He was the eldest son of Sir Audley Mervyn, who was Speaker of the Irish House of Commons, and he had Trillick, in County Tyrone. He grew up in bad times. In the rising of 1641 the family had to run for it, and his father was later sent to London as a prisoner. When Sir Audley died in 1675 the Crown still owed him £6,000. Twenty years after, in 1695, the Commons were still asking the King to pay it to the children, and named Henry as “son and heyr”.
+[note]
+The deed is abstracted in W. R. Drake, [*Fasciculus Mervinensis*](https://archive.org/details/fasciculusmervi00sirgoog), 1873, p. 87 and appendix 5. The rest is in the notes below.
 
-He sat in the Irish Parliament for Tyrone himself, in 1692 and in 1695. He had four children by his first wife, Audley, Elizabeth, Martha and Deborah, and very probably a fifth. In December 1683 he signed a settlement for the marriage of his daughter Lucy to James Corry of Castle Coole, with £600. There was a licence for it, dated the 3rd. Lord Belmore, who wrote the history of the place, had put it in print that the wedding never happened, and took it back when he heard of the licence. Lucy was dead by 1692. After 1678 he married a lady of rank, Susanna Balfour, a Scottish soldier’s daughter and the widow of Lord Glenawly. She died in Dublin on 11 December 1687 and was buried at St Werburgh’s, and they had no children.
+He was the eldest son of Sir Audley Mervyn, the Speaker of the Irish House of Commons, and was born in about 1640. In October 1641, when the Irish rose against the Protestant settlers, his father got the family away from Trillick in the night, and Henry was very probably one of the children. Sir Audley fought the Irish after that, and later on, as Speaker, he spoke against giving them back their land. But Sir Audley’s own sister was married to one of the leaders of the rising, Rory Maguire, so Henry had first cousins who were Maguires.
 
-In December 1688 Corry had been for letting King James’s soldiers into Enniskillen. By 21 March 1689 he and Henry were both on an English warship in the river below Londonderry, looking on while Colonel Lundy, the Governor, swore to be true to King William. Lundy was suspected of treachery within weeks, and people have argued ever since about whether he really took that oath. Henry and Corry both gave evidence that they had seen him do it.
+[note]
+The flight, and Rory Maguire: see Sir Audley’s page, 612. The cousins, Rory, Philip and Mary, were all living in 1677: the Earl of Belmore, “Governor Hamilton and Captain Corry”, [*Ulster Journal of Archaeology*](https://archive.org/details/ulsterjournalofa2189ulst), volume 2, 1896, p. 116.
+
+He was married twice. Who his first wife was has never been settled. They had Audley, Elizabeth, Martha and Deborah, and very probably a fifth child, Lucy. Elizabeth married William Archdale of Castle Archdale in 1677. In December 1683 Henry signed a settlement for Lucy to marry James Corry of Castle Coole, a widower of about fifty, and gave her £600. She was dead by 1692. His second wife was Susanna Balfour, the widow of Lord Glenawly, and they had no children. She died in Dublin on 11 December 1687.
+
+[note]
+What is known of his first wife is on page 978. Drake, as above, p. 87, and for Susanna appendix 5. Lucy’s settlement is of 1 December 1683, and there is a licence of the 3rd: Belmore, [*Parliamentary Memoirs of Fermanagh and Tyrone*](https://archive.org/details/parliamentaryme00belmgoog), 1887, pp. 43 and 241, and the article above, p. 122, where he takes back his doubt that the wedding happened.
+
+In 1688 the English turned out their Catholic King, James the Second, and gave the crown to his Protestant son-in-law, William of Orange. The Protestants in Ulster were afraid that the Irish would rise for James, as they had in 1641. That December the town of Enniskillen refused to let in two companies of James’s soldiers. Lord Mountjoy, one of James’s commanders, was trying to keep the peace, and a Mr Mervyn, who was probably Henry or his son, carried his messages to the townsmen.
+
+[note]
+The townsmen’s letter to Mountjoy, 21 December 1688, thanks him for a “kind and prudent message by Mr. Mervin”: T. Witherow, [*Derry and Enniskillen in the Year 1689*](https://archive.org/details/derryenniskillen01with), pp. 219 and 220. Mountjoy sent “Mr. Marvin” again afterwards: Belmore’s article, as above, p. 117.
+
+In March 1689 James landed in Ireland to get his crown back. By then Henry was for William. Colonel Lundy, the Governor of Derry, was to hold the city for William, but he had been sent there as one of James’s officers. A ship came from England with supplies, and he was to have them only when he had sworn to be true to William. He took the oath on board on 21 March, in the river Foyle below the city, and some of those who had come with him were sent out of the cabin first. The next day the people of Derry asked him to swear it again in front of them, and he would not. When James’s army came he was accused of trying to give up the city, and it mattered a good deal whether he had sworn at all. Henry and his son-in-law Corry gave evidence that they had been there and seen him do it.
+
+[note]
+Witherow, as above, pp. 77 to 80, and the [Journals of the House of Commons](https://prod.british-history.ac.uk/node/22047), volume 10, 12 August 1689, which has been read only in a summary.
 
 [picture 611a-foyle]
 Kind: P
-Caption: The river below Londonderry, with English ships in it, from Captain Francis Nevill’s map of the siege, made in about 1694. Henry was on a warship in this river on 21 March 1689, a few weeks before King James’s army came. The boom was put across afterwards.
+Caption: The river below Londonderry, with English ships in it, from Captain Francis Nevill’s map of the siege, made in about 1694. Henry was on a ship in this river on 21 March 1689, a few weeks before King James’s army came. The boom, a barrier to stop English ships reaching the city, was put across afterwards.
 Credit: Francis Nevill, A New Map of the City of Londonderry, about 1694, by way of Wikimedia Commons, public domain. Cropped
 Source: https://commons.wikimedia.org/wiki/File:Siege_of_derry_boom.png
 
-The war came to his own doors that June. The men of Enniskillen put two troops of horse into the house at Trillick, and from there they rode out in the evening towards Omagh and were back by eight the next morning with the enemy’s horses and about five hundred cows. A few days later they set off to relieve Derry, got no further than Omagh, and turned round. Some of the officers wanted to burn the town, so that the Irish army could not shelter there. They let it alone. It belonged, wrote Andrew Hamilton, a clergyman who was one of their own, to “Captain Mervyn, who is a good Protestant, and in great esteem in that country”. That was very probably Henry, whose land it was, though he had a grown son. It did not save the place. King James’s army burnt it that summer, on the way back from Derry.
+Early in June the men of Enniskillen, who were for William too, put two troops of horse into the Mervyns’ house at Trillick. They rode out at sunset towards Omagh, where James’s soldiers had a fort, and were back before eight in the morning with about 160 war horses, nearly as many smaller ones, and 300 cows. A few days later nearly 2,000 Enniskillen men came through on the way to relieve Derry. They got into Omagh, and then heard that James had two more armies coming against Enniskillen, and had to turn back. Some of the officers wanted to burn the town behind them, so that it could not shelter James’s men. But it belonged, wrote Andrew Hamilton, a clergyman on their side, to “Capt. Mervyn, who is a good Protestant, and in great esteem in that Country”, and they spared it “for his sake”. That was very probably Henry, though Audley was grown up by then. Where Henry was himself that summer is not known.
 
-He made his will on 10 December 1696 and died in 1699. Audley had the estate after him.
+[note]
+A. Hamilton, [*A True Relation of the Actions of the Inniskilling-Men*](https://archive.org/details/truerelationofac00hami), 1690, pp. 22 to 25. He does not give Captain Mervyn’s first name. It was very probably Henry, whose town it was, but a later writer, Graham, says that the house at Trillick was Captain Audley Mervyn’s, and Audley was grown up.
+
+James’s Parliament was sitting in Dublin at the time. It passed an Act that named more than two thousand Protestants as traitors. Henry Mervyn of Omagh was one, and Audley Mervyn of Trillick was another. They would lose their lives and their land unless they gave themselves up for trial by 10 August.
+
+[note]
+W. King, [*The State of the Protestants of Ireland*](https://archive.org/details/stateofprotestan00king), which prints the Act, with the names under Tyrone.
+
+The Enniskillen men might as well have burnt Omagh, because James’s army did it that summer on the way back from Derry. Two of Henry’s houses were burnt in the war as well. He said afterwards that some of the Irish gentry had often told him he would not have suffered so much if his father had been less zealous for the Protestants.
+
+[note]
+Omagh: Witherow, as above, p. 249. The houses, and what he was told: the petition of Sir Audley’s three sons, 5 October 1695, from the Irish Commons’ Journals, in Belmore, *Parliamentary Memoirs*, as above, pp. 213 and 214.
+
+King William won the war, and Henry sat for Tyrone in the next two Irish Parliaments, in 1692 and 1695. He and his half-brothers asked the House to do something about the £6,000 that had been asked for their father as Speaker, thirty years before, and had never been paid. The House took it up, but there is no sign that they ever had it. He made his will on 10 December 1696, and died in 1699 or a little before. Audley had the land after him.
+
+[note]
+Belmore, as above, pp. 213, 214, 241 and 243, and Drake, as above, p. 87 and appendix 5. Drake has 1699 for his death. Belmore had a deed that made him think Henry was dead by February 1698.
+
+Audley had four sons, but the last Mervyn man seems to have died in 1776. What was left of the land then went to Mervyn Archdall, the grandson of Henry’s daughter Elizabeth.
+
+[note]
+Elizabeth’s page, 610, and Drake, as above, p. 86.
+
+[sources Books]
+The Earl of Belmore, *Parliamentary Memoirs of Fermanagh and Tyrone*, 1887.
+W. R. Drake, *Fasciculus Mervinensis*, 1873.
+A. Hamilton, *A True Relation of the Actions of the Inniskilling-Men*, 1690.
+W. King, *The State of the Protestants of Ireland under the Late King James’s Government*, first printed 1691.
+T. Witherow, *Derry and Enniskillen in the Year 1689*.
+
+[sources Articles]
+The Earl of Belmore, “Governor Hamilton and Captain Corry”, *Ulster Journal of Archaeology*, volume 2, 1896.
