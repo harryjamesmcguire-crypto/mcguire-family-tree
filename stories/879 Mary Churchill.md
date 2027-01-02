@@ -14,7 +14,10 @@ Caption: Damer House at Roscrea, County Tipperary, on the Irish estate of Mary�
 Credit: Photograph by Jonathan Thacker, Geograph and Wikimedia Commons, CC BY-SA 2.0. Cropped
 Source: https://commons.wikimedia.org/wiki/File:Damer_House_-_geograph.org.uk_-_4633657.jpg
 
-Her uncle Awnsham died in 1728. His will remembers “Mrs Mary Damer my niece & her 5 children”, and he had made her husband one of his executors. Joseph died in March 1737, when George was about nine. He left each girl £10,000, but he chose his brother to be the children’s guardian. Mary was married that December to William Dawson, and Martha in 1741 to Sir Edward Crofton. Both husbands were Irish landowners.
+Her uncle Awnsham died in 1728. His will remembers “Mrs Mary Damer my niece & her 5 children”, and he had made her husband one of his executors. Joseph died in March 1737, when George was about nine. He left each girl £10,000, but he chose his brother to be the children’s guardian. Mary was married later that year to William Dawson, and Martha in 1741 to Sir Edward Crofton. Both husbands were Irish landowners.
+
+[note]
+Mary’s marriage: in the settlement of 12 and 13 October 1737 it was still “Intended Shortly”. [Registry of Deeds, Dublin, memorial 62379](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSN1-FXT2).
 
 The eldest boy became Earl of Dorchester. John had Came, and kept the house in West Street. George was elected to Parliament for Dorchester, and died in March 1752, at 24, not long after. He was buried in the little church at Came. Mary lies there too. An old history of Dorset says so, but it does not give the year, and no other record of her death has been found.
 
