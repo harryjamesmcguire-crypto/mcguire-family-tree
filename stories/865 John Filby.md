@@ -2,7 +2,10 @@
 
 Portrait: m-filby-mini
 
-John began as a woolcomber in Norwich and ended as a wool merchant. He was very probably the John baptised at St Benedict’s in January 1772, son of Francis Filby and Ann. In August 1803 he married Ann Watson, a coal merchant’s daughter, at St Gregory’s, and by 1811 the city directory had him as a wool and yarn factor at Lower Westwick, beside that church. Their first son, Francis, died as a baby. Others followed, and in 1819 came Susan Emily, called Emily, who married Thomas Brown. The Browns were old friends. John had been a witness when Thomas’s father made his will in 1823.
+John began as a woolcomber in Norwich and ended as a wool merchant. He was very probably the John baptised at St Benedict’s in January 1772, son of Francis Filby and Ann. In August 1803 he married Ann Watson, a coal merchant’s daughter, at St Gregory’s, and by 1811 the city directory had him as a wool and yarn factor at Lower Westwick, beside that church. Their first son, Francis, died as a baby. Others followed, among them Susan in 1809 and, in 1819, Emily, who married Thomas Brown. The Browns were old friends. John had been a witness when Thomas’s father made his will in 1823.
+
+[note]
+The children, with their sources, are on their mother’s page (867). Earlier versions of this page took Susan and Emily for one daughter.
 
 He came of Dissenters who did not give way easily. When John was twelve his sister Elizabeth, who had married a man named Childs, called her new son John Filby. The boy grew up to be a printer at Bungay in Suffolk, with a great name for cheap editions of good books. In 1836 he went to gaol rather than pay the church rate, and the House of Commons debated it. Sir Robert Peel spoke scornfully of “the Bungay martyr”. John thought enough of his nephew to make him an executor of his will.
 

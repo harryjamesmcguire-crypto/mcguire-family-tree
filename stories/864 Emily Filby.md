@@ -24,7 +24,10 @@ Caption: The Old Meeting House in Colegate, Norwich, built in 1693. Emily’s el
 Credit: Keith Edkins, Geograph, CC BY-SA 2.0
 Source: https://commons.wikimedia.org/wiki/File:Old_Meeting_House,_Colegate_-_geograph.org.uk_-_733411.jpg
 
-Her father calls her Susan Emily in his will. Everywhere else that she has been found, she is Emily. She was born in Norwich on 27 April 1819, in the parish of St Gregory, one of the younger children of John Filby and Ann Watson. John dealt in wool and yarn. The city had lived by its cloth for centuries, and in the years when she was growing up that trade was going to the mills of the north. Nothing has been found about her schooling.
+Emily was born in Norwich on 27 April 1819, in the parish of St Gregory, one of the younger children of John Filby and Ann Watson. John dealt in wool and yarn. The city had lived by its cloth for centuries, and in the years when she was growing up that trade was going to the mills of the north. Nothing has been found about her schooling.
+
+[note]
+Earlier versions of this page called her Susan Emily, from her father’s will. The codicil has “Susan Emily Brown” in a list of his daughters, and they were two: Susan, born in 1809, married James Wortley of Runton on 30 October 1856 (*Norfolk News*, 1 November 1856). Her mother’s page is 867.
 
 On 3 January 1840, when she was 20, she was married to Thomas Brown, a farmer of 41 from Denver, on the edge of the Fens. Their families had known each other since she was a small child, for her father and her sister had witnessed his father’s will when she was three. For two and a half years the law had allowed Dissenters to be married in their own chapels. Emily was married by licence in the parish church, and she had her children christened in church too.
 
@@ -36,7 +39,10 @@ Source: https://www.ancestry.com.au/family-tree/person/tree/151741/person/432623
 
 ## The farm
 
-Hill Farm at Denver had 370 acres and 50 labourers in 1851. That spring Emily had three maids living in, the eldest 25 and the youngest 14, and a farm man. Ten years later the farm was 876 acres, and she had a nursemaid, a house servant, a dairymaid of 17 and a farm boy. The dairy, the poultry and the feeding of whoever lived in were usually the business of a farmer’s wife. The historian Nicola Verdon has written about how hard it is to find such women at work. Nobody paid them for it, and so it was hardly ever written down. Some on the big farms had given it up well before this, she says, but that can be made too much of. What Emily did with her own hands is not known. Every June farmers came to Denver to look at Thomas’s Leicester rams, some of which he let out for the season. A large number of them were there in 1849. If they were given a meal, the notices do not say who saw to it.
+Hill Farm at Denver had 370 acres and 50 labourers in 1851. That spring Emily had three maids living in, the eldest 25 and the youngest 14, and a farm man. Ten years later the farm was 876 acres, and she had a nursemaid, a house servant, a dairymaid of 17 and a farm boy. The dairy, the poultry and the feeding of whoever lived in were usually the business of a farmer’s wife. The historian Nicola Verdon has written about how hard it is to find such women at work. Nobody paid them for it, and so it was hardly ever written down. Some on the big farms had given it up well before this, she says, but that can be made too much of. What Emily did with her own hands is not known. Every June farmers came to Denver to look at Thomas’s Leicester rams, some of which he let out for the season. A large number of them were there in 1849, and they had their dinner in a tent, with Thomas’s brother as vice president and one of the Filbys among the guests.
+
+[note]
+The dinner: *Norfolk Chronicle*, 23 June 1849, p. 2. The farm and the household: censuses of 1851 and 1861.
 
 She had seven children in about twenty years, the first at 21 and the last at 41. The second, Frances, was born in 1845. She was not at home in 1851, nor in any census of the family after it, and she very probably died small, though no burial has been found. Joseph called one of his own girls Frances Emily.
 
