@@ -2,7 +2,7 @@
 
 Portrait: p-perth
 
-William Gowans was born in September 1819, six months after his father had died. The father was a farmer at Butterwell, in Kinross-shire, with 46 acres, and he was in debt. He had owed £300 to another farmer, called James Gowans, who went to law for it, and in March 1820 the court at Kinross gave judgment for the money against William’s mother, Margaret Young, and her three children, Margaret, James and William, by name. William was six months old.
+William Gowans was born in September 1819, six months after his father had died. The father was a farmer at Butterwell, in Kinross-shire, with 46 acres, and he was in debt. He had owed £300 to another farmer, called James Gowans, who went to law for it, and in March 1820 the court at Kinross gave judgment for the money against William’s mother, Margaret Young, and her three children, Margaret, James and William, by name.
 
 [note]
 Baptised at Portmoak, by the index at FamilySearch; born on 20 September 1819 by a compiled family tree. The testament of his father, 1820: [St Andrews Commissary Court, CC20/4/31](https://www.scotlandspeople.gov.uk/image-viewer/saved-image/58280353), read on the page, has the debt and the judgment. Whether the two farmers were related is not recorded. The farm was advertised in the *Caledonian Mercury* in September 1818. His parents have their own pages (714, 715).

@@ -21,7 +21,7 @@ Jane had at least four sons and two daughters. In June 1807, when Thomas James w
 [note]
 “A surgeon for the said Infirmary, in the room of Charles Ovenden, Esq. who has resigned”, Sligo, 24 June 1807: *Dublin Journal*, 27 June 1807, p. 1, read only in the extract at the [British Newspaper Archive](https://www.britishnewspaperarchive.com/). He is at Enniskillen in the almanack for 1815. The [sons](https://www.cotyroneireland.com/burial/enniskillen.html): Charles, the third, died at “Juddah in Yemen, near Mecca”, in 1836; James, the fourth, on a warship off Turkey in 1839; William Chambers, surgeon at Enniskillen, in 1862. Thomas James was rector of Magheracross from 1838 and died in 1846. The sons of the second marriage were Humphrey and Henry, so these four were Jane’s. That Thomas James was “ed. by Mr. Armstrong” is in Leslie, as above.
 
-No record has been found of her birth, her wedding or her burial. She had died by June 1822, when her husband married again. Mary Jane was about fifteen.
+No record has been found of her birth, her wedding or her burial. She had died by June 1822, when her husband married again and Mary Jane was about fifteen.
 
 [note]
 His second marriage, to Catherine Nixon, is on his own page (1048).
