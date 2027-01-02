@@ -2441,7 +2441,7 @@
 [2768,"Ralph St Leger","of Ulcombe, Kent","p","M",2767],
 [2769,"Anne Prophett","wife of the elder Ralph St Leger","b","F",2768],
 [2770,"Ralph St Leger the elder","died 1470","b","M",2768],
-[2771,"Stephen St Leger","of Ulcombe, sheriff of Kent in 1449","b","M",2770],
+[2771,"Sir John St Leger","of Ulcombe, Kent, made his will in December 1441","p","M",2770],
 [2772,"Elizabeth Haut","wife of Ralph St Leger","p","F",2767],
 [2773,"Elizabeth Tyrrell","widow of Sir Robert Darcy","b","F",2772],
 [2774,"Sir Thomas Tyrrell","also row 1181","b","M",2773],
@@ -10040,5 +10040,6 @@
 [11556,"Hermann Billung, Duke of Saxony (Meissen road)","also row 1790","p","M",11555],
 [11557,"Gunther, Margrave of Merseburg","killed in battle in the south of Italy, 982","p","M",11554],
 [11558,"Rapoto, Count of Cham","in Bavaria, said to be the father of Ida","u","M",9876],
-[11559,"Matilda","said to be the mother of Ida","u","F",9876]
+[11559,"Matilda","said to be the mother of Ida","u","F",9876],
+[11199,"Margery Donnett","heiress of James Donnett of Rainham, Kent","p","F",2770]
 ]
