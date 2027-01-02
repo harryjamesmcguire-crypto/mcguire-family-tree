@@ -5,7 +5,7 @@ Philip was a younger son, and his father and his elder brother had owned Booths 
 [note]
 [George Ormerod, *The History of the County Palatine and City of Chester*, 1819, volume 1](https://archive.org/details/historyofcountyp00orme), pages 381 to 383, Legh of Booths.
 
-This family nearly lost its history. In the 1660s Sir Peter Leycester was writing down every old family in that part of Cheshire, and the man who was living at Booths would not let him see the papers. So he left the page empty, and wrote, “let posterity blame him for it and not me.”
+This family nearly lost its history. In the 1660s Sir Peter Leycester was writing down every old family in that part of Cheshire, and the man who was living at Booths would not let him see the papers. So he left out the rest of the family, and wrote, “let posterity blame him for it and not me.”
 
 [note]
 [George Ormerod, *The History of the County Palatine and City of Chester*, 1819, volume 1](https://archive.org/details/historyofcountyp00orme), pages 381 to 383, Legh of Booths. Published, and not checked against the records.

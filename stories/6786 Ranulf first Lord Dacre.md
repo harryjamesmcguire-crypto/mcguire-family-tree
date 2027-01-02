@@ -5,7 +5,7 @@ Ranulf stole his wife. Their fathers had promised them to each other. Then she w
 [note]
 [*The Complete Peerage*, second edition, volume 4](https://archive.org/details/completepeerageo04coka), pages 1 to 3, Dacre.
 
-Her land was at Gilsland, by Hadrian’s Wall, and he built Naworth Castle there in 1335. He had helped in some way in the killing of Piers Gaveston, and was pardoned for that as well. He is buried at Lanercost, a mile or two from Naworth.
+Her land was at Gilsland, by Hadrian’s Wall, and in 1335 he had leave to fortify his house there, at Naworth. He was pardoned as well for any part he had taken in the killing of Piers Gaveston. He is buried at Lanercost, a mile or two from Naworth.
 
 [note]
 [*The Complete Peerage*, second edition, volume 4](https://archive.org/details/completepeerageo04coka), pages 1 to 3, Dacre. Probable.
