@@ -10,7 +10,7 @@ He was probably the James Mills who married Emily Chapman at Stepney in July 181
 [note]
 Baptisms at St John, Horsleydown, 16 April 1815, 27 October 1824 and 10 September 1826, parents James and Emily Mills, from the index at [FamilySearch](https://www.familysearch.org/en/search/record/results?q.surname=Mills&q.fatherGivenName=James&q.motherGivenName=Emily&q.birthLikePlace=Surrey%2C%20England). That these are the right James and Emily is very probable: in the census of 1851 John Robertson’s wife says that she was born at Blackfriars, about 1815. The marriage of 11 July 1813 at St Dunstan’s, Stepney, and the birth on 1 July 1814 are from the descendant’s tree. It also has James born at Deptford in 1789, with a mother called Elizabeth Hewitt, and buried at Greenwich on 15 August 1867; nothing seen shows that the man buried there was he.
 
-Emily went to Tasmania with her husband, a ship’s engineer, and died in Brisbane in October 1891, at 77. Somebody in the family had to tell the registrar who her parents were. They knew that her father was James Mills. Her mother’s name was left blank. It was Emily, the same as her own.
+Emily went to Tasmania with her husband, a ship’s engineer, and died in Brisbane in October 1891, at 77. Somebody in the family had to tell the registrar who her parents were. They gave her father’s name, James Mills, but her mother’s, which was also Emily, was left blank.
 
 [note]
 Queensland death entry, [1891, Emily Robertson](https://www.ancestry.com.au/search/collections/1779/records/4821050). Her own page is 875. Her mother’s name is from the baptism of 1815.
