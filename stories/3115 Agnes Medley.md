@@ -24,4 +24,7 @@ Caption: Gainsborough church, Lincolnshire. In Agnes’s married life there the 
 Credit: Photograph by Richard Croft, Geograph and Wikimedia Commons, CC BY-SA 2.0
 Source: https://commons.wikimedia.org/wiki/File:All_Saints%27_church,_Gainsborough,_Lincs._-_geograph.org.uk_-_47454.jpg
 
-She had a son, William, who went to Oxford, and at least three daughters who shared what there was after he died. Mildred was the one who married a clergyman, Robert Fowler, who became Archbishop of Dublin. When Agnes died has not been found.
+She had a son, William, who went to Oxford, and at least three daughters who shared what there was after he died. Mildred was the one who married a clergyman, Robert Fowler, who became Archbishop of Dublin. Agnes is said to have been buried at Gainsborough in 1785.
+
+[note]
+The daughters, “co-heirs of William Dealtry of Gainsborough dec’d. and wife Agnes”, are in a deed of 17 May 1760, East Riding Archives, DDCC/88/119, in the [catalogue](https://discovery.nationalarchives.gov.uk/details/r/a75f04b1-0dac-4d74-b94e-a46f7b67ca84). Her burial is in Maddison, [*Lincolnshire Pedigrees*](https://archive.org/details/lincolnshirepedi04madd/page/1584/mode/1up), vol. 4, p. 1350, which has her born in 1706, and not in 1697. The catalogue of her [marriage settlement](https://discovery.nationalarchives.gov.uk/details/r/c969c274-dfa8-4794-8a67-56876114a2b5) calls her the daughter of John Medley, and not of Robert. Neither point is settled.

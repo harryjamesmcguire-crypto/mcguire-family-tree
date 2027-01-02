@@ -8,4 +8,7 @@ Caption: All Saints Church at Gainsborough, in Lincolnshire, the Dealtrys’ par
 Credit: Photograph by Alan Murray-Rust, Geograph and Wikimedia Commons, CC BY-SA 2.0. Cropped
 Source: https://commons.wikimedia.org/wiki/File:Church_of_All_Saints,_Gainsborough_-_geograph.org.uk_-_5557227.jpg
 
-She had her eldest boy christened on 11 January 1702, and a good many more after him. Elizabeth was one, in January 1707, and called a girl of her own Mildred. William died in 1727, and Mildred in 1728, at about 55. The pedigree does not say who her own people were.
+She had her eldest boy christened on 11 January 1702, and a good many more after him. Elizabeth was one, in January 1707, and called a girl of her own Mildred. William died in 1727, and Mildred in 1728, at about 55. Her father was called Nicholas Taylor.
+
+[note]
+Her marriage settlement, 17 December 1700, names “Mildred Tayler”, daughter of Nicholas: East Riding Archives, DDCC/88/31 (catalogue). Her husband’s will of 1727 names Nicholas Taylor as his father-in-law: [National Archives](https://discovery.nationalarchives.gov.uk/details/r/D662785). The burials are in Maddison, [*Lincolnshire Pedigrees*](https://archive.org/details/lincolnshirepedi04madd/page/1584/mode/1up), vol. 4, p. 1350.
