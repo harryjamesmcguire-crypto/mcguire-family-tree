@@ -31,12 +31,12 @@ const rel=p=>{const k=p.d,f=p.g==='F',c=p.g==='C';if(!k)return'Where the tree st
 const pick0=p=>p.pics[p.pk];
 const init=p=>{const w=p.n.replace(/\(.*?\)/g,'').split(' ').filter(x=>/^[A-ZÆÉ’]/.test(x)&&!/^(Sir|Lady|Dame|Rev\.?|Dr|Col\.|Capt\.?|Captain|Major|King|Queen|Hon\.|Lord|The)$/.test(x));return(w[0]||p.n)[0]};
 // ---- text with links to sources and to people
-const TOK=/\[((?:\\.|[^\]\\])+)\]\(<?((?:[^()\s<>]|\([^()]*\))+)>?\)|\*\*(.+?)\*\*|\*(.+?)\*|\b([Rr]ows? )((?:\d{2,4}(?:, and |, | and | to )?)+)/g;
+const TOK=/\[((?:\\.|[^\]\\])+)\]\(<?((?:[^()\s<>]|\([^()]*\))+)>?\)|\*\*(.+?)\*\*|\*(.+?)\*|\b([Rr]ows? )((?:\d{2,5}(?:, and |, | and | to )?)+)/g;
 function rich(t,to,q){let i=0;const raw=s=>{s=s.replace(/\\([[\]()*_#|`.\-!>~])/g,'$1');if(q){let a=plain(s),j=0,k;if(a.length===s.length)while((k=a.indexOf(q,j))>=0){to.append(s.slice(j,k),el('mark',s.slice(k,k+q.length)));j=k+q.length}to.append(s.slice(j))}else to.append(s)};
  for(const m of t.matchAll(TOK)){raw(t.slice(i,m.index));i=m.index+m[0].length;
   if(m[1]){if(/^https?:/.test(m[2])){const l=el('a',null,{href:m[2],target:'_blank',rel:'noopener'});m[1].replace(/\\(.)/g,'$1').replace(/\*\*/g,'').split(/\*(.+?)\*/).forEach((x,j)=>x&&l.append(j%2?el('em',x):x));to.append(l)}else raw(m[1])}
   else if(m[3]){const b=el('b');rich(m[3],b,q);to.append(b)}else if(m[4]){const b=el('em');rich(m[4],b,q);to.append(b)}
-  else{to.append(m[5]);m[6].split(/(\d{2,4})/).forEach(s=>{const p=/^\d{2,4}$/.test(s)&&P.get(+s);if(p){const b=el('button',s,{className:'pl',title:p.n});b.onclick=()=>open(p);to.append(b)}else to.append(s)})}}
+  else{to.append(m[5]);m[6].split(/(\d{2,5})/).forEach(s=>{const p=/^\d{2,5}$/.test(s)&&P.get(+s);if(p){const b=el('button',s,{className:'pl',title:p.n});b.onclick=()=>open(p);to.append(b)}else to.append(s)})}}
  raw(t.slice(i));return to}
 function entry(r,q){ // one record
  if(r.k==='row'){const d=el('div',null,{className:'r t'}),th=r.th||[];d.append(rich(r.t[0]||'',el('div',null,{className:'row1'}),q));const dl=el('dl');r.t.slice(1).forEach((c,i)=>{if(!c)return;dl.append(el('dt',th[i+1]||''),rich(c,el('dd'),q))});d.append(dl);return d}
