@@ -78,7 +78,7 @@ At the very end of the file:
 - A note goes straight after the paragraph it belongs to, one note to a paragraph. It is all on one line.
 - **Never type a number.** The build numbers the notes afresh in each chapter, puts them folded at the chapter’s foot, and puts the small number at the end of the paragraph. So paragraphs and chapters can be moved, and the note goes with them.
 - Each `[sources ...]` block is one heading in the list at the end of the life, with one source to a line. A source ends with a full stop.
-- `*italics*` and `[words](https://link)` work in both, and nowhere else in a story. Link only to what is free to read.
+- `*italics*` work in both, and in the paragraphs and picture captions of a story. They do not work in a chapter heading, a credit or the Summary. `[words](https://link)` work in notes and sources only. Link only to what is free to read.
 - Cite the record itself: paper, date and page; archive and reference; book and page. If a passage rests on one witness, a family account or an inference, say so. If no source can be named, leave the note out.
 - Notes are not counted as words of the story, and are not read aloud.
 - **If a life is replaced, carry its notes over.** The build stops if there are fewer notes than last time.
