@@ -2,10 +2,10 @@
 
 Portrait: p-slopen
 
-When William Rennie was 20 his father fell out of a boat in the middle of the Derwent, the river that Hobart stands on, and was never found. It was February 1853. The family rented a farm of sixty acres at the Muddy Plains, across the water from the town, for about £12 a year. William's mother had died when he was a boy, and he was the eldest, so he took on the farm, and with it his brother John and his sisters Mary, Margaret and Susan, who was about seven.
+When William Rennie was 19 his father fell out of a boat in the middle of the Derwent, the river that Hobart stands on, and was never found. It was February 1853. The family rented a farm of sixty acres at the Muddy Plains, across the water from the town, for about £12 a year. William's mother had died when he was a boy, and he was the eldest, so he took on the farm, and with it his brother John and his sisters Mary, Margaret and Susan, who was about seven.
 
 [note]
-The drowning: [*The Courier*, Hobart, 15 February 1853, p. 3](https://trove.nla.gov.au/newspaper/article/2239675). His father's page is 700. The size of the farm and the rent are from a roll of eight years later: valuation roll, *Hobart Gazette*, [9 April 1861, p. 680](https://libraries.tas.gov.au/Digital/TGG/TGG-30-1-5-1). That William kept the farm and the younger children is from the family history written by one of Sydney Rennie's children. Susan's age is reckoned from her marriage in 1865, at 19.
+The drowning: [*The Courier*, Hobart, 15 February 1853, p. 3](https://trove.nla.gov.au/newspaper/article/2239675). His father's page is 700. William was born at sea in about the first days of September 1833, by his family's account; the same account makes him 20 at the drowning. The size of the farm and the rent are from a roll of eight years later: valuation roll, *Hobart Gazette*, [9 April 1861, p. 680](https://libraries.tas.gov.au/Digital/TGG/TGG-30-1-5-1). That William kept the farm and the younger children is from the family history written by one of Sydney Rennie's children. Susan's age is reckoned from her marriage in 1865, at 19.
 
 Two years later there was a woman in the house. In June 1855 Hobart was collecting money for the widows and orphans of the Crimean War, and the newspaper printed a list of what everybody had given. William gave ten shillings, “Mrs. Rennie” gave five, and his three sisters gave half a crown and eighteenpence each. William was not married. The woman was very probably Catherine Barry, whom he did marry five years later, and she had probably been married already. At 15, as a servant, a Catherine Barry had become the wife of a convict named Mathew Grimes. She had a boy of two by him, and she had left him. A shilling on the list came from somebody called John Grimes, and it was perhaps given for the boy.
 
@@ -57,7 +57,7 @@ The old houses were seen from a steamer on 14 April 1879: [*Tribune*, Hobart, 15
 
 [picture p-slopen]
 Kind: P
-Caption: Slopen Island, now called Sloping Island, from the air in 2022. The Rennies were the only people who lived on it.
+Caption: Slopen Island, now called Sloping Island, from the air in 2022. In the 1880s the Rennies were the only people living on it.
 Credit: Mx. Granger, Wikimedia Commons, public domain (CC0). Cropped
 Source: https://commons.wikimedia.org/wiki/File:Sloping_Island_and_surrounding_area.jpg
 
