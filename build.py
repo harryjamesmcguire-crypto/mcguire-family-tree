@@ -128,7 +128,7 @@ def flush():
     global cur,size,n
     if cur: D[f's{n}']=cur; n+=1; cur={}; size=0
 for r in [p[0] for p in people if p[0] in S]:
-    s=S[r]; rec={'b':s['b'],'p':[q[2:5] for q in s['p']],**({'n':s['n']} if s['n'] else {}),**({'r':s['r']} if s['r'] else {})}; z=len(J(rec))
+    s=S[r]; rec={'b':s['b'],'p':[[*q[2:5],q[0]] for q in s['p']],**({'n':s['n']} if s['n'] else {}),**({'r':s['r']} if s['r'] else {})}; z=len(J(rec))
     if s['f']: flush(); cur={r:rec}; shard[r]=n; flush(); continue
     if size+z>140000: flush()
     cur[r]=rec; shard[r]=n; size+=z
