@@ -1,6 +1,6 @@
 # 6414 Sir Gilbert Haydock
 
-Sir Gilbert was of Bradley, in Lancashire, and had no son to follow him. There are Gilbert Haydocks in this tree a hundred years before him, of the same country, but nothing that has been read here joins them.
+Gilbert was thirty when he got his father’s land, in 1387. He had no son to follow him, and it went to Joan. She was married first to Sir Peter Legh, of Lyme in Cheshire, and the Leghs had Haydock after that.
 
 [note]
-[*The Complete Peerage*, second edition, volume 6](https://archive.org/details/completepeerageo06coka_0), pages 18 to 22, Gormanston. Probable.
+[*The Victoria History of the County of Lancaster*, volume 4](https://archive.org/details/victoriahistoryo04farruoft), pages 138 and 139, Haydock. Probable.
