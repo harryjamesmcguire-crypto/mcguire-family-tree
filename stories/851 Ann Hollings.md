@@ -10,7 +10,10 @@ Caption: Scarcliffe church in Derbyshire, where Ann was baptised in 1763.
 Credit: Neil Theasby, Geograph, CC BY-SA 2.0. Cropped
 Source: https://commons.wikimedia.org/wiki/File:St_Leonard%27s_Church,_Scarcliffe_-_geograph.org.uk_-_3220570.jpg
 
-She was baptised at Scarcliffe, the parish church. Her father, John Hollings, had a house at Eaton Mascott near Shrewsbury, and her mother was one of three sisters who inherited a hall and two manors in Cheshire. Her mother died when she was six. Her father died in 1780, when she was 16, and left everything that was not already settled to her and her sister Martha. By September 1781 she was close to a young clergyman, John Mayor, who was waiting to be made vicar of Shawbury. When he wrote to his old friend Thomas Charles that month, Miss Hollings was in the room and sent her good wishes.
+She was baptised at Scarcliffe, the parish church. Her father, John Hollings, was of Eaton Mascott near Shrewsbury, and her mother was one of three sisters who inherited a hall and two manors in Cheshire. Her mother died when she was six. Her father died in 1780, when she was 16, and left everything that was not already settled to her and her sister Martha. By September 1781 she was close to a young clergyman, John Mayor, who was waiting to be made vicar of Shawbury. When he wrote to his old friend Thomas Charles that month, Miss Hollings was in the room and sent her good wishes.
+
+[note]
+Eaton Mascott: her mother’s epitaph, which calls her father “of Eaton Mascot” (his page, 852, with its source). Whether he had a house there is not known. The rest of the paragraph is as it was before, and was not looked at again.
 
 They married on 7 June 1782. She was 18. In the vicarage she had other people’s troubles to look after as well as her own. The next autumn, when Jane, her first baby, was six months old, a guest was brought in nearly dying of a fever, and Thomas Charles, who was staying too, wrote to his wife that it had thrown both the Mayors “into a great fright”. The curate caught a fever in the spring. By then Ann was ill herself. John wanted to take her to the Hotwells at Bristol, and in the end they went to Wales instead, and took rooms by the sea at Barmouth.
 
