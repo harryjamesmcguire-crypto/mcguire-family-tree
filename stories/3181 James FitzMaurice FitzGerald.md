@@ -22,4 +22,7 @@ Caption: What is left of the fort at Smerwick, County Kerry, where he camped in 
 Credit: Espresso Addict, Geograph, licensed CC BY-SA 2.0
 Source: https://commons.wikimedia.org/wiki/File:Earthworks_at_Dun_an_Oir_-_geograph.org.uk_-_459736.jpg
 
-The books do not agree about who his wife was. One says Honora Ryan and another says Katherine Burke.
+The books do not agree about who his wife was. One says Honora Ryan and another says Katherine Burke. A letter of Katherine’s from 1575 has survived, and Lord Burghley’s notes of 1582 have her as well. A will of 1583 mentions a third woman, Ellen Barrett, who may have been married to him before.
+
+[note]
+[*Unpublished Geraldine Documents*, part 2](https://archive.org/details/unpublishedgeral02haym), edited by Samuel Hayman, page 128 and the note there. Published, and not checked against the records.
