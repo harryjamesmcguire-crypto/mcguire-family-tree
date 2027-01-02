@@ -3672,7 +3672,6 @@
 [4001,"John, second Lord Willoughby","of Eresby, Lincolnshire","p","M",2939],
 [4002,"Joan Roscelyn","wife of the second Lord Willoughby","p","F",2939],
 [4003,"Matthew de Louvain","father of Sir Thomas","b","M",2946],
-[4004,"Maud Poyntz","wife of Matthew de Louvain","b","F",2946],
 [4005,"Thurstan de Holand","of Upholland, Lancashire","p","M",2949],
 [4006,"William de Samlesbury","of Samlesbury, Lancashire","p","M",2950],
 [4007,"Avina de Notton","wife of William de Samlesbury","p","F",2950],
@@ -4869,7 +4868,7 @@
 [5201,"Robert de Ufford, first Earl of Suffolk","1298 to 1369","p","M",2940],
 [5202,"Margaret de Norwich, Countess of Suffolk","died 1368","p","F",2940],
 [5203,"Sir Walter de Norwich (Ufford road)","also row 4039","p","M",5202],
-[5204,"Margaret, wife of Sir Walter de Norwich","perhaps Katharine de Hetherset instead","b","F",5202],
+[5204,"Katherine de Hedersett","wife of Sir Walter de Norwich, living in 1349","b","F",5202],
 [5205,"Robert, first Lord Ufford","1279 to 1316","p","M",5201],
 [5206,"Cecily de Valoignes","about 1281 to 1325","p","F",5201],
 [5207,"Robert de Valoignes","of Walsham, Suffolk, died 1282","p","M",5206],
@@ -5080,7 +5079,6 @@
 [5412,"Simon de Sandwich","probably father of Sir Henry","b","M",5123],
 [5413,"William de Braose (Zouche road)","also row 2158","p","M",3912],
 [5414,"Eva Marshal (Zouche road)","also row 2159","p","F",3912],
-[5415,"Sir John de Norwich of Mettingham","Suffolk, in Edward I’s time","b","M",4039],
 [5416,"Gerald Kavanagh","of the kings of Leinster","b","M",3179],
 [5417,"Art Oge Kavanagh","Prince of Leinster, fought Richard II","b","M",5416],
 [5418,"Art Mór Kavanagh","Prince of Leinster, living 1361","b","M",5417],
@@ -10927,5 +10925,7 @@
 [11950,"Mary de Mobberley (Tabley road)","also row 6876","b","F",11946],
 [11951,"Elizabeth Massy of Rixton","Lancashire, married in 1422, living in 1479","b","F",7839],
 [11952,"Hamon Mascy, died 1436 (Tabley road)","also row 5736","p","M",11951],
-[11953,"Elena de Horton (Tabley road)","also row 5737","p","F",11951]
+[11953,"Elena de Horton (Tabley road)","also row 5737","p","F",11951],
+[11174,"The mother of Sir Thomas de Louvain","first name not recorded, died in July 1291","p","F",2946],
+[11175,"John de Hedersett","father of Katherine, Lady Norwich","b","M",5204]
 ]
