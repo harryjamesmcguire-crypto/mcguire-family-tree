@@ -14,7 +14,7 @@ She was born on 19 January 1885 in Moray Street, New Farm, and named Isabel Jane
 
 [picture 873m]
 Kind: P
-Caption: Moray Street, New Farm, on a coloured postcard of the early 1900s. Belle was born in this street in 1885 and grew up there, in a house called Aranthro. Where it stood in the street is not known.
+Caption: Moray Street, New Farm, on a coloured postcard of the early 1900s. Belle was born in this street in 1885 and grew up there, in a house called Aranthro, at the corner of Barker Street.
 Credit: State Library of Queensland, from Wikimedia Commons. No known copyright restrictions. Trimmed
 Source: https://commons.wikimedia.org/wiki/File:Looking_down_Moray_Street_in_the_leafy_Brisbane_suburb_of_New_Farm_(4249785999).jpg
 
