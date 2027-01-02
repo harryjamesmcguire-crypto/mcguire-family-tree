@@ -1,6 +1,6 @@
 # 7307 Dervorguilla of Galloway
 
-When her husband died, Dervorguilla had his heart embalmed and put in an ivory box bound with silver, and she kept it with her until she died twenty-one years later. In 1273 she founded an abbey near Dumfries. She was buried there beside him, and people called it Sweetheart Abbey.
+When her husband died, Dervorguilla had his heart embalmed and put in an ivory box bound with silver, and she kept it with her until she died twenty-one years later. In 1273 she founded an abbey near Dumfries. She was buried there with his heart, and people called it Sweetheart Abbey.
 
 [note]
 [“Dervorguilla of Galloway”, Wikipedia](https://en.wikipedia.org/wiki/Dervorguilla_of_Galloway).

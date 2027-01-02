@@ -1,6 +1,6 @@
 # 4597 Reginald West, Lord de la Warr
 
-Reginald’s brother had no children, and his mother’s two half-brothers had none either. So he was Lord West from 1416, and had Manchester, Swineshead and the other la Warre lands when the priest who was the last Lord la Warre died in 1427. He asked the King for the la Warres’ place in Parliament, and got it.
+Reginald’s brother had no children, and his mother’s two half-brothers had none either. So he was Lord West from 1416, and had Manchester, Swineshead and the other la Warre lands when the priest who was the last Lord la Warre died in 1427. He was called to Parliament that year, and asked the King for the place there that the la Warres had had.
 
 [note]
 [*The Complete Peerage*, second edition, volume 4](https://archive.org/details/completepeerageo04coka), pages 139 to 154, De la Warr.

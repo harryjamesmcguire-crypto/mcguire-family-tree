@@ -1,6 +1,6 @@
 # 7652 Sir Henry Fenwick
 
-Henry was born in Alnwick Castle on Christmas Day 1401, and was christened the next day. His godfathers were the Earl of Northumberland and the Earl’s son, Sir Henry Percy, called Hotspur. Hotspur was killed fighting the King a year and a half later.
+Henry was born in Alnwick Castle on Christmas Day 1401, and was christened the next day. His godfathers were the Earl of Northumberland and Sir Henry Percy of Atholl, one of the Earl’s grandsons.
 
 [note]
 [F. W. Dendy, “The Heton-Fenwick-Denton Line of Descent”, *Archaeologia Aeliana*, third series, volume 14](https://archaeologydataservice.ac.uk/catalogue/adsdata/arch-3433-1/dissemination/AASeries3/AA314new/archael314-000-000-PDFs/archael314-173-dendy.pdf).

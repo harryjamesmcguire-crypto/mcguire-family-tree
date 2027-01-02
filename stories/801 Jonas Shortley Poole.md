@@ -1,6 +1,8 @@
 # 801 Jonas Shortley Poole
 
 Portrait: m-joe-qlander18
+Full life: yes
+Summary: Joe was a labourer and a teamster in Queensland. In 1900 he married Alice Pape, who had been born in England to German parents and had come to Queensland at seven. His brother William had chosen a farm on a creek near Kilcoy, and died that year in the war in South Africa. Joe took it on, did the work that had to be done to earn the deed, and was given it in 1903. He and Alice had eight children, and one of them died as a baby. In 1911 they moved to Wynnum, on Moreton Bay. At 42, with seven children at home, he volunteered for the First World War, but he fell ill in England and never got to France, and Alice kept the house without him for fourteen months.
 
 ## Two miles from home, 1919
 

@@ -3,4 +3,4 @@
 Elisabeth was the mother of Marie.
 
 [note]
-[*genarchives.com*, pages 85 to 88, from Leo van de Pas](https://genarchives.com/deckershaw/scranton/p85.htm). Published, and not checked against the records.
+[*genarchives.com*, page 87, from Leo van de Pas](https://genarchives.com/deckershaw/scranton/p87.htm). Published, and not checked against the records.

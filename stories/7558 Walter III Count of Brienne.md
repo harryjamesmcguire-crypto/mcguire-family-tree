@@ -5,7 +5,7 @@ Walter married a dead King’s daughter and went to Italy to win her lands back,
 [note]
 [“Walter III, Count of Brienne”, Wikipedia](https://en.wikipedia.org/wiki/Walter_III,_Count_of_Brienne).
 
-His brother was John of Brienne, who was King of Jerusalem and then Emperor.
+His brother was John of Brienne, who was King of Jerusalem and then Emperor at Constantinople.
 
 [note]
 [“Walter III, Count of Brienne”, Wikipedia](https://en.wikipedia.org/wiki/Walter_III,_Count_of_Brienne). Probable.

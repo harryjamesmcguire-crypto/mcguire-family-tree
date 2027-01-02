@@ -1,6 +1,6 @@
 # 7255 Roger, third Lord la Warre
 
-Roger was at Crécy when he was nineteen, and then at the long siege of Calais. He was at Poitiers ten years later, where the King of France was taken prisoner. His family used to say that the King had given up his sword to Roger, and the Wests wore the metal tip of a scabbard as a badge for it, but it was a knight from Artois who took him, by what was said at the time.
+Roger was at Crécy when he was nineteen, and then at the long siege of Calais. He was at Poitiers ten years later, where the King of France was taken prisoner. There is an old story that the King gave up his sword to Roger, and that Roger took the metal tip of a scabbard as his badge for it. The chronicler Froissart says that it was a knight from Artois, and a squire from Gascony claimed it too.
 
 [note]
 [*The Complete Peerage*, second edition, volume 4](https://archive.org/details/completepeerageo04coka), pages 139 to 154, De la Warr.
