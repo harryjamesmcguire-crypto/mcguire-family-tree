@@ -2,15 +2,10 @@
 
 Portrait: 860a
 
-Thomas Brown was about 25 when his father died, and the lease of the farm came to him in a third share. It was at Wimbotsham, near Downham Market in Norfolk. Joseph Brown was a tenant farmer, and he left the lease to his two sons and his widow to hold together. Thomas’s mother lived there for thirty years more, with his brother and a sister who did not marry. Thomas went three miles away to Denver, on the edge of the Fens, and became a tenant by himself. By the time he was 40 he was very probably at Hill Farm, which belonged to the Pratts of Ryston Hall.
+On a Thursday in June 1850 farmers came to Thomas Brown’s farm at Denver, on the edge of the Norfolk Fens, to look at his rams. He held a show like this nearly every summer. The rams were led out one at a time, and a farmer who wanted to improve his own sheep could pay to take one home for the season, and send it back when it had done its work. Twelve years earlier the visitors had admired one of Thomas’s so much that they chose a committee to have its portrait painted “by an eminent artist”. At four o’clock they all sat down to dinner in a large tent. Thomas was in the chair. His brother Joseph, who bred the sheep with him, was vice-president.
 
 [note]
-Will of Joseph Brown, made in March 1823 and proved in February 1824, told on his page (861). Thomas was born at Wimbotsham in 1798: [the Julius family history](https://www.thekingscandlesticks.com/webs/pedigrees/4929.html). The earliest sign of him at Denver is a show of rams in the *Bury and Norwich Post*, 11 July 1838, p. 3. Hill Farm on the Pratt estate: a local history page on Southery, since taken down. No link is known between these Pratts and the Pratts elsewhere in the tree.
-
-He bred Leicester rams, which were big, heavy sheep with long wool. A farmer who wanted to improve his own flock did not have to buy one. He could pay to have it for the season, and send it back. They came to Denver in June to look over Thomas’s, and there was a large number of them in 1849. After the show of 1854 they sat down to a dinner, and Mr Brown was in the chair.
-
-[note]
-*Lynn Advertiser*, 16 June 1849, p. 3, and 17 June 1854, p. 2, the second seen only in an extract. What the letting of rams was is general history.
+*Norfolk Chronicle*, 22 June 1850, p. 3. The portrait: *Bury and Norwich Post*, 11 July 1838, p. 3. Nothing shows that it was ever painted. Reports of the show have been found for eight years between 1835 and 1854, and an advertisement for 1855.
 
 [picture 860b]
 Kind: P
@@ -18,10 +13,25 @@ Caption: Denver church, Norfolk, the family's parish church.
 Credit: John Salmon, CC BY-SA 2.0
 Source: https://commons.wikimedia.org/w/index.php?search=John%20Salmon%20Denver%20church
 
-He did not marry until he was 41. Emily Filby was 20. Her father dealt in wool at Norwich, and had been a witness when Joseph Brown made his will. The wedding was in Norwich on 3 January 1840, by licence. They had seven children, and the last of them was born when Thomas was about 62. One girl, Frances, very probably died small.
+Wheat was cheap that year. Parliament had voted in 1846 to take the duty off corn from abroad, and farmers were getting much less for their own. One of the guests in the tent called the times “most disastrous”, and complained that farmers were too apathetic about it. When Thomas got up to speak he talked about sheep. He had been in Northamptonshire, he said, and had met a clergyman of Robert Bakewell’s family, who was writing the great sheep breeder’s life. In Thomas’s opinion Bakewell was “one of the greatest men this nation had ever produced”. The company cheered that. There was only one right shape for a sheep, he told them, and the best animal was the one that “would make the most money from the food it ate”.
 
 [note]
-The wedding was in the *Norfolk Chronicle*. The children, and why Frances is thought to have died, are on Emily’s page (864).
+*Norfolk Chronicle*, 22 June 1850, p. 3. The corn duty and the prices are general history.
+
+Bakewell was a farmer in Leicestershire, and he had died three years before Thomas was born. He had made a new breed, the Leicester, broad in the back and long in the wool, by picking out his best sheep and mating them with each other, fathers with daughters and brothers with sisters. The Browns’ flock was said to come straight from his. It was very probably Thomas’s father who started it, in about 1795, and he bred it in Bakewell’s way and never brought in a ram or a ewe from anybody else’s farm. When he died, in 1823, he left the lease of his farm at Wimbotsham, three miles from Denver, to his widow and his two sons. Joseph stayed on there and Thomas took the farm at Denver. They went on with the sheep together, and they brought in nothing from outside either.
+
+[note]
+The forty years without new blood: *Bury and Norwich Post*, 17 June 1835, from a visitor who said that he had known the flock all that time. The descent from Bakewell’s: *Norfolk Chronicle*, 19 June 1852, p. 3, and *Cambridge Independent Press*, 23 June 1849, p. 3. What Bakewell did is general history. Thomas was born in 1798: [the Julius family history](https://www.thekingscandlesticks.com/webs/pedigrees/4929.html). That his father began the flock is inferred from the dates. His will was made in March 1823 and proved in February 1824: his own page (861). Thomas was at Denver by June 1829: *Norfolk Chronicle*, 6 June 1829, p. 2. His landlord was Mr Pratt of Ryston Hall. No link is known between these Pratts and the Pratts elsewhere in the tree.
+
+The Browns did not dress their rams up for the show. Thomas told his visitors in 1838 that he could easily have fattened them up “by artificial means”, but that he would not do it to an animal that was meant for breeding. The Browns’ rams had turnips and grass, and no corn. By the show of 1852 they had been bred from one another for nearly sixty years, and a newspaper man noticed how small they were. But they had straight backs and broad chests, he said, and were “firm in flesh but not gross”.
+
+[note]
+*Bury and Norwich Post*, 11 July 1838, p. 3; *Norfolk Chronicle*, 19 June 1852, p. 3, which says sixty years.
+
+Thomas lived at Denver as a bachelor for more than ten years. In January 1840, when he was 41, he married Emily Filby. She was 20, the daughter of a wool merchant in Norwich who was an old friend of the Browns. They had five daughters and two sons, and he was about 62 when the last of them was born.
+
+[note]
+The *Norfolk Chronicle* of 4 January 1840, p. 3, puts the wedding on Thursday 2 January, and the index of marriages on the 3rd. John Filby, her father, witnessed the will of Thomas’s father in 1823. One of the daughters, Frances, very probably died small. Emily is on her own page (864), and Alice, who married Arthur Julius, on hers (33). His youngest daughter, Katherine, married George Pitt, a farmer from the east coast of Tasmania: index of marriages, Victoria, 23 October 1884. His son Joseph married Caroline Sayle, daughter of Robert Sayle, the Cambridge draper, on 19 April 1876: [Trumpington Local History Group](https://trumpingtonlocalhistorygroup.org/people/f1249.htm). Ellen Anne married William Skelton in 1861, by a member’s tree at Ancestry, and was the mother of [Reginald Skelton](https://en.wikipedia.org/wiki/Reginald_Skelton), the engineer of Captain Scott’s ship, the Discovery. Florence married John Skelton in September 1878: *Norwich Mercury*, 21 September 1878, p. 6. Archibald, the youngest, was in Tasmania by February 1886 and ended up in Melbourne: [his letter of 4 November 1914](https://www.thekingscandlesticks.com/webs/pedigrees/884_7_julius_archibald_c_letters_uncle_brown_1914.jpg).
 
 [picture m-brownfilby]
 Kind: L
@@ -29,15 +39,25 @@ Caption: Thomas Brown and his wife Emily Filby, probably in the 1860s. He was 21
 Credit: Studio photograph on a member’s public tree at Ancestry. Photographer unknown, out of copyright by age. Cropped
 Source: https://www.ancestry.com.au/family-tree/person/tree/151741/person/432623636896/gallery
 
-In 1851 he had 370 acres and 50 labourers. By 1861 he had 876 acres, and he could pay for his daughters to be taught. Alice was very probably at a school for young ladies in Chelsea that year. The fees were fifty guineas, and a man who worked on her father’s land would have taken more than a year and a half to earn that. French, German, drawing and the piano were extra.
+Joseph died in March 1864, and Thomas had to settle his affairs. Among the papers he found a note of a loan of ten pounds, made to another farmer eight years before and never paid back. Thomas’s own farm had grown to 876 acres by then, but he took the man to court for the ten pounds and got it.
 
 [note]
-Censuses of 1851 and 1861, Ryston Road, Denver, read on the page at Ancestry. The school is told, with its sources, on Alice’s page (33).
+*Norfolk Chronicle*, 14 December 1867, p. 7. The farmer was Edward Rolfe of Stow Bridge. The acres: census of 1861, read on the page at Ancestry.
 
-In his sixties or soon after, Thomas moved four or five miles south, into the fen itself, and took the Manor at Southery. The village stood on a low rise. All round it was flat black land that had once been marsh, and ditches and pumps kept it dry. In 1871 he was 73, and he had about a thousand acres. He paid 49 men, 14 boys and five women to work them, in a village of about eleven hundred people.
+Two months after Joseph’s death a bull of Thomas’s killed one of his labourers, James Chapman. It had gone for Chapman twice before, and Thomas, people said afterwards, had warned his men about it repeatedly. But it had to be moved, and Chapman was moving it with only a boy to help him.
 
 [note]
-Census of 1871, Southery, read on the page at Ancestry. In April 1861 he was still at Denver.
+*Norfolk News*, 14 May 1864, p. 5.
+
+The next spring people were writing to the Norfolk News to say that the county needed a better school for farmers’ sons. Thomas wrote to say that it did not. There was a good enough one in every market town. What a boy needed when he came home from it, he said, was three or four years of doing every job on the farm with his own hands, or he would never be able “to set the laborer to work in a proper way”. He finished: “I think that there is more fuss about the education of farmers’ sons than necessary.”
+
+[note]
+*Norfolk News*, 8 April 1865, p. 7.
+
+When he was nearly seventy he took a bigger farm. This was the Manor at Southery, a few miles further into the fen, with a thousand acres and 68 people to work them. The Leicesters went with him. In June 1868 he sent some of them to the county show.
+
+[note]
+He was “of Denver” in August 1866 and “of Southery” by 24 August 1867, in the *Norfolk News*. Census of 1871, Southery, read on the page at Ancestry. The show: *Norfolk News*, 20 June 1868, p. 10.
 
 [picture 860a]
 Kind: L
@@ -45,25 +65,25 @@ Caption: Thomas Brown, carte de visite by Nicholls of Cambridge.
 Credit: The King's Candlesticks, the Julius family history run by Edward Fenn
 Source: https://www.thekingscandlesticks.com/webs/pedigrees/4929.html
 
-With that many to pay, he had more to lose than most when the labourers of the eastern counties formed a union and asked for higher wages. In the spring of 1874 the farmers answered by locking the union men out. It happened at Southery too, but no report says which farmers did it, or whether Thomas was one. In July the ratepayers met to choose five people to build the village a school. Thomas very probably stood for it, and so did Emily, and it was Emily who got in.
+He had a white pony there that was blind, or nearly. On a Wednesday that July he lent it, with a cart, to two sisters called Edwards, whose father had been his shepherd. They were in service in London and at Ely, they had been home to see their mother, and they had to catch a train at Littleport. An older woman, Mrs Naylor, went with them to bring the cart back. The road ran beside the River Ouse, with no fence. They were seen going slowly along it, the three of them side by side, and soon after seven in the morning a man noticed the shafts of a cart sticking up out of the water. The women were all drowned, though the pony was got out alive. The reports of the inquest do not say whether Thomas had told them that it was blind.
 
 [note]
-The lock-out at Southery: the accounts of the union’s branch in the *Forest of Dean Examiner*, 30 October 1874, [p. 7](https://www.britishnewspaperarchive.com/image-viewer?issue=BL%2F0002595%2F18741030&page=7&article=061). The eight who stood: *Norwich Mercury*, 18 July 1874, pp. 6 and 8, seen only in extracts. The five who got in: *The Hour*, 20 July 1874, p. 2. That the Thomas Brown who stood was Emily’s husband is very probable, and not proved.
+8 July 1868. *Bury and Norwich Post*, 14 July 1868, p. 3; *Cambridge Independent Press*, 11 July 1868, p. 6. That Edwards had been Thomas’s shepherd, and that the pony was his: *Norfolk News*, 11 July 1868, p. 6, which wrongly says that all three were sisters. Rebecca Edwards was 27, Sarah Ann 18 or 19, and Rebecca Naylor 68. The jury called it an accident, and said that the road was in a most dangerous state. Three reports have been read whole, and two seen in extracts.
 
-His children married from the two farms. Ellen Anne had gone first, to William Skelton, and her son Reginald was to be the engineer of Captain Scott’s ship, the Discovery. In June 1875 Alice was married to Arthur Julius, whose father was the rector of Southery. She was about six months pregnant. The next April Thomas’s elder son, Joseph, married Caroline Sayle. Her father, Robert, was a farmer’s son from Southery who had gone to Cambridge and made his fortune there as a draper. Joseph brought her home in May, and the village was up early putting arches over the road. When somebody called out that they were coming, all work stopped, and the men took the horses out of the carriage and pulled it through the village. In September 1878 Florence married William Skelton’s brother.
-
-[note]
-Ellen Anne was married at Denver on 31 July 1861, by a member’s tree at Ancestry. Alice’s wedding is told on her page (33). Joseph’s wedding, 19 April 1876, and Robert Sayle: Trumpington Local History Group, [the marriage](https://trumpingtonlocalhistorygroup.org/people/f1249.htm) and [the Sayles](https://trumpingtonlocalhistorygroup.org/?p=5265). His shop in Cambridge is now John Lewis. The homecoming: *Norwich Mercury*, 13 May 1876, p. 6, seen only in an extract. Florence: the same paper, 21 September 1878, p. 6. Reginald’s career: [Reginald Skelton](https://en.wikipedia.org/wiki/Reginald_Skelton).
-
-The winter after that was so hard that men were thrown out of work by the weather, and Thomas’s labourers and the village sent their thanks to the paper for what Mrs Brown had given them. Then came one of the worst summers for corn that anybody could remember. On Monday 6 October 1879 there was a sale at the Manor. Mr Brown was “retiring from business”. He was about 81, and he had been farming for more than fifty years.
+In July 1874 the village had to elect five people to build a school and run it, and Emily, who was 55, put herself forward. Boards like that were new, and there were very few women on them. She was elected. A Thomas Brown stood as well and was not, and it was very probably her husband.
 
 [note]
-*Norwich Mercury*, 4 January 1879, p. 7, seen only in an extract. The sale: *Cambridge Independent Press*, 27 September and 4 October 1879, p. 4. His birthday is not known. The summer of 1879 is general history.
+*Norwich Mercury*, 18 July 1874, pp. 6 and 8, seen only in extracts, and *The Hour*, 20 July 1874, p. 2. That the Thomas Brown who stood was Emily’s husband is not proved. What the board did is told on her page (864).
 
-He went to live in a London street. In April 1881 he filled in the census at 48 Cathcart Road, South Kensington, as a retired farmer, and put down Alice, who was on a visit. She sailed for Tasmania with Arthur and their four small children that June. Katherine, the youngest of the girls, was in Australia too before long, and in October 1884 she was married there to a farmer from the east coast of Tasmania. So two of his daughters were on the other side of the world when Thomas died in Cathcart Road, on 2 February 1885, aged 86. The probate calendar calls him a gentleman, and he left £12,675. Within about a year Archibald, his youngest child, had gone out to Tasmania too. He ended up in Melbourne, with a share in the copper mines at Cobar.
+Thomas gave up farming at about 81. On Monday 6 October 1879 nearly everything he had at the Manor was sold by auction, and the advertisement listed it: 34 horses, 44 head of cattle, a steam engine that worked the land, and 685 sheep. Most of the sheep were half-bred, a cross of one kind with another, and 70 were Southdowns. No Leicesters were named. The rest were 75 old ewes, and their breed was not given, so if any of the old flock was left it was most likely among those.
 
 [note]
-Census of 1881, read on the page at Ancestry. Death and probate: government probate calendar, 1885. The will itself has not been read. Katherine and George Pitt: index of marriages, Victoria, 23 October 1884. Archibald witnessed [George Pitt’s will](https://libraries.tas.gov.au/Digital/91C32C15-D2C0-462B-935A-2DBDF52A4E97/00756FC9-8B23-41D3-AAEB-5EC245832854) on 3 February 1886. The mines: [Archibald’s letter of 4 November 1914](https://www.thekingscandlesticks.com/webs/pedigrees/884_7_julius_archibald_c_letters_uncle_brown_1914.jpg). Alice is on her own page (33).
+*Cambridge Independent Press*, 27 September 1879, p. 4. The half-bred sheep were 400 lambs and 140 ewes. When the Leicesters went, and why, has not been found.
+
+He and Emily went to live in London, in a street in South Kensington. In the census of 1881 he put himself down as a retired farmer. He died there on 2 February 1885, aged 86.
+
+[note]
+Census of 1881, 48 Cathcart Road, read on the page at Ancestry. His death, and the £12,675 that he left: government probate calendar, 1885. The will itself has not been read.
 
 [sources Archives and registers]
 Will of Joseph Brown of Wimbotsham, made in 1823.
@@ -71,12 +91,12 @@ Censuses of 1851, 1861, 1871 and 1881.
 Probate calendar for England, 1885.
 
 [sources Newspapers]
-*Bury and Norwich Post*, 1838.
-*Cambridge Independent Press*, 1879.
+*Bury and Norwich Post*, 1835 to 1868.
+*Cambridge Independent Press*, 1849 to 1879.
 *The Hour*, 1874.
-*Forest of Dean Examiner*, 1874.
-*Lynn Advertiser*, 1849 and 1854.
-*Norwich Mercury*, 1874 to 1879.
+*Norfolk Chronicle*, 1829 to 1867.
+*Norfolk News*, 1864 to 1868.
+*Norwich Mercury*, 1874 and 1878.
 
 [sources Family pages and websites]
 [The King’s Candlesticks](https://www.thekingscandlesticks.com/webs/pedigrees/4929.html), the Julius family history.
