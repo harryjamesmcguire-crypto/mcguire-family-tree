@@ -2,51 +2,45 @@
 
 Portrait: rb1780
 
-Jane Carleton owned a third of Rossfad, on Lough Erne in Fermanagh, and nobody could have told her which third. Her father, Major Guy Carleton, had died in 1731, when she was very small. His two boys were dead already. He left the whole of his land to his three daughters, Mary, Sarah and Jane, in equal shares, and nobody had ever divided it.
+Jane Carleton was the youngest daughter of a landowner in County Fermanagh, in the north-west of Ireland. One January, when she was in her twenties or a little older and not married, she had a letter from a man in England who begged her to meet him in secret at Bath. He did not sign it. He was a soldier, and thought that he was about to be sent abroad, and he wanted to see her first. “I should go ten thousand miles to meet you, was the distance my only objection,” he told her, “but such is my present situation, that I cannot move.”
 
 [note]
-Guy Carleton Richardson, *Richardson of Rossfad and Rich Hill* (typescript, 1920), pp. 32 and 51. Jane’s date of birth is not known.
+Letter to Miss J. Carleton, 8 January, no year, printed in Guy Carleton Richardson, *Richardson of Rossfad and Rich Hill* (typescript, 1920), p. 97. That he was a soldier is how we read “going out again” and “should I leave England”. Jane’s date of birth is not known. Her father died in 1731, so she was at least 26 in January 1758, which is very probably when the letter was written.
 
-Mary married Philip Percival, and Sarah married Arthur Cooper, and both went to live in County Sligo. Jane stayed single. Her mother died when she was in her twenties, and in 1755 she and Sarah were given charge of their father’s estate, which was still not settled twenty-four years after his death.
-
-[note]
-The grant of 30 May 1755: [index of the Prerogative Court, on FamilySearch](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9LW-2892).
-
-While she was still single a man begged her to meet him at Bath. He was a soldier, and thought that he was about to be sent abroad, and he could not get to Ireland first. “I should go ten thousand miles to meet you, was the distance my only objection,” he wrote, “but such is my present situation, that I cannot move.” She had already told him that she would have gone to Bath but for how it would look, in case he thought that she had come after him. Now he was asking. If she refused, she would make very dejected “the man you already have done so much for; and who’s resolution has unvariably been to keep all his ill fortune to himself, but share all his good with you, and who is entirely yours, most faithfully, and for ever.” Then he added a postscript. She need only keep the meeting secret. “The rest as you please.”
+She had written to him already that she would have gone to Bath, but that it would look as if she had come after him. So now he was asking her to come, and to tell nobody that she was coming. He told her what a refusal would do to “the man you already have done so much for; and who’s resolution has unvariably been to keep all his ill fortune to himself, but share all his good with you, and who is entirely yours, most faithfully, and for ever.”
 
 [note]
-Letter to Miss J. Carleton, 8 January, no year, printed in *Richardson of Rossfad*, p. 97. That the writer was a soldier is how we read “going out again” and “should I leave England”.
+The same letter. What she had done for him is not known. He says in a postscript, “I only mean you should keep secret your coming to see me. The rest as you please.”
 
-He did not sign it. The family always said that he was her cousin Guy Carleton, and he does mention “my sister Rotton”, who was Guy’s sister. Guy was single, and was making his way up in the Army. The Carletons had a story of their own, that he stayed a bachelor until he was 47 because he had been disappointed in his cousin Jane. We do not know whether she went to Bath.
-
-[note]
-*Richardson of Rossfad*, p. 97, where the letter is headed as Guy Carleton’s. That he was disappointed in Jane is a tradition of the Carleton family. He married in 1772.
-
-[picture 44carl]
-Kind: O
-Caption: Guy Carleton, later Lord Dorchester, in uniform. The family believed that he was the man who wrote to Jane, “I should go ten thousand miles to meet you”. He was still writing to her in 1798.
-Credit: Old engraving, artist not named, Library of Congress, through Wikimedia Commons. Out of copyright
-Source: https://commons.wikimedia.org/wiki/File:Sir_Guy_Carleton,_head-and-shoulders_portrait,_wearing_uniform,_facing_right_LCCN2001697129.jpg
-
-On 26 June 1766 she married Colonel Henry Richardson. She was at least 34. He was a widower in his forties with no children, and had come home from the battle of Dettingen as a young man with thirty-seven cuts and bullet holes in his body and his clothes. She owed a thousand pounds on two bonds, and he paid them off. Their only child, John, was born in May 1768, when she was at least 36.
+Her family always said that he was her cousin Guy Carleton. There is good reason to think so, because the writer mentions “my sister Rotton”, and Guy had a sister who had become Mrs Rotton in 1756. Guy was an officer in the Army, and single. The letter has a day on it, 8 January, and no year, but the year was very probably 1758, when he was 33. Britain was at war with France, and his friend James Wolfe was about to cross the Atlantic to attack the French in Canada and wanted Guy to come with him. On that same 8 January Wolfe was in London and had seen him about it.
 
 [note]
-*Richardson of Rossfad*, pp. 32 and 83. The Colonel’s age is not recorded, and “in his forties” is reckoned from Dettingen, which was in 1743. The bonds, paid on 24 May 1767: the Colonel’s accounts, pp. 118 to 119. What the money had been for is not recorded.
+The marriage of Guy’s sister Anne and John Rotton: *Richardson of Rossfad*, pedigree of Carleton. Guy’s age: he was born on 3 September 1724. Wolfe to his father, London, 8 January 1758, “I have seen nobody about business except Carleton, who informs me that things are going on”: Beckles Willson, [*The Life and Letters of James Wolfe*](https://archive.org/stream/lifeandlettersj00willgoog/lifeandlettersj00willgoog_djvu.txt) (1909). The year of the letter to Jane is our reckoning. It fits 1758 best, but Guy was also sent on expeditions in the early months of 1759, 1761 and 1762.
 
-She wanted a new house at Rossfad. The old one stood low down by the lake, and within a year of the wedding the Colonel was paying men to pull it down. Then they had to stop. She and the Colonel held it only on a lease from the three sisters’ joint estate. One clause in the lease made it unsafe to build, and Arthur Cooper refused to take it out. In January 1772 she wrote to tell him that she was glad he had refused. It had made her look into the matter, and she had found something worse. If she and her little boy should die, her third would go to her sisters, and the Colonel, on whom she had settled everything she had, would be left with nothing.
-
-[note]
-Jane to Arthur Cooper, 19 January 1772, printed in *Richardson of Rossfad*, pp. 104 to 105. The next paragraph is from the same letter. The old house, the accounts of 1767 and the lease: the same, pp. 51 and 59 to 60.
-
-“I should not look upon myself as an honest woman if I did not use every endeavour in my power to have this matter fixed,” she told him, and “it would dishonour my ashes in the grave if his title to my 3rd should be disputable.” The land must be divided, and she wanted it done very shortly. “We suspend all thoughts of building until that shall be accomplished.” She told him to show the letter to Philip Percival, because “Phill does not love writing nor receiving letters of business”, and asked them both to answer as soon as they could, “as my mind cannot be at ease till it be put in a way of being done”. She sent her love to her sister and the boys.
+Nothing says whether Jane went to Bath. If the year is right, Guy did not go to Canada that time, because the King refused before the end of the month to let him go. The next year Wolfe got him for the attack on Quebec, and he was wounded in the head in the battle there. The Carletons had a story that he stayed a bachelor until he was 47 because he had been disappointed in love by his cousin Jane.
 
 [note]
-The same letter, Jane to Arthur Cooper, January 1772, printed in *Richardson of Rossfad*.
+Wolfe to his mother, January 1758, in Willson’s *Life and Letters*: “The King has refused Carleton leave to go, to my very great grief and disappointment”. It is said that Guy had spoken slightingly of George II’s German soldiers. Quebec: the same, and [*Dictionary of Canadian Biography*](https://www.biographi.ca/en/bio/carleton_guy_5E.html). The family story: A. G. Bradley, [*Lord Dorchester*](https://electriccanadian.com/makers/dorchester/chapter04.htm), chapter 4. He married in 1772.
 
-It was not done. They lived partly in Dublin and partly in Fermanagh, and John learned to read and write. At last some way was found round the clause, and in April 1780 a man called John Mulkernon started work at “ye new House of Rossfad”. It went up on the rise above the lake, and the stones of the old house were carted up to build it. Jane was nearly fifty. She had a garden there with double violets and double primroses good enough for the ladies at Castle Coole to send and ask for a slip or two.
+In April 1766 Guy was made governor of Quebec, and was to sail that summer. On 26 June Jane married somebody else. She was at least 34. Her husband was Colonel Henry Richardson, a widower in his forties with no children. She was a thousand pounds in debt, and the next spring he paid it off for her. Their only child, John, was born in May 1768, when she was at least 36.
 
 [note]
-The Colonel’s diary, 25 April 1780, in *Richardson of Rossfad*, p. 59; the stones, p. 60; the letter from Castle Coole, undated, p. 104. How the trouble over the clause was settled is not known: pp. 51 and 59.
+*Richardson of Rossfad*, pp. 32 and 83. The Colonel’s age is not recorded, and “in his forties” is reckoned from Dettingen, which was in 1743. The bonds, paid on 24 May 1767: his accounts, pp. 118 to 119. What the money had been for is not recorded. Guy’s first title at Quebec was lieutenant governor.
+
+What she brought to the marriage was a third of Rossfad, the land on Lough Erne where she had grown up. Her father had no son living when he died in 1731, and he left it to his three daughters, Mary, Sarah and Jane, in equal shares. He did not say which part was whose, and nobody had ever divided it. Mary had married a man named Philip Percival, and Sarah had married Arthur Cooper, and both had gone to live in County Sligo. Jane and the Colonel wanted to pull down the old house, by the water, and build a better one. But the ground belonged to all three sisters, so that they had to have a lease of it from the others, and because of one clause in the lease they could not be sure of keeping a house if they built it.
+
+[note]
+*Richardson of Rossfad*, pp. 32, 51 and 59. She calls it “that disagreeable clause of alienation”, which would mean that it was about passing the land on to somebody else. The Colonel was paying men to pull down the old house in 1767. That she had grown up at Rossfad is taken from her father having lived there.
+
+Since her sisters’ property was in their husbands’ hands, it was Arthur Cooper whom she asked to take the clause out. He refused. In January 1772 she wrote to tell him that she was glad of it, because it had made her look into the whole matter and she had found something much worse. As long as the land was undivided, the share of a sister who died without a child went to the sisters who were left. If Jane and her little boy should die, they would have her third, and the Colonel, to whom she had promised everything that she had for as long as he lived, would be left with nothing. “I should not look upon myself as an honest woman if I did not use every endeavour in my power to have this matter fixed,” she wrote, and “it would dishonour my ashes in the grave if his title to my 3rd should be disputable.” The land would have to be divided, and until it was she would not build. Arthur was to show the letter to Philip, because “Phill does not love writing nor receiving letters of business”, and they were both to answer her as soon as they could, “as my mind cannot be at ease till it be put in a way of being done”.
+
+[note]
+Jane to Arthur Cooper, Rossfad, 19 January 1772, printed in *Richardson of Rossfad*, pp. 104 to 105.
+
+They did not divide it. She waited for eight years, and then she and the Colonel built all the same. In April 1780, when she was about fifty, a man called John Mulkernon started work at “ye new House of Rossfad”, on the rise above the lake, and the stones of the old house were carted up to build it. The lease must have been put right by then, or so the family thought afterwards. But the land under the house still belonged to all three sisters, and as far as is known nothing had been done about the danger that she had found in 1772.
+
+[note]
+The Colonel’s diary, 25 April 1780, in *Richardson of Rossfad*, p. 59; the stones, p. 60. That the lease had been put right by 1780 is what the author of that book thought, p. 51, and he did not know how.
 
 [picture rb1780]
 Kind: H
@@ -54,34 +48,44 @@ Caption: Rossfad on Lough Erne in or before 1920, the house that Colonel Henry R
 Credit: “Richardson of Rossfad and Rich Hill”, the family history typed by Guy Carleton Richardson in 1920. Photographed from the family’s copy in December 2026
 Source:
 
-All this time Guy Carleton had been writing to her. He had gone out to govern Quebec in the summer that she married, and he was a great man by now. He had held Quebec against the Americans through the winter of 1775, and been knighted for it, and he had married an earl’s daughter thirty years younger than himself. Jane was godmother to his little girl. In 1777 she sent him a map that John had drawn when he was eight, and he wrote back from Quebec that he had “three little fellows, that I think great Geographers, and after yours, the best of their age”. As for the god-daughter, she was “to be a very great beauty, and a very sweet creature, so Mamma says, and Mamma’s you know are always in the right”.
+She and Guy went on writing to each other for more than thirty years after she married. In 1772 he had married too. His wife was Lady Maria Howard, an earl’s daughter about thirty years younger than he was, and they asked Jane to be godmother to their daughter. He was a famous man, who had held Quebec against the Americans through the winter of 1775 and been knighted for it, and she asked him for commissions in the Army for young men whom she knew. In 1777 she sent him a map that her son had drawn, and he wrote back from Quebec about his own three boys. In 1786 she ordered a full-length portrait of his daughter, to hang in her own house.
 
 [note]
-Guy Carleton to Jane, Quebec, 24 October 1777, printed in *Richardson of Rossfad*, p. 98. His marriage and his defence of Quebec are general history.
+Guy Carleton to Jane, 24 October 1777, 18 July and 15 August 1786, and Maria Carleton to Jane, 24 May 1780: printed in *Richardson of Rossfad*, pp. 98 to 101. The portrait may be the one of a girl in a white dress that used to hang at Rossfad: Humphry Ward and W. Roberts, *Romney* (1904), as a Miss Carleton, lent by Colonel John Richardson of Rossfad in 1900. That is not proved, and that she meant to hang it in her own house is taken for granted.
 
-She asked him for favours, for young men she knew who wanted to get on in the Army, and he could not always grant them. In 1786 she ordered a portrait of the god-daughter, full length, and Guy went to look at it for her and told her that the mouth was not as pretty as the real one. It may be the picture that used to hang at Rossfad, of a girl in a white dress with a long blue sash, holding the ends of the ribbons on a big straw hat. That same summer Guy answered something else that she had written. “I beg you will give yourself no trouble about an old story,” he said, “I had quite forgot it.” If she would rather not bring it forward, it could be “buried in oblivion”. We do not know what the old story was.
+[picture 44carl]
+Kind: O
+Caption: Guy Carleton, later Lord Dorchester, in uniform. The family believed that he was the man who wrote to Jane, “I should go ten thousand miles to meet you”. He was still writing to her in 1798.
+Credit: Old engraving, artist not named, Library of Congress, through Wikimedia Commons. Out of copyright
+Source: https://commons.wikimedia.org/wiki/File:Sir_Guy_Carleton,_head-and-shoulders_portrait,_wearing_uniform,_facing_right_LCCN2001697129.jpg
 
-[note]
-Guy Carleton to Jane, 24 October 1777, 18 July and 15 August 1786, printed in *Richardson of Rossfad*, pp. 98 to 100. The girl in white: Humphry Ward and W. Roberts, *Romney* (1904), as a Miss Carleton, lent by Colonel John Richardson of Rossfad in 1900. That she is the god-daughter is not proved. The god-daughter was nine in 1786, and when what was very probably the same picture was shown in Enniskillen in 1944 the girl was said to be seven (*Impartial Reporter*, 9 November 1944, p. 2). His words, “if it should be convenient to bring it forward tis well”, could be about money.
-
-She wrote to other people’s sons as well as her own. An officer who landed at Quebec with his regiment in 1787, and had carried a letter of hers to Guy, called her “my dear maternal Friend” and wanted to know “where you are, how you are, who you have with you”. When John went to London to read law she wrote to him so quickly that he had her second letter before he had found the first. “I should have wished you transported there for a few hours,” he told her, when he had heard a thousand musicians in Westminster Abbey. In December 1790 she wrote to him with a bad cold, placed, as he put it, “between the Col. and neighbours”. John had been asked to go to France, where the Revolution had begun, and he told her that he would not take a step against her wishes. “For godsake write often to me,” he said.
-
-[note]
-The officer, unsigned, Quebec, 16 August 1787; John to Jane, 3 June and 14 December 1790: printed in *Richardson of Rossfad*, pp. 102 to 103 and 105 to 108.
-
-The Colonel died early in 1794, and Jane gave up her third of the land to John. Two years later he and Philip Percival bought out the Coopers. In June 1798, when there was a rebellion in Ireland, Guy asked her to come over to him in Hampshire. He was Lord Dorchester now, and 73. “I confess myself a very lazy penman,” he said. He and his wife would both be very happy to have her, “so come over I beg of you, as soon as you conveniently can”. He thought that the journey would do her good.
+That summer she also wrote to him about something that had happened in the past. Her letter is lost, and he did not say in his answer what it was. “I beg you will give yourself no trouble about an old story,” he wrote, “I had quite forgot it; if it should be convenient to bring it forward tis well, if it should not be convenient let it be buried in oblivion and it will be well also. I am very much your friend.”
 
 [note]
-*Richardson of Rossfad*, pp. 51, 83 and 100. The letter, 14 June 1798, does not mention the rebellion, or say where she was.
+Guy Carleton to Jane, London, 18 July 1786, printed in *Richardson of Rossfad*, p. 100. His words could be about money.
 
-Whether she went is not known. Her land had still not been divided when she died in 1805. John took it to court twenty years later, and the division was made final in January 1831. He had all her papers, and among them was the letter without a name that asked her to come to Bath.
+In 1790 John went to London to read law, and she wrote to him so quickly that he had her second letter before he had found the first. That December a friend asked him to go to France, where the Revolution had begun. He told her that he would not take a step “contrary to your inclination”, and begged her, “For godsake write often to me.” The Colonel died early in 1794, before her, so that what she had feared for him did not happen, and she gave her third of the land to John.
 
 [note]
-Her death: *Richardson of Rossfad*, p. 32. The suit and the decree of 28 January 1831: Registry of Deeds, Dublin, told on John’s page (39). That the letter came down through John is taken from its being among the family’s papers in 1920.
+John to Jane, 3 June and 14 December 1790, printed in *Richardson of Rossfad*, pp. 105 to 108. The Colonel’s death and her gift: pp. 51 and 83.
+
+In the summer of 1798 there was a rebellion in Ireland, in which many thousands of people were killed. In June, while it was going on, Guy asked Jane to come over to England and stay with them. She was close on seventy. He was Lord Dorchester by then, and 73, and lived in Hampshire. He did not write about the rebellion, but only said that he and his wife would both be very happy to have her, and that the journey would be good for her health, “so come over I beg of you, as soon as you conveniently can”.
+
+[note]
+Lord Dorchester to Mrs Richardson, Kempshot, 14 June 1798, printed in *Richardson of Rossfad*, p. 100. Where she was when he wrote, and whether she went, is not known.
+
+She died in 1805, and the land was still not divided. In the end John went to court over it with the Percivals, and it was settled in January 1831, when Rossfad and the farms round it were given to him. Her descendants were still living in 1950 in the house that she and the Colonel had built.
+
+[note]
+Her death: *Richardson of Rossfad*, p. 32. The suit and the decree of 28 January 1831: Registry of Deeds, Dublin, told on John’s page (39). The family in 1950: Lt-Col. Henry Richardson’s page (36).
 
 [sources Family papers]
 Guy Carleton Richardson, *Richardson of Rossfad and Rich Hill*, typescript, 1920. Called *Richardson of Rossfad* in the notes. It prints the letters and the Colonel’s accounts. The originals have not been seen.
 
 [sources Archives and registers]
-Index of grants of the Prerogative Court of Ireland, 1755, on [FamilySearch](https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9LW-2892).
 Registry of Deeds, Dublin.
+
+[sources Books and websites]
+Beckles Willson, [*The Life and Letters of James Wolfe*](https://archive.org/stream/lifeandlettersj00willgoog/lifeandlettersj00willgoog_djvu.txt), 1909.
+G. P. Browne, “Carleton, Guy, 1st Baron Dorchester”, [*Dictionary of Canadian Biography*](https://www.biographi.ca/en/bio/carleton_guy_5E.html).
+A. G. Bradley, [*Lord Dorchester*](https://electriccanadian.com/makers/dorchester/chapter04.htm), 1907.
