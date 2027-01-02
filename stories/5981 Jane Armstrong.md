@@ -1,9 +1,9 @@
 # 5981 Jane Armstrong
 
-Jane Armstrong was a clergyman’s daughter from Sligo, on the west coast of Ireland. Her father was very probably the Reverend James Armstrong, the curate of St John’s, the town’s church, who kept the best-known school in the place. The school went on after him in the family, and the Reverend William Chambers Armstrong, who had it next, was very probably Jane’s brother.
+Jane Armstrong was a clergyman’s daughter from Sligo, on the west coast of Ireland. Her father was very probably the Reverend James Armstrong, the curate of St John’s, the town’s church, who kept the best-known school in the place. His son, the Reverend William Chambers Armstrong, had it next, and was very probably Jane’s brother.
 
 [note]
-The family history of 1920, *Richardson of Rossfad and Rich Hill*, p. 85, calls her “a daughter of Rev. William Armstrong, Vicar of St. John’s Sligo”. There was no vicar or rector of that name, but James Armstrong was curate from 1771 to 1800: W. G. Wood-Martin, [*History of Sligo*](https://archive.org/details/historyofsligoco00wood), 1892, in his list of the curates of St John’s, and p. 416 for the school. His page is 5982. William Chambers Armstrong and the school: O’Rorke, [*History of Sligo*](https://archive.org/details/historyofsligoto00oror), volume 2, pp. 449 and 450.
+The family history of 1920, *Richardson of Rossfad and Rich Hill*, p. 85, calls her “a daughter of Rev. William Armstrong, Vicar of St. John’s Sligo”. There was no vicar or rector of that name, but James Armstrong was curate from 1771 to 1800: W. G. Wood-Martin, [*History of Sligo*](https://archive.org/details/historyofsligoco00wood), 1892, in his list of the curates of St John’s, and p. 416 for the school. His page is 5982. William Chambers was James’s son by the register of Trinity College, where he entered in 1797, aged 16 ([transcript](https://www.igp-web.com/IGPArchives/ire/islandwide/education/alum-dub-armstrong.html)). He and the school: O’Rorke, [*History of Sligo*](https://archive.org/details/historyofsligoto00oror), volume 2, pp. 449 and 450.
 
 [picture 5981s]
 Kind: P

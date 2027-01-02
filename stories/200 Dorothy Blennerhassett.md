@@ -6,7 +6,7 @@ She was the eldest daughter of Sir John Blennerhassett, a Norfolk man who became
 
 [picture rbrich]
 Kind: H
-Caption: Rich Hill in County Armagh, on an old postcard. It stands on Dorothy’s land, Legacorry, and was built by her daughter’s family after she died.
+Caption: Rich Hill in County Armagh, on an old postcard. It stands at Legacorry, on the land of Dorothy’s husband and his father, and by tradition it was built by her daughter’s husband after she died.
 Credit: “Richardson of Rossfad and Rich Hill”, the family history typed by Guy Carleton Richardson in 1920. Photographed from the family’s copy in December 2026
 Source: 
 
