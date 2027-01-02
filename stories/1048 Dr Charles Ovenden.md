@@ -30,4 +30,9 @@ The [marriage settlement of 20 June 1822](https://www.familysearch.org/ark:/6190
 
 Charles was Provost again in 1834. In December of that year his second daughter, Mary Jane, a young widow, married Henry Mervyn Richardson of Rossfad. Catherine died in November 1839.
 
-His son William became surgeon at the infirmary after him, and William’s son Charles became Dean of St Patrick’s Cathedral in Dublin. In old age the doctor lived at Whitepark, near Brookeborough, and was a magistrate. He died there on 20 October 1863, aged 88. No picture of him has been found, and his parents are not known.
+His son William became surgeon at the infirmary after him, and William’s son Charles became Dean of St Patrick’s Cathedral in Dublin. In old age the doctor lived at Whitepark, near Brookeborough, and was a magistrate. He died there on 20 October 1863, aged 88. No picture of him has been found.
+
+His father was Thomas Ovenden, a gentleman of Streatham in Surrey (8800), who made a will in 1815 and named “my son Charles Ovenden of Enniskillen in Ireland Surgeon” as an executor. He left Charles £1,000, and a house and land in Sussex for life. Thomas was buried at Mayfield in November 1819, and the will speaks of a brother there, so the family history was right about where the Ovendens came from.
+
+[note]
+Will of Thomas Ovenden, proved on 27 November 1819: The National Archives, [PROB 11/1622/444](https://discovery.nationalarchives.gov.uk/details/r/D235465). His burial, 18 November 1819, is in the register of Mayfield, by the index at [FreeREG](https://www.freereg.org.uk/).
