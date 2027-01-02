@@ -2,10 +2,10 @@
 
 Portrait: m-filby-mini
 
-John Filby’s parents could not write their own names. They were married at Norwich in 1760 and signed the register with a mark each. John, who was very probably their son, was born there in January 1772 and learned the trade of a woolcomber. Combers pulled raw wool through heated iron teeth by hand until the long fibres lay straight enough to spin, and most of them did it for a wage. John went from combing wool to buying and selling it. When he died he had £3,000 to put out at interest for his widow, besides houses and a yard in the city.
+John Filby’s parents were married at Norwich in 1760, and each of them signed the register with a mark. John, who was very probably their son, was born there in January 1772 and learned the trade of a woolcomber. Combers pulled raw wool through heated iron teeth by hand until the long fibres lay straight enough to spin, and most of them did it for a wage. John went from combing wool to buying and selling it. When he died he had £3,000 to put out at interest for his widow, besides houses and a yard in the city.
 
 [note]
-Baptised on 19 January 1772 at St Benedict’s, son of Francis and Ann Filby: [the register](https://www.familysearch.org/ark:/61903/3:1:S3HY-6XYF-P8). That he is the same John is very probable and not proved; the nephew below supports it. His parents’ page is 866. He is “Woolcomber” in the bond for his marriage licence, 9 August 1803, and “wool-factor” in the *Norfolk Chronicle* four days later, p. 2. The money is from his will.
+Baptised on 19 January 1772 at St Benedict’s, son of Francis and Ann Filby: [the register](https://www.familysearch.org/ark:/61903/3:1:S3HY-6XYF-P8). That he is the same John is very probable and not proved; the nephew below supports it. His parents’ page is 866. Francis could sign his name by 1806. John is “Woolcomber” in the bond for his marriage licence, 9 August 1803, and “wool-factor” in the *Norfolk Chronicle* four days later, p. 2. The money is from his will.
 
 [picture m-filby-mini]
 Kind: L
