@@ -5,7 +5,7 @@ Mauclerc means the bad clerk. Peter was a younger son and was meant for the Chur
 [note]
 [“Peter I, Duke of Brittany”, Wikipedia](https://en.wikipedia.org/wiki/Peter_I,_Duke_of_Brittany).
 
-When St Louis was a boy Peter was one of the lords who rebelled against him, on and off for seven years, with Henry III of England behind him. They made it up. He went with Louis on crusade to Egypt, and died at sea on the way home.
+When St Louis was a boy Peter was one of the lords who rebelled against him, on and off for seven years. It ended in 1234. He went with Louis on crusade to Egypt, and died at sea on the way home.
 
 [note]
 [“Peter I, Duke of Brittany”, Wikipedia](https://en.wikipedia.org/wiki/Peter_I,_Duke_of_Brittany). Probable.

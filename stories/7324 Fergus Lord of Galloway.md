@@ -1,6 +1,6 @@
 # 7324 Fergus, Lord of Galloway
 
-Nobody knows who Fergus’s father was. He is the first lord of Galloway there is any record of. In 1160 the King of Scots led three armies against him. He gave in, handed over his son Uhtred as a hostage, and was made to go and live at Holyrood Abbey, where he died the next year.
+Nobody knows who Fergus’s father was. He first appears in the records in about 1136 to 1141. In 1160 the King of Scots took an army into Galloway three times. Before the end of the year Fergus gave in. One chronicle says that he was made to hand over his son Uhtred as a hostage, and to go and live at Holyrood Abbey. He died the next year.
 
 [note]
 [“Fergus of Galloway”, Wikipedia](https://en.wikipedia.org/wiki/Fergus_of_Galloway).
