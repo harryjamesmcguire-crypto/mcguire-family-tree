@@ -1,0 +1,6 @@
+# 12098 Sir Geoffrey de Wasteneys, living in 1166
+
+In 1166 King Henry II had a list made of all the knights that his lords had under them. Geoffrey is on it, under the lord of Stafford, for one knight’s fee and a third. That was Tixall, and land at Brancote and Caldon. A year or so later he was fined half a mark, which is 6s. 8d., for doing something he should not have done in the royal forest.
+
+[note]
+[“The Liber Niger Scaccarii”, *Collections for a History of Staffordshire*, volume 1](https://archive.org/details/collectionsforhi01staf_0), pages 177 and 178; and [*Collections for a History of Staffordshire*, volume 3](https://archive.org/details/collectionsforhi03staf), “A Note on the Pedigree of the De Wasteneys Family”, in pages 157 and 158, which says that he began the Tixall branch of the family. What the list of 1166 was is general knowledge. What is missing is a record that says he was the father of the Pagan who was murdered. He had Tixall before him. [Sir Thomas and Arthur Clifford, *A Topographical and Historical Description of the Parish of Tixall*, 1817](https://archive.org/details/topographicalhis00cons), pages 154 and 155, has a Pagan who was the son of a Geoffrey, and makes Geoffrey probably a son of a Sir Philip, which does not agree with the other books. Not yet proven.
