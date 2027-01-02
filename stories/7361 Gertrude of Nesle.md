@@ -1,6 +1,6 @@
 # 7361 Gertrude of Nesle
 
-Gertrude brought the name and the lands of Nesle to the Clermonts.
+Gertrude came from the family of the lords of Nesle, and the Clermonts had Nesle after her.
 
 [note]
 [“Simon II of Clermont”, Wikipedia](https://en.wikipedia.org/wiki/Simon_II_of_Clermont). Probable.

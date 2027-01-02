@@ -10,7 +10,7 @@ When she was about ten she was married to Bouchard of Avesnes, a man of about th
 [note]
 [“Margaret II, Countess of Flanders”, Wikipedia](https://en.wikipedia.org/wiki/Margaret_II,_Countess_of_Flanders); [“Bouchard IV of Avesnes”, Wikipedia](https://en.wikipedia.org/wiki/Bouchard_IV_of_Avesnes).
 
-After Joan died, in 1244, Margaret ruled Flanders and Hainaut for more than thirty years. Her two families of sons went to war over who would have it after her. St Louis of France was asked to judge. He gave Hainaut to the first family and Flanders to the second. The tree comes down from both.
+After Joan died, in 1244, Margaret ruled Flanders and Hainaut for more than thirty years. Her two families of sons went to war over who would have it after her. St Louis of France was asked to judge. He gave Hainaut to the first family and Flanders to the second, and they went on fighting. The tree comes down from both.
 
 [note]
 [“Margaret II, Countess of Flanders”, Wikipedia](https://en.wikipedia.org/wiki/Margaret_II,_Countess_of_Flanders); [“Bouchard IV of Avesnes”, Wikipedia](https://en.wikipedia.org/wiki/Bouchard_IV_of_Avesnes). Probable.

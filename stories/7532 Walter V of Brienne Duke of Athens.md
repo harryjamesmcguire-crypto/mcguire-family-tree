@@ -10,7 +10,7 @@ He was Duke of Athens from 1308. He hired the Catalan Company, several thousand 
 [note]
 [“Walter V, Count of Brienne”, Wikipedia](https://en.wikipedia.org/wiki/Walter_V,_Count_of_Brienne); [“Battle of Halmyros”, Wikipedia](https://en.wikipedia.org/wiki/Battle_of_Halmyros).
 
-They met him at Halmyros, behind a marsh that they had flooded to make it worse. Walter charged straight at them with his knights, and one account says that the horses stuck in the mud. He was killed, and nearly all of them with him. The Catalans took Athens and kept it for more than seventy years.
+They met him at Halmyros, behind a marsh. One account says that they had flooded it to make it worse, and that his knights charged into it and stuck in the mud. He was killed, and nearly all of them with him. The Catalans took Athens and kept it for more than seventy years.
 
 [note]
 [“Walter V, Count of Brienne”, Wikipedia](https://en.wikipedia.org/wiki/Walter_V,_Count_of_Brienne); [“Battle of Halmyros”, Wikipedia](https://en.wikipedia.org/wiki/Battle_of_Halmyros). Probable.

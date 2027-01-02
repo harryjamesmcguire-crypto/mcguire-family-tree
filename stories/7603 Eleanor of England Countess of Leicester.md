@@ -1,6 +1,6 @@
 # 7603 Eleanor of England, Countess of Leicester
 
-Eleanor was the youngest child of King John. She was married at nine, to the Earl of Pembroke, and was a widow at sixteen. She swore before the Archbishop of Canterbury that she would never marry again.
+Eleanor was the youngest child of King John and his Queen. She was married at nine, to the Earl of Pembroke, and was a widow at sixteen. She swore before the Archbishop of Canterbury that she would never marry again.
 
 [note]
 [“Eleanor of England, Countess of Leicester”, Wikipedia](https://en.wikipedia.org/wiki/Eleanor_of_England,_Countess_of_Leicester).

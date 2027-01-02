@@ -5,7 +5,7 @@ Simon was a Frenchman. He came to England at about twenty-one to ask for his gra
 [note]
 [“Simon de Montfort, 6th Earl of Leicester”, Wikipedia](https://en.wikipedia.org/wiki/Simon_de_Montfort,_6th_Earl_of_Leicester).
 
-He and Henry III were friends and then enemies. In 1258 Simon was one of the barons who made the King agree to govern with a council. When Henry went back on it there was war, and in 1264 Simon captured the King and his son at Lewes. For a year he was the ruler of England. In January 1265 he called a Parliament, and told the towns to send two men each. It was the first time that had been done, and it is how the House of Commons began.
+He and Henry III were friends and then enemies. In 1258 Simon was one of the barons who made the King agree to govern with a council. When Henry went back on it there was war, and in 1264 Simon captured the King and his son at Lewes. For a year he was the ruler of England. In January 1265 he called a Parliament, and told the towns to send two men each. It is often called the beginning of the House of Commons.
 
 [note]
 [“Simon de Montfort, 6th Earl of Leicester”, Wikipedia](https://en.wikipedia.org/wiki/Simon_de_Montfort,_6th_Earl_of_Leicester).

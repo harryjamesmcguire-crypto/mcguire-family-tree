@@ -1,6 +1,6 @@
 # 7304 Hubert de Burgh, Earl of Kent
 
-Hubert is in Shakespeare’s King John. He is the gaoler who is told to put out the eyes of the boy Arthur and cannot do it. The story is from a monk called Ralph of Coggeshall. He says that King John sent a man with the order, and that Hubert turned him out of the castle.
+Hubert is in Shakespeare’s King John. He is the gaoler who is told to put out the eyes of the boy Arthur and cannot do it. The story is from a monk called Ralph of Coggeshall. He says that King John sent men with the order, and that Hubert would not let them do it. Not everybody believes it.
 
 [note]
 [*Dictionary of National Biography*, 1908 edition, volume 3](https://archive.org/details/b33778516_0003), Hubert de Burgh. [“Hubert de Burgh, 1st Earl of Kent”, Wikipedia](https://en.wikipedia.org/wiki/Hubert_de_Burgh,_1st_Earl_of_Kent), for his death.
@@ -15,7 +15,7 @@ He ran the country for the young Henry III for years, and grew very rich, and ma
 [note]
 [*Dictionary of National Biography*, 1908 edition, volume 3](https://archive.org/details/b33778516_0003), Hubert de Burgh. [“Hubert de Burgh, 1st Earl of Kent”, Wikipedia](https://en.wikipedia.org/wiki/Hubert_de_Burgh,_1st_Earl_of_Kent), for his death.
 
-He was in prison at Devizes until two servants helped him to get away. In 1234 the King gave him back his earldom. He died at Banstead in Surrey.
+Two servants helped him to escape from prison at Devizes into the church there. He was dragged out, and the bishops made the King put him back, and in the end armed friends rode up and carried him off. In 1234 the King gave him back his earldom. He died at Banstead in Surrey.
 
 [note]
 [*Dictionary of National Biography*, 1908 edition, volume 3](https://archive.org/details/b33778516_0003), Hubert de Burgh. [“Hubert de Burgh, 1st Earl of Kent”, Wikipedia](https://en.wikipedia.org/wiki/Hubert_de_Burgh,_1st_Earl_of_Kent), for his death. Probable.

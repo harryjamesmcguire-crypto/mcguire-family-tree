@@ -1,4 +1,4 @@
-# 7246 Sir Thomas West of Hampton Cantilupe
+# 7246 Sir Thomas West of Hempston Cantilupe
 
 Thomas fought at Crécy in 1346, and was at the siege of Calais after it.
 
