@@ -102,10 +102,10 @@ Caption: Alice Pape as a young woman, probably in the 1890s. The print has been 
 Credit: Studio photograph on a member’s public tree at Ancestry. Photographer unknown, out of copyright by age. Cropped
 Source: https://www.ancestry.com.au/family-tree/person/tree/70763464/person/38221612615/gallery
 
-Joe Poole, whom she was to marry, was 17 in the year of the flood, and was probably living higher up the same river, at Fernvale, a village above Ipswich, where his father was the butcher. His father had come out from England alone at 21, as a labourer, and had grown cotton beside the river before he had the shop. Joe was the youngest of his seven children who lived. In about 1894 the father gave up the shop and opened a store at Hopetoun, a township in the hills seventy miles north-west of Brisbane, and his three younger sons, David, William and Joe, went there with him.
+Joe Poole, whom she was to marry, was 17 in the year of the flood, and was probably living higher up the same river, at Fernvale, a village above Ipswich, where his father was the butcher. His father had come out from England alone at 21, as a labourer, and had grown cotton beside the river before he had the shop. Joe was the youngest of his eight children who lived. In about 1894 the father gave up the shop and opened a store at Hopetoun, a township in the hills seventy miles north-west of Brisbane, and his three younger sons, David, William and Joe, went there with him.
 
 [note]
-Joe’s birth, 16 October 1875: Queensland index and his Army file. The Vernors, in the picture, were rescued near Fernvale. John Poole’s cotton, his shop and his store are on his own page, with his voyage in the Ascendant in 1858. The store: [250132788](https://trove.nla.gov.au/newspaper/article/250132788). On the roll of 1896 he is a storekeeper of 59 at Hopetoun, and William a drover.
+Joe’s birth, 16 October 1875: Queensland index and his Army file. The eight who lived: the obituary of his eldest brother, *Queensland Times*, [29 December 1950, p. 2](https://trove.nla.gov.au/newspaper/article/117259570), which counts four boys and four girls. The Vernors, in the picture, were rescued near Fernvale. John Poole’s cotton, his shop and his store are on his own page, with his voyage in the Ascendant in 1858. The store: [250132788](https://trove.nla.gov.au/newspaper/article/250132788). On the roll of 1896 he is a storekeeper of 59 at Hopetoun, and William a drover.
 
 [picture p-vernor93]
 Kind: P
