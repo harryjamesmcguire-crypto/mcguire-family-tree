@@ -13,3 +13,8 @@ He was a soldier from Scotland, and he had a brother, Robert, who was another. W
 In November 1641, when the rising broke out, he got an order from King Charles to raise a thousand foot and a troop of horse. He and Robert, with the Donegal and Tyrone people, held on to the whole of that corner. They called it the Laggan Army. He beat Sir Phelim O’Neill at Strabane.
 
 He made his will on 8 October 1646, and it was proved the next summer. Frances Newcomen was his wife. His son Alexander was killed at Dunbar, before he had seen his own boy.
+
+His father was very probably Archibald Stewart of Barclye, in Galloway. In 1643 Sir William inherited some land there from his eldest brother, Alexander, and sold it. *Burke’s Peerage* gives him another father, Archibald Stewart of Fintalloch. Both of the Archibalds were from the family of the Stewarts of Garlies, who were Earls of Galloway later.
+
+[note]
+[*History of the Lands and their Owners in Galloway*, volume 2](https://archive.org/details/historylandsand01mackgoog), by P. H. M’Kerlie, 1906, pages 454 to 456; [*The Scots Peerage*, volume 4](https://archive.org/details/scotspeeragefoun04pauluoft), edited by Sir James Balfour Paul, 1907, page 152; [“Archibald Stewart, 1st of Fintalloch”, The Peerage](https://thepeerage.com/p58382.htm), from *Burke’s Peerage*, 2003, page 3735. Probable.
