@@ -134,7 +134,7 @@ for r in [p[0] for p in people if p[0] in S]:
     cur[r]=rec; shard[r]=n; size+=z
 flush()
 def snip(s):
-    t=next((b for b in s['b'] if isinstance(b,str)),''); return t if len(t)<230 else t[:230].rsplit(' ',1)[0]
+    t=re.sub(r'\*([^*\s](?:[^*]*[^*\s])?)\*',r'\1',next((b for b in s['b'] if isinstance(b,str)),'')); return t if len(t)<230 else t[:230].rsplit(' ',1)[0]
 def lifeinfo(s):
     ch=[];i=0
     for b in s['b']:
