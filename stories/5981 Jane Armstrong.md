@@ -1,13 +1,41 @@
 # 5981 Jane Armstrong
 
-Jane was a vicar’s daughter from Sligo who married a doctor, and she is known now only because a great-grandson wrote it down. The Richardson family history of 1920 says that she was a daughter of the Reverend William Armstrong, Vicar of St John’s in Sligo, and the wife of Charles Ovenden, M.D., of Enniskillen.
+Jane Armstrong was a clergyman’s daughter from Sligo, on the west coast of Ireland. Her father was very probably the Reverend James Armstrong, the curate of St John’s, the town’s church, who kept the best-known school in the place. The school went on after him in the family, and the Reverend William Chambers Armstrong, who had it next, was very probably Jane’s brother.
+
+[note]
+The family history of 1920, *Richardson of Rossfad and Rich Hill*, p. 85, calls her “a daughter of Rev. William Armstrong, Vicar of St. John’s Sligo”. There was no vicar or rector of that name, but James Armstrong was curate from 1771 to 1800: W. G. Wood-Martin, [*History of Sligo*](https://archive.org/details/historyofsligoco00wood), 1892, in his list of the curates of St John’s, and p. 416 for the school. His page is 5982. William Chambers Armstrong and the school: O’Rorke, [*History of Sligo*](https://archive.org/details/historyofsligoto00oror), volume 2, pp. 449 and 450.
 
 [picture 5981s]
 Kind: P
-Caption: St John’s, Sligo, now the Church of Ireland cathedral. Jane’s father was vicar here.
+Caption: St John’s, Sligo, now the Church of Ireland cathedral. Jane’s father was very probably the curate here.
 Credit: Rossographer, Geograph, CC BY-SA 2.0. Cropped
 Source: https://commons.wikimedia.org/wiki/File:St_John_the_Baptist_Cathedral,_Sligo_-_geograph.org.uk_-_7843976.jpg
 
-Her husband had come to Ireland as an army surgeon, very probably with a regiment of fencibles, at the time of the 1798 rebellion. How she and he met is not known. He settled in Enniskillen, which is the next county town to the east of Sligo, and they had at least two daughters and a son. Mary Jane, the second daughter, was born about 1807.
+She married Charles Ovenden, an English army surgeon. In August 1798 a French force landed down the coast to help the Irish, who had risen against the Government that summer, and it got within six miles of Sligo before it turned away. Charles’s regiment had men in the town and on the coast in those weeks. When the regiment went home he stayed in Sligo, and became the surgeon of the county infirmary. They were married by about 1803, for their eldest son, Thomas James, was born in the county about that year.
 
-She did not live to see Mary Jane married. She had died by June 1822, when her husband married again. No record of her birth, her wedding or her burial has been found.
+[note]
+“Surgeon Charles Ovenden”, appointed 31 August 1796: [list of fencible officers, 1797](https://archive.org/details/listofficersfenciblecavinf1797); that he is the same man is very probable. Some of the regiment were at Killala and met the landing, and a lieutenant was caught by the French on his way from Sligo to join them: [Dropmore papers](https://archive.org/details/manuscriptsjbfo00pittgoog), volume 4, p. 330. Charles witnessed [a deed about a house in Sligo](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSH3-33RR-4) in about 1804. Thomas James: J. B. Leslie, [*Clogher Clergy and Parishes*](https://archive.org/details/MN5034ucmf_0), p. 223, “b. in Co. Sligo”, and 15 years old in November 1818, when he entered Trinity College. The landing and the fight at Collooney: Sir Richard Musgrave, [*Memoirs of the Different Rebellions in Ireland*](https://archive.org/details/memoirsofdiffere02musg), volume 2, 1802, pp. 127, 128, 167 and 168. He was a strong partisan of the Protestant side.
+
+Jane had at least four sons and two daughters. In June 1807, when Thomas James was about four, her husband gave up the infirmary at Sligo, and then or soon after they moved forty miles inland to Enniskillen, where he spent the rest of his working life. Mary Jane, the second daughter, was born about that year. One of the younger boys was named William Chambers, and Thomas James was taught by a Mr Armstrong until he went to college in Dublin at fifteen.
+
+[note]
+“A surgeon for the said Infirmary, in the room of Charles Ovenden, Esq. who has resigned”, Sligo, 24 June 1807: *Dublin Journal*, 27 June 1807, p. 1, read only in the extract at the [British Newspaper Archive](https://www.britishnewspaperarchive.com/). He is at Enniskillen in the almanack for 1815. The [sons](https://www.cotyroneireland.com/burial/enniskillen.html): Charles, the third, died at “Juddah in Yemen, near Mecca”, in 1836; James, the fourth, on a warship off Turkey in 1839; William Chambers, surgeon at Enniskillen, in 1862. Thomas James was rector of Magheracross from 1838 and died in 1846. The sons of the second marriage were Humphrey and Henry, so these four were Jane’s. That Thomas James was “ed. by Mr. Armstrong” is in Leslie, as above.
+
+No record has been found of her birth, her wedding or her burial. She had died by June 1822, when her husband married again. Mary Jane was about fifteen.
+
+[note]
+His second marriage, to Catherine Nixon, is on his own page (1048).
+
+[sources Archives and registers]
+Registry of Deeds, Dublin, memorials of 1804 and 1805, on FamilySearch.
+
+[sources Newspapers]
+*Dublin Journal*, 1807.
+*Londonderry Sentinel*, 1836, 1839 and 1862, from [transcripts](https://www.cotyroneireland.com/burial/enniskillen.html).
+
+[sources Books and websites]
+*Richardson of Rossfad and Rich Hill*, the family history of 1920.
+J. B. Leslie, [*Clogher Clergy and Parishes*](https://archive.org/details/MN5034ucmf_0), 1929.
+Sir Richard Musgrave, [*Memoirs of the Different Rebellions in Ireland*](https://archive.org/details/memoirsofdiffere02musg), volume 2, 1802.
+T. O’Rorke, [*The History of Sligo*](https://archive.org/details/historyofsligoto00oror), volume 2, 1890.
+W. G. Wood-Martin, [*History of Sligo*](https://archive.org/details/historyofsligoco00wood), 1892.

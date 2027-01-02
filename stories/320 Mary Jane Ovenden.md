@@ -10,7 +10,10 @@ She had been a widow for three years. In that time she had been able to own what
 
 ## Mrs Johnston
 
-She was born in 1807 or a little before, the second daughter of Charles Ovenden and Jane Armstrong, a clergyman’s daughter from Sligo. Her father had come to Ireland with his regiment in the rebellion of 1798. Lord Enniskillen asked him to settle in the town, and he became surgeon to the county infirmary and Provost, which was the same as mayor. Her mother had died by the time that Mary Jane was about 15, and in 1822 her father married again. Where she was taught has not been found.
+She was born in 1807 or a little before, the second daughter of Charles Ovenden and Jane Armstrong, a clergyman’s daughter from Sligo. Her father had come to Ireland with his regiment in the rebellion of 1798. He was surgeon to the infirmary at Sligo until June 1807, about the time that she was born. Then Lord Enniskillen asked him to settle in his town, and he became surgeon to the county infirmary there and Provost, which was the same as mayor. Her mother had died by the time that Mary Jane was about 15, and in 1822 her father married again. Where she was taught has not been found.
+
+[note]
+Sligo: *Dublin Journal*, 27 June 1807, p. 1, in the extract at the [British Newspaper Archive](https://www.britishnewspaperarchive.com/), which advertises for a surgeon “in the room of Charles Ovenden, Esq. who has resigned”. Lord Enniskillen’s asking is from *Richardson of Rossfad and Rich Hill*, 1920. Her father’s page is 1048.
 
 [picture 1048e]
 Kind: P
