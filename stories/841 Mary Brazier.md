@@ -4,7 +4,10 @@ Mary married at eighteen, had at least twelve children, and was a widow before s
 
 The family history names Nancy, Mary, Sarah, James, Elizabeth, William, Ann, Juliana, Jonathan, Isabella, John and Charlotte. Mary’s mother came to live near them. She was buried in December 1778, and Jonathan the next July. The youngest child was a baby or a toddler. A clergyman’s house went with his job, so Mary had to leave the rectory at Aspenden as well.
 
-On 24 June 1787 she was given a place at Bromley College in Kent. It had been founded for “the widows of loyal and orthodox clergymen”. The chaplain wrote her into the register as “Mary Gilder, Widow of Jonathan Gilder, Rector of Aspenden”. Her daughter Sarah was married eight weeks afterwards. Isabella was 13. When she was 21 she married George Julius, who was even younger, and in 1799 they sailed for India. Sarah died out there.
+On 24 June 1787 she was given a place at Bromley College in Kent. It had been founded for “the widows of loyal and orthodox clergymen”. The chaplain wrote her into the register as “Mary Gilder, Widow of Jonathan Gilder, Rector of Aspenden”. Her daughter Sarah was married eight weeks afterwards. Isabella was 13. When she was 21 she married George Julius, who was even younger, and in 1797 they sailed for India. Sarah died out there.
+
+[note]
+The register of Bromley College, as printed in [*The Pedigree Register*, vol. 2](https://archive.org/details/pedigreeregister02lond). Sarah was married to the Rev. Richard Jeffreys at Aspenden on 18 August 1787, and died at Fatehgarh in India on 5 July 1809: *The King’s Candlesticks*, [page 1268](https://www.thekingscandlesticks.com/webs/pedigrees/1268.html). George was appointed in Bengal on 10 July 1797: his life (24), with the sources.
 
 [picture 841b]
 Kind: H

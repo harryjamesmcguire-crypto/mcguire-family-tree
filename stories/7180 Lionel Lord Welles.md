@@ -5,7 +5,7 @@ Lionel was for King Henry in the Wars of the Roses, and was killed at Towton. It
 [note]
 [*Dictionary of National Biography*, 1908 edition, volume 20](https://archive.org/details/b33778516_0020), Welles, Lionel de.
 
-He had been a Knight of the Garter, and governed Ireland for a few years from about 1438, and was still owed money for it long afterwards. His second wife was the grandmother of Henry VII. The tree comes down from her too, by an earlier husband.
+He had been a Knight of the Garter, and governed Ireland for a few years from about 1438, and was still owed money for it afterwards. His second wife was the grandmother of Henry VII. The tree comes down from her too, by an earlier husband.
 
 [note]
 [*Dictionary of National Biography*, 1908 edition, volume 20](https://archive.org/details/b33778516_0020), Welles, Lionel de. Probable.

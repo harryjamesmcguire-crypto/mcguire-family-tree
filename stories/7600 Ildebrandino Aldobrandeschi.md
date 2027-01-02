@@ -1,6 +1,6 @@
 # 7600 Ildebrandino Aldobrandeschi
 
-Ildebrandino had the south of Tuscany, and his daughter was his heir.
+Ildebrandino was Count of Sovana and Pitigliano, in the south of Tuscany. Margherita was his daughter.
 
 [note]
-[“Guy de Montfort, Count of Nola”, Wikipedia](https://en.wikipedia.org/wiki/Guy_de_Montfort,_Count_of_Nola). Probable.
+[*genarchives.com*, pages 85 to 88](https://genarchives.com/deckershaw/scranton/p85.htm). Published, and not checked against the records.
