@@ -12,7 +12,10 @@ Source: https://commons.wikimedia.org/wiki/File:Stickings-lock.jpg
 
 He was a son of Robert Gartside of Manchester, gentleman, and had brothers Thomas and William, and sisters in Prestwich and Bury. By 1713 he was married to Ann Lees. Her brother left her £1,180 that December and made her an executor, and in March the court at Chester had to be told that she was too near her time to travel.
 
-Ann died, and he married again, and was still living in December 1731, when Thomas made his will. Thomas had no children to leave things to. He chose “my nephew Robert Gartside (son to said Brother James by his first Wife)” and gave him land at Prestwich, a place called Prestwich Wood and the river shares. Robert still had ten of them when he made his own will in 1776, and they went to his daughter Ann, who had married a Tipping. James’s own will has not been found, and it is not known when he died.
+Ann died, and he married again, and was still living in December 1731, when Thomas made his will. Thomas had no children to leave things to. He chose “my nephew Robert Gartside (son to said Brother James by his first Wife)” and gave him land at Prestwich, a place called Prestwich Wood and the river shares. Robert added to them, and had thirty when he made his own will in 1776. Twenty went to his son Thomas, and ten to his daughter Ann, who had married a Tipping. James’s own will has not been found, and it is not known when he died.
+
+[note]
+The [will of Thomas Gartside](https://www.familysearch.org/ark:/61903/3:1:S3HT-D1PW-2S7), 9 December 1731, and the [will of Robert Gartside](https://www.familysearch.org/ark:/61903/3:1:S3HY-6PZZ-CYD), 1 January 1776, on FamilySearch.
 
 [picture 1639s]
 Kind: P
